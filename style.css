@@ -305,3 +305,43 @@ header::after,footer::before,.section::before{filter:brightness(.91) saturate(.9
  .shelf-copy::before,.game .eyebrow::before{display:none!important}
  header nav.monster-nav .monster-nav-art,.game>.icon::after,.shelf-photo::after,header::after,footer::before,.section::before{filter:none}
 }
+
+/* Game shelves and catalog cards: real-looking corrugated cardboard with hot-glued yarn. */
+:root{
+ --cardboard-edge:url('/assets/materials/hearth/cardboard-yarn-edge.webp');
+ --cardboard-face:url('/assets/materials/hearth/cardboard-surface.webp');
+}
+.card.shelf,.card.game{
+ color:#211a20;
+ border:26px solid transparent;
+ border-image:var(--cardboard-edge) 76 74 82 74 round;
+ border-radius:0;
+ background-color:#d3a06c;
+ background-image:linear-gradient(145deg,#ffe1b626 0%,transparent 48%,#6e293d14 100%),var(--cardboard-face);
+ background-size:auto,300px auto;
+ background-clip:padding-box;
+ box-shadow:none;
+ filter:drop-shadow(0 1px 1px #18090dcc) drop-shadow(1px 4px 3px #14070c88);
+}
+.card.shelf{padding:5px}
+.card.game{padding:0 12px 14px}
+.card.shelf .shelf-copy h3,.card.game h3,.card.game h3 a{color:#211a20}
+.card.shelf .shelf-copy p,.card.game p,.card.game .muted{color:#35231e}
+.card.shelf .shelf-copy a,.card.game .eyebrow{color:#581b30}
+.card.shelf .shelf-copy a:hover,.card.game h3 a:hover{color:#39111f}
+.card.game .tag{color:#42261f;border-color:#795038}
+.card.shelf :focus-visible,.card.game :focus-visible{outline-color:#36152a}
+.card.game .quiet:focus-visible,.card.game .button:focus-visible{outline-color:#36152a}
+@media(max-width:680px){
+ .card.shelf,.card.game{border-width:17px}
+ .card.shelf{padding:3px}
+ .card.game{padding:0 8px 10px}
+ .shelf-copy{padding:9px}
+}
+@media(forced-colors:active){
+ .card.shelf,.card.game{color:CanvasText!important;background:Canvas!important;border:1px solid CanvasText;border-image:none;filter:none}
+ .card.shelf .shelf-copy h3,.card.game h3,.card.shelf .shelf-copy p,.card.game p,.card.game .muted,.card.game .eyebrow,.card.game .tag{color:CanvasText}
+ .card.shelf .shelf-copy a,.card.game h3 a{color:LinkText}
+ .card.game .tag{border-color:CanvasText}
+ .card.shelf :focus-visible,.card.game :focus-visible{outline-color:Highlight}
+}

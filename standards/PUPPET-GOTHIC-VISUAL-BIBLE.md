@@ -325,3 +325,6 @@ The owner established the one-eyed lowercase i from the wide wordmark as an inde
 
 ## Hearthlit blanket, banner, googly eyes and yarn
 The owner approved the integrated hearthlit banner photograph-style composition and matching red crochet background as a visual master. Use the [hearth materials library](../assets/materials/hearth/README.md), original physical contact lighting and natural shadows; keep one continuous blanket. Use googly eyes liberally as physical craft details, hot-glued yarn for decorative card borders, and preserve readable real controls. The [House Monster](../assets/characters/house-monster/README.md) joins the permanent character collection.
+
+## Corrugated cardboard game panels
+Owner requested thick cardboard backing and hot-glued yarn edging for game options. Use the [hearth material library](../assets/materials/hearth/README.md) edge and face together, with exposed corrugation, visible glue, grounded shadows and dark readable text. This supersedes the prior felt backing for game cards and shelves only.
