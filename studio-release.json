@@ -1,6 +1,6 @@
 {
-  "release": "studio-snug-banner-about-link-20261205-r1",
-  "homepage": "existing six-character portrait and four shelves; two hero patches centered without artwork changes",
+  "release": "studio-snug-full-width-patch-rows-20261205-r1",
+  "homepage": "Menagerie patch above two-column hero and Explore the Game Library below, each centered in its own full-width row",
   "assets": [
     {
       "path": "/assets/materials/shelves/game-stash-v2-header.webp",
