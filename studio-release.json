@@ -1,6 +1,6 @@
 {
-  "release": "studio-snug-six-character-portrait-20261205-r1",
-  "homepage": "six-character gilded portrait and four native linked shelf images",
+  "release": "studio-snug-hero-patch-centering-20261205-r1",
+  "homepage": "existing six-character portrait and four shelves; two hero patches centered without artwork changes",
   "assets": [
     {
       "path": "/assets/materials/shelves/game-stash-v2-header.webp",
