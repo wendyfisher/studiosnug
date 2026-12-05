@@ -1,7 +1,7 @@
 {
   "baseline_commit": "31df1c3fe07ca4c702fe783400e937122786c012",
-  "scope": "All tracked images through the Zephyr character reference archive; excludes future additions",
-  "count": 224,
+  "scope": "All tracked images through the approved teacup rabbit CTA archive; excludes future additions",
+  "count": 226,
   "images": [
     {
       "path": "assets/characters/archive/2026-12-05-family-portrait-approved.webp",
@@ -322,6 +322,16 @@
       "path": "assets/materials/functional-controls/search-pocket.webp",
       "bytes": 54480,
       "git_blob": "b12098cd3aaf5b397a4fdbae405d17e0a1b18220"
+    },
+    {
+      "path": "assets/materials/handmade-buttons/archive/2026-12-05-explore-library-teacup-approved.webp",
+      "bytes": 708688,
+      "git_blob": "782790433e7552889b7e779c99a54af17b586dc1"
+    },
+    {
+      "path": "assets/materials/handmade-buttons/explore-library-teacup.webp",
+      "bytes": 708688,
+      "git_blob": "782790433e7552889b7e779c99a54af17b586dc1"
     },
     {
       "path": "assets/materials/handmade-kit/crochet.webp",

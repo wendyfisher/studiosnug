@@ -55,3 +55,26 @@
  img.onload=()=>{const title=document.createElement('span');title.className='brand-live-text';title.textContent=text.firstChild.nodeValue.trim();text.replaceChild(title,text.firstChild);text.prepend(img);brand.classList.add('has-handmade-wordmark','has-hearth-banner');};
  img.src='/assets/materials/hearth/hearth-banner.webp';
 })();
+
+
+/* Owner-approved homepage CTA; keep live text and native link on image failure. */
+(() => {
+  const link = document.querySelector('.hero-copy a.explore-library-cta[href="/games.html"]');
+  if (!link) return;
+  const img = new Image();
+  img.alt = '';
+  img.setAttribute('aria-hidden', 'true');
+  img.className = 'explore-library-art';
+  img.width = 1958;
+  img.height = 803;
+  img.decoding = 'async';
+  img.onload = () => {
+    if (!link.isConnected) return;
+    const label = document.createElement('span');
+    label.className = 'explore-library-label';
+    label.textContent = link.textContent.trim();
+    link.replaceChildren(img, label);
+    link.classList.add('has-explore-library-art');
+  };
+  img.src = '/assets/materials/handmade-buttons/explore-library-teacup.webp?v=78279043';
+})();

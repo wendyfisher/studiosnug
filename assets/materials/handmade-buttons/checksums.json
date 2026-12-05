@@ -1,0 +1,88 @@
+{
+  "approved": "2026-12-05",
+  "production": "assets/materials/handmade-buttons/explore-library-teacup.webp",
+  "archive": "assets/materials/handmade-buttons/archive/2026-12-05-explore-library-teacup-approved.webp",
+  "originals_location": "ChatGPT Library /Studio Snug Reference Archive 2026-12-05/",
+  "assets": [
+    {
+      "name": "explore-library-teacup",
+      "dimensions": [
+        1958,
+        803
+      ],
+      "bytes": 708688,
+      "base64len": 944920,
+      "git_blob": "782790433e7552889b7e779c99a54af17b586dc1",
+      "sha256": "ed306452c97423c7f1969b9f98b65ce2b25aa5d81d58aad69dad82e0af00aba1",
+      "original_bytes": 3156956,
+      "original_sha256": "68e6b76ebec5c1821c14e87594a63050b56fd521e0da30da16e1b50f0239a6a2",
+      "original_filename": "a_highly_detailed_photorealistic_handcrafted_styl.png",
+      "original_library_file": "explore-library-teacup-original.png",
+      "status": "owner-approved production artwork"
+    },
+    {
+      "name": "button-materials",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "bytes": 646246,
+      "base64len": 861664,
+      "git_blob": "35364928224744ee8eff2f0726a269774bfb8af5",
+      "sha256": "792ec66c01cf8404a062b3f3aa9d47aeb4ecb770b35ab9a4b63f27a49775ce91",
+      "original_bytes": 3742284,
+      "original_sha256": "b2390074bfb5b525aa16b8189856021d9ac480b5eaf3dec3c804bc7fb430a326",
+      "original_filename": "a_richly_detailed_collage_style_design_sheet_for_a.png",
+      "original_library_file": "button-materials-original.png",
+      "status": "exploratory reference; original retained in Library only"
+    },
+    {
+      "name": "feral-horned-concept",
+      "dimensions": [
+        1959,
+        803
+      ],
+      "bytes": 694510,
+      "base64len": 926016,
+      "git_blob": "ca102dcfe9a96b525ac2de6c0210ef3a828130c5",
+      "sha256": "94bab07d89b5a9b55263d58283acc5408354b634cf099393749d20fa0a15ef22",
+      "original_bytes": 3045784,
+      "original_sha256": "10a20ba8b8fe12ed1fe6368d1ace3e5f19c1b3d406e0b2dd501a10e44328eb29",
+      "original_filename": "a_detailed_close_up_graphic_photorealistic_handcra.png",
+      "original_library_file": "feral-horned-concept-original.png",
+      "status": "exploratory reference; original retained in Library only"
+    },
+    {
+      "name": "feral-rabbit-concept",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "bytes": 751518,
+      "base64len": 1002024,
+      "git_blob": "0d6e8888b9a54c0e3dc3c7f94b7972e2243d32d0",
+      "sha256": "bda5e30005b5f5a195ea43b5c4a7f77015cbcabfaa37c203b7e690f2f36d448d",
+      "original_bytes": 3230996,
+      "original_sha256": "f4b2e2ca95ee72a2d5fabc7ea9ef2755205b435dbe95b2687c84583552b7fcae",
+      "original_filename": "a_highly_detailed_isolated_decorative_button_gr.png",
+      "original_library_file": "feral-rabbit-concept-original.png",
+      "status": "exploratory reference; original retained in Library only"
+    },
+    {
+      "name": "charm-options",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "bytes": 812446,
+      "base64len": 1083264,
+      "git_blob": "337e9d3b3fd6c56c973a2072cc7291b856a2cb32",
+      "sha256": "6d70e84c455848328b3e7ed9f56a61612853109cfe1fe82b2b5a2d0c4b4d9ae1",
+      "original_bytes": 3725773,
+      "original_sha256": "3e5d15f83f5ab1058a5f9856156345bfed14933600eab1cf1c24ac751c377e68",
+      "original_filename": "a_richly_detailed_high_resolution_craft_puppet_st.png",
+      "original_library_file": "charm-options-original.png",
+      "status": "exploratory reference; original retained in Library only"
+    }
+  ]
+}

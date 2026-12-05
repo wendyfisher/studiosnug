@@ -1,0 +1,3 @@
+# Handmade Explore the Game Library button
+
+Owner approved the exact teacup version on December 5, 2026. [Production artwork](explore-library-teacup.webp) and [dated archive](archive/2026-12-05-explore-library-teacup-approved.webp) are full-dimension high-quality WebP copies, 1958 × 803 with genuine alpha transparency. No redrawing or cropping. The old native text link remains a load-failure fallback. Five untouched original PNGs (approved asset and four exploratory material/concept/charm boards) are independently backed up in ChatGPT Library /Studio Snug Reference Archive 2026-12-05/. Exploratory designs are not approved for production. See checksums.json for source fingerprints. The homepage-only change leaves menu and other buttons intact.
