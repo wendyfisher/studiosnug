@@ -384,3 +384,45 @@ nav a[aria-current=page]{
 footer{background-image:linear-gradient(160deg,#28122175,#1b0c16c2),var(--photo-ribbon);background-size:auto,360px auto}
 @media(max-width:480px){.stage{gap:5px;padding:38px 9px 34px}.stage .character-portrait{border-width:3px;outline-offset:-5px}}
 @media(forced-colors:active){.stage::before,.stage::after,.section::before{display:none}.section,.paper::before,.quiet::before{background:none!important}.stage .character-portrait{border-color:CanvasText;box-shadow:none;filter:none;transform:none!important}}
+
+
+/* Freestanding lace and the approved handmade studio emblem.
+   No opaque fabric backing on lace; actual alpha channels let the page show through. */
+:root{
+ --lace-free:url('/assets/materials/photo/lace-free.webp');
+ --doily-free:url('/assets/materials/photo/doily-free.webp');
+}
+.studio-emblem{position:relative;isolation:isolate;min-width:0;margin:0;align-self:center;padding:8px 0;background:none;border:0;overflow:visible}
+.studio-emblem img{display:block;width:100%;height:auto;filter:drop-shadow(1px 4px 2px #10070cb0) drop-shadow(4px 12px 10px #10070e99)}
+.hero:has(.studio-emblem){grid-template-columns:minmax(0,1fr) minmax(0,1.23fr);gap:26px}
+.section{background:none;padding-top:70px}
+.section::before{content:"";position:absolute;top:0;left:0;right:0;height:54px;background:var(--lace-free) repeat-x center top/auto 54px;filter:drop-shadow(0 3px 2px #10080db0);pointer-events:none}
+header::after,footer::before{background:var(--lace-free) repeat-x center top/auto 44px;height:44px;filter:drop-shadow(0 3px 2px #10080da0)}
+header::after{bottom:-28px}
+header{padding-bottom:18px}
+footer::before{top:-29px;transform:rotate(180deg)}
+footer{margin-top:32px;padding-top:16px}
+.paper::before{content:none;display:none;background:none;box-shadow:none}
+.paper{border-radius:30px 19px 37px 22px / 22px 31px 18px 28px;box-shadow:inset 3px 4px 9px #fff0cb70,inset -3px -6px 13px #90603d66,2px 3px 3px #140b10b0,5px 10px 9px #110a10a0,12px 18px 25px #110a1066}
+.paper::after{border-radius:23px 13px 29px 15px / 15px 25px 13px 19px}
+.card{border-radius:34px 20px 28px 20px / 20px 30px 18px 30px;box-shadow:1px 4px 3px #11080d80,6px 10px 13px #0d070fb0,12px 19px 25px #0f071050}
+.grid>.card:nth-child(3n+2){border-radius:20px 32px 20px 29px / 29px 15px 32px 19px}
+.grid>.card:nth-child(3n+3){border-radius:29px 18px 34px 21px / 18px 28px 21px 30px}
+.card::after{border-color:#a7797070}
+.card::before{inset:9px 8px 11px 10px;border-radius:23px 14px 20px 13px / 13px 23px 11px 23px;border-color:#d0a28d76}
+.grid>.card:nth-child(3n+2)::before{border-radius:13px 24px 13px 21px / 22px 9px 24px 12px}
+.grid>.card:nth-child(3n+3)::before{border-radius:21px 12px 27px 14px / 11px 20px 15px 21px}
+nav a,.card h3,.quiet{border-radius:12px 17px 9px 14px / 15px 9px 15px 9px;border-color:#b18a6288}
+nav a:nth-child(even){border-radius:16px 8px 15px 11px / 8px 16px 9px 14px}
+nav a::after{border-radius:8px 12px 6px 10px}
+.brand,h1,.button{border-radius:13px 8px 16px 9px / 8px 14px 9px 13px}
+.shelves{grid-template-columns:repeat(4,minmax(0,1fr))}
+.shelves .witchery::after{background-image:radial-gradient(ellipse at 90% 0%,#c7a26b25,transparent 65%),linear-gradient(145deg,#221b2a8a,#1a101ed4),var(--photo-plush);background-size:auto,auto,cover}
+.shelves .witchery h3{background-image:linear-gradient(145deg,#321c2f75,#190d1bcc),var(--photo-knit)}
+/* Decorative crochet medallion behind the shelf heading, not under the words. */
+.shelves .witchery{position:relative}
+.shelves .witchery::before{background:var(--doily-free) no-repeat right 1px bottom 1px/45px 45px}
+@media(max-width:1000px){.shelves{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:780px){.hero:has(.studio-emblem){grid-template-columns:1fr}.studio-emblem{max-width:650px;width:100%;margin:0 auto}.section{padding-top:60px}.section::before{height:45px;background-size:auto 45px}}
+@media(max-width:480px){.shelves{grid-template-columns:1fr}.section{padding-top:56px}}
+@media(forced-colors:active){header::after,footer::before,.section::before{display:none}.studio-emblem img{filter:none}.shelves .witchery::before{display:none}nav a,.card h3,.quiet,.brand,h1,.button{border-color:CanvasText}}
