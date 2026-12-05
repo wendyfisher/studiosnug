@@ -1,4 +1,7 @@
 # Studio Snug — Playable Ways to Flourish
+## Primary visual authority — Puppet Gothic photographic puppetry (4 December 2026)
+**Read [the canonical Studio Snug Visual Bible](standards/PUPPET-GOTHIC-VISUAL-BIBLE.md) first.** The owner explicitly approved the ten Wonky Monster Puppet images as the defining visual vocabulary for every Studio Snug property. Photographic-looking handmade original creatures, expressive asymmetry, physical comedy, tangible miniature sets, and actual photographic-style material assets are now mandatory art direction. This guide supersedes conflicting older visual defaults; retain the named character masters, writing blueprint, accessibility, mission, shelf names, and support policies below. Prior SVG/procedural visuals are legacy placeholders where they conflict with the approved photographic direction. The migration is staged; existing art remains until replacements are approved and tested.
+
 ## Canonical visual identity: Handcrafted Gothic Whimsy
 Every page should feel like a miniature puppet theatre made of felt, cardboard, paper, yarn, velvet, wood and everyday craft supplies. Cozy, never frightening. Visible stitches, warm shadows, imperfect silhouettes. Recurring motifs: vampire rabbit, Librarian Monster, pumpkins and bats. Palette: #211A20, #6E293D, #C97535, #B39469, #EDDBB9, #52604A, #655270, #D9AE60, #B7F39D. Readable type, high contrast, reduced motion.
 ## Character masters

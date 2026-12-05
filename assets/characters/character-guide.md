@@ -18,3 +18,6 @@ Use the master images as visual references for all new artwork. Save derivatives
 
 ## Website display derivatives
 `vampire-rabbit-display.webp` and `librarian-monster-display.webp` are resized, compressed copies of the approved portraits. These are not the full-resolution masters. Use the original masters for future character generation and archive them separately.
+
+## New canonical execution standard (December 4, 2026)
+The owner-approved [Puppet Gothic Visual Bible](../../standards/PUPPET-GOTHIC-VISUAL-BIBLE.md) governs all new character and environment artwork. The approved monster-puppet images are the master references for photographed-looking fabric construction, deliberately asymmetric features and expressive physical comedy. Maintain named character identities above; add original pose, expression and costume variants without redesigning their identifying features. No actual personal pet photos in public assets.
