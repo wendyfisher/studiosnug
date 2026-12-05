@@ -78,6 +78,3 @@
   };
   img.src = '/assets/materials/handmade-buttons/explore-library-teacup.webp?v=78279043';
 })();
-
-/* The approved game-stash artwork progressively enhances the native shelf links. */
-(()=>{const layout=document.querySelector('.stash-layout'),art=layout?.querySelector('.stash-art');if(!art)return;const ready=()=>{if(art.naturalWidth>0)layout.classList.add('stash-ready')};art.addEventListener('load',ready,{once:true});art.addEventListener('error',()=>layout.classList.remove('stash-ready'));if(art.complete)ready()})();

@@ -1,7 +1,48 @@
 {
-  "release": "studio-snug-game-stash-20261205-r1",
-  "homepage": "transparent game stash with three accessible shelf links",
-  "required_asset": "/assets/materials/shelves/game-stash.webp",
-  "asset_bytes": 749506,
-  "asset_git_sha": "07e826d9c046bd2d68408bee8abc80e581fb8281"
+  "release": "studio-snug-game-stash-20261205-r2",
+  "homepage": "four native linked shelf images and independent header and fringe",
+  "assets": [
+    {
+      "path": "/assets/materials/shelves/game-stash-v2-header.webp",
+      "width": 1372,
+      "height": 420,
+      "bytes": 244824,
+      "git_sha": "1bebdfad57c00585f6d84d28fd294fe9dd976179"
+    },
+    {
+      "path": "/assets/materials/shelves/game-stash-v2-tongues.webp",
+      "width": 1372,
+      "height": 151,
+      "bytes": 86088,
+      "git_sha": "568db049707fcf49bbcb7fc5e2e56ca4bc71fd16"
+    },
+    {
+      "path": "/assets/materials/shelves/game-stash-v2-arts.webp",
+      "width": 1372,
+      "height": 141,
+      "bytes": 86532,
+      "git_sha": "88cb1835b30bde5ea00dcde6ba3df4d4c64baaed"
+    },
+    {
+      "path": "/assets/materials/shelves/game-stash-v2-adulting.webp",
+      "width": 1372,
+      "height": 134,
+      "bytes": 80646,
+      "git_sha": "0cb1b14460a7c36fbdc4907c84c9ddc76ff7a128"
+    },
+    {
+      "path": "/assets/materials/shelves/game-stash-v2-witchery.webp",
+      "width": 1372,
+      "height": 174,
+      "bytes": 103846,
+      "git_sha": "659be1dc69650b95ad65b32ef6a07153b0457c4e"
+    },
+    {
+      "path": "/assets/materials/shelves/game-stash-v2-fringe.webp",
+      "width": 1372,
+      "height": 127,
+      "bytes": 83206,
+      "git_sha": "53da01e816e12771ca2b7bd9aded58e4ad4c8dd3"
+    }
+  ]
 }

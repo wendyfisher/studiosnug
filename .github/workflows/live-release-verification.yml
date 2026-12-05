@@ -17,7 +17,13 @@ jobs:
           set -eu
           origin=https://studiosnug.wendywisemanfisher.workers.dev
           asset=assets/materials/hearth/playable-ways-to-flourish.webp
-          stash=assets/materials/shelves/game-stash.webp
+          check_stash() {
+            local part path
+            for part in header tongues arts adulting witchery fringe; do
+              path=assets/materials/shelves/game-stash-v2-$part.webp
+              probe "$path" "$tmp/stash-$part" && cmp "$path" "$tmp/stash-$part" || return 1
+            done
+          }
           menagerie=assets/materials/hearth/independent-game-studio-menagerie.png
           tmp=$(mktemp -d)
           trap 'rm -rf "$tmp"' EXIT
@@ -28,11 +34,11 @@ jobs:
           for attempt in {1..7}; do
             echo "Production check $attempt of 7 for $GITHUB_SHA"
             if probe studio-release.json "$tmp/release" && cmp studio-release.json "$tmp/release" && \
-               probe index.html "$tmp/home" && grep -Fq '<small class="flourish-tagline"><img' "$tmp/home" && grep -Fq 'class="educational-title"' "$tmp/home" && grep -Fq 'id="game-stash-title"' "$tmp/home" && grep -Fq 'class="stash-link"' "$tmp/home" && \
-               probe "$asset" "$tmp/art" && cmp "$asset" "$tmp/art" && probe "$stash" "$tmp/stash" && cmp "$stash" "$tmp/stash" && \
+               probe index.html "$tmp/home" && grep -Fq '<small class="flourish-tagline"><img' "$tmp/home" && grep -Fq 'class="educational-title"' "$tmp/home" && grep -Fq 'id="game-stash-title"' "$tmp/home" && test "$(grep -o 'class="stash-link"' "$tmp/home" | wc -l)" -eq 4 && grep -Fq 'Shelf IV: Real-World Witchery' "$tmp/home" && probe '' "$tmp/root" && grep -Fq 'game-stash-v2-witchery.webp' "$tmp/root" && \
+               probe "$asset" "$tmp/art" && cmp "$asset" "$tmp/art" && check_stash && \
                grep -Fq '<p class="menagerie-eyebrow"><img' "$tmp/home" && probe "$menagerie" "$tmp/menagerie" && cmp "$menagerie" "$tmp/menagerie" && \
                probe style.css "$tmp/style" && cmp style.css "$tmp/style"; then
-              echo "Verified production release marker, header tagline placement, current hero heading, Game Stash links, menagerie plaque, exact image bytes, and stylesheet."
+              echo "Verified production release marker, header tagline placement, current hero heading, four modular Game Stash links and all six assets, menagerie plaque, exact image bytes, and stylesheet."
               exit 0
             fi
             if [ "$attempt" != 7 ]; then sleep 15; fi
