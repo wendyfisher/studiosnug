@@ -26,10 +26,10 @@ jobs:
           for attempt in {1..7}; do
             echo "Production check $attempt of 7 for $GITHUB_SHA"
             if probe studio-release.json "$tmp/release" && cmp studio-release.json "$tmp/release" && \
-               probe index.html "$tmp/home" && grep -Fq 'class="flourish-heading"' "$tmp/home" && \
+               probe index.html "$tmp/home" && grep -Fq '<small class="flourish-tagline"><img' "$tmp/home" && grep -Fq '<h1>Playable Ways<br>to Flourish.</h1>' "$tmp/home" && \
                probe "$asset" "$tmp/art" && cmp "$asset" "$tmp/art" && \
                probe style.css "$tmp/style" && cmp style.css "$tmp/style"; then
-              echo "Verified production release marker, homepage heading, exact image bytes, and stylesheet."
+              echo "Verified production release marker, header tagline placement, original hero heading, exact image bytes, and stylesheet."
               exit 0
             fi
             if [ "$attempt" != 7 ]; then sleep 15; fi
