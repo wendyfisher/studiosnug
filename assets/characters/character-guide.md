@@ -15,3 +15,6 @@ Orange-peach fuzzy puppet, round friendly face, dark expressive eyes, rosy cheek
 
 ## Workflow
 Use the master images as visual references for all new artwork. Save derivatives separately and preserve facial proportions, silhouette, colors, and signature accessories. Handcrafted Gothic Whimsy: felt, cardboard, yarn, paper, velvet, miniature props, stitches, candlelight, pumpkins and friendly bats. See the root BRAND.md for the full visual direction.
+
+## Website display derivatives
+`vampire-rabbit-display.webp` and `librarian-monster-display.webp` are resized, compressed copies of the approved portraits. These are not the full-resolution masters. Use the original masters for future character generation and archive them separately.

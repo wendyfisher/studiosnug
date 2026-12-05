@@ -317,3 +317,70 @@ nav a[aria-current=page]{
 }
 @media(max-width:780px){body{background-attachment:scroll;background-size:auto,auto,auto,auto 100vh;background-repeat:no-repeat,no-repeat,no-repeat,repeat}}
 @media(forced-colors:active){body,header,footer,.brand,h1,.button,.quiet,.card h3,nav a,.stage,.icon,.stage .moon{background:Canvas!important;color:CanvasText!important}.brand small{color:CanvasText!important}.card::after,.section>h2::before,.hero article>h2::before{display:none}}
+
+
+/* The sewing basket: photographic yarns, lace, buttons and character portraits. */
+:root{
+ --photo-crochet:url('/assets/materials/photo/crochet.webp');
+ --photo-knit:url('/assets/materials/photo/knit-wool.webp');
+ --photo-yarn:url('/assets/materials/photo/mixed-yarn.webp');
+ --photo-lace:url('/assets/materials/photo/lace-ribbon.webp');
+ --photo-doily:url('/assets/materials/photo/doily.webp');
+ --photo-buttons:url('/assets/materials/photo/buttons.webp');
+ --photo-puppet:url('/assets/materials/photo/puppet-fur.webp');
+ --photo-plush:url('/assets/materials/photo/plush.webp');
+ --photo-ribbon:url('/assets/materials/photo/satin-ribbon.webp');
+}
+.section{background-image:linear-gradient(90deg,#26152288,transparent 12%,transparent 88%,#26152288),var(--photo-lace);background-size:100% 24px,auto 60px;background-position:top left,center -18px;background-repeat:no-repeat,repeat-x;padding-top:44px;position:relative}
+.section::before{content:"";position:absolute;left:0;right:0;top:24px;height:3px;background:linear-gradient(180deg,#0d070da0,transparent);pointer-events:none}
+.grid>.card:nth-child(3n+2)::after{
+ background-image:radial-gradient(ellipse at 92% 0%,#f4b77922,transparent 60%),linear-gradient(145deg,#211a10b0,#10110dde),var(--photo-crochet);
+ background-size:auto,auto,cover;transform:scaleX(-1);
+}
+.grid>.card:nth-child(3n+3)::after{
+ background-image:radial-gradient(ellipse at 92% 0%,#e6a47422,transparent 62%),linear-gradient(145deg,#2a1527b5,#160d19df),var(--photo-knit);
+ background-size:auto,auto,cover;transform:scaleY(-1);
+}
+.section>h2::before,.hero article>h2::before{
+ background-image:radial-gradient(ellipse at 92% 0%,#f6bb802b,transparent 65%),linear-gradient(145deg,#33172a99,#1b0c20c2),var(--photo-knit);
+ background-size:auto,auto,cover;
+}
+.paper::before{
+ height:32px;background-image:linear-gradient(90deg,#b98c5730,transparent,#b98c5730),var(--photo-lace);background-size:auto,auto 85px;background-position:center,center -23px;border-radius:3px 6px 4px 5px;
+ box-shadow:0 2px 3px #68442c80;
+}
+.quiet::before{
+ width:14px;height:14px;border-radius:50%;
+ background-image:var(--photo-buttons);background-size:260%;background-position:54% 60%;
+ border:1px solid #cba475;box-shadow:0 1px 3px #13090ec0,inset 0 1px 1px #ffe5ae99;
+}
+.stage{isolation:isolate;align-items:flex-end;gap:8px;padding:50px 13px 40px}
+.stage::before{
+ content:"";position:absolute;inset:12% 16% 5%;z-index:-1;pointer-events:none;
+ background:radial-gradient(ellipse,#2c13283b,#200f22c2 68%,transparent 72%),var(--photo-doily) center/contain no-repeat;
+ border-radius:50%;opacity:.52;
+}
+.stage::after{
+ height:30px;background-image:linear-gradient(0deg,#180c10a0,transparent 80%),var(--photo-yarn);
+ background-size:auto,160px auto;background-position:center,center 45%;
+ box-shadow:0 -2px 3px #d49b6440;
+}
+.stage .character-portrait{
+ width:calc(52% - 4px);height:auto;aspect-ratio:1;object-fit:cover;
+ border:4px solid #a77d52;border-radius:20px 25px 18px 22px;
+ outline:1px dashed #f0cba9;outline-offset:-7px;
+ box-shadow:0 4px 5px #10080cb0,0 9px 12px #10080d80;
+ filter:drop-shadow(-1px -1px 1px #d8a66d55);
+}
+.stage .character-portrait+.character-portrait{
+ width:calc(48% - 4px);margin-left:0;transform:rotate(2deg);
+ border-radius:24px 17px 23px 19px;
+}
+.stage .character-portrait:first-of-type{transform:rotate(-2deg)}
+.stage .pump{filter:drop-shadow(0 4px 3px #100810c0)}
+.icon{background-image:linear-gradient(145deg,#1f1120a0,#0d080fc0),var(--photo-plush);background-size:auto,cover}
+.game:nth-child(3n+2) .icon{background-image:linear-gradient(145deg,#1d1110b5,#10090bb5),var(--photo-puppet)}
+.game:nth-child(3n+3) .icon{background-image:linear-gradient(145deg,#1f0f18a0,#10080fbf),var(--photo-yarn)}
+footer{background-image:linear-gradient(160deg,#28122175,#1b0c16c2),var(--photo-ribbon);background-size:auto,360px auto}
+@media(max-width:480px){.stage{gap:5px;padding:38px 9px 34px}.stage .character-portrait{border-width:3px;outline-offset:-5px}}
+@media(forced-colors:active){.stage::before,.stage::after,.section::before{display:none}.section,.paper::before,.quiet::before{background:none!important}.stage .character-portrait{border-color:CanvasText;box-shadow:none;filter:none;transform:none!important}}
