@@ -345,3 +345,23 @@ header::after,footer::before,.section::before{filter:brightness(.91) saturate(.9
  .card.game .tag{border-color:CanvasText}
  .card.shelf :focus-visible,.card.game :focus-visible{outline-color:Highlight}
 }
+
+/* Homepage yarn: close, directional contact shadows on the crocheted blanket.
+   Keep the original fibers and their transparency; never shadow the image box. */
+.home-page .section::before{
+ filter:brightness(.94) saturate(.97)
+   drop-shadow(0 1px .65px rgba(12,4,8,.98))
+   drop-shadow(1px 2px 1.1px rgba(18,5,10,.84))
+   drop-shadow(2px 4px 2.5px rgba(15,4,9,.62));
+}
+@media(max-width:680px){
+ .home-page .section::before{
+  filter:brightness(.94) saturate(.97)
+    drop-shadow(0 1px .5px rgba(12,4,8,.96))
+    drop-shadow(1px 2px 1px rgba(18,5,10,.78))
+    drop-shadow(1px 3px 1.8px rgba(15,4,9,.48));
+ }
+}
+@media(forced-colors:active){
+ .home-page .section::before{filter:none}
+}
