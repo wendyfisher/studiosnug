@@ -109,3 +109,8 @@ The owner also requested a permanent House Monster character (see [reference col
 
 ## Owner-directed cardboard game panels
 The homepage game-option shelves and game catalog cards use thick kraft corrugated cardboard instead of felt backing. The cardboard is visibly hand-cut, slightly crushed and creased, with exposed flutes at the perimeter. Mustard yarn is hot-glued to the cardboard, with small glossy glue blobs and strings visible. Use the [photographic-style edge and surface](assets/materials/hearth/README.md) together: scalable nine-slice border imagery preserves the rope and corrugation width, and a separately tiled cardboard face supports real text. Match hearthlight and use tight contact shadows on the continuous red crochet. Dark plum/burgundy ink keeps labels readable; retain actual frame artwork, eyes, search, favorites, buttons and game links. Keep the prior felt and yarn assets archived. No changes to individual game runtimes.
+
+
+## Canonical core cast addition — Pumpkin Sprite (2026-12-05)
+
+The owner approved Pumpkin Sprite as a principal reusable import character. Follow `assets/characters/pumpkin-sprite/README.md` and its approved visual board. Iggy is the owner-approved name of the one-eyed lowercase i; use his original wordmark master. Preserve established individual masters for all companion characters.

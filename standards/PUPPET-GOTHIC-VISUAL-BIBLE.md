@@ -328,3 +328,8 @@ The owner approved the integrated hearthlit banner photograph-style composition 
 
 ## Corrugated cardboard game panels
 Owner requested thick cardboard backing and hot-glued yarn edging for game options. Use the [hearth material library](../assets/materials/hearth/README.md) edge and face together, with exposed corrugation, visible glue, grounded shadows and dark readable text. This supersedes the prior felt backing for game cards and shelves only.
+
+
+## Canonical core cast addition — Pumpkin Sprite (2026-12-05)
+
+The owner approved Pumpkin Sprite as a principal reusable import character. Follow `assets/characters/pumpkin-sprite/README.md` and its approved visual board. Iggy is the owner-approved name of the one-eyed lowercase i; use his original wordmark master. Preserve established individual masters for all companion characters.
