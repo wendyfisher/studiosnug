@@ -14,3 +14,6 @@ Use the following exact category strings in games.json, public copy and filters:
 - Tending the Hearth & Mending the Fence
 - Real-World Witchery
 Existing game IDs and saved favorites must remain stable. Legacy category query strings are mapped to the current public shelf names by catalog.js.
+
+## Studio cinema
+The original 84-second film The Library at Midnight is hosted at `/films/the-library-at-midnight.mp4` (7,389,470 bytes; SHA-256 44f874b287b81824804eac10eb1729482a2295faad7ed488664dee9db5f06a95). View the cinema at `/films/`. Keep the film URL stable; use native HTML video controls. Ko-fi acceptance of direct MP4 URLs has not been confirmed.
