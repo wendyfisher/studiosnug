@@ -163,3 +163,33 @@ footer::before{height:30px;margin-bottom:18px;background-image:var(--divider-men
 .home-page .section:nth-of-type(2)::after,.home-page .section:nth-of-type(3)::after{display:none}
 @media(max-width:680px){.section{margin-top:24px;padding-top:calc(var(--divider-height) + 14px)}footer::before{height:24px;background-size:auto 24px}}
 @media(forced-colors:active){header::after,footer::before,.section::before{display:none!important}.section{border-top:1px solid CanvasText;padding-top:24px}header{border-bottom:1px solid CanvasText}footer{border-top:1px solid CanvasText}}
+
+/* Physical contact pass: one continuous crochet surface, consistent hearthlight.
+   Alpha-aware contact shadows replace floating, pasted-on appearance. */
+header,footer{background:transparent;box-shadow:none;border:0}
+header .wrap{padding-bottom:12px}
+header::after,footer::before,.section::before{
+ filter:brightness(.88) saturate(.88) drop-shadow(0 1px 1px rgba(18,7,12,.88)) drop-shadow(1px 3px 2px rgba(18,7,12,.58));
+ background-size:contain;background-position:center center;
+}
+header::after{width:min(1120px,calc(100% - 52px));height:auto;aspect-ratio:1500/83}
+footer::before{width:min(1000px,calc(100% - 52px));height:clamp(18px,3vw,28px);background-repeat:repeat-x;background-size:auto 100%;margin-bottom:18px}
+.section{--divider-ratio:1505/112;--section-divider:var(--divider-garland);padding-top:clamp(55px,9vw,112px)}
+.section:nth-of-type(3n){--divider-ratio:1517/104;--section-divider:var(--divider-tangle);padding-top:clamp(52px,8vw,104px)}
+.section:nth-of-type(3n+1){--divider-ratio:1515/123;--section-divider:var(--divider-crochet);padding-top:clamp(58px,9.5vw,118px)}
+.section::before{left:3%;right:3%;width:94%;height:auto;aspect-ratio:var(--divider-ratio);background-repeat:no-repeat}
+header nav.monster-nav .monster-nav-art,.brand .handmade-wordmark,.game>.icon::after,.shelf-photo::after{
+ filter:brightness(.95) drop-shadow(0 1px 1px rgba(18,7,12,.7)) drop-shadow(1px 3px 2px rgba(18,7,12,.38))
+}
+@media(max-width:680px){
+ header::after,footer::before{width:calc(100% - 28px)}
+ .section,.section:nth-of-type(3n),.section:nth-of-type(3n+1){padding-top:clamp(43px,11vw,76px)}
+ .section::before{left:0;right:0;width:100%}
+}
+@media(forced-colors:active){
+ header,footer{background:Canvas!important}
+ header{border-bottom:1px solid CanvasText}footer{border-top:1px solid CanvasText}
+ .section,.section:nth-of-type(3n),.section:nth-of-type(3n+1){border-top:1px solid CanvasText;padding-top:24px}
+ header::after,footer::before,.section::before{display:none!important}
+ header nav.monster-nav .monster-nav-art,.brand .handmade-wordmark,.game>.icon::after,.shelf-photo::after{filter:none}
+}

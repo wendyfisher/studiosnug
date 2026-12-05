@@ -313,3 +313,6 @@ The owner explicitly approved all four lettering styles, all four preview-frame 
 
 ## Locked handmade dividers
 Owner approved five textile divider families and authorized live use; see [divider library](../assets/materials/dividers/README.md) and BRAND.md. Physical braid, garland, patchwork seam, sewing tangle, and irregular crochet replace straight section rules. Maintain palette, accessibility and clear text/controls.
+
+## Physical integration of interface objects
+Owner explicitly rejects a digitally pasted-on appearance. Preserve one continuous crochet surface, credible contact shadows and consistent warm light, scale and perspective; avoid abrupt material boundaries, clipped fibers, visible matte halos and sticker-like floating edges. See BRAND.md for current implementation.
