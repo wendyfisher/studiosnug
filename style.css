@@ -83,3 +83,6 @@ footer .wrap{font-size:.9rem}.kofi-label{font-weight:normal;font-size:.85em}
 @media(max-width:360px){.shelf{grid-template-columns:1fr}.shelf-photo{height:180px}.room-intro{grid-template-columns:1fr}.room-intro .room-photo{max-width:140px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 @media(forced-colors:active){body,header,footer,.card,.paper,.controls,.quiet,.button,nav a,.hero-photo,.feature-photo,.room-photo,.detail-photo{background:Canvas!important;color:CanvasText!important;box-shadow:none;border-color:CanvasText}.button,.quiet,nav a{border:1px solid ButtonText}.section::before{display:none}nav a[aria-current="page"],.quiet[aria-pressed="true"]{outline:2px solid Highlight}.hero-photo{transform:none}}
+
+/* Photographic duo emblem: preserve full silhouette rather than cropping the badge. */
+.hero-photo.duo-badge{padding:0;background:none;box-shadow:none;border-radius:0;transform:none}.hero-photo.duo-badge img{aspect-ratio:3/2;object-fit:contain;width:100%;height:auto;border-radius:8px;box-shadow:4px 8px 20px #10080c80}
