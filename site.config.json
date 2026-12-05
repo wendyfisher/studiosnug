@@ -1,0 +1,15 @@
+{
+  "origin": "https://studiosnug.wendywisemanfisher.workers.dev",
+  "publisher": "Studio Snug",
+  "creator": "Wendy Wiseman Fisher",
+  "shareImage": "/assets/characters/studio-snug-emblem.webp",
+  "indexPages": [
+    "/",
+    "/games.html",
+    "/about.html",
+    "/coaching.html",
+    "/speaking.html",
+    "/support.html",
+    "/films/"
+  ]
+}

@@ -13,7 +13,12 @@
     ],
     "description": "Learn Urdu intuitively through adaptive picture matching and spaced repetition.",
     "art": "eye",
-    "url": "https://nazar-urdu-picture-studio.mshathvri.chatgpt.site/"
+    "url": "https://nazar-urdu-picture-studio.mshathvri.chatgpt.site/",
+    "subtitle": "Adaptive Urdu picture-matching game",
+    "details": "Practice recognizing Urdu words and phrases through picture matching and listening, with adaptive practice and spaced repetition.",
+    "status": "published",
+    "language": "en",
+    "price": 0
   },
   {
     "id": "yeh-rabbits-vampires-hain",
@@ -29,7 +34,12 @@
     ],
     "description": "Practice Roman Urdu in a cozy vampire-rabbit warren beneath Islamabad.",
     "art": "rabbit",
-    "url": null
+    "url": null,
+    "subtitle": "Roman Urdu grammar and storytelling game",
+    "details": "Practice Roman Urdu sentence construction in a vampire-rabbit warren beneath Islamabad.",
+    "status": "development",
+    "language": "en",
+    "price": 0
   },
   {
     "id": "touch-your-leg",
@@ -45,7 +55,12 @@
     ],
     "description": "Move along with a mischievous vampire rabbit and original musical grooves.",
     "art": "rabbit",
-    "url": null
+    "url": null,
+    "subtitle": "Music and movement game",
+    "details": "Follow movement prompts from a mischievous vampire rabbit with original musical accompaniment.",
+    "status": "development",
+    "language": "en",
+    "price": 0
   },
   {
     "id": "bubble-by-bubble",
@@ -60,7 +75,12 @@
     ],
     "description": "Restore an enchanted deep-sea world through small household tasks.",
     "art": "sea",
-    "url": null
+    "url": null,
+    "subtitle": "Household-task aquarium game",
+    "details": "Complete small household tasks to restore a deep-sea aquarium world.",
+    "status": "development",
+    "language": "en",
+    "price": 0
   },
   {
     "id": "no-island-alone",
@@ -76,6 +96,11 @@
     ],
     "description": "Make islands for the people you love and send them messages and songs.",
     "art": "island",
-    "url": null
+    "url": null,
+    "subtitle": "Friendship and songwriting game",
+    "details": "Create islands for friends and use messages and songs to nurture connections.",
+    "status": "development",
+    "language": "en",
+    "price": 0
   }
 ]

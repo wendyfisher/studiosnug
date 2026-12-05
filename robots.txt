@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /scripts/
+Disallow: /standards/
+Disallow: /schemas/
+
+Sitemap: https://studiosnug.wendywisemanfisher.workers.dev/sitemap.xml
