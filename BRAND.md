@@ -1,4 +1,8 @@
-# Studio Snug — Playable Ways to Flourish
+# Studio Snug
+
+## Official tagline and studio description — December 5, 2026
+**Free, cozy educational games for adults that make real life more rewarding.**
+Use this exact owner-approved wording as the primary tagline and concise studio description. The [approved luminous copper-foiled stained-glass lettering](assets/materials/hearth/official-stained-glass-tagline.webp) is the current homepage banner artwork, with genuine alpha transparency, warm amber illumination, uneven handmade arrangement, glass eyes, fur and fangs. Render it above the menu with grounded shadows, preserve descriptive alternative text, and retain the former [Playable Ways to Flourish artwork](assets/materials/hearth/playable-ways-to-flourish.webp) and all its supporting assets as legacy reusable art. The former tagline is historical, not the primary studio description.
 ## Primary visual authority — Puppet Gothic photographic puppetry (4 December 2026)
 **Read [the canonical Studio Snug Visual Bible](standards/PUPPET-GOTHIC-VISUAL-BIBLE.md) first.** The owner explicitly approved the ten Wonky Monster Puppet images as the defining visual vocabulary for every Studio Snug property. Photographic-looking handmade original creatures, expressive asymmetry, physical comedy, tangible miniature sets, and actual photographic-style material assets are now mandatory art direction. This guide supersedes conflicting older visual defaults; retain the named character masters, writing blueprint, accessibility, mission, shelf names, and support policies below. Prior SVG/procedural visuals are legacy placeholders where they conflict with the approved photographic direction. The migration is staged; existing art remains until replacements are approved and tested.
 

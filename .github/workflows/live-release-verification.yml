@@ -16,7 +16,7 @@ jobs:
         run: |
           set -eu
           origin=https://studiosnug.wendywisemanfisher.workers.dev
-          asset=assets/materials/hearth/playable-ways-to-flourish.webp
+          asset=assets/materials/hearth/official-stained-glass-tagline.webp
           check_stash() {
             local part path
             for part in header tongues arts adulting witchery fringe; do
@@ -35,7 +35,7 @@ jobs:
           for attempt in {1..7}; do
             echo "Production check $attempt of 7 for $GITHUB_SHA"
             if probe studio-release.json "$tmp/release" && cmp studio-release.json "$tmp/release" && \
-               probe index.html "$tmp/home" && grep -Fq '<small class="flourish-tagline"><img' "$tmp/home" && grep -Fq 'class="educational-title"' "$tmp/home" && grep -Fq 'id="game-stash-title"' "$tmp/home" && test "$(grep -o 'class="stash-link"' "$tmp/home" | wc -l)" -eq 4 && grep -Fq 'Shelf IV: Real-World Witchery' "$tmp/home" && probe '' "$tmp/root" && grep -Fq 'game-stash-v2-witchery.webp' "$tmp/root" && \
+               probe index.html "$tmp/home" && grep -Fq '<small class="flourish-tagline"><img' "$tmp/home" && grep -Fq 'official-stained-glass-tagline.webp' "$tmp/home" && grep -Fq 'class="educational-title"' "$tmp/home" && grep -Fq 'id="game-stash-title"' "$tmp/home" && test "$(grep -o 'class="stash-link"' "$tmp/home" | wc -l)" -eq 4 && grep -Fq 'Shelf IV: Real-World Witchery' "$tmp/home" && probe '' "$tmp/root" && grep -Fq 'game-stash-v2-witchery.webp' "$tmp/root" && grep -Fq 'official-stained-glass-tagline.webp' "$tmp/root" && \
                probe "$asset" "$tmp/art" && cmp "$asset" "$tmp/art" && check_stash && grep -Fq 'studio-snug-family-portrait-v2.webp' "$tmp/root" && probe "$portrait" "$tmp/portrait" && cmp "$portrait" "$tmp/portrait" && grep -Fq 'timber-box-lettering.webp' "$tmp/root" && probe "assets/materials/hearth/timber-box-lettering.webp" "$tmp/timber" && cmp "assets/materials/hearth/timber-box-lettering.webp" "$tmp/timber" && \
                grep -Fq '<p class="menagerie-eyebrow"><img' "$tmp/home" && probe "$menagerie" "$tmp/menagerie" && cmp "$menagerie" "$tmp/menagerie" && \
                probe style.css "$tmp/style" && cmp style.css "$tmp/style"; then
