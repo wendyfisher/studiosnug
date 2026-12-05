@@ -1,0 +1,81 @@
+[
+  {
+    "id": "nazar",
+    "name": "Nazar",
+    "categories": [
+      "Language Learning"
+    ],
+    "tags": [
+      "Urdu",
+      "Picture matching",
+      "Listening",
+      "Mastery"
+    ],
+    "description": "Learn Urdu intuitively through adaptive picture matching and spaced repetition.",
+    "art": "eye",
+    "url": "https://nazar-urdu-picture-studio.mshathvri.chatgpt.site/"
+  },
+  {
+    "id": "yeh-rabbits-vampires-hain",
+    "name": "Yeh Rabbits Vampires Hain",
+    "categories": [
+      "Language Learning"
+    ],
+    "tags": [
+      "Urdu",
+      "Storytelling",
+      "Grammar",
+      "Pakistani culture"
+    ],
+    "description": "Practice Roman Urdu in a cozy vampire-rabbit warren beneath Islamabad.",
+    "art": "rabbit",
+    "url": null
+  },
+  {
+    "id": "touch-your-leg",
+    "name": "Touch Your Leg",
+    "categories": [
+      "Adulting",
+      "Arts & Humanities"
+    ],
+    "tags": [
+      "Movement",
+      "Rhythm",
+      "Music"
+    ],
+    "description": "Move along with a mischievous vampire rabbit and original musical grooves.",
+    "art": "rabbit",
+    "url": null
+  },
+  {
+    "id": "bubble-by-bubble",
+    "name": "Bubble by Bubble",
+    "categories": [
+      "Adulting"
+    ],
+    "tags": [
+      "Household tasks",
+      "ADHD",
+      "Relaxation"
+    ],
+    "description": "Restore an enchanted deep-sea world through small household tasks.",
+    "art": "sea",
+    "url": null
+  },
+  {
+    "id": "no-island-alone",
+    "name": "No Island Alone",
+    "categories": [
+      "Adulting",
+      "Arts & Humanities"
+    ],
+    "tags": [
+      "Friendship",
+      "Songwriting",
+      "Creativity"
+    ],
+    "description": "Make islands for the people you love and send them messages and songs.",
+    "art": "island",
+    "url": null
+  }
+]
