@@ -1,6 +1,6 @@
 {
-  "release": "studio-snug-game-stash-20261205-r2",
-  "homepage": "four native linked shelf images and independent header and fringe",
+  "release": "studio-snug-six-character-portrait-20261205-r1",
+  "homepage": "six-character gilded portrait and four native linked shelf images",
   "assets": [
     {
       "path": "/assets/materials/shelves/game-stash-v2-header.webp",
@@ -43,6 +43,13 @@
       "height": 127,
       "bytes": 83206,
       "git_sha": "53da01e816e12771ca2b7bd9aded58e4ad4c8dd3"
+    },
+    {
+      "path": "/assets/characters/studio-snug-family-portrait-v2.webp",
+      "width": 1122,
+      "height": 1402,
+      "bytes": 684482,
+      "git_sha": "90a3d858edf667f84166fa542df69aea7a729b44"
     }
   ]
 }
