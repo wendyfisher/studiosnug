@@ -1,0 +1,7 @@
+# Wonky Puppet Maker’s Workbench — proposed material direction
+
+Two generated photographic-style reference boards, each 1536 × 1024, derived from the owner-approved monster puppet visual vocabulary. These are proposed references pending owner feedback, not approved final UI assets. See the [visual bible](../../../standards/PUPPET-GOTHIC-VISUAL-BIBLE.md) and [monster masters](../memes/reaction-library/monster-puppets/).
+
+Raw materials: fuzzy wool felt, shaggy faux fur, looped fleece, four-ply yarn, embroidery floss, matted multicolored fibers, floral upholstery, tartan, black mouth felt, cream felt fangs, stuffing, mismatched puppet eyes and ordinary sewn buttons. Colors: burgundy, pumpkin, mustard, moss, muted rose, dusty violet, cream and black.
+
+Proposed substitutions: padded felt or patchwork labels instead of brass buttons; ragged patchwork strips or yarn tassels instead of lace dividers; sewn cloth frames; small stuffed bats, pumpkins, ears, horns, claws, stars, and mismatched eyes as occasional decorative details. Keep the existing burgundy single-crochet page background and approved carved duo portrait. Keep decoration subordinate to legible live HTML labels, functional controls and accessible focus. For production, generate or extract isolated components with clean transparent surroundings; do not use the rectangular workbench sheets as UI sprites or bake words into controls. No website change made in this pass.
