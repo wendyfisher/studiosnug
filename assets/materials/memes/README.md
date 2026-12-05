@@ -7,3 +7,6 @@ Ten original, caption-free photographic-style reaction images with individual op
 
 ## Temmie and Dawg — original generated characters
 Six caption-free, newly generated reaction images (three per cat) are stored in `reaction-library/temmie-dawg/`, with metadata. Both runtime atlases have replaced slots 9–14 with these new images, preserving all other indices. The current game cache-busts the 25-image atlas. Do not copy, crop, composite, or publish real household photos as meme assets. This change updates the current branch, not historical commits.
+
+## Wonky monster puppets
+Ten original generated photographic-style handmade puppet reaction images live in `reaction-library/monster-puppets/`, with mood and image metadata. The 3-column × 12-row `meme-reactions-35.webp` runtime atlas preserves slots 0–24 (including generated Temmie and Dawg), adds slots 25–34, and leaves slot 35 unused. 251 curated caption combinations and a dedicated Wonky monster puppets topic. No personal photographs used. Maintain expressive asymmetry, fabric textures, physical comedy and ordinary meme captions on white backgrounds.

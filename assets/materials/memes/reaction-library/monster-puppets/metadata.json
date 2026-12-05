@@ -1,0 +1,105 @@
+{
+  "provenance": "Newly AI-generated fictional handmade puppet imagery; no personal photos used.",
+  "images": [
+    {
+      "id": "button-eye-cat",
+      "name": "Button-eyed existential cat",
+      "mood": "bewildered",
+      "index": 25,
+      "width": 720,
+      "height": 658,
+      "bytes": 108334,
+      "file": "button-eye-cat.webp"
+    },
+    {
+      "id": "horned-cat-gremlin",
+      "name": "Horned cat gremlin",
+      "mood": "feral",
+      "index": 26,
+      "width": 720,
+      "height": 658,
+      "bytes": 98108,
+      "file": "horned-cat-gremlin.webp"
+    },
+    {
+      "id": "two-cat-disaster",
+      "name": "Two-cat disaster",
+      "mood": "chaotic joy",
+      "index": 27,
+      "width": 720,
+      "height": 720,
+      "bytes": 128484,
+      "file": "two-cat-disaster.webp"
+    },
+    {
+      "id": "box-cat-tragedy",
+      "name": "Cardboard box tragedy",
+      "mood": "melodramatic sadness",
+      "index": 28,
+      "width": 720,
+      "height": 720,
+      "bytes": 79194,
+      "file": "box-cat-tragedy.webp"
+    },
+    {
+      "id": "flour-catastrophe",
+      "name": "Flour catastrophe",
+      "mood": "regret",
+      "index": 29,
+      "width": 720,
+      "height": 480,
+      "bytes": 89304,
+      "file": "flour-catastrophe.webp"
+    },
+    {
+      "id": "crooked-eye-goblin",
+      "name": "Crooked-eyed goblin",
+      "mood": "unhinged enthusiasm",
+      "index": 30,
+      "width": 720,
+      "height": 480,
+      "bytes": 71808,
+      "file": "crooked-eye-goblin.webp"
+    },
+    {
+      "id": "toaster-incident",
+      "name": "The toaster incident",
+      "mood": "panic",
+      "index": 31,
+      "width": 720,
+      "height": 603,
+      "bytes": 102754,
+      "file": "toaster-incident.webp"
+    },
+    {
+      "id": "tea-tower",
+      "name": "The tea tower",
+      "mood": "overconfidence",
+      "index": 32,
+      "width": 720,
+      "height": 540,
+      "bytes": 79460,
+      "file": "tea-tower.webp"
+    },
+    {
+      "id": "cake-scandal",
+      "name": "Cake scandal",
+      "mood": "guilt",
+      "index": 33,
+      "width": 720,
+      "height": 480,
+      "bytes": 92958,
+      "file": "cake-scandal.webp"
+    },
+    {
+      "id": "tiny-hat-tragedy",
+      "name": "Tiny hat tragedy",
+      "mood": "dramatic despair",
+      "index": 34,
+      "width": 720,
+      "height": 658,
+      "bytes": 126294,
+      "file": "tiny-hat-tragedy.webp"
+    }
+  ]
+}
