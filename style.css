@@ -233,3 +233,12 @@ header nav.monster-nav .monster-nav-art,.brand .handmade-wordmark,.game>.icon::a
 @media(max-width:680px){.controls{grid-template-columns:1fr;gap:16px;padding:6px 0}.search-pocket{max-width:340px}.filter-caption{min-height:32px}.filter-caption::before{flex-basis:45px;height:34px}.button,.paper .button,.quiet{font-size:.88rem}.game .bottom{gap:10px}}
 @media(prefers-reduced-motion:reduce){.button,.quiet,.quiet::before{transition:none!important;transform:none!important}}
 @media(forced-colors:active){.button,.paper .button,.quiet,.quiet[aria-pressed="true"]{border:1px solid ButtonText!important;border-image:none!important;background:Canvas!important;color:LinkText!important;filter:none;transform:none}.quiet[aria-pressed="true"]{outline:2px solid Highlight}.controls{border:1px solid CanvasText;padding:12px}.controls label{color:CanvasText}.search-pocket{aspect-ratio:auto;min-height:0;background:none;filter:none}.search-pocket #search{position:static;width:100%;height:auto;border:1px solid ButtonText;background:Canvas!important;color:CanvasText!important}.controls select{border:1px solid ButtonText;background:Canvas!important;color:CanvasText!important;box-shadow:none}.filter-caption::before,#favorites::before,#random::before,#reset::before,.game .quiet[aria-pressed]::before,.snug-achievement::before{display:none!important}}
+
+/* Larger, more open Studio Snug wordmark — keep left alignment and natural proportions. */
+header .brand.has-handmade-wordmark{gap:clamp(8px,1.3vw,16px);max-width:100%}
+header .brand.has-handmade-wordmark .brand-face{flex:0 0 auto}
+header .brand.has-handmade-wordmark>span{width:min(760px,calc(100vw - 150px));min-width:0}
+header .brand .handmade-wordmark{width:100%;height:auto;max-height:205px;object-fit:contain;object-position:left center}
+header .brand.has-handmade-wordmark small{font-size:.95rem;margin-top:5px}
+@media(max-width:680px){header .brand.has-handmade-wordmark>span{width:min(560px,calc(100vw - 105px))}header .brand .handmade-wordmark{max-height:none}header .brand.has-handmade-wordmark small{font-size:.76rem}}
+@media(forced-colors:active){header .brand .handmade-wordmark{display:none}header .brand.has-handmade-wordmark>span{width:auto}}
