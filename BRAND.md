@@ -23,3 +23,6 @@ Nine original AI-generated WebP material images: moss crochet, burgundy knitted 
 
 ## Approved handmade emblem and freestanding lace
 The approved transparent Studio Snug craft emblem (Librarian Monster, vampire rabbit, embroidered title, pumpkins, lace and buttons) replaces the former framed character stage on the homepage and About page. Store the optimized display WebP in assets/characters/studio-snug-emblem.webp. Keep actual HTML brand text and page headings for accessibility and metadata; the image is supplemental artwork with alt text. Isolated lace-free.webp and doily-free.webp use alpha transparency, including open threadwork, so the underlying site background shows through; never use lace photographed against a rectangular velvet backing as trim. Fabric and leather edges are softly irregular, with differing wear and compression. Brass is still metal, not padded fabric. RL Witchery is a fourth game-library subject, with no games assigned until approved.
+
+## Voluntary support
+Use the friendly invitation “Buy the Librarian a Coffee” in our existing tactile brass-button style. Official support destination: https://ko-fi.com/wendywisemanfisher. No guilt-based copy, interruptions or donation requirements. Keep free play free; sharing games is also welcome. Prefer an accessible ordinary hyperlink over third-party scripts.
