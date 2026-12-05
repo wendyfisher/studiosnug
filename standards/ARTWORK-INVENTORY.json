@@ -1,7 +1,7 @@
 {
   "baseline_commit": "31df1c3fe07ca4c702fe783400e937122786c012",
-  "scope": "All tracked image files at baseline plus this archive; excludes future additions",
-  "count": 199,
+  "scope": "All tracked image files at prior audit plus the approved navigation nest set; excludes future additions",
+  "count": 208,
   "images": [
     {
       "path": "assets/characters/house-monster/house-portrait.webp",
@@ -607,6 +607,51 @@
       "path": "assets/materials/memes/reaction-library/temmie-dawg/temmie-squish-face.webp",
       "bytes": 51280,
       "git_blob": "07a3e3f2da9ee7e0393d93042832e352b253d50e"
+    },
+    {
+      "path": "assets/materials/navigation-nests/about.webp",
+      "bytes": 75030,
+      "git_blob": "cc407d7b67b19e0df8adbe6e3b5196f64396e97a"
+    },
+    {
+      "path": "assets/materials/navigation-nests/archive/2026-12-05-approved-sheet.webp",
+      "bytes": 714666,
+      "git_blob": "fe45cee8466c74095a7429558178ee199f062c21"
+    },
+    {
+      "path": "assets/materials/navigation-nests/cinema.webp",
+      "bytes": 84138,
+      "git_blob": "d9507d2ec5444846d264ae0356eec72039228d78"
+    },
+    {
+      "path": "assets/materials/navigation-nests/coaching.webp",
+      "bytes": 84030,
+      "git_blob": "b9968ee36662380d113a86f6ae20974d3676f9da"
+    },
+    {
+      "path": "assets/materials/navigation-nests/games.webp",
+      "bytes": 88018,
+      "git_blob": "0290d0d1416288c0fb3c3d0a7b4bd05e1d2cd82f"
+    },
+    {
+      "path": "assets/materials/navigation-nests/home.webp",
+      "bytes": 89408,
+      "git_blob": "9ddf4b0f65ff3328441191d746faa96e8180cc18"
+    },
+    {
+      "path": "assets/materials/navigation-nests/shop.webp",
+      "bytes": 98060,
+      "git_blob": "317e1f70eb79aa7fd79add11ccd957d58c14d652"
+    },
+    {
+      "path": "assets/materials/navigation-nests/speaking.webp",
+      "bytes": 92276,
+      "git_blob": "712f4ca384a4c97c451572720c2e9b484cced2d3"
+    },
+    {
+      "path": "assets/materials/navigation-nests/support.webp",
+      "bytes": 85404,
+      "git_blob": "0775e152a3f0e720f04fe1898db60b0b438376db"
     },
     {
       "path": "assets/materials/photo/brass.webp",

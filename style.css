@@ -365,3 +365,20 @@ header::after,footer::before,.section::before{filter:brightness(.91) saturate(.9
 @media(forced-colors:active){
  .home-page .section::before{filter:none}
 }
+
+/* Pumpkin Occupation — separate, noninteractive photographic current-page marker.
+   The original nav grid, artwork and hit targets retain their sizes. */
+header nav.monster-nav{isolation:isolate}
+header nav.monster-nav .monster-nav-art{position:relative;z-index:1}
+header nav.monster-nav a.monster-nav-link[aria-current="page"].has-pumpkin-nest{border-color:transparent}
+header nav.monster-nav .pumpkin-nav-nest{
+  position:absolute;display:block;z-index:0;pointer-events:none;user-select:none;
+  left:50%;top:50%;width:118%;max-width:none;height:auto;
+  transform:translate(var(--nest-x,-50%),var(--nest-y,-50%));
+  filter:drop-shadow(0 1px 1px #10050aee) drop-shadow(1px 3px 2px #18070bb5) drop-shadow(2px 5px 4px #14040966);
+}
+@media(max-width:950px){header nav.monster-nav .pumpkin-nav-nest{width:110%}}
+@media(forced-colors:active){
+  header nav.monster-nav .pumpkin-nav-nest{display:none}
+  header nav.monster-nav a.monster-nav-link[aria-current="page"].has-pumpkin-nest{border-color:Highlight}
+}

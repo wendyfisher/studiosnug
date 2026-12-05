@@ -23,6 +23,27 @@
       a.classList.add('monster-nav-link');
     });
     nav.classList.add('monster-nav');
+    // Owner-approved Pumpkin Occupation: decorate only the current plaque.
+    // Do not replace, resize or reposition any approved menu artwork.
+    const nests = {"/":{"file":"home.webp","x":50.7,"y":64.7,"v":"9ddf4b0f"},"/games.html":{"file":"games.webp","x":48.75,"y":59.56,"v":"0290d0d1"},"/coaching.html":{"file":"coaching.webp","x":49.77,"y":66.94,"v":"b9968ee3"},"/speaking.html":{"file":"speaking.webp","x":49.77,"y":65.55,"v":"712f4ca3"},"/shop.html":{"file":"shop.webp","x":50.23,"y":45.22,"v":"317e1f70"},"/support.html":{"file":"support.webp","x":55.09,"y":49.09,"v":"0775e152"},"/about.html":{"file":"about.webp","x":48.53,"y":59.09,"v":"cc407d7b"},"/films/":{"file":"cinema.webp","x":49.66,"y":49.55,"v":"d9507d2e"}};
+    const current = nav.querySelector('a.monster-nav-link[aria-current="page"]');
+    const nest = current && nests[current.getAttribute('href')];
+    if (nest) {
+      const decoration = new Image();
+      decoration.alt = '';
+      decoration.setAttribute('aria-hidden', 'true');
+      decoration.className = 'pumpkin-nav-nest';
+      decoration.decoding = 'async';
+      decoration.style.setProperty('--nest-x', '-' + nest.x + '%');
+      decoration.style.setProperty('--nest-y', '-' + nest.y + '%');
+      decoration.onload = () => {
+        // Leave the original outline in place unless the artwork really loads.
+        if (!current.isConnected || current.getAttribute('aria-current') !== 'page') return;
+        current.prepend(decoration);
+        current.classList.add('has-pumpkin-nest');
+      };
+      decoration.src = '/assets/materials/navigation-nests/' + nest.file + '?v=' + nest.v;
+    }
   });
 })();
 

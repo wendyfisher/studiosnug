@@ -1,0 +1,117 @@
+{
+  "original": {
+    "size": 2278762,
+    "sha256": "b6762e55998f5373d439edbca1acf6bd6d4a638bb08c4e27070ef511aee1bd2b",
+    "git_sha": "5bda11221c47f8005f652afb7fca81c5a6f3d9d0",
+    "width": 1774,
+    "height": 887
+  },
+  "assets": [
+    {
+      "name": "home",
+      "path": "assets/materials/navigation-nests/home.webp",
+      "size": 89408,
+      "git_sha": "9ddf4b0f65ff3328441191d746faa96e8180cc18",
+      "sha256": "02a356480f16ae237e10a564686b65c55caf049a8cf1471419eb237362628f56",
+      "base64len": 119212,
+      "width": 429,
+      "height": 415,
+      "cx": 50.7,
+      "cy": 64.7
+    },
+    {
+      "name": "games",
+      "path": "assets/materials/navigation-nests/games.webp",
+      "size": 88018,
+      "git_sha": "0290d0d1416288c0fb3c3d0a7b4bd05e1d2cd82f",
+      "sha256": "3a35d02522616ece7d2af42afcf317136c5bb091a8c9371a95fc67234843c207",
+      "base64len": 117360,
+      "width": 439,
+      "height": 429,
+      "cx": 48.75,
+      "cy": 59.56
+    },
+    {
+      "name": "coaching",
+      "path": "assets/materials/navigation-nests/coaching.webp",
+      "size": 84030,
+      "git_sha": "b9968ee36662380d113a86f6ae20974d3676f9da",
+      "sha256": "ba522c39de94a89fd42ead76b4a992b0968447cf4cc53c0a7dd6fec32857fce0",
+      "base64len": 112040,
+      "width": 440,
+      "height": 422,
+      "cx": 49.77,
+      "cy": 66.94
+    },
+    {
+      "name": "speaking",
+      "path": "assets/materials/navigation-nests/speaking.webp",
+      "size": 92276,
+      "git_sha": "712f4ca384a4c97c451572720c2e9b484cced2d3",
+      "sha256": "60ccebc13d30221db092ca19ba17cebaebf96a4e0ee21b454542621edd3c0f63",
+      "base64len": 123036,
+      "width": 443,
+      "height": 434,
+      "cx": 49.77,
+      "cy": 65.55
+    },
+    {
+      "name": "shop",
+      "path": "assets/materials/navigation-nests/shop.webp",
+      "size": 98060,
+      "git_sha": "317e1f70eb79aa7fd79add11ccd957d58c14d652",
+      "sha256": "697fdaff908e59c18f3d6808a52a5c39613800bf0e4481d7f9253265c7f336f9",
+      "base64len": 130748,
+      "width": 442,
+      "height": 356,
+      "cx": 50.23,
+      "cy": 45.22
+    },
+    {
+      "name": "support",
+      "path": "assets/materials/navigation-nests/support.webp",
+      "size": 85404,
+      "git_sha": "0775e152a3f0e720f04fe1898db60b0b438376db",
+      "sha256": "789d43cc55e441717f5fcc765be1a8a58ef72ce04043c5e8e35b72fabdd4b61d",
+      "base64len": 113872,
+      "width": 442,
+      "height": 384,
+      "cx": 55.09,
+      "cy": 49.09
+    },
+    {
+      "name": "about",
+      "path": "assets/materials/navigation-nests/about.webp",
+      "size": 75030,
+      "git_sha": "cc407d7b67b19e0df8adbe6e3b5196f64396e97a",
+      "sha256": "a4d37b41644e23734d94958a7d0411b3b75e0f86e99a33aa5a49e8a000d5b52e",
+      "base64len": 100040,
+      "width": 442,
+      "height": 396,
+      "cx": 48.53,
+      "cy": 59.09
+    },
+    {
+      "name": "cinema",
+      "path": "assets/materials/navigation-nests/cinema.webp",
+      "size": 84138,
+      "git_sha": "d9507d2ec5444846d264ae0356eec72039228d78",
+      "sha256": "7775fb4c9246cfc124f012db4e6a50a26e8da971e2fa26e97a303fbdd9731b1d",
+      "base64len": 112184,
+      "width": 444,
+      "height": 330,
+      "cx": 49.66,
+      "cy": 49.55
+    },
+    {
+      "name": "approved-sheet",
+      "path": "assets/materials/navigation-nests/archive/2026-12-05-approved-sheet.webp",
+      "size": 714666,
+      "git_sha": "fe45cee8466c74095a7429558178ee199f062c21",
+      "sha256": "d1f613864b2525f47da8b3c481280d1402a99ad5ff647f68feb8cbadc12f0458",
+      "base64len": 952888,
+      "width": 1774,
+      "height": 887
+    }
+  ]
+}
