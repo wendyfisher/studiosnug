@@ -229,3 +229,91 @@ nav a::after{inset:4px 5px 5px 4px;border-radius:6px 8px 5px 7px;filter:url('/as
 .brand:hover,.button:hover{background-image:radial-gradient(ellipse at 87% 0%,#fff1bca0,transparent 70%),var(--brass)}
 .stage{border-radius:118px 105px 23px 15px / 100px 119px 18px 26px;outline-offset:-17px}
 @media(forced-colors:active){.card::after,.section>h2::before,.section>h2::after,.hero article>h2::before,.hero article>h2::after,.paper::after{display:none}.card,.paper,.section>h2,.hero article>h2{background:Canvas!important;border:1px solid CanvasText;box-shadow:none}}
+
+
+/* Photographic material pass: locally hosted, original AI-rendered material images.
+   Live HTML remains on top of decorative imagery. Existing SVGs remain fallbacks. */
+:root{
+ --photo-velvet:url('/assets/materials/photo/velvet.webp');
+ --photo-leather:url('/assets/materials/photo/leather.webp');
+ --photo-brass:url('/assets/materials/photo/brass.webp');
+ --photo-pad:url('/assets/materials/photo/padded-velvet.webp');
+}
+body{
+ background-color:#291822;
+ background-image:
+ radial-gradient(ellipse at 0% 70%,#c7773530,transparent 55%),
+ radial-gradient(ellipse at 100% 0%,#e4ad7130,transparent 48%),
+ linear-gradient(115deg,#190f1b8c,#24111dbb 55%,#160c16aa),
+ var(--photo-velvet);
+ background-size:auto,auto,auto,cover;
+ background-position:center;
+ background-attachment:scroll,scroll,scroll,fixed;
+}
+header,footer{
+ background-color:#302019;
+ background-image:radial-gradient(ellipse at 88% 0%,#f3bf7529,transparent 62%),linear-gradient(150deg,#1b100b68,#1a0e0ec2),var(--photo-leather);
+ background-size:auto,auto,560px 560px;
+}
+nav a,.card h3,.quiet{
+ background-color:#39251e;
+ background-image:radial-gradient(ellipse at 90% 0%,#f1bf7b2a,transparent 60%),linear-gradient(145deg,#1c120d40,#170c0ab8),var(--photo-leather);
+ background-size:auto,auto,280px 280px;
+ color:#fae9ce;
+}
+nav a[aria-current=page]{
+ background-image:radial-gradient(ellipse at 90% 0%,#f2b97825,transparent 65%),linear-gradient(140deg,#471d3275,#230f20a0),var(--photo-pad);
+ background-size:auto,auto,cover;
+}
+.brand,h1,.button,.quiet[aria-pressed=true]{
+ background-color:#d5b47b;
+ background-image:linear-gradient(150deg,#ffebbfca,#e5c28ab8 54%,#d8af78b8),var(--photo-brass);
+ background-size:auto,cover;
+ background-position:center;
+ color:#2b1b13;
+ text-shadow:0 1px #fff1c58c;
+}
+.brand small{color:#43251a}
+.brand:hover,.button:hover{
+ background-image:linear-gradient(150deg,#fff0cddd,#efcc97c4),var(--photo-brass);
+ color:#2b1b13;
+}
+.card{
+ background-color:transparent;
+ background-image:none;
+}
+.card::after{
+ background-color:#422030;
+ background-image:
+ radial-gradient(ellipse at 90% 0%,#e5ad712b,transparent 65%),
+ radial-gradient(ellipse at 0% 100%,#d37e3736,transparent 62%),
+ linear-gradient(145deg,#341b2b66,#170b19a6),
+ var(--photo-pad);
+ background-size:auto,auto,auto,100% 100%;
+ background-position:center;
+ box-shadow:inset 2px 2px 3px #eab58c50,inset -4px -6px 9px #130915a0;
+}
+.grid>.card:nth-child(3n+2)::after{background-position:center;transform:scaleX(-1)}
+.grid>.card:nth-child(3n+3)::after{background-position:center;transform:scaleY(-1)}
+.section>h2::before,.hero article>h2::before{
+ background-color:#432335;
+ background-image:radial-gradient(ellipse at 90% 0%,#f4b77e30,transparent 65%),linear-gradient(145deg,#39192b60,#170b1a99),var(--photo-pad);
+ background-size:auto,auto,100% 100%;
+}
+.stage{
+ background-color:#301726;
+ background-image:radial-gradient(ellipse at 8% 82%,#eea35350,transparent 59%),radial-gradient(ellipse at 92% 5%,#f2bb7533,transparent 57%),linear-gradient(130deg,#26102155,#160a1988),var(--photo-velvet);
+ background-size:auto,auto,auto,cover;
+}
+.stage .moon{
+ background-color:#d6af73;
+ background-image:radial-gradient(circle at 28% 22%,#fff0bd77,#b5814133 65%,#51300d55),var(--photo-brass);
+ background-size:auto,cover;
+}
+.icon{
+ background-color:#37231e;
+ background-image:radial-gradient(ellipse at 90% 0%,#e0a96a30,transparent 65%),linear-gradient(145deg,#1e120e55,#10090da0),var(--photo-leather);
+ background-size:auto,auto,cover;
+}
+@media(max-width:780px){body{background-attachment:scroll;background-size:auto,auto,auto,auto 100vh;background-repeat:no-repeat,no-repeat,no-repeat,repeat}}
+@media(forced-colors:active){body,header,footer,.brand,h1,.button,.quiet,.card h3,nav a,.stage,.icon,.stage .moon{background:Canvas!important;color:CanvasText!important}.brand small{color:CanvasText!important}.card::after,.section>h2::before,.hero article>h2::before{display:none}}
