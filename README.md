@@ -6,3 +6,11 @@ Official Ko-fi profile: https://ko-fi.com/studiosnug. Shared footer and support 
 
 ## Editorial standards
 [BRAND.md](BRAND.md) governs visual identity and studio-wide standards. [VOICE.md](VOICE.md) contains Wendy's complete canonical Puppet Gothic writing blueprint. Consult both before drafting or revising public materials, including new games and Ko-fi communications. Keep functional UI text and factual claims clear. Do not deploy internal guide files as website pages.
+
+## Game library categories
+Use the following exact category strings in games.json, public copy and filters:
+- Tongues & Dialects
+- Arts, Counterpoint & Lore
+- Tending the Hearth & Mending the Fence
+- Real-World Witchery
+Existing game IDs and saved favorites must remain stable. Legacy category query strings are mapped to the current public shelf names by catalog.js.

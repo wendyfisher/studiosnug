@@ -3,7 +3,7 @@
     "id": "nazar",
     "name": "Nazar",
     "categories": [
-      "Language Learning"
+      "Tongues & Dialects"
     ],
     "tags": [
       "Urdu",
@@ -19,7 +19,7 @@
     "id": "yeh-rabbits-vampires-hain",
     "name": "Yeh Rabbits Vampires Hain",
     "categories": [
-      "Language Learning"
+      "Tongues & Dialects"
     ],
     "tags": [
       "Urdu",
@@ -35,8 +35,8 @@
     "id": "touch-your-leg",
     "name": "Touch Your Leg",
     "categories": [
-      "Adulting",
-      "Arts & Humanities"
+      "Tending the Hearth & Mending the Fence",
+      "Arts, Counterpoint & Lore"
     ],
     "tags": [
       "Movement",
@@ -51,7 +51,7 @@
     "id": "bubble-by-bubble",
     "name": "Bubble by Bubble",
     "categories": [
-      "Adulting"
+      "Tending the Hearth & Mending the Fence"
     ],
     "tags": [
       "Household tasks",
@@ -66,8 +66,8 @@
     "id": "no-island-alone",
     "name": "No Island Alone",
     "categories": [
-      "Adulting",
-      "Arts & Humanities"
+      "Tending the Hearth & Mending the Fence",
+      "Arts, Counterpoint & Lore"
     ],
     "tags": [
       "Friendship",
