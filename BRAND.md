@@ -44,3 +44,6 @@ Use these exact titles across site copy, catalog data, filters, Ko-fi, game anno
 
 ## Maritime sewing basket — No Island Alone
 The owner-approved December 4, 2026 photographic-style maritime material references and reusable WebP crops live in [assets/materials/maritime/README.md](assets/materials/maritime/README.md). Use these actual image assets for velvet, leather, linen, paper and brass in maritime interfaces. Favor visibly tactile surfaces over purely CSS-simulated textures. Preserve semantic controls and the broader Studio Snug identity.
+
+## Canonical Librarian Monster turnaround (owner approved)
+The [approved full-body photographic puppet reference sheet](assets/characters/librarian-monster-reference-sheet.webp) is now the primary character continuity reference. See the [character guide](assets/characters/character-guide.md) for binding costume and anatomy details. Earlier portrait retained; no silent redesigns.

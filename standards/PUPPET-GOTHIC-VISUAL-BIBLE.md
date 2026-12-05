@@ -295,3 +295,6 @@ All new work must preserve the studio's existing commitment to accessibility, ed
 
 ## Revision control
 - 1.0 — 2026-12-04: Canonical standard established from the owner's explicit approval of the ten-image Wonky Monster Puppet collection, originally committed at f18def7de9a2f325157fedbea6a9dad869132d33. Existing character, material and editorial references retained. Future changes to this authority should be explicit and recorded, not inferred from a one-off experiment.
+
+## Character canon update — 2026-12-04
+The owner explicitly approved the [Librarian Monster multi-angle photographic puppet turnaround](../assets/characters/librarian-monster-reference-sheet.webp). It is the primary reference for her identity and costume across all future images. Consult the [character guide](../assets/characters/character-guide.md) and attach the actual sheet when possible. Preserve it; do not reinterpret her as a generic monster.

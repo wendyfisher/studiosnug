@@ -21,3 +21,11 @@ Use the master images as visual references for all new artwork. Save derivatives
 
 ## New canonical execution standard (December 4, 2026)
 The owner-approved [Puppet Gothic Visual Bible](../../standards/PUPPET-GOTHIC-VISUAL-BIBLE.md) governs all new character and environment artwork. The approved monster-puppet images are the master references for photographed-looking fabric construction, deliberately asymmetric features and expressive physical comedy. Maintain named character identities above; add original pose, expression and costume variants without redesigning their identifying features. No actual personal pet photos in public assets.
+
+## Canonical Librarian Monster turnaround — owner approved 2026-12-04
+
+![Approved Librarian Monster turnaround](librarian-monster-reference-sheet.webp)
+
+The owner explicitly approved this photographic wonky-puppet turnaround as the permanent character design. Use this sheet first for full-body proportions, face, costume and continuity from front, three-quarter, side and rear views. Preserve warm orange-peach textured fleece, curled ridged horns, pointed ears, long asymmetrical reddish-brown hair, chained spectacles, black beads with silver heart-infinity pendant, dark autumn botanical dress, burgundy fringed wrap and worn brown lace-up boots. The seated library vignette and accessory closeups are also authoritative. Expressions and poses can vary; identity and costume anchors remain. Do not replace the canonical sheet without explicit owner approval. The earlier approved portrait remains a complementary reference; the new sheet is the primary turnaround reference.
+
+Repository asset: full-resolution 1448 × 1086 WebP, high-quality conversion of the approved generated PNG, not a new rendering. Original PNG SHA-256: `12397b57056d7b3dc9add64fa2bce8dfa6b71fcca8ad781556c5b351776368cf`. WebP SHA-256: `d9bb6a27a4416bce09aa1c79cb512eccb93915513a3b0d7f2c8cc14e0ce95ee5`. Original PNG remains in the approval conversation. No personal photograph used as the public asset.
