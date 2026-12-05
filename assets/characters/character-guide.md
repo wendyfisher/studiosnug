@@ -53,3 +53,7 @@ See the [canonical character bible](pumpkin-sprite/README.md) for anatomy, expre
 ## Iggy — owner-approved multi-angle reference sheets (2026-12-05)
 
 Iggy is the formal name of the one-eyed lowercase i, a principal Studio Snug import character. The owner approved both the [character board](letter-i/iggy-reference-board.webp) and [eight-view turnaround](letter-i/iggy-turnaround-sheet.webp). Preserve `letter-i/i-master.webp` as the primary anatomy master; the two new sheets govern supplementary angle and pose references. Preserve the gap between head and body, four mustard X stitches, amber eye, brass bezel, burgundy horns, and plum felt. Do not add an ordinary face or limbs.
+
+
+## Zephyr — owner-established moth character (2026-12-05)
+Zephyr (she/her) is a handmade black-and-amber moth, not an anthropomorphic moth-person. Preserve four layered textile wings with gold botanical embroidery, amber ornaments, black curled antennae, fuzzy featureless head, cream lace, brass filigree and tapered burgundy abdomen. No visible eyes, eyebrows, mouth or fangs, no humanoid features. Her [character bible](zephyr/README.md), [approved master study](zephyr/zephyr-master.webp) and [supplementary eight-view turnaround](zephyr/zephyr-turnaround.webp) govern new artwork, with original approved designs taking priority for ornament and wing shape. Personality and scale are not yet binding lore. Earlier humanoid and bead-eyed versions are rejected.

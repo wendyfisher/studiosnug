@@ -1,7 +1,7 @@
 {
   "baseline_commit": "31df1c3fe07ca4c702fe783400e937122786c012",
-  "scope": "All tracked images through the approved Studio Snug family portrait archive; excludes future additions",
-  "count": 214,
+  "scope": "All tracked images through the Zephyr character reference archive; excludes future additions",
+  "count": 224,
   "images": [
     {
       "path": "assets/characters/archive/2026-12-05-family-portrait-approved.webp",
@@ -132,6 +132,56 @@
       "path": "assets/characters/vampire-rabbit-reference-sheet.webp",
       "bytes": 623318,
       "git_blob": "7a9cecf36c822cd06babd9b0fc322df4ff77e696"
+    },
+    {
+      "path": "assets/characters/zephyr/archive/2026-12-05-zephyr-flight-study.webp",
+      "bytes": 404754,
+      "git_blob": "9782d4d5d43241c2f6226a4cd4651cd1c87ff5b1"
+    },
+    {
+      "path": "assets/characters/zephyr/archive/2026-12-05-zephyr-master.webp",
+      "bytes": 461684,
+      "git_blob": "ef85926ff9594ebb01ead9918fbf4b17364b931a"
+    },
+    {
+      "path": "assets/characters/zephyr/archive/2026-12-05-zephyr-materials.webp",
+      "bytes": 419262,
+      "git_blob": "9ec70b6c71379a737e9cce7e6d424ee10665031d"
+    },
+    {
+      "path": "assets/characters/zephyr/archive/2026-12-05-zephyr-turnaround.webp",
+      "bytes": 683048,
+      "git_blob": "92c1a531860ddf1afc027b12dc0b5a055ee8afd2"
+    },
+    {
+      "path": "assets/characters/zephyr/archive/2026-12-05-zephyr-wing-study.webp",
+      "bytes": 513336,
+      "git_blob": "ffb38602357acae916a838c01c5d31f5a512b891"
+    },
+    {
+      "path": "assets/characters/zephyr/zephyr-flight-study.webp",
+      "bytes": 404754,
+      "git_blob": "9782d4d5d43241c2f6226a4cd4651cd1c87ff5b1"
+    },
+    {
+      "path": "assets/characters/zephyr/zephyr-master.webp",
+      "bytes": 461684,
+      "git_blob": "ef85926ff9594ebb01ead9918fbf4b17364b931a"
+    },
+    {
+      "path": "assets/characters/zephyr/zephyr-materials.webp",
+      "bytes": 419262,
+      "git_blob": "9ec70b6c71379a737e9cce7e6d424ee10665031d"
+    },
+    {
+      "path": "assets/characters/zephyr/zephyr-turnaround.webp",
+      "bytes": 683048,
+      "git_blob": "92c1a531860ddf1afc027b12dc0b5a055ee8afd2"
+    },
+    {
+      "path": "assets/characters/zephyr/zephyr-wing-study.webp",
+      "bytes": 513336,
+      "git_blob": "ffb38602357acae916a838c01c5d31f5a512b891"
     },
     {
       "path": "assets/materials/brass-aged.svg",
