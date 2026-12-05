@@ -1,0 +1,3 @@
+# Puppet Gothic wooden frame references
+
+Generated photographic-style reference study, December 4, 2026. Four distinct carved wooden frames: bat-carved mahogany with worn gilding; pumpkin and oak-leaf vines; gnarled woodland roots with lichen and fungi; and Gothic cathedral tracery. The full contact sheet is 1536 × 1024; the four individual crops are 768 × 512. Use these images as visual references for real-looking wood grain, carving depth, hand-tool marks, rubbed gilding and natural contact shadows. Keep artwork and frame separable whenever feasible. These are generated references, not photos of actual antiques. Owner requested the collection; individual frame designs have not yet been separately approved.
