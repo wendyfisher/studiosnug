@@ -1,0 +1,38 @@
+name: Live release verification
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify-production:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check production release and assets
+        shell: bash
+        run: |
+          set -eu
+          origin=https://studiosnug.wendywisemanfisher.workers.dev
+          asset=assets/materials/hearth/playable-ways-to-flourish.webp
+          tmp=$(mktemp -d)
+          trap 'rm -rf "$tmp"' EXIT
+          probe() {
+            local path="$1" dest="$2"
+            curl --fail --silent --show-error --location --connect-timeout 8 --max-time 15 -H 'Cache-Control: no-cache' "$origin/$path?v=$GITHUB_SHA" -o "$dest"
+          }
+          for attempt in {1..7}; do
+            echo "Production check $attempt of 7 for $GITHUB_SHA"
+            if probe studio-release.json "$tmp/release" && cmp studio-release.json "$tmp/release" && \
+               probe index.html "$tmp/home" && grep -Fq 'class="flourish-heading"' "$tmp/home" && \
+               probe "$asset" "$tmp/art" && cmp "$asset" "$tmp/art" && \
+               probe style.css "$tmp/style" && cmp style.css "$tmp/style"; then
+              echo "Verified production release marker, homepage heading, exact image bytes, and stylesheet."
+              exit 0
+            fi
+            if [ "$attempt" != 7 ]; then sleep 15; fi
+          done
+          echo "::error::The public production site does not match the repository release. Inspect Cloudflare active deployment and production deploy command."
+          exit 1
