@@ -151,3 +151,81 @@ a{color:#f5d39a}a:hover{color:#fff0d4}
 .muted{color:#e2cdb6}
 @media(max-width:480px){.card{border-radius:20px 24px 20px 17px}.stage{border-radius:85px 81px 15px 20px}}
 @media(forced-colors:active){.brand,h1,.section>h2,.hero article>h2,.card h3,.button,.quiet,nav a,.paper,.card,.stage,.icon,body,header,footer{background:Canvas!important;color:CanvasText!important;border-color:CanvasText;box-shadow:none;text-shadow:none}.section,.paper::before,header::after,footer::before,.stage::after{background:none!important;filter:none}.card::before,h1::before,h1::after,nav a::after,.quiet::before{display:none}a,.paper a{color:LinkText!important}nav a[aria-current=page]{text-decoration:underline}.brand small,.eyebrow,.lede,.muted,.paper h2,.card h2,.tag{color:CanvasText!important}}
+
+
+/* Mended & Loved — worn fibers, asymmetrical cloth silhouettes, irregular seams.
+   Only decorative surfaces are displaced/masked. Text, controls, and focus never are. */
+:root{
+ --velvet:url('/assets/materials/velvet-worn.svg');
+ --leather:url('/assets/materials/leather-worn.svg');
+ --brass:url('/assets/materials/brass-aged.svg');
+ --cloth-edge:url('/assets/materials/cloth-edge.svg');
+}
+.card,.paper,.section>h2,.hero article>h2{
+ position:relative;isolation:isolate;
+}
+.card{
+ background:transparent;
+ border-color:transparent;
+ box-shadow:2px 5px 4px #11080d80,7px 12px 12px #0d070fb0,14px 20px 27px #0f071050;
+}
+.card::after{
+ content:"";position:absolute;inset:-2px;z-index:-1;pointer-events:none;
+ border-radius:inherit;
+ border:1px solid #a77970;
+ background-image:
+ radial-gradient(ellipse 65% 19% at 21% 0%,#f5bd8c42,transparent 80%),
+ radial-gradient(ellipse 18% 75% at 100% 24%,#f1b17c36,transparent 82%),
+ radial-gradient(ellipse 48% 24% at 2% 100%,#d4804138,transparent 80%),
+ radial-gradient(ellipse 60% 65% at 57% 56%,transparent 35%,#130b1b6e 100%),
+ linear-gradient(153deg,#713a4b44,#1c101c85),var(--velvet);
+ box-shadow:inset 2px 3px 4px #f2b89540,inset 5px 7px 13px #b2746742,inset -4px -7px 13px #130b1bce;
+ -webkit-mask-image:var(--cloth-edge);mask-image:var(--cloth-edge);
+ -webkit-mask-size:100% 100%;mask-size:100% 100%;
+ -webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;
+}
+.card::before{
+ inset:8px 9px 10px 8px;z-index:0;
+ border-radius:17px 25px 15px 20px / 19px 12px 24px 14px;
+ border-color:#d0a28d85;
+ box-shadow:0 -1px 1px #e6b29620,0 2px 2px #160b17b0,inset 0 1px 2px #24121b9e;
+ filter:url('/assets/materials/wear-filter.svg#crinkle');
+}
+.grid>.card:nth-child(3n+2)::after{transform:scaleX(-1);background-position:12px 0}
+.grid>.card:nth-child(3n+3)::after{transform:scaleY(-1)}
+.grid>.card:nth-child(3n+2)::before{inset:10px 7px 8px 10px;border-radius:24px 17px 20px 15px / 13px 22px 15px 25px}
+.grid>.card:nth-child(3n+3)::before{inset:7px 11px 11px 7px;border-radius:18px 23px 25px 15px / 22px 17px 13px 21px}
+.section>h2,.hero article>h2{
+ background:transparent;border-color:transparent;outline:none;
+ box-shadow:2px 4px 4px #11070c99,5px 8px 8px #11070c88;
+}
+.section>h2::before,.hero article>h2::before{
+ content:"";position:absolute;inset:-1px;z-index:-1;pointer-events:none;border-radius:inherit;
+ background:radial-gradient(ellipse at 88% 0%,#edb57b44,transparent 64%),radial-gradient(ellipse at 0% 95%,#da823c30,transparent 65%),linear-gradient(155deg,#7c354866,#20101f80),var(--velvet);
+ border:1px solid #b08376;
+ box-shadow:inset 2px 3px 5px #f1c2a74d,inset -4px -5px 8px #190c19b0;
+ -webkit-mask:var(--cloth-edge) center/100% 100% no-repeat;mask:var(--cloth-edge) center/100% 100% no-repeat;
+}
+.section>h2::after,.hero article>h2::after{
+ content:"";position:absolute;inset:7px 9px 8px 7px;pointer-events:none;
+ border:1px dashed #d0a77e9c;border-radius:14px 19px 14px 17px;
+ filter:url('/assets/materials/wear-filter.svg#crinkle');
+}
+.paper{
+ border-radius:24px 19px 28px 16px / 16px 25px 15px 26px;
+ outline:none;
+ background-image:radial-gradient(ellipse at 90% 0%,#fff1cb70,transparent 63%),radial-gradient(ellipse at 0% 95%,#a66d3c32,transparent 60%),linear-gradient(145deg,#fff2d124,#b3865033),var(--linen);
+ box-shadow:inset 3px 4px 5px #fff0cb80,inset -3px -6px 10px #90603d65,1px 2px 2px #140b10b0,5px 9px 7px #110a10a0,10px 17px 20px #110a1066;
+}
+.paper::after{content:"";position:absolute;inset:9px 7px 11px 10px;border:1px dashed #94704b9e;border-radius:16px 12px 20px 10px;pointer-events:none;filter:url('/assets/materials/wear-filter.svg#crinkle')}
+nav a,.card h3,.quiet{border-radius:7px 13px 8px 11px / 10px 6px 12px 8px}
+nav a:nth-child(even){border-radius:12px 7px 11px 9px / 7px 11px 6px 12px}
+nav a::after{inset:4px 5px 5px 4px;border-radius:6px 8px 5px 7px;filter:url('/assets/materials/wear-filter.svg#crinkle')}
+.brand,h1,.button{
+ border-color:#c69b67;
+ background-image:radial-gradient(ellipse at 94% 0%,#ffe8ac69,transparent 58%),radial-gradient(ellipse at 3% 95%,#7b4d2428,transparent 62%),linear-gradient(155deg,#eacb8530,#8f5e2824),var(--brass);
+ box-shadow:inset 1px 2px 2px #f5d79d90,inset -2px -3px 5px #69412475,inset 0 0 0 3px #997241,1px 2px 2px #160b11c0,4px 7px 6px #160b11a0,9px 13px 20px #13091055;
+}
+.brand:hover,.button:hover{background-image:radial-gradient(ellipse at 87% 0%,#fff1bca0,transparent 70%),var(--brass)}
+.stage{border-radius:118px 105px 23px 15px / 100px 119px 18px 26px;outline-offset:-17px}
+@media(forced-colors:active){.card::after,.section>h2::before,.section>h2::after,.hero article>h2::before,.hero article>h2::after,.paper::after{display:none}.card,.paper,.section>h2,.hero article>h2{background:Canvas!important;border:1px solid CanvasText;box-shadow:none}}

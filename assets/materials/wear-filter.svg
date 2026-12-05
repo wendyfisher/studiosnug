@@ -1,0 +1,1 @@
+<svg xmlns="http://www.w3.org/2000/svg"><defs><filter id="crinkle" x="-20%" y="-20%" width="140%" height="140%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency=".035 .075" numOctaves="2" seed="19" result="r"/><feDisplacementMap in="SourceGraphic" in2="r" scale="3.8" xChannelSelector="R" yChannelSelector="G"/></filter></defs></svg>
