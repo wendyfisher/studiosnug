@@ -298,3 +298,9 @@ All new work must preserve the studio's existing commitment to accessibility, ed
 
 ## Character canon update — 2026-12-04
 The owner explicitly approved the [Librarian Monster multi-angle photographic puppet turnaround](../assets/characters/librarian-monster-reference-sheet.webp). It is the primary reference for her identity and costume across all future images. Consult the [character guide](../assets/characters/character-guide.md) and attach the actual sheet when possible. Preserve it; do not reinterpret her as a generic monster.
+
+## Canonical Vampire Rabbit — owner-approved Wonky Puppet turnaround
+
+[Approved master sheet](../assets/characters/vampire-rabbit-reference-sheet.webp)
+
+Owner explicitly approved the new black Vampire Rabbit photographic puppet turnaround on 2026-12-04. This supersedes older charcoal-purple/lime-eye, upright-ear and crescent-clasp visual defaults: use solid black shaggy plush fur, uneven floppy ears with deep red linings, luminous amber-orange mismatched eyes and two glowing amber fangs, red nose/tongue/paw pads, burgundy high-collared worn velvet cape, patterned vest, cream lace cravat and ornate red gemstone brooch, as shown in the approved sheet. Keep him comically unfortunate, ugly-cute, expressive and harmless. Earlier art remains in the archive but this sheet controls future renderings. Full-resolution 1536 × 1024 high-quality WebP conversion of approved generated artwork; no personal photographs. SHA-256: 6e012efe47e88599412da10a54e49ee2c97e0b25840a0e7ca42944922588bcc7.
