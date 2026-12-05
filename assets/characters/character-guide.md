@@ -48,3 +48,8 @@ The original [Home plaque](../materials/puppet-workbench/home.webp) is the prima
 ![Approved Pumpkin Sprite](pumpkin-sprite/pumpkin-sprite-style-board-v1.webp)
 
 See the [canonical character bible](pumpkin-sprite/README.md) for anatomy, expression, materials and archive rules. The owner approved this exact board on December 5, 2026. Default sharply downward angled brows, nearly spherical body, no mouth, two felt fangs. Treat as a principal reusable character alongside Librarian Monster, Vampire Rabbit and Iggy.
+
+
+## Iggy — owner-approved multi-angle reference sheets (2026-12-05)
+
+Iggy is the formal name of the one-eyed lowercase i, a principal Studio Snug import character. The owner approved both the [character board](letter-i/iggy-reference-board.webp) and [eight-view turnaround](letter-i/iggy-turnaround-sheet.webp). Preserve `letter-i/i-master.webp` as the primary anatomy master; the two new sheets govern supplementary angle and pose references. Preserve the gap between head and body, four mustard X stitches, amber eye, brass bezel, burgundy horns, and plum felt. Do not add an ordinary face or limbs.

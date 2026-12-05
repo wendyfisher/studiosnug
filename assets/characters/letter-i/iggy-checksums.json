@@ -1,0 +1,32 @@
+{
+  "approved": "2026-12-05",
+  "dimensions": [
+    1448,
+    1086
+  ],
+  "originals_location": "ChatGPT Library /Studio Snug Reference Archive 2026-12-05/",
+  "assets": [
+    {
+      "name": "iggy-reference-board",
+      "bytes": 643246,
+      "git_blob": "108c09dceaa12c0a1d81aec6665768a2140ae687",
+      "sha256": "d2ab1d4cb04daebec3dc6a71c04eca4c33eba5e053f1c89e88a0fa39ab92fde7",
+      "original_sha256": "d3d8270b9eacc729441b8aa8726a6d07de62a7dfb317bf8f0a5fe83fd6d0fd16",
+      "original_bytes": 3476004,
+      "original_library_file": "iggy-reference-board-original.png",
+      "production_file": "iggy-reference-board.webp",
+      "archive_file": "archive/2026-12-05-iggy-reference-board-approved.webp"
+    },
+    {
+      "name": "iggy-turnaround-sheet",
+      "bytes": 424062,
+      "git_blob": "87142f28f74d0ab1489b9444d4241477e867af64",
+      "sha256": "d313323896df3708c8e7e1a085796fd4a17d41c4f2a8b587cc175d0703f6c0c9",
+      "original_sha256": "dc62542221696aae993ebd816a0c38bf89f2bf83d74c9a618b952753a5a1ed70",
+      "original_bytes": 1499625,
+      "original_library_file": "iggy-turnaround-sheet-original.png",
+      "production_file": "iggy-turnaround-sheet.webp",
+      "archive_file": "archive/2026-12-05-iggy-turnaround-sheet-approved.webp"
+    }
+  ]
+}

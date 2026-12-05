@@ -333,3 +333,8 @@ Owner requested thick cardboard backing and hot-glued yarn edging for game optio
 ## Canonical core cast addition — Pumpkin Sprite (2026-12-05)
 
 The owner approved Pumpkin Sprite as a principal reusable import character. Follow `assets/characters/pumpkin-sprite/README.md` and its approved visual board. Iggy is the owner-approved name of the one-eyed lowercase i; use his original wordmark master. Preserve established individual masters for all companion characters.
+
+
+## Iggy — canonical import character (2026-12-05)
+
+The owner formally named Iggy and approved the [character board](../assets/characters/letter-i/iggy-reference-board.webp) and [eight-view turnaround](../assets/characters/letter-i/iggy-turnaround-sheet.webp). Use the [character bible](../assets/characters/letter-i/README.md) and exact original wordmark crop first for anatomy. Both new sheets are approved supplementary references, not replacements for the original master. Iggy is a core cast member.

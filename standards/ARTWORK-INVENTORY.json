@@ -1,7 +1,7 @@
 {
   "baseline_commit": "31df1c3fe07ca4c702fe783400e937122786c012",
-  "scope": "All tracked image files at prior audit plus the approved navigation nest set; excludes future additions",
-  "count": 208,
+  "scope": "All tracked images through the approved Iggy reference and turnaround archive; excludes future additions",
+  "count": 212,
   "images": [
     {
       "path": "assets/characters/house-monster/house-portrait.webp",
@@ -12,6 +12,16 @@
       "path": "assets/characters/house-monster/house-reference.webp",
       "bytes": 217290,
       "git_blob": "b9647113b9872bd71881550c409f5918d18e9df2"
+    },
+    {
+      "path": "assets/characters/letter-i/archive/2026-12-05-iggy-reference-board-approved.webp",
+      "bytes": 643246,
+      "git_blob": "108c09dceaa12c0a1d81aec6665768a2140ae687"
+    },
+    {
+      "path": "assets/characters/letter-i/archive/2026-12-05-iggy-turnaround-sheet-approved.webp",
+      "bytes": 424062,
+      "git_blob": "87142f28f74d0ab1489b9444d4241477e867af64"
     },
     {
       "path": "assets/characters/letter-i/i-concept-board.webp",
@@ -47,6 +57,16 @@
       "path": "assets/characters/letter-i/i-turnaround.webp",
       "bytes": 35142,
       "git_blob": "73f7727b651683fe95d36df95867cc09410da3ff"
+    },
+    {
+      "path": "assets/characters/letter-i/iggy-reference-board.webp",
+      "bytes": 643246,
+      "git_blob": "108c09dceaa12c0a1d81aec6665768a2140ae687"
+    },
+    {
+      "path": "assets/characters/letter-i/iggy-turnaround-sheet.webp",
+      "bytes": 424062,
+      "git_blob": "87142f28f74d0ab1489b9444d4241477e867af64"
     },
     {
       "path": "assets/characters/librarian-monster-display.webp",
