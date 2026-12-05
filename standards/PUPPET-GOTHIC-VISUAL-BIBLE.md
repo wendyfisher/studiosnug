@@ -310,3 +310,6 @@ The owner's updated direction favors the physical construction materials of the 
 
 ## 2026-12-04 — locked handmade interface families
 The owner explicitly approved all four lettering styles, all four preview-frame types, all four quiet reading panels and all six adornment families, and authorized publishing them. The palette, anatomical masters and photographic construction requirements remain binding. See [production kit](../assets/materials/handmade-kit/README.md) and the latest section of [BRAND.md](../BRAND.md). These supersede the rejected earlier workbench CSS experiment; reuse approved parts individually, not the rejected layout. Real DOM controls and content remain authoritative.
+
+## Locked handmade dividers
+Owner approved five textile divider families and authorized live use; see [divider library](../assets/materials/dividers/README.md) and BRAND.md. Physical braid, garland, patchwork seam, sewing tangle, and irregular crochet replace straight section rules. Maintain palette, accessibility and clear text/controls.
