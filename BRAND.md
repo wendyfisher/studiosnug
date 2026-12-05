@@ -38,3 +38,6 @@ Editorial implementation note: use the richest literary register in narrative an
 - Tending the Hearth & Mending the Fence
 - Real-World Witchery
 Use these exact titles across site copy, catalog data, filters, Ko-fi, game announcements, merchandise, and all Studio Snug publications. Earlier category names are accepted only as legacy URL aliases for backwards compatibility. Keep explanatory descriptions plain and readable.
+
+## Maritime sewing basket — No Island Alone
+The owner-approved December 4, 2026 photographic-style maritime material references and reusable WebP crops live in [assets/materials/maritime/README.md](assets/materials/maritime/README.md). Use these actual image assets for velvet, leather, linen, paper and brass in maritime interfaces. Favor visibly tactile surfaces over purely CSS-simulated textures. Preserve semantic controls and the broader Studio Snug identity.
