@@ -86,3 +86,17 @@ footer .wrap{font-size:.9rem}.kofi-label{font-weight:normal;font-size:.85em}
 
 /* Photographic duo emblem: preserve full silhouette rather than cropping the badge. */
 .hero-photo.duo-badge{padding:0;background:none;box-shadow:none;border-radius:0;transform:none}.hero-photo.duo-badge img{aspect-ratio:3/2;object-fit:contain;width:100%;height:auto;border-radius:8px;box-shadow:4px 8px 20px #10080c80}
+
+/* Scraggly monster navigation: only applied after all six approved images load. */
+header .wrap:has(.monster-nav){gap:12px}
+header nav.monster-nav{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:8px;width:100%;align-items:center}
+header nav.monster-nav a{min-width:0;text-align:center;display:grid;place-items:center}
+header nav.monster-nav a.monster-nav-link{padding:2px;min-height:44px;background:none;border:2px solid transparent;border-radius:10px;box-shadow:none;position:relative}
+header nav.monster-nav .monster-nav-art{display:block;width:100%;height:auto;aspect-ratio:1.3;object-fit:contain;filter:drop-shadow(0 3px 3px #15090b99)}
+header nav.monster-nav .monster-nav-label{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+header nav.monster-nav a.monster-nav-link:hover{filter:brightness(1.12)}
+header nav.monster-nav a.monster-nav-link[aria-current="page"]{border-color:#e2bd80}
+header nav.monster-nav a:focus-visible{outline:3px solid #ffe3a7;outline-offset:3px}
+@media(max-width:950px){header nav.monster-nav{grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}}
+@media(max-width:480px){header nav.monster-nav{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}}
+@media(forced-colors:active){header nav.monster-nav .monster-nav-art{display:none}header nav.monster-nav .monster-nav-label{position:static;width:auto;height:auto;clip-path:none;overflow:visible;white-space:normal}header nav.monster-nav a.monster-nav-link{border:1px solid ButtonText;background:Canvas;color:LinkText;padding:10px}header nav.monster-nav a[aria-current="page"]{outline:2px solid Highlight}}
