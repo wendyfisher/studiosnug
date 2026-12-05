@@ -1,0 +1,65 @@
+{
+  "provenance": "New AI-generated photographic-style images based on textual descriptions only. No source household photos used in generation or compositing.",
+  "images": [
+    {
+      "id": "dawg-belly-up",
+      "name": "Dawg upside down",
+      "index": 9,
+      "mood": "relaxed",
+      "subject": "tuxedo cat",
+      "file": "dawg-belly-up.webp",
+      "width": 502,
+      "height": 502
+    },
+    {
+      "id": "dawg-table-peek",
+      "name": "Dawg peeking over the table",
+      "index": 10,
+      "mood": "expectant",
+      "subject": "tuxedo cat",
+      "file": "dawg-table-peek.webp",
+      "width": 502,
+      "height": 502
+    },
+    {
+      "id": "dawg-pillow-nap",
+      "name": "Dawg hugging a pillow",
+      "index": 11,
+      "mood": "affectionate",
+      "subject": "tuxedo cat",
+      "file": "dawg-pillow-nap.webp",
+      "width": 502,
+      "height": 502
+    },
+    {
+      "id": "temmie-curtain-spy",
+      "name": "Temmie curtain spy",
+      "index": 12,
+      "mood": "curious",
+      "subject": "gray tabby",
+      "file": "temmie-curtain-spy.webp",
+      "width": 502,
+      "height": 502
+    },
+    {
+      "id": "temmie-box-ambush",
+      "name": "Temmie plotting an ambush",
+      "index": 13,
+      "mood": "mischievous",
+      "subject": "gray tabby",
+      "file": "temmie-box-ambush.webp",
+      "width": 502,
+      "height": 502
+    },
+    {
+      "id": "temmie-squish-face",
+      "name": "Temmie sleepy squish face",
+      "index": 14,
+      "mood": "sleepy",
+      "subject": "gray tabby",
+      "file": "temmie-squish-face.webp",
+      "width": 502,
+      "height": 502
+    }
+  ]
+}
