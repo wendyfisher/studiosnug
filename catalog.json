@@ -22,6 +22,8 @@
       "status": "published",
       "language": "en",
       "price": 0,
+      "cover": "/assets/materials/memes/reaction-library/batch-01/bookish-owl.webp",
+      "coverAlt": "A wildly attentive bespectacled owl among books",
       "page": "https://studiosnug.wendywisemanfisher.workers.dev/library/nazar/"
     },
     {
@@ -44,6 +46,8 @@
       "status": "development",
       "language": "en",
       "price": 0,
+      "cover": "/assets/characters/vampire-rabbit-display.webp",
+      "coverAlt": "The studio's handmade vampire rabbit",
       "page": "https://studiosnug.wendywisemanfisher.workers.dev/library/yeh-rabbits-vampires-hain/"
     },
     {
@@ -66,6 +70,8 @@
       "status": "development",
       "language": "en",
       "price": 0,
+      "cover": "/assets/materials/memes/reaction-library/batch-01/craft-chaos-vampire-rabbit.webp",
+      "coverAlt": "A delighted plush vampire rabbit surrounded by craft supplies",
       "page": "https://studiosnug.wendywisemanfisher.workers.dev/library/touch-your-leg/"
     },
     {
@@ -87,6 +93,8 @@
       "status": "development",
       "language": "en",
       "price": 0,
+      "cover": "/assets/materials/maritime/reference-chart.webp",
+      "coverAlt": "An aged handmade maritime chart with tactile materials",
       "page": "https://studiosnug.wendywisemanfisher.workers.dev/library/bubble-by-bubble/"
     },
     {
@@ -109,6 +117,8 @@
       "status": "development",
       "language": "en",
       "price": 0,
+      "cover": "/assets/materials/memes/reaction-library/monster-puppets/two-cat-disaster.webp",
+      "coverAlt": "Two disheveled cat puppets making faces together",
       "page": "https://studiosnug.wendywisemanfisher.workers.dev/library/no-island-alone/"
     }
   ]

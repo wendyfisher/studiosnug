@@ -18,7 +18,9 @@
     "details": "Practice recognizing Urdu words and phrases through picture matching and listening, with adaptive practice and spaced repetition.",
     "status": "published",
     "language": "en",
-    "price": 0
+    "price": 0,
+    "cover": "/assets/materials/memes/reaction-library/batch-01/bookish-owl.webp",
+    "coverAlt": "A wildly attentive bespectacled owl among books"
   },
   {
     "id": "yeh-rabbits-vampires-hain",
@@ -39,7 +41,9 @@
     "details": "Practice Roman Urdu sentence construction in a vampire-rabbit warren beneath Islamabad.",
     "status": "development",
     "language": "en",
-    "price": 0
+    "price": 0,
+    "cover": "/assets/characters/vampire-rabbit-display.webp",
+    "coverAlt": "The studio's handmade vampire rabbit"
   },
   {
     "id": "touch-your-leg",
@@ -60,7 +64,9 @@
     "details": "Follow movement prompts from a mischievous vampire rabbit with original musical accompaniment.",
     "status": "development",
     "language": "en",
-    "price": 0
+    "price": 0,
+    "cover": "/assets/materials/memes/reaction-library/batch-01/craft-chaos-vampire-rabbit.webp",
+    "coverAlt": "A delighted plush vampire rabbit surrounded by craft supplies"
   },
   {
     "id": "bubble-by-bubble",
@@ -80,7 +86,9 @@
     "details": "Complete small household tasks to restore a deep-sea aquarium world.",
     "status": "development",
     "language": "en",
-    "price": 0
+    "price": 0,
+    "cover": "/assets/materials/maritime/reference-chart.webp",
+    "coverAlt": "An aged handmade maritime chart with tactile materials"
   },
   {
     "id": "no-island-alone",
@@ -101,6 +109,8 @@
     "details": "Create islands for friends and use messages and songs to nurture connections.",
     "status": "development",
     "language": "en",
-    "price": 0
+    "price": 0,
+    "cover": "/assets/materials/memes/reaction-library/monster-puppets/two-cat-disaster.webp",
+    "coverAlt": "Two disheveled cat puppets making faces together"
   }
 ]
