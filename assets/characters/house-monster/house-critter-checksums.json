@@ -1,0 +1,46 @@
+{
+  "name": "House Critter",
+  "date": "2026-12-05",
+  "assets": [
+    {
+      "file": "house-critter-turnaround.webp",
+      "git_blob_sha": "0f8665816d674831db7b5bb2a713c14ef6ff4648",
+      "bytes": 382720,
+      "width": 1440,
+      "height": 720,
+      "alpha": true
+    },
+    {
+      "file": "house-critter-poses.webp",
+      "git_blob_sha": "4b2ea085ca69334174fdea717eae1952a32516da",
+      "bytes": 568196,
+      "width": 1440,
+      "height": 960,
+      "alpha": true
+    },
+    {
+      "file": "house-critter-reference.webp",
+      "git_blob_sha": "4aff53194497734f4723ecdd86e4d98589012d54",
+      "bytes": 556836,
+      "width": 1440,
+      "height": 960,
+      "alpha": true
+    },
+    {
+      "file": "house-critter-concept.webp",
+      "git_blob_sha": "a9986a15ad5403205ecc02d21bf87d4f155796fd",
+      "bytes": 407538,
+      "width": 1440,
+      "height": 960,
+      "alpha": false
+    },
+    {
+      "file": "house-critter-portrait.webp",
+      "git_blob_sha": "7342b04a805e5a5464cb720307deff6853e4d788",
+      "bytes": 131334,
+      "width": 600,
+      "height": 624,
+      "alpha": true
+    }
+  ]
+}
