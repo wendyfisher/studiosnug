@@ -1,6 +1,6 @@
 {
-  "release": "studio-snug-stained-glass-tagline-20261205-r1",
-  "homepage": "Official stained-glass tagline, full-width centered patches, six-character portrait and original timber-box lettering",
+  "release": "studio-snug-game-stash-relocation-20261205-r1",
+  "homepage": "Official stained-glass tagline, centered patches, six-character portrait and timber-box lettering; Game Stash moved to Games page",
   "assets": [
     {
       "path": "/assets/materials/shelves/game-stash-v2-header.webp",
@@ -65,5 +65,6 @@
       "bytes": 573398,
       "git_sha": "96aefa3a12c685df0d381523822781431434fdec"
     }
-  ]
+  ],
+  "games": "Full original Game Stash artwork with four linked category shelves above the catalog controls"
 }
