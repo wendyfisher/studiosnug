@@ -1,0 +1,155 @@
+{
+  "batch": 1,
+  "provenance": "Original AI-generated photographic-style imagery",
+  "images": [
+    {
+      "id": "grumpy-kitchen-cat",
+      "name": "Grumpy kitchen cat",
+      "index": 15,
+      "mood": "grumpy",
+      "subject": "cat",
+      "file": "grumpy-kitchen-cat.webp",
+      "tags": [
+        "judgment",
+        "annoyed",
+        "coffee"
+      ],
+      "width": 640,
+      "height": 640
+    },
+    {
+      "id": "smug-aristocrat-cat",
+      "name": "Smug aristocrat cat",
+      "index": 16,
+      "mood": "smug",
+      "subject": "cat",
+      "file": "smug-aristocrat-cat.webp",
+      "tags": [
+        "luxury",
+        "tea",
+        "confidence"
+      ],
+      "width": 640,
+      "height": 640
+    },
+    {
+      "id": "scandalized-cockatoo",
+      "name": "Scandalized cockatoo",
+      "index": 17,
+      "mood": "scandalized",
+      "subject": "cockatoo",
+      "file": "scandalized-cockatoo.webp",
+      "tags": [
+        "shock",
+        "gossip",
+        "tea"
+      ],
+      "width": 640,
+      "height": 640
+    },
+    {
+      "id": "feral-supermarket-goose",
+      "name": "Feral supermarket goose",
+      "index": 18,
+      "mood": "feral",
+      "subject": "goose",
+      "file": "feral-supermarket-goose.webp",
+      "tags": [
+        "chaos",
+        "shopping",
+        "rage"
+      ],
+      "width": 640,
+      "height": 640
+    },
+    {
+      "id": "exhausted-office-dog",
+      "name": "Exhausted office dog",
+      "index": 19,
+      "mood": "exhausted",
+      "subject": "dog",
+      "file": "exhausted-office-dog.webp",
+      "tags": [
+        "work",
+        "tired"
+      ],
+      "width": 640,
+      "height": 640
+    },
+    {
+      "id": "bewildered-raccoon",
+      "name": "Bewildered raccoon",
+      "index": 20,
+      "mood": "bewildered",
+      "subject": "raccoon",
+      "file": "bewildered-raccoon.webp",
+      "tags": [
+        "confusion",
+        "caught",
+        "chaos"
+      ],
+      "width": 640,
+      "height": 640
+    },
+    {
+      "id": "triumphant-laundry-dog",
+      "name": "Triumphant laundry dog",
+      "index": 21,
+      "mood": "triumphant",
+      "subject": "dog",
+      "file": "triumphant-laundry-dog.webp",
+      "tags": [
+        "chores",
+        "victory",
+        "pride"
+      ],
+      "width": 640,
+      "height": 640
+    },
+    {
+      "id": "yearning-window-rabbit",
+      "name": "Yearning window rabbit",
+      "index": 22,
+      "mood": "yearning",
+      "subject": "rabbit",
+      "file": "yearning-window-rabbit.webp",
+      "tags": [
+        "longing",
+        "rain",
+        "friendship"
+      ],
+      "width": 640,
+      "height": 640
+    },
+    {
+      "id": "bookish-owl",
+      "name": "Bookish owl",
+      "index": 23,
+      "mood": "bookish drama",
+      "subject": "owl",
+      "file": "bookish-owl.webp",
+      "tags": [
+        "books",
+        "study",
+        "surprise"
+      ],
+      "width": 640,
+      "height": 640
+    },
+    {
+      "id": "craft-chaos-vampire-rabbit",
+      "name": "Craft chaos vampire rabbit",
+      "index": 24,
+      "mood": "ADHD chaos",
+      "subject": "puppet rabbit",
+      "file": "craft-chaos-vampire-rabbit.webp",
+      "tags": [
+        "crafting",
+        "hobbies",
+        "chaos"
+      ],
+      "width": 640,
+      "height": 640
+    }
+  ]
+}
