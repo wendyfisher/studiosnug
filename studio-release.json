@@ -1,6 +1,6 @@
 {
-  "release": "studio-snug-disorderly-workbench-20261205-r1",
-  "homepage": "Disorderly Workbench composition: original stained-glass tagline and all current art, overlapping menagerie and portrait edges, tilted navigation and game CTA, asymmetric notices, existing craft scraps, responsive layout",
+  "release": "studio-snug-remove-cinema-module-20261205-r1",
+  "homepage": "Disorderly Workbench composition with standalone Learning Without the Leash notice; cinema homepage module removed, cinema page and navigation retained",
   "assets": [
     {
       "path": "/assets/materials/shelves/game-stash-v2-header.webp",
