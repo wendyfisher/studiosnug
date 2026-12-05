@@ -193,3 +193,43 @@ header nav.monster-nav .monster-nav-art,.brand .handmade-wordmark,.game>.icon::a
  header::after,footer::before,.section::before{display:none!important}
  header nav.monster-nav .monster-nav-art,.brand .handmade-wordmark,.game>.icon::after,.shelf-photo::after{filter:none}
 }
+
+/* Studio Snug — functional puppet objects. Native controls remain authoritative. */
+:root{
+ --control-cream:url('/assets/materials/functional-controls/button-cream.webp');
+ --control-burgundy:url('/assets/materials/functional-controls/button-burgundy.webp');
+ --control-pocket:url('/assets/materials/functional-controls/search-pocket.webp');
+ --control-tag:url('/assets/materials/functional-controls/filter-tag.webp');
+ --control-heart-flat:url('/assets/materials/functional-controls/heart-flat.webp');
+ --control-heart-full:url('/assets/materials/functional-controls/heart-full.webp');
+ --control-shadow:drop-shadow(0 1px 1px #12070cbb) drop-shadow(1px 3px 2px #12070c66);
+}
+.button,.paper .button,.quiet{position:relative;isolation:isolate;min-height:48px;max-width:100%;white-space:normal;overflow-wrap:anywhere;text-align:center;gap:7px;box-shadow:none;filter:var(--control-shadow);transition:transform 110ms ease,filter 110ms ease;}
+.button,.paper .button{color:#211a20;background:#eddbb9 padding-box;border:solid #6e293d;border-width:13px 14px 13px 32px;border-image:var(--control-cream) 64 64 65 132 fill stretch;padding:5px 10px;border-radius:8px;}
+.button:hover,.paper .button:hover{color:#211a20;background:#eddbb9 padding-box;filter:brightness(1.06) var(--control-shadow);}
+.quiet{color:#eddbb9;background:#6e293d padding-box;border:solid #d9ae60;border-width:11px 14px;border-image:var(--control-burgundy) 38 48 38 48 fill stretch;padding:5px 10px;border-radius:8px;}
+.quiet[aria-pressed="true"]{border-width:11px 14px;border-image:var(--control-burgundy) 38 48 38 48 fill stretch;color:#fff3d9;background:#6e293d padding-box;outline:2px solid #d9ae60;outline-offset:2px;}
+.quiet:focus-visible,.button:focus-visible{outline:3px solid #b7f39d;outline-offset:4px;}
+@media(hover:hover) and (pointer:fine){.quiet:hover{filter:brightness(1.08) var(--control-shadow)}.button:active,.quiet:active{transform:translateY(2px) scale(.985,.95);filter:drop-shadow(0 1px 1px #12070c99)}}
+.controls{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(12px,2vw,24px);background:none;border:0;border-radius:0;box-shadow:none;padding:12px 0;margin:20px 0;}
+.controls label{min-width:0;color:#eddbb9;font-size:.9rem;}
+.search-pocket{position:relative;display:block;width:100%;max-width:360px;min-height:125px;aspect-ratio:420/280;margin:4px auto 0;background:var(--control-pocket) center/100% 100% no-repeat;filter:var(--control-shadow);}
+.search-pocket #search{position:absolute;top:51%;left:10%;width:80%;height:34%;margin:0;min-height:44px;padding:5px 9px;color:#211a20;background:#eddbb9d9;border:0;border-radius:3px;box-shadow:inset 0 1px 2px #211a2033;font-size:1rem;}
+.search-pocket #search:focus{background:#f4e6ca;}
+.filter-caption{display:flex;gap:8px;align-items:center;min-height:40px;}
+.filter-caption::before{content:"";display:block;flex:0 0 58px;height:42px;background:var(--control-tag) center/contain no-repeat;filter:var(--control-shadow);}
+.controls select{width:100%;min-height:48px;margin-top:4px;background:#eddbb9;background-image:linear-gradient(#eddbb9b0,#eddbb9b0),var(--felt-oatmeal);border:2px dashed #6e293d;color:#211a20;padding:9px 12px;border-radius:9px 6px 8px 5px;box-shadow:inset 0 2px 4px #211a2033,0 2px 3px #12070c55;font-size:1rem;}
+.controls select:focus-visible,.search-pocket input:focus-visible{outline:3px solid #b7f39d;outline-offset:3px;}
+#favorites,#random,#reset{min-height:70px;}
+#favorites::before,#random::before,#reset::before,.game .quiet[aria-pressed]::before{content:"";display:block;flex:0 0 32px;width:32px;height:32px;background:var(--control-heart-flat) center/contain no-repeat;filter:drop-shadow(0 1px 1px #12070c88);}
+#favorites[aria-pressed="true"]::before,.game .quiet[aria-pressed="true"]::before{background-image:var(--control-heart-full);transform:scale(1.08);}
+#random::before{flex-basis:60px;width:60px;height:46px;background-image:url('/assets/materials/functional-controls/random-bat.webp');}
+#reset::before{flex-basis:49px;width:49px;height:49px;background-image:url('/assets/materials/functional-controls/reset-monster.webp');}
+/* Reusable earned badge artwork. Do not create an achievement without a real game event. */
+.snug-achievement{--badge-art:url('/assets/materials/functional-controls/badge-star.webp');display:inline-flex;align-items:center;gap:8px;}
+.snug-achievement[data-badge="pumpkin"]{--badge-art:url('/assets/materials/functional-controls/badge-pumpkin.webp')}
+.snug-achievement[data-badge="moon"]{--badge-art:url('/assets/materials/functional-controls/badge-moon.webp')}
+.snug-achievement::before{content:"";flex:0 0 42px;width:42px;height:48px;background:var(--badge-art) center/contain no-repeat;filter:var(--control-shadow)}
+@media(max-width:680px){.controls{grid-template-columns:1fr;gap:16px;padding:6px 0}.search-pocket{max-width:340px}.filter-caption{min-height:32px}.filter-caption::before{flex-basis:45px;height:34px}.button,.paper .button,.quiet{font-size:.88rem}.game .bottom{gap:10px}}
+@media(prefers-reduced-motion:reduce){.button,.quiet,.quiet::before{transition:none!important;transform:none!important}}
+@media(forced-colors:active){.button,.paper .button,.quiet,.quiet[aria-pressed="true"]{border:1px solid ButtonText!important;border-image:none!important;background:Canvas!important;color:LinkText!important;filter:none;transform:none}.quiet[aria-pressed="true"]{outline:2px solid Highlight}.controls{border:1px solid CanvasText;padding:12px}.controls label{color:CanvasText}.search-pocket{aspect-ratio:auto;min-height:0;background:none;filter:none}.search-pocket #search{position:static;width:100%;height:auto;border:1px solid ButtonText;background:Canvas!important;color:CanvasText!important}.controls select{border:1px solid ButtonText;background:Canvas!important;color:CanvasText!important;box-shadow:none}.filter-caption::before,#favorites::before,#random::before,#reset::before,.game .quiet[aria-pressed]::before,.snug-achievement::before{display:none!important}}

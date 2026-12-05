@@ -316,3 +316,6 @@ Owner approved five textile divider families and authorized live use; see [divid
 
 ## Physical integration of interface objects
 Owner explicitly rejects a digitally pasted-on appearance. Preserve one continuous crochet surface, credible contact shadows and consistent warm light, scale and perspective; avoid abrupt material boundaries, clipped fibers, visible matte halos and sticker-like floating edges. See BRAND.md for current implementation.
+
+## Functional objects and physical interaction
+Owner approved the functional puppet-control family for production: padded fabric buttons, linen owl search pocket, moss tags, stitched favorite hearts, special-purpose bat/die and yarn/reset creatures, and star/pumpkin/moon achievement art. See [the functional controls library](../assets/materials/functional-controls/README.md) and BRAND.md. Real HTML controls remain authoritative, and tactile state feedback must be optional and respect reduced motion. Badge artwork is not an achievement system by itself.
