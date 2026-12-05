@@ -17,6 +17,7 @@ jobs:
           set -eu
           origin=https://studiosnug.wendywisemanfisher.workers.dev
           asset=assets/materials/hearth/playable-ways-to-flourish.webp
+          stash=assets/materials/shelves/game-stash.webp
           menagerie=assets/materials/hearth/independent-game-studio-menagerie.png
           tmp=$(mktemp -d)
           trap 'rm -rf "$tmp"' EXIT
@@ -27,11 +28,11 @@ jobs:
           for attempt in {1..7}; do
             echo "Production check $attempt of 7 for $GITHUB_SHA"
             if probe studio-release.json "$tmp/release" && cmp studio-release.json "$tmp/release" && \
-               probe index.html "$tmp/home" && grep -Fq '<small class="flourish-tagline"><img' "$tmp/home" && grep -Fq '<h1>Playable Ways<br>to Flourish.</h1>' "$tmp/home" && \
-               probe "$asset" "$tmp/art" && cmp "$asset" "$tmp/art" && \
+               probe index.html "$tmp/home" && grep -Fq '<small class="flourish-tagline"><img' "$tmp/home" && grep -Fq 'class="educational-title"' "$tmp/home" && grep -Fq 'id="game-stash-title"' "$tmp/home" && grep -Fq 'class="stash-link"' "$tmp/home" && \
+               probe "$asset" "$tmp/art" && cmp "$asset" "$tmp/art" && probe "$stash" "$tmp/stash" && cmp "$stash" "$tmp/stash" && \
                grep -Fq '<p class="menagerie-eyebrow"><img' "$tmp/home" && probe "$menagerie" "$tmp/menagerie" && cmp "$menagerie" "$tmp/menagerie" && \
                probe style.css "$tmp/style" && cmp style.css "$tmp/style"; then
-              echo "Verified production release marker, header tagline placement, original hero heading, menagerie plaque, exact image bytes, and stylesheet."
+              echo "Verified production release marker, header tagline placement, current hero heading, Game Stash links, menagerie plaque, exact image bytes, and stylesheet."
               exit 0
             fi
             if [ "$attempt" != 7 ]; then sleep 15; fi
