@@ -86,3 +86,85 @@ footer .wrap{font-size:.9rem}.kofi-label{font-weight:normal;font-size:.85em}
 
 /* Photographic duo emblem: preserve full silhouette rather than cropping the badge. */
 .hero-photo.duo-badge{padding:0;background:none;box-shadow:none;border-radius:0;transform:none}.hero-photo.duo-badge img{aspect-ratio:3/2;object-fit:contain;width:100%;height:auto;border-radius:8px;box-shadow:4px 8px 20px #10080c80}
+
+/* Wonky Puppet Maker's Workbench — shared public site.
+   Generated photo-style, alpha-cutout physical props; semantic text and controls retained. */
+:root{
+ --felt-plum:url('/assets/materials/puppet-workbench/plum-felt.webp');
+ --felt-wine:url('/assets/materials/puppet-workbench/burgundy-felt.webp');
+ --felt-cream:url('/assets/materials/puppet-workbench/oatmeal-felt.webp');
+ --felt-mustard:url('/assets/materials/puppet-workbench/mustard-felt.webp');
+ --monster-tab:url('/assets/materials/puppet-workbench/floppy-ear-label.webp');
+ --monster-button:url('/assets/materials/puppet-workbench/claw-plaque.webp');
+ --monster-bat:url('/assets/materials/puppet-workbench/bat-plaque.webp');
+ --rag-trim:url('/assets/materials/puppet-workbench/patchwork-divider.webp');
+ --scatter-left:url('/assets/materials/puppet-workbench/scatter-1.webp');
+ --scatter-right:url('/assets/materials/puppet-workbench/scatter-2.webp');
+}
+header,footer{background:#38222e;background-image:linear-gradient(#24182044,#24182055),var(--felt-plum);background-size:auto,145px auto;border-color:#a66660;border-width:3px}
+header .wrap{gap:15px;padding:16px 0 21px}
+header nav{gap:5px 7px;max-width:100%}
+nav a,nav a[aria-current="page"]{
+ color:#302019;background-color:transparent;background-image:var(--monster-tab);background-size:100% 100%;background-repeat:no-repeat;
+ border:0;border-radius:0;box-shadow:none;filter:drop-shadow(1px 3px 2px #160910a0);
+ min-height:60px;min-width:95px;padding:17px 25px 19px;font:700 .85rem/1.15 Georgia,serif;text-align:center;display:inline-flex;align-items:center;justify-content:center;position:relative;
+}
+nav a:nth-child(3n+2){background-image:var(--rag-trim)}
+nav a[aria-current="page"]{background-image:var(--monster-button);color:#371d25;text-decoration:underline;text-underline-offset:3px;filter:drop-shadow(0 2px 3px #f8d49460)}
+nav a:hover,nav a:focus-visible{color:#511e36;filter:brightness(1.09) drop-shadow(0 2px 4px #12080b)}
+nav a:active,.button:active,.quiet:active{transform:translateY(1px)}
+.brand-face{border:3px solid #bf8e51;outline:1px dashed #edc791;outline-offset:-2px;box-shadow:2px 3px 3px #1a0a13}
+.brand small{color:#f3dca9}
+/* Felt letter surfaces. The reference has stuffed, blanket-stitched appliqué letters;
+   runtime text uses the photographed felt grain, with shadow for depth. */
+h1,h2,h3,.brand>span{font-weight:bold}
+@supports ((background-clip:text) or (-webkit-background-clip:text)){
+ main h1,main h2,main h3,.brand>span{
+ background-color:#f5e2ba;background-image:var(--felt-cream);background-size:150px auto;
+ background-clip:text;-webkit-background-clip:text;color:transparent;
+ filter:drop-shadow(1px 2px 1px #1a0916a0);
+ }
+ .paper h1,.paper h2,.paper h3,.paper h3 a{background-image:var(--felt-wine);background-color:#69253d;background-clip:text;-webkit-background-clip:text;color:#60263c;filter:none}
+ .game h3 a{color:#fae6c3}
+ .brand small{color:#f3dca9}
+}
+h1{letter-spacing:-.045em}
+.button,.paper .button,.quiet{
+ color:#302019;background-color:transparent;background-image:var(--monster-button);background-size:100% 100%;background-repeat:no-repeat;
+ border:0;border-radius:0;box-shadow:none;filter:drop-shadow(2px 4px 2px #16091085);
+ min-height:76px;min-width:145px;max-width:100%;padding:22px 40px 27px;
+ font:700 .96rem/1.2 Georgia,serif;text-align:center;white-space:normal;
+}
+.hero-copy .button{background-image:var(--monster-bat);min-height:92px;min-width:min(100%,285px);padding:36px 60px 19px}
+.quiet{background-image:var(--rag-trim);min-width:100px;min-height:52px;padding:12px 19px 18px}
+.button:hover,.paper .button:hover,.quiet:hover{color:#57263a;background-color:transparent;filter:brightness(1.06) drop-shadow(2px 4px 3px #16091085)}
+.quiet[aria-pressed="true"]{border:0;color:#512039;text-decoration:underline;outline:2px solid #e9bb79;outline-offset:2px}
+.card,.controls{background:#3e263a;background-image:linear-gradient(#26172955,#26172977),var(--felt-plum);background-size:auto,150px;border:4px solid #7d3e49;outline:1px dashed #d4a46e;outline-offset:-5px;border-radius:9px 13px 7px 11px;box-shadow:3px 5px 9px #170b15a0}
+.shelf{border-width:4px}
+.paper{background:#efdbb7;background-image:linear-gradient(#f5e4caaa,#f5e4caaa),var(--felt-cream);background-size:auto,180px auto;border:5px solid #783549;outline:1px dashed #c89765;outline-offset:-4px;border-radius:11px 8px 15px 9px}
+.room-photo,.feature-photo,.detail-photo{background:#ead4b0;background-image:var(--felt-cream);background-size:160px auto;border:3px solid #874552;outline:1px dashed #d4a16a;outline-offset:-4px}
+.hero-photo.duo-badge,.hero-photo.duo-badge img{border:0;outline:0;background:none;box-shadow:none}
+.hero-photo.duo-badge img{filter:drop-shadow(4px 8px 8px #10080c80)}
+.section{margin-top:40px;padding-top:42px;border-top:0}
+.section::before{top:-17px;left:0;right:auto;width:min(260px,64%);height:49px;background:var(--rag-trim) left center/100% 100% no-repeat;filter:drop-shadow(1px 3px 2px #190b13a0)}
+input,select{background:#f4e3c1;background-image:linear-gradient(#f9edd8cc,#f9edd8cc),var(--felt-cream);background-size:auto,150px;border:2px solid #8b4b56;border-radius:7px 4px 6px 5px}
+.tag{border-color:#b87778}.controls{position:relative}
+main.wrap{position:relative}
+@media(min-width:1400px){
+ main.wrap::before,main.wrap::after{content:"";position:absolute;top:15px;bottom:15px;width:min(100px,calc((100vw - 1250px)/2 - 12px));background-repeat:repeat-y;background-size:100% auto;pointer-events:none}
+ main.wrap::before{right:calc(100% + 8px);background-image:var(--scatter-left)}
+ main.wrap::after{left:calc(100% + 8px);background-image:var(--scatter-right);background-position:center 80px}
+}
+@media(max-width:680px){
+ nav a,nav a[aria-current="page"]{min-width:86px;min-height:56px;padding:15px 22px 17px;font-size:.82rem}
+ .hero-copy .button{min-width:0;max-width:100%;padding:31px 43px 19px;min-height:80px}
+ .button,.paper .button{padding:20px 36px 24px;min-height:68px}
+ .section::before{height:40px;top:-13px}
+ .section{padding-top:35px}
+}
+@media(forced-colors:active){
+ h1,h2,h3,.brand>span,.paper h1,.paper h2,.paper h3{color:CanvasText!important;background:none!important;filter:none!important}
+ nav a,nav a[aria-current="page"],.button,.paper .button,.quiet{background:Canvas!important;color:LinkText!important;border:1px solid LinkText;filter:none;min-height:44px;padding:10px 16px}
+ .card,.paper,.controls,.room-photo,.feature-photo,.detail-photo{background:Canvas!important;color:CanvasText!important;border-color:CanvasText;outline:0}
+ main.wrap::before,main.wrap::after,.section::before{display:none!important}
+}
