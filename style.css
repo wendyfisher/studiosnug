@@ -100,3 +100,46 @@ header nav.monster-nav a:focus-visible{outline:3px solid #ffe3a7;outline-offset:
 @media(max-width:950px){header nav.monster-nav{grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}}
 @media(max-width:480px){header nav.monster-nav{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}}
 @media(forced-colors:active){header nav.monster-nav .monster-nav-art{display:none}header nav.monster-nav .monster-nav-label{position:static;width:auto;height:auto;clip-path:none;overflow:visible;white-space:normal}header nav.monster-nav a.monster-nav-link{border:1px solid ButtonText;background:Canvas;color:LinkText;padding:10px}header nav.monster-nav a[aria-current="page"]{outline:2px solid Highlight}}
+
+/* Owner-approved handmade kit, photographic materials and live semantic content. */
+:root{
+ --felt-burgundy:url('/assets/materials/puppet-workbench/burgundy-felt.webp');
+ --felt-oatmeal:url('/assets/materials/puppet-workbench/oatmeal-felt.webp');
+ --felt-plum:url('/assets/materials/puppet-workbench/plum-felt.webp');
+ --felt-mustard:url('/assets/materials/puppet-workbench/mustard-felt.webp');
+ --frame-mouth:url('/assets/materials/handmade-kit/monster-mouth.webp');
+ --frame-patch:url('/assets/materials/handmade-kit/patchwork.webp');
+ --frame-crochet:url('/assets/materials/handmade-kit/crochet.webp');
+ --frame-stage:url('/assets/materials/handmade-kit/theatre.webp');
+}
+header,footer{background-color:#38202d;background-image:linear-gradient(#211a2040,#211a2070),var(--felt-burgundy);background-size:auto,220px;border-color:#b39469}
+header .brand{max-width:100%;white-space:normal}
+.brand.has-handmade-wordmark{display:flex;gap:12px;align-items:center}
+.brand.has-handmade-wordmark>span{min-width:0;width:min(420px,calc(100vw - 112px));text-align:center}
+.brand .handmade-wordmark{width:100%;height:auto;max-height:115px;object-fit:contain}
+.brand .brand-live-text{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.brand.has-handmade-wordmark small{margin-top:2px;font-size:.83rem}
+.card,.controls{background-color:#36212e;background-image:linear-gradient(#211a2077,#211a20aa),var(--felt-plum);background-size:auto,220px;border:2px dashed #b39469;border-radius:11px 8px 13px 9px}
+.paper{background:#eddbb9;background-image:linear-gradient(#eddbb9d9,#eddbb9eb),var(--felt-oatmeal);background-size:auto,240px;border:18px solid #b39469;border-image:url('/assets/materials/handmade-kit/linen.webp') 42 55 42 55 stretch;padding:clamp(16px,2.5vw,32px)}
+.paper:nth-child(2n){border-image-source:url('/assets/materials/handmade-kit/mended.webp');border-image-slice:65 68 65 68}
+.paper:nth-child(3n){border-image-source:url('/assets/materials/handmade-kit/stitched-paper.webp');border-image-slice:48 50 48 50}
+.paper:nth-child(4n){border-image-source:url('/assets/materials/handmade-kit/fabric-book.webp');border-image-slice:44 40 44 40}
+.button,.paper .button{color:#211a20;background:#d9ae60;background-image:linear-gradient(#eddbb9b0,#d9ae60c0),var(--felt-mustard);background-size:auto,180px;border:2px dashed #6e293d;border-radius:12px 8px 13px 9px;box-shadow:0 3px 5px #170e1077}
+.quiet,nav a:not(.monster-nav-link){background-color:#6e293d;background-image:linear-gradient(#211a2033,#211a2055),var(--felt-burgundy);background-size:auto,180px;border:2px dashed #b39469;border-radius:9px 12px 8px 11px}
+nav a:not(.monster-nav-link)[aria-current="page"]{background:#eddbb9;color:#211a20;border-color:#6e293d}
+input,select{background:#eddbb9;background-image:linear-gradient(#eddbb9e8,#eddbb9e8),var(--felt-oatmeal);border:2px dashed #6e293d;border-radius:8px 5px 8px 6px}
+.section{border-top:1px dashed #b39469;padding-top:37px}
+.section::before{top:-18px;width:112px;height:32px;background:url('/assets/materials/puppet-workbench/patchwork-divider.webp') center/contain no-repeat}
+.game>.icon,.shelf-photo{position:relative;--art-frame:var(--frame-mouth);--frame-ratio:443/420;--art-top:30%;--art-right:14%;--art-bottom:18%;--art-left:14%;aspect-ratio:var(--frame-ratio);height:auto;min-height:0;overflow:hidden;background:transparent}
+.game>.icon{margin:8px 0 14px;display:grid;place-items:center}
+.shelf-photo{align-self:center;width:100%;margin:0}
+.game:nth-child(4n+2)>.icon,.shelf:nth-child(4n+2) .shelf-photo{--art-frame:var(--frame-patch);--frame-ratio:442/366;--art-top:18%;--art-right:15%;--art-bottom:17%;--art-left:18%}
+.game:nth-child(4n+3)>.icon,.shelf:nth-child(4n+3) .shelf-photo{--art-frame:var(--frame-crochet);--frame-ratio:440/365;--art-top:20%;--art-right:15%;--art-bottom:19%;--art-left:15%}
+.game:nth-child(4n)>.icon,.shelf:nth-child(4n) .shelf-photo{--art-frame:var(--frame-stage);--frame-ratio:422/407;--art-top:28%;--art-right:14%;--art-bottom:16%;--art-left:14%}
+.game>.icon img,.shelf-photo img{position:absolute;top:var(--art-top);left:var(--art-left);width:calc(100% - var(--art-left) - var(--art-right));height:calc(100% - var(--art-top) - var(--art-bottom));object-fit:cover;border-radius:3px}
+.game>.icon::after,.shelf-photo::after{content:"";position:absolute;inset:0;background:var(--art-frame) center/100% 100% no-repeat;pointer-events:none}
+.shelf{padding:12px;gap:0;align-items:center}
+.shelf-copy{padding:12px}
+@media(min-width:1000px){.home-page .section:nth-of-type(2)::after{content:"";position:absolute;left:0;top:-22px;width:38px;height:38px;background:url('/assets/materials/puppet-workbench/loose-button.webp') center/contain no-repeat;pointer-events:none}.home-page .section:nth-of-type(3)::after{content:"";position:absolute;left:0;top:-24px;width:44px;height:42px;background:url('/assets/materials/puppet-workbench/loose-horn.webp') center/contain no-repeat;pointer-events:none}}
+@media(max-width:680px){.shelf-photo{height:auto;min-height:0}.brand .handmade-wordmark{max-height:90px}.paper{border-width:12px;padding:14px}.shelf{padding:8px}.shelf-copy{padding:10px}}
+@media(forced-colors:active){.brand .handmade-wordmark{display:none}.brand .brand-live-text{position:static;width:auto;height:auto;clip-path:none;overflow:visible;white-space:normal}.paper{border-image:none;border:1px solid CanvasText}.game>.icon::after,.shelf-photo::after,.home-page .section::after{display:none!important}.game>.icon img,.shelf-photo img{position:static;width:100%;height:100%;object-fit:contain}.button,.quiet,nav a:not(.monster-nav-link){background:Canvas!important;color:LinkText!important;border:1px solid LinkText}}

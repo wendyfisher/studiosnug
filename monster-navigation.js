@@ -25,3 +25,14 @@
     nav.classList.add('monster-nav');
   });
 })();
+
+/* Reusable photographic wordmarks; the text remains if the image cannot load. */
+(() => {
+ const brand=document.querySelector('header .brand'), text=brand?.querySelector('span');
+ if(!text || !text.firstChild || text.firstChild.nodeType!==3 || !text.firstChild.nodeValue.trim())return;
+ const path=location.pathname;
+ const style=path==='/'?'monster':path.startsWith('/games')||path.startsWith('/library/')?'applique':path.startsWith('/shop')||path.startsWith('/support')?'yarn':'embroidery';
+ const img=new Image();img.alt='';img.setAttribute('aria-hidden','true');img.className='handmade-wordmark';img.decoding='async';
+ img.onload=()=>{const title=document.createElement('span');title.className='brand-live-text';title.textContent=text.firstChild.nodeValue.trim();text.replaceChild(title,text.firstChild);text.prepend(img);brand.classList.add('has-handmade-wordmark');};
+ img.src='/assets/materials/handmade-kit/wordmark-'+style+'.webp';
+})();
