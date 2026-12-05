@@ -3,7 +3,7 @@
   const nav = document.querySelector('header nav[aria-label="Main navigation"]');
   if (!nav) return;
   const dir = '/assets/materials/puppet-workbench/';
-  const artwork = {'/games.html':'games.webp','/coaching.html':'coaching.webp','/speaking.html':'public-speaking.webp','/shop.html':'shop.webp','/support.html':'support-ko-fi.webp','/about.html':'about.webp'};
+  const artwork = {'/':'home.webp','/films/':'cinema.webp','/games.html':'games.webp','/coaching.html':'coaching.webp','/speaking.html':'public-speaking.webp','/shop.html':'shop.webp','/support.html':'support-ko-fi.webp','/about.html':'about.webp'};
   const pending = Array.from(nav.querySelectorAll('a[href]')).filter(a => artwork[a.getAttribute('href')]).map(a => {
     const img = new Image();
     img.alt = ''; img.decoding = 'async'; img.className = 'monster-nav-art'; img.setAttribute('aria-hidden','true');

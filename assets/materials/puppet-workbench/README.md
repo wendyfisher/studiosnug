@@ -11,3 +11,6 @@ The user approved the direction and requested live site changes. `plaque-referen
 
 ## Current production status
 The earlier experimental CSS was rejected. The current owner-approved nine scraggly navigation plaques and the [handmade interface kit](../handmade-kit/README.md) supersede that experiment; legacy cutouts remain archived. Existing loose puppet parts are selectively reused as edge ornaments.
+
+## Home and Cinema
+`home.webp` and `cinema.webp` complete the public eight-item monster navigation row. Both are isolated photographic-style textile plaques keyed from a generated reference, with original live link labels preserved. Home is a wonky cottage and pumpkin; Cinema is a bat theatre. Use the existing consistent sizing and contact shadows. Minor fibers may retain residual matte artifacts.

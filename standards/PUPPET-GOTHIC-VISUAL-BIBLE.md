@@ -319,3 +319,6 @@ Owner explicitly rejects a digitally pasted-on appearance. Preserve one continuo
 
 ## Functional objects and physical interaction
 Owner approved the functional puppet-control family for production: padded fabric buttons, linen owl search pocket, moss tags, stitched favorite hearts, special-purpose bat/die and yarn/reset creatures, and star/pumpkin/moon achievement art. See [the functional controls library](../assets/materials/functional-controls/README.md) and BRAND.md. Real HTML controls remain authoritative, and tactile state feedback must be optional and respect reduced motion. Badge artwork is not an achievement system by itself.
+
+## The letter i and complete navigation
+The owner established the one-eyed lowercase i from the wide wordmark as an independent recurring character. Preserve the exact [original anatomy master](../assets/characters/letter-i/i-master.webp); consult [reference library](../assets/characters/letter-i/README.md) for supplementary exploratory pose and expression artwork. Home and Cinema now share the scraggly monster plaque family, with a cottage and bat theatre respectively.
