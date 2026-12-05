@@ -1,6 +1,6 @@
 {
-  "release": "studio-snug-full-width-patch-rows-20261205-r1",
-  "homepage": "Menagerie patch above two-column hero and Explore the Game Library below, each centered in its own full-width row",
+  "release": "studio-snug-timber-box-lettering-20261205-r1",
+  "homepage": "Full-width centered patches and the original transparent timber-box invitation lettering",
   "assets": [
     {
       "path": "/assets/materials/shelves/game-stash-v2-header.webp",
@@ -50,6 +50,13 @@
       "height": 1402,
       "bytes": 684482,
       "git_sha": "90a3d858edf667f84166fa542df69aea7a729b44"
+    },
+    {
+      "path": "/assets/materials/hearth/timber-box-lettering.webp",
+      "width": 1600,
+      "height": 533,
+      "bytes": 305704,
+      "git_sha": "7f9103b78ed87ede96489531ef1e7d86d3275009"
     }
   ]
 }
