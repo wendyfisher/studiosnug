@@ -26,3 +26,8 @@ The approved transparent Studio Snug craft emblem (Librarian Monster, vampire ra
 
 ## Voluntary support
 Use the friendly invitation “Buy the Librarian a Coffee” in our existing tactile brass-button style. Official support destination: https://ko-fi.com/studiosnug. No guilt-based copy, interruptions or donation requirements. Keep free play free; sharing games is also welcome. Prefer an accessible ordinary hyperlink over third-party scripts.
+
+## Canonical editorial voice: Puppet Gothic
+Read [Puppet Gothic: Voice, Aesthetic & Stylistic Architecture](VOICE.md) before drafting Studio Snug public-facing materials. This owner-supplied blueprint, including its five pillars, sentence architecture, reusable master prompt and canonical benchmark, is the authority for literary voice across the website, Ko-fi, game descriptions and narrative, marketing, newsletters, social posts, merchandise copy, and other studio publications. Preserve the blueprint rather than diluting it into generic cozy-gothic prose. Handcrafted Gothic Whimsy remains the visual identity; Puppet Gothic is its literary counterpart.
+
+Editorial implementation note: use the richest literary register in narrative and editorial passages, and a concise version in short copy. Keep navigation, accessibility labels, instructions, error messages, payment disclosures, factual educational content and metadata clear, accurate and immediately intelligible. Preserve owner-approved exact wording, official names and URLs. Do not turn the benchmark's figurative language into unverified biographical or factual claims. No guilt-based fundraising, scolding, or productivity pressure. Review future public copy against VOICE.md before release.
