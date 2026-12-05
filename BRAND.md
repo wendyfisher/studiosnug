@@ -56,3 +56,6 @@ Owner explicitly approved the new black Vampire Rabbit photographic puppet turna
 
 ## Photographic carved wooden frames
 Use the [wooden frame reference library](assets/materials/wooden-frames/README.md) for future Puppet Gothic frames and theatrical surrounds: actual-looking carved grain, antique gilding, tool marks and plausible relief. The first homepage application is a framed duo portrait; retain original unframed art and canonical character references. Individual frames are proposed reference designs pending feedback.
+
+## Flat crocheted blanket website background
+The owner requested deep burgundy single crochet made from worsted-weight four-ply yarn, laid neatly flat with subtle natural variations, in place of the public site's velvet background. The generated photographic-style [crochet material library](assets/materials/crochet/README.md) includes four study panels and a repeating runtime tile. Preserve the fine stitch scale, visible fiber twist, and flat textile character; avoid chunky roving, deep folds, cables, and scrunched-up fabric. Velvet remains valid for other physical objects.

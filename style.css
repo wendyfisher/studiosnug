@@ -1,10 +1,10 @@
 /* Studio Snug — Wonky Puppet Master site / 2026-12-04.
    All imagery is locally hosted, approved photographic-style artwork.
    Public site only; game runtimes are deliberately independent. */
-:root{color-scheme:dark;--ink:#211a20;--paper:#f3e7cc;--cream:#f9edd6;--gold:#e8c37d;--line:#a98e73;--muted:#d9c8b1;--cloth:url('/assets/materials/photo/velvet.webp');--leather:url('/assets/materials/photo/leather.webp');--brass:url('/assets/materials/photo/brass.webp');--papertex:url('/assets/materials/maritime/paper.webp');--knit:url('/assets/materials/photo/knit-wool.webp');--lace:url('/assets/materials/photo/lace-free.webp')}
+:root{color-scheme:dark;--ink:#211a20;--paper:#f3e7cc;--cream:#f9edd6;--gold:#e8c37d;--line:#a98e73;--muted:#d9c8b1;--cloth:url('/assets/materials/crochet/burgundy-single-crochet-repeat.webp');--leather:url('/assets/materials/photo/leather.webp');--brass:url('/assets/materials/photo/brass.webp');--papertex:url('/assets/materials/maritime/paper.webp');--knit:url('/assets/materials/photo/knit-wool.webp');--lace:url('/assets/materials/photo/lace-free.webp')}
 *{box-sizing:border-box}
 html{background:#211a20}
-body{margin:0;color:var(--cream);background:#211a20;background-image:linear-gradient(#211a2088,#211a20cf),var(--cloth);background-size:auto,540px auto;font:17px/1.62 Georgia,'Times New Roman',serif}
+body{margin:0;color:var(--cream);background:#211a20;background-image:linear-gradient(#211a2059,#211a2080),var(--cloth);background-size:auto,680px auto;background-repeat:no-repeat,repeat;font:17px/1.62 Georgia,'Times New Roman',serif}
 a{color:var(--gold);text-underline-offset:.22em}a:hover{color:#fff3d9}
 button,input,select{font:inherit}button,a,input,select{-webkit-tap-highlight-color:transparent}
 :focus-visible{outline:3px solid #b7f39d;outline-offset:4px}
