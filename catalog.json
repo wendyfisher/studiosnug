@@ -1,0 +1,115 @@
+{
+  "publisher": "Studio Snug",
+  "website": "https://studiosnug.wendywisemanfisher.workers.dev/",
+  "games": [
+    {
+      "id": "nazar",
+      "name": "Nazar",
+      "categories": [
+        "Tongues & Dialects"
+      ],
+      "tags": [
+        "Urdu",
+        "Picture matching",
+        "Listening",
+        "Mastery"
+      ],
+      "description": "Learn Urdu intuitively through adaptive picture matching and spaced repetition.",
+      "art": "eye",
+      "url": "https://nazar-urdu-picture-studio.mshathvri.chatgpt.site/",
+      "subtitle": "Adaptive Urdu picture-matching game",
+      "details": "Practice recognizing Urdu words and phrases through picture matching and listening, with adaptive practice and spaced repetition.",
+      "status": "published",
+      "language": "en",
+      "price": 0,
+      "page": "https://studiosnug.wendywisemanfisher.workers.dev/library/nazar/"
+    },
+    {
+      "id": "yeh-rabbits-vampires-hain",
+      "name": "Yeh Rabbits Vampires Hain",
+      "categories": [
+        "Tongues & Dialects"
+      ],
+      "tags": [
+        "Urdu",
+        "Storytelling",
+        "Grammar",
+        "Pakistani culture"
+      ],
+      "description": "Practice Roman Urdu in a cozy vampire-rabbit warren beneath Islamabad.",
+      "art": "rabbit",
+      "url": null,
+      "subtitle": "Roman Urdu grammar and storytelling game",
+      "details": "Practice Roman Urdu sentence construction in a vampire-rabbit warren beneath Islamabad.",
+      "status": "development",
+      "language": "en",
+      "price": 0,
+      "page": "https://studiosnug.wendywisemanfisher.workers.dev/library/yeh-rabbits-vampires-hain/"
+    },
+    {
+      "id": "touch-your-leg",
+      "name": "Touch Your Leg",
+      "categories": [
+        "Tending the Hearth & Mending the Fence",
+        "Arts, Counterpoint & Lore"
+      ],
+      "tags": [
+        "Movement",
+        "Rhythm",
+        "Music"
+      ],
+      "description": "Move along with a mischievous vampire rabbit and original musical grooves.",
+      "art": "rabbit",
+      "url": null,
+      "subtitle": "Music and movement game",
+      "details": "Follow movement prompts from a mischievous vampire rabbit with original musical accompaniment.",
+      "status": "development",
+      "language": "en",
+      "price": 0,
+      "page": "https://studiosnug.wendywisemanfisher.workers.dev/library/touch-your-leg/"
+    },
+    {
+      "id": "bubble-by-bubble",
+      "name": "Bubble by Bubble",
+      "categories": [
+        "Tending the Hearth & Mending the Fence"
+      ],
+      "tags": [
+        "Household tasks",
+        "ADHD",
+        "Relaxation"
+      ],
+      "description": "Restore an enchanted deep-sea world through small household tasks.",
+      "art": "sea",
+      "url": null,
+      "subtitle": "Household-task aquarium game",
+      "details": "Complete small household tasks to restore a deep-sea aquarium world.",
+      "status": "development",
+      "language": "en",
+      "price": 0,
+      "page": "https://studiosnug.wendywisemanfisher.workers.dev/library/bubble-by-bubble/"
+    },
+    {
+      "id": "no-island-alone",
+      "name": "No Island Alone",
+      "categories": [
+        "Tending the Hearth & Mending the Fence",
+        "Arts, Counterpoint & Lore"
+      ],
+      "tags": [
+        "Friendship",
+        "Songwriting",
+        "Creativity"
+      ],
+      "description": "Make islands for the people you love and send them messages and songs.",
+      "art": "island",
+      "url": null,
+      "subtitle": "Friendship and songwriting game",
+      "details": "Create islands for friends and use messages and songs to nurture connections.",
+      "status": "development",
+      "language": "en",
+      "price": 0,
+      "page": "https://studiosnug.wendywisemanfisher.workers.dev/library/no-island-alone/"
+    }
+  ]
+}
