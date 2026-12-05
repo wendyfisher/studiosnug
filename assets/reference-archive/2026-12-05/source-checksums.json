@@ -1,0 +1,258 @@
+[
+  {
+    "archive_path": "assets/reference-archive/2026-12-05/divider-01-monster-seam.webp",
+    "original_library_path": "/Studio Snug Reference Archive 2026-12-05/divider-01-monster-seam.png",
+    "original_sha256": "0c4aecf1a3319fabe817d56501182f694b225e187611954d2d73c130bae0258e",
+    "original_bytes": 2350251,
+    "original_dimensions": [
+      2172,
+      724
+    ],
+    "archive_dimensions": [
+      1200,
+      400
+    ],
+    "archive_git_blob": "99a709bf7519f8ce8e781b040d6726d87fa0f488",
+    "approval": "exploratory/superseded; not canon"
+  },
+  {
+    "archive_path": "assets/reference-archive/2026-12-05/divider-02-approved.webp",
+    "original_library_path": "/Studio Snug Reference Archive 2026-12-05/divider-02-approved.png",
+    "original_sha256": "06d227b9eb9059bca117ee9a40a2de425556432a38c7289dbc3d4343e61126b5",
+    "original_bytes": 2502969,
+    "original_dimensions": [
+      2172,
+      724
+    ],
+    "archive_dimensions": [
+      1200,
+      400
+    ],
+    "archive_git_blob": "6b00ea011da5293986346582d94af9fcf4b56de8",
+    "approval": "approved source or derivative"
+  },
+  {
+    "archive_path": "assets/reference-archive/2026-12-05/divider-03-congregation.webp",
+    "original_library_path": "/Studio Snug Reference Archive 2026-12-05/divider-03-congregation.png",
+    "original_sha256": "0d3f5bf258263bf7bdc27f8f6451aab18e6215556029d59f3f8a335f1c3873eb",
+    "original_bytes": 1890056,
+    "original_dimensions": [
+      2172,
+      724
+    ],
+    "archive_dimensions": [
+      1200,
+      400
+    ],
+    "archive_git_blob": "7643624545d028a145b40962d7b5b185e3594270",
+    "approval": "exploratory/superseded; not canon"
+  },
+  {
+    "archive_path": "assets/reference-archive/2026-12-05/divider-approved-web.webp",
+    "original_library_path": "/Studio Snug Reference Archive 2026-12-05/divider-approved-web.webp",
+    "original_sha256": "a9e2e7cab1dcf0c490e7b44e9cd3668a4378fec543edb0bce1b512efd5cdc549",
+    "original_bytes": 349110,
+    "original_dimensions": [
+      1600,
+      533
+    ],
+    "archive_dimensions": [
+      1200,
+      400
+    ],
+    "archive_git_blob": "b1d1c3f44c1aaf5d5046232d4d19db024b1fad05",
+    "approval": "approved source or derivative"
+  },
+  {
+    "archive_path": "assets/reference-archive/2026-12-05/pumpkin-01-tall.webp",
+    "original_library_path": "/Studio Snug Reference Archive 2026-12-05/pumpkin-01-tall.png",
+    "original_sha256": "f713cbc907ca6c94d7ca9530c723018b2779c426cde9cfcfc8e15193b4814123",
+    "original_bytes": 2781246,
+    "original_dimensions": [
+      1086,
+      1448
+    ],
+    "archive_dimensions": [
+      750,
+      1000
+    ],
+    "archive_git_blob": "f0eeb35e1d4aab8081043014d0f3dd664f363b0b",
+    "approval": "exploratory/superseded; not canon"
+  },
+  {
+    "archive_path": "assets/reference-archive/2026-12-05/pumpkin-02-approved-origin.webp",
+    "original_library_path": "/Studio Snug Reference Archive 2026-12-05/pumpkin-02-approved-origin.png",
+    "original_sha256": "f549775e4201cdcab5aa0096f01548dbff803abd2c39d08554fb1b2831035c05",
+    "original_bytes": 2961989,
+    "original_dimensions": [
+      1312,
+      1199
+    ],
+    "archive_dimensions": [
+      1094,
+      1000
+    ],
+    "archive_git_blob": "ff38f6e120d67ea65ac170280f143bf9157009e1",
+    "approval": "approved source or derivative"
+  },
+  {
+    "archive_path": "assets/reference-archive/2026-12-05/pumpkin-03-squat.webp",
+    "original_library_path": "/Studio Snug Reference Archive 2026-12-05/pumpkin-03-squat.png",
+    "original_sha256": "9ee89507587d2f9ce5d0b867144fcc8c6cfabb13c64415d5244dcad2bc096573",
+    "original_bytes": 3060227,
+    "original_dimensions": [
+      1402,
+      1122
+    ],
+    "archive_dimensions": [
+      1200,
+      960
+    ],
+    "archive_git_blob": "dfa65f85fe10545b218a8514fb54389800bac185",
+    "approval": "exploratory/superseded; not canon"
+  },
+  {
+    "archive_path": "assets/reference-archive/2026-12-05/pumpkin-board-01-superseded.webp",
+    "original_library_path": "/Studio Snug Reference Archive 2026-12-05/pumpkin-board-01-superseded.png",
+    "original_sha256": "e9da30332af422584441662a4b93585188f9d9bed71eb140ef7b9aba9c330a5b",
+    "original_bytes": 3957086,
+    "original_dimensions": [
+      1536,
+      1024
+    ],
+    "archive_dimensions": [
+      1200,
+      800
+    ],
+    "archive_git_blob": "f263f7c57bb9bd8682b0231ce9853e5a559122fb",
+    "approval": "exploratory/superseded; not canon"
+  },
+  {
+    "archive_path": "assets/reference-archive/2026-12-05/pumpkin-board-02-superseded.webp",
+    "original_library_path": "/Studio Snug Reference Archive 2026-12-05/pumpkin-board-02-superseded.png",
+    "original_sha256": "a3f7d75775dcc9ccc796613f0bb3a40e41f4919b0c79d0badbb961b163594230",
+    "original_bytes": 3886660,
+    "original_dimensions": [
+      1536,
+      1024
+    ],
+    "archive_dimensions": [
+      1200,
+      800
+    ],
+    "archive_git_blob": "be837a484960ba0b30e3705680673d91cd1c9e39",
+    "approval": "exploratory/superseded; not canon"
+  },
+  {
+    "archive_path": "assets/reference-archive/2026-12-05/pumpkin-board-03-approved.webp",
+    "original_library_path": "/Studio Snug Reference Archive 2026-12-05/pumpkin-board-03-approved.png",
+    "original_sha256": "5afed716500c65dbdead7a1338929437ef8f4f708367d18e77443700f66b658c",
+    "original_bytes": 3717842,
+    "original_dimensions": [
+      1448,
+      1086
+    ],
+    "archive_dimensions": [
+      1200,
+      900
+    ],
+    "archive_git_blob": "b0838d70aba58d81f29af7309d3f0c94d504fd7e",
+    "approval": "approved source or derivative"
+  },
+  {
+    "archive_path": "assets/reference-archive/2026-12-05/hero-01-librarian.webp",
+    "original_library_path": "/Studio Snug Reference Archive 2026-12-05/hero-01-librarian.png",
+    "original_sha256": "7641d046a636b7565f6d2abc494ad1b7f432dd3b15f4b5ebeef4446d11dd5d68",
+    "original_bytes": 3251569,
+    "original_dimensions": [
+      1672,
+      941
+    ],
+    "archive_dimensions": [
+      1200,
+      675
+    ],
+    "archive_git_blob": "527b0ae149e94e2c436f858c0f8104f919465f50",
+    "approval": "exploratory/superseded; not canon"
+  },
+  {
+    "archive_path": "assets/reference-archive/2026-12-05/hero-02-librarian-pumpkin.webp",
+    "original_library_path": "/Studio Snug Reference Archive 2026-12-05/hero-02-librarian-pumpkin.png",
+    "original_sha256": "7a4362005118adb3231c856227393fe6e9ef43e7d3f7f695abfeaf5695f47e40",
+    "original_bytes": 3293011,
+    "original_dimensions": [
+      1774,
+      887
+    ],
+    "archive_dimensions": [
+      1200,
+      600
+    ],
+    "archive_git_blob": "a7a31857fdedc8c7710d67cda39412e1d56819d0",
+    "approval": "exploratory/superseded; not canon"
+  },
+  {
+    "archive_path": "assets/reference-archive/2026-12-05/hero-03-rabbit.webp",
+    "original_library_path": "/Studio Snug Reference Archive 2026-12-05/hero-03-rabbit.png",
+    "original_sha256": "3cb4f341d94276ea536cada8a96ab63e0146e960d1b76906f5669b7d7c15610a",
+    "original_bytes": 3239610,
+    "original_dimensions": [
+      1672,
+      941
+    ],
+    "archive_dimensions": [
+      1200,
+      675
+    ],
+    "archive_git_blob": "4f07a0ac71eefbddae8fcf905b5a973eb92f3f30",
+    "approval": "exploratory/superseded; not canon"
+  },
+  {
+    "archive_path": "assets/reference-archive/2026-12-05/heading-01-approved.webp",
+    "original_library_path": "/Studio Snug Reference Archive 2026-12-05/heading-01-approved.png",
+    "original_sha256": "8b602f20593d1d1189a97678777a22cd108ac3aa6a7e6f06301a8b3e6405adc4",
+    "original_bytes": 3133919,
+    "original_dimensions": [
+      2058,
+      764
+    ],
+    "archive_dimensions": [
+      1200,
+      445
+    ],
+    "archive_git_blob": "a987607ae962298e3f3a3039317a73784834a884",
+    "approval": "approved source or derivative"
+  },
+  {
+    "archive_path": "assets/reference-archive/2026-12-05/heading-02.webp",
+    "original_library_path": "/Studio Snug Reference Archive 2026-12-05/heading-02.png",
+    "original_sha256": "439f330335ecf2c9d85a39539237f4d80875152ffc8ddf45c6178325148e8bb4",
+    "original_bytes": 3352905,
+    "original_dimensions": [
+      2172,
+      724
+    ],
+    "archive_dimensions": [
+      1200,
+      400
+    ],
+    "archive_git_blob": "b65b8426b582e536d5fd0a77cd799dabbb572327",
+    "approval": "exploratory/superseded; not canon"
+  },
+  {
+    "archive_path": "assets/reference-archive/2026-12-05/heading-03.webp",
+    "original_library_path": "/Studio Snug Reference Archive 2026-12-05/heading-03.png",
+    "original_sha256": "eb003d559d880c8d8781a36527063ee7e6c565a6320b60e0005356db9a23d63e",
+    "original_bytes": 3604598,
+    "original_dimensions": [
+      1774,
+      887
+    ],
+    "archive_dimensions": [
+      1200,
+      600
+    ],
+    "archive_git_blob": "c4c6bc6281ded5e5241de031cd0530472bb63239",
+    "approval": "exploratory/superseded; not canon"
+  }
+]

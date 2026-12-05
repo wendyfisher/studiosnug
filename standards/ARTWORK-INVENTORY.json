@@ -1,0 +1,1002 @@
+{
+  "baseline_commit": "31df1c3fe07ca4c702fe783400e937122786c012",
+  "scope": "All tracked image files at baseline plus this archive; excludes future additions",
+  "count": 199,
+  "images": [
+    {
+      "path": "assets/characters/house-monster/house-portrait.webp",
+      "bytes": 89058,
+      "git_blob": "75edc3cd3e2376cfdc429ed56c61805945f511d0"
+    },
+    {
+      "path": "assets/characters/house-monster/house-reference.webp",
+      "bytes": 217290,
+      "git_blob": "b9647113b9872bd71881550c409f5918d18e9df2"
+    },
+    {
+      "path": "assets/characters/letter-i/i-concept-board.webp",
+      "bytes": 145870,
+      "git_blob": "b64a949b20d550e1f86413872eeb5211bad05cf1"
+    },
+    {
+      "path": "assets/characters/letter-i/i-domestic-scenes.webp",
+      "bytes": 51504,
+      "git_blob": "38fb0996566dd58d4d5670c5b2aee7d6b3ce03c3"
+    },
+    {
+      "path": "assets/characters/letter-i/i-expressions.webp",
+      "bytes": 40302,
+      "git_blob": "cc4d99e4f1af92becc441fee120076e276ff1634"
+    },
+    {
+      "path": "assets/characters/letter-i/i-master.webp",
+      "bytes": 35762,
+      "git_blob": "edf78f9dc89623825c7740f21de40749c432c900"
+    },
+    {
+      "path": "assets/characters/letter-i/i-materials.webp",
+      "bytes": 42446,
+      "git_blob": "e38397ae72bf7249810f9b9720f37c2cd4b33e69"
+    },
+    {
+      "path": "assets/characters/letter-i/i-portrait.webp",
+      "bytes": 50336,
+      "git_blob": "8602cd33cd1bf044d9581c0717b7407f66c8a3ba"
+    },
+    {
+      "path": "assets/characters/letter-i/i-turnaround.webp",
+      "bytes": 35142,
+      "git_blob": "73f7727b651683fe95d36df95867cc09410da3ff"
+    },
+    {
+      "path": "assets/characters/librarian-monster-display.webp",
+      "bytes": 57986,
+      "git_blob": "d9399c028326ecbb3c493aa35979f6db37c2c080"
+    },
+    {
+      "path": "assets/characters/librarian-monster-reference-sheet.webp",
+      "bytes": 606442,
+      "git_blob": "0bf790ce43e7276a9b457238959096def8f9852e"
+    },
+    {
+      "path": "assets/characters/pumpkin-sprite/archive/2026-12-05-approved.webp",
+      "bytes": 778394,
+      "git_blob": "39b26d6a2844fab70dcf8be066cf2511b1c078db"
+    },
+    {
+      "path": "assets/characters/pumpkin-sprite/pumpkin-sprite-style-board-v1.webp",
+      "bytes": 778394,
+      "git_blob": "39b26d6a2844fab70dcf8be066cf2511b1c078db"
+    },
+    {
+      "path": "assets/characters/studio-snug-duo-badge.webp",
+      "bytes": 281062,
+      "git_blob": "6876e15d08115047b7b43e033eafdbf4f776f2f6"
+    },
+    {
+      "path": "assets/characters/studio-snug-emblem.webp",
+      "bytes": 161566,
+      "git_blob": "cb8391cafc3672a77e01d0d58aa12b77d99ee904"
+    },
+    {
+      "path": "assets/characters/studio-snug-framed-duo-no-curtains.webp",
+      "bytes": 631672,
+      "git_blob": "248583e267cbe4794772df36e08f64dd3c74f546"
+    },
+    {
+      "path": "assets/characters/studio-snug-framed-duo-pupils.webp",
+      "bytes": 486164,
+      "git_blob": "3416e91f7b2abc586b899a0bb911c519ed2c28ca"
+    },
+    {
+      "path": "assets/characters/studio-snug-framed-duo.webp",
+      "bytes": 424502,
+      "git_blob": "7dd6e5a3153c8bcb1646d48cb455b78be1a3bdb0"
+    },
+    {
+      "path": "assets/characters/vampire-rabbit-display.webp",
+      "bytes": 16678,
+      "git_blob": "0f47b5e481038a9756a09facb91afc95d8da2552"
+    },
+    {
+      "path": "assets/characters/vampire-rabbit-reference-sheet.webp",
+      "bytes": 623318,
+      "git_blob": "7a9cecf36c822cd06babd9b0fc322df4ff77e696"
+    },
+    {
+      "path": "assets/materials/brass-aged.svg",
+      "bytes": 27325,
+      "git_blob": "4e09fff4b5c9a1770fcd53cce8f29c5c18a7de30"
+    },
+    {
+      "path": "assets/materials/brass.svg",
+      "bytes": 994,
+      "git_blob": "4af42f1488c8702499ed6ba8936004f2079642a0"
+    },
+    {
+      "path": "assets/materials/cloth-edge.svg",
+      "bytes": 560,
+      "git_blob": "5199eaa1de3dd167fae494ae6b335e1df05f3fba"
+    },
+    {
+      "path": "assets/materials/crochet-relief.svg",
+      "bytes": 1945,
+      "git_blob": "96beca882cfed8f58dd7465fdda32e953183fd3c"
+    },
+    {
+      "path": "assets/materials/crochet.svg",
+      "bytes": 437,
+      "git_blob": "7887f961718af44813278ce02bc2280209e69a18"
+    },
+    {
+      "path": "assets/materials/crochet/burgundy-single-crochet-1-1.webp",
+      "bytes": 271718,
+      "git_blob": "bbb60f9df595b7171bd4ff42b6776f570bb30b79"
+    },
+    {
+      "path": "assets/materials/crochet/burgundy-single-crochet-1-2.webp",
+      "bytes": 262296,
+      "git_blob": "592890e0eb611f5ed5bd455578c316c62119da10"
+    },
+    {
+      "path": "assets/materials/crochet/burgundy-single-crochet-2-1.webp",
+      "bytes": 307412,
+      "git_blob": "11c31df324ae777102ad13963d1e3b5f3ade033e"
+    },
+    {
+      "path": "assets/materials/crochet/burgundy-single-crochet-2-2.webp",
+      "bytes": 287680,
+      "git_blob": "9aa4e93929214f66aff6eecc3a48d6266f915b97"
+    },
+    {
+      "path": "assets/materials/crochet/burgundy-single-crochet-repeat.webp",
+      "bytes": 378588,
+      "git_blob": "c851aa716ed7955b076ff162aebc624b3a80b63c"
+    },
+    {
+      "path": "assets/materials/dividers/braid.webp",
+      "bytes": 28150,
+      "git_blob": "7f01e85816ae66c5141a1d79272a385e055f0a52"
+    },
+    {
+      "path": "assets/materials/dividers/crochet.webp",
+      "bytes": 41270,
+      "git_blob": "640062e9f6f2240cabd36e5208666817186ce642"
+    },
+    {
+      "path": "assets/materials/dividers/garland.webp",
+      "bytes": 45294,
+      "git_blob": "becd8d2df082a9e3ba9d8a360349b7ba23e3c4a0"
+    },
+    {
+      "path": "assets/materials/dividers/monster-seam.webp",
+      "bytes": 349110,
+      "git_blob": "22559e0ecc2cc0f084877336d75e53e8373c9d1c"
+    },
+    {
+      "path": "assets/materials/dividers/tangle.webp",
+      "bytes": 49488,
+      "git_blob": "5bef3a9dec2869f52675932f42cb512749093eaa"
+    },
+    {
+      "path": "assets/materials/functional-controls/badge-moon.webp",
+      "bytes": 33134,
+      "git_blob": "2a1a9abc944b82abe844497d95470415f45946b0"
+    },
+    {
+      "path": "assets/materials/functional-controls/badge-pumpkin.webp",
+      "bytes": 33504,
+      "git_blob": "11ac3871b01cf17615d2a37bcce9907d7c6408ea"
+    },
+    {
+      "path": "assets/materials/functional-controls/badge-star.webp",
+      "bytes": 26096,
+      "git_blob": "ce389dc8d538df442cc98b14821eb43195e9a6d6"
+    },
+    {
+      "path": "assets/materials/functional-controls/button-burgundy.webp",
+      "bytes": 22400,
+      "git_blob": "2f89c2dcb94985d0cfa1922992947ee208e43290"
+    },
+    {
+      "path": "assets/materials/functional-controls/button-cream.webp",
+      "bytes": 32226,
+      "git_blob": "aa3847aadaf9bc80455aa5369a42af3777473e49"
+    },
+    {
+      "path": "assets/materials/functional-controls/filter-tag.webp",
+      "bytes": 25154,
+      "git_blob": "225cde29715f7c68c991d289e78f0a7417c1896d"
+    },
+    {
+      "path": "assets/materials/functional-controls/heart-flat.webp",
+      "bytes": 20206,
+      "git_blob": "b31e82c1449a5489c3a625ddf6e2bb3ecd800960"
+    },
+    {
+      "path": "assets/materials/functional-controls/heart-full.webp",
+      "bytes": 28278,
+      "git_blob": "a4fa0842354b2c728b505dccab7d56add62facbc"
+    },
+    {
+      "path": "assets/materials/functional-controls/random-bat.webp",
+      "bytes": 38970,
+      "git_blob": "575cc17167306cbe6824e395a65fc6cbcfe204d6"
+    },
+    {
+      "path": "assets/materials/functional-controls/reference.webp",
+      "bytes": 173384,
+      "git_blob": "8f11e60f936539f75f6988ceb5f014b6036093b7"
+    },
+    {
+      "path": "assets/materials/functional-controls/reset-monster.webp",
+      "bytes": 48990,
+      "git_blob": "00e029d4da3884d6f7ea96b9aeb0eda2909b25d0"
+    },
+    {
+      "path": "assets/materials/functional-controls/search-monster.webp",
+      "bytes": 43254,
+      "git_blob": "1583a906fa17c4cdf1c0badc316b28f183e81d49"
+    },
+    {
+      "path": "assets/materials/functional-controls/search-pocket.webp",
+      "bytes": 54480,
+      "git_blob": "b12098cd3aaf5b397a4fdbae405d17e0a1b18220"
+    },
+    {
+      "path": "assets/materials/handmade-kit/crochet.webp",
+      "bytes": 44294,
+      "git_blob": "e6a42354a7e3f7276db385f7d8be5a3a9106b188"
+    },
+    {
+      "path": "assets/materials/handmade-kit/fabric-book.webp",
+      "bytes": 51078,
+      "git_blob": "0c4301b35c48ece273d0ee48af1cb02d5ffae5c1"
+    },
+    {
+      "path": "assets/materials/handmade-kit/linen.webp",
+      "bytes": 70782,
+      "git_blob": "71845386673bb9ce08c88cd9ad45679f9aad7bcd"
+    },
+    {
+      "path": "assets/materials/handmade-kit/mended.webp",
+      "bytes": 66332,
+      "git_blob": "b892da2c623430c3ce680f8934d840ae65636826"
+    },
+    {
+      "path": "assets/materials/handmade-kit/monster-mouth.webp",
+      "bytes": 58004,
+      "git_blob": "de298191f0f230ed5cc9c5002f510ebc078c4e8a"
+    },
+    {
+      "path": "assets/materials/handmade-kit/patchwork.webp",
+      "bytes": 50454,
+      "git_blob": "9a5676fd9665ebc9b254abd12dfc5d45b8a0f783"
+    },
+    {
+      "path": "assets/materials/handmade-kit/stitched-paper.webp",
+      "bytes": 48738,
+      "git_blob": "2f27b0e18c28ec8f93736cad7fada03c12768249"
+    },
+    {
+      "path": "assets/materials/handmade-kit/theatre.webp",
+      "bytes": 49616,
+      "git_blob": "146526dc4d57b15f8019d86827bc471b4ac78efc"
+    },
+    {
+      "path": "assets/materials/handmade-kit/wordmark-applique.webp",
+      "bytes": 84842,
+      "git_blob": "01996e30875d645e55a1e14e7dbc4576196632b8"
+    },
+    {
+      "path": "assets/materials/handmade-kit/wordmark-embroidery.webp",
+      "bytes": 70504,
+      "git_blob": "7ebbb31da653cc33991f3b6c4c0f8fab654d57de"
+    },
+    {
+      "path": "assets/materials/handmade-kit/wordmark-monster-wide.webp",
+      "bytes": 268416,
+      "git_blob": "f91bdcdecdf3c4f4089e3dffcc9480104f17afa8"
+    },
+    {
+      "path": "assets/materials/handmade-kit/wordmark-monster.webp",
+      "bytes": 80536,
+      "git_blob": "8cf47fda40b43cfa99884156d0c1e13cef9eed3e"
+    },
+    {
+      "path": "assets/materials/handmade-kit/wordmark-yarn.webp",
+      "bytes": 85754,
+      "git_blob": "d814947eab34c9fadfee7798a48f97ba9405a269"
+    },
+    {
+      "path": "assets/materials/hearth/cardboard-surface.webp",
+      "bytes": 79636,
+      "git_blob": "1b7680d674eb53631ee47458a77de82e35060c46"
+    },
+    {
+      "path": "assets/materials/hearth/cardboard-yarn-edge.webp",
+      "bytes": 180252,
+      "git_blob": "e9ac84d74df1562542794b4e571db6d3d788e773"
+    },
+    {
+      "path": "assets/materials/hearth/eyes-burgundy.webp",
+      "bytes": 21118,
+      "git_blob": "07feba9dc1547bc41a1f6b6a2214a3d6bfd96dab"
+    },
+    {
+      "path": "assets/materials/hearth/eyes-moss.webp",
+      "bytes": 23156,
+      "git_blob": "26d41b5479168a6784ffd515190588ae32ee3e7a"
+    },
+    {
+      "path": "assets/materials/hearth/eyes-plum.webp",
+      "bytes": 21554,
+      "git_blob": "47dc1b1edd7dacdd4e663816869fd9b82f310697"
+    },
+    {
+      "path": "assets/materials/hearth/eyes-scraggly.webp",
+      "bytes": 23528,
+      "git_blob": "7f8d31a6a9758139913410161d31afaa8e8f85c0"
+    },
+    {
+      "path": "assets/materials/hearth/free-educational-games.webp",
+      "bytes": 345132,
+      "git_blob": "a058664f59122e51c1fe4670257b949f9828bc78"
+    },
+    {
+      "path": "assets/materials/hearth/googly-reference.webp",
+      "bytes": 339578,
+      "git_blob": "8f432a2299327773dfdb162ffca4f8128b23cff7"
+    },
+    {
+      "path": "assets/materials/hearth/hearth-banner.webp",
+      "bytes": 215556,
+      "git_blob": "c52e58505616ac431e157d4326a20393d5abdb6b"
+    },
+    {
+      "path": "assets/materials/hearth/hearth-crochet.webp",
+      "bytes": 63128,
+      "git_blob": "899ba935fc39c184ebbc38b8282dd57e76fe1c36"
+    },
+    {
+      "path": "assets/materials/hearth/independent-game-studio-menagerie.png",
+      "bytes": 2998522,
+      "git_blob": "7c32b998464f78074e714a1dda9d80575285e266"
+    },
+    {
+      "path": "assets/materials/hearth/playable-ways-to-flourish.webp",
+      "bytes": 423072,
+      "git_blob": "68a3431c305dc80ad7db2c9f5d0e090eeb2a60a4"
+    },
+    {
+      "path": "assets/materials/hearth/yarn-border.webp",
+      "bytes": 108670,
+      "git_blob": "4ffe3c99f2dd448d2e86b6b6f3a7162b033fb7be"
+    },
+    {
+      "path": "assets/materials/hearth/yarn-reference.webp",
+      "bytes": 263118,
+      "git_blob": "796a99b887ef521b61883601bfd5740e702ea0de"
+    },
+    {
+      "path": "assets/materials/lace-relief.svg",
+      "bytes": 880,
+      "git_blob": "a840a84bc1b8f7311af0965a8cebd66130ac7c61"
+    },
+    {
+      "path": "assets/materials/lace.svg",
+      "bytes": 514,
+      "git_blob": "028ff8b01c6826d879fa5714cc6789e5544f1ae4"
+    },
+    {
+      "path": "assets/materials/leather-worn.svg",
+      "bytes": 32344,
+      "git_blob": "d3e3b31470937256ff858ae21b517866e97a4bcc"
+    },
+    {
+      "path": "assets/materials/leather.svg",
+      "bytes": 1445,
+      "git_blob": "6b1a3eb9b798f96136f718609e4857bb5a848051"
+    },
+    {
+      "path": "assets/materials/linen.svg",
+      "bytes": 2806,
+      "git_blob": "e54f6971a5221f19ec5b6eeacb8ab046ad963c26"
+    },
+    {
+      "path": "assets/materials/maritime/brass-plate.webp",
+      "bytes": 15992,
+      "git_blob": "05abf2b6f2436ea8e045adb1ba1e29185605041a"
+    },
+    {
+      "path": "assets/materials/maritime/kelp-leather.webp",
+      "bytes": 91458,
+      "git_blob": "4ea4985933c8b4ae68177ddc0df4b6533fafcc89"
+    },
+    {
+      "path": "assets/materials/maritime/navy-pile.webp",
+      "bytes": 7464,
+      "git_blob": "ee7457a8bf15ffba60dce285b0fdc7433707be81"
+    },
+    {
+      "path": "assets/materials/maritime/oat-linen.webp",
+      "bytes": 25932,
+      "git_blob": "d48b1a3502d72fbec5f0e2811a184009589a18b6"
+    },
+    {
+      "path": "assets/materials/maritime/paper.webp",
+      "bytes": 15096,
+      "git_blob": "ff120157b9eecc373585a0b17b5338e68108709e"
+    },
+    {
+      "path": "assets/materials/maritime/reference-brass.webp",
+      "bytes": 144538,
+      "git_blob": "45c534fac974c4cb3ae22847500e7f812ee95ded"
+    },
+    {
+      "path": "assets/materials/maritime/reference-chart.webp",
+      "bytes": 141870,
+      "git_blob": "f9cc36ab504daedf16e156d2aaa408290a49f60c"
+    },
+    {
+      "path": "assets/materials/maritime/reference-leather.webp",
+      "bytes": 204208,
+      "git_blob": "b5faca2893813f5b59800f8cb3d996a340662ffa"
+    },
+    {
+      "path": "assets/materials/maritime/reference-linen.webp",
+      "bytes": 235956,
+      "git_blob": "88bb7f52625a1e842cda8843f150b6133e03b6c2"
+    },
+    {
+      "path": "assets/materials/maritime/reference-velvet.webp",
+      "bytes": 66246,
+      "git_blob": "d30969a2c415cc7daa6f893172685555c47f512a"
+    },
+    {
+      "path": "assets/materials/maritime/reference-workbench.webp",
+      "bytes": 169020,
+      "git_blob": "e2452540ce0022e5b6d0cd4a6759ee918fe834a5"
+    },
+    {
+      "path": "assets/materials/maritime/sage-linen.webp",
+      "bytes": 16808,
+      "git_blob": "bc4c7b62983a174449d64a6910ec770b1b2a4522"
+    },
+    {
+      "path": "assets/materials/memes/meme-reactions-25.webp",
+      "bytes": 619674,
+      "git_blob": "3b07ed97b77257386c215e501aa8af73b43e5e50"
+    },
+    {
+      "path": "assets/materials/memes/meme-reactions-35.webp",
+      "bytes": 772090,
+      "git_blob": "bfb0eee5d7ca0c768120ca855885e4392e29c168"
+    },
+    {
+      "path": "assets/materials/memes/meme-reactions-cats.webp",
+      "bytes": 350010,
+      "git_blob": "c1cef5f3446ea60126322b5d322de110468b441c"
+    },
+    {
+      "path": "assets/materials/memes/reaction-library/batch-01/bewildered-raccoon.webp",
+      "bytes": 87046,
+      "git_blob": "77b84fb90649df81e8ed39bed11f28c17cf1fa54"
+    },
+    {
+      "path": "assets/materials/memes/reaction-library/batch-01/bookish-owl.webp",
+      "bytes": 61334,
+      "git_blob": "1959a8404514c4a0af96d191900f9a490596d451"
+    },
+    {
+      "path": "assets/materials/memes/reaction-library/batch-01/craft-chaos-vampire-rabbit.webp",
+      "bytes": 66744,
+      "git_blob": "6c19f29888f3bc75e4eb919baea6bf2c8eea969b"
+    },
+    {
+      "path": "assets/materials/memes/reaction-library/batch-01/exhausted-office-dog.webp",
+      "bytes": 53222,
+      "git_blob": "d03f4b08ad5522609349d9651ec25510304a405a"
+    },
+    {
+      "path": "assets/materials/memes/reaction-library/batch-01/feral-supermarket-goose.webp",
+      "bytes": 68936,
+      "git_blob": "476062ca21d7e7fb2b6f7fcd97990766aee79ac7"
+    },
+    {
+      "path": "assets/materials/memes/reaction-library/batch-01/grumpy-kitchen-cat.webp",
+      "bytes": 68858,
+      "git_blob": "3c687cbef11582eb2140dd52dbe736692f13e1b7"
+    },
+    {
+      "path": "assets/materials/memes/reaction-library/batch-01/scandalized-cockatoo.webp",
+      "bytes": 47042,
+      "git_blob": "c5b021d18af7b05438c252230f9a1dd1abedf455"
+    },
+    {
+      "path": "assets/materials/memes/reaction-library/batch-01/smug-aristocrat-cat.webp",
+      "bytes": 79258,
+      "git_blob": "e590db0e5abab936b5c6110413c6dd2f98d3a6b8"
+    },
+    {
+      "path": "assets/materials/memes/reaction-library/batch-01/triumphant-laundry-dog.webp",
+      "bytes": 46054,
+      "git_blob": "e1b9b85879365982593cfeec45f17c1a6e798a01"
+    },
+    {
+      "path": "assets/materials/memes/reaction-library/batch-01/yearning-window-rabbit.webp",
+      "bytes": 66260,
+      "git_blob": "bdcf6a126a6894d075fa23f858fd8dad25dce627"
+    },
+    {
+      "path": "assets/materials/memes/reaction-library/monster-puppets/box-cat-tragedy.webp",
+      "bytes": 79194,
+      "git_blob": "0edf3625db9fb9b9ea83abf62386e37149d7e2f9"
+    },
+    {
+      "path": "assets/materials/memes/reaction-library/monster-puppets/button-eye-cat.webp",
+      "bytes": 108334,
+      "git_blob": "e29330386fc1991f8d6c819c8ef020f4fa0fcc53"
+    },
+    {
+      "path": "assets/materials/memes/reaction-library/monster-puppets/cake-scandal.webp",
+      "bytes": 92958,
+      "git_blob": "2fde537434b60b3e4d3adfdb6a79d4a638b9d6df"
+    },
+    {
+      "path": "assets/materials/memes/reaction-library/monster-puppets/crooked-eye-goblin.webp",
+      "bytes": 71808,
+      "git_blob": "7cf3c489035df7ee4b963b6a98b574e4c049b80e"
+    },
+    {
+      "path": "assets/materials/memes/reaction-library/monster-puppets/flour-catastrophe.webp",
+      "bytes": 89304,
+      "git_blob": "d7eea1bfb90bc43f987e4eac7edebdd87375f7ef"
+    },
+    {
+      "path": "assets/materials/memes/reaction-library/monster-puppets/horned-cat-gremlin.webp",
+      "bytes": 98108,
+      "git_blob": "3c55a4453374ff90bd42bff9a92e83156060cad8"
+    },
+    {
+      "path": "assets/materials/memes/reaction-library/monster-puppets/tea-tower.webp",
+      "bytes": 79460,
+      "git_blob": "37776ddff6044fb24f781d318c3c1c015a10aea6"
+    },
+    {
+      "path": "assets/materials/memes/reaction-library/monster-puppets/tiny-hat-tragedy.webp",
+      "bytes": 126294,
+      "git_blob": "b7054a84582c8c2e919bf165944bb9ddb4e5d3b1"
+    },
+    {
+      "path": "assets/materials/memes/reaction-library/monster-puppets/toaster-incident.webp",
+      "bytes": 102754,
+      "git_blob": "a752c5a9fc853f2a9f839763b4c83a668c2ea9a4"
+    },
+    {
+      "path": "assets/materials/memes/reaction-library/monster-puppets/two-cat-disaster.webp",
+      "bytes": 128484,
+      "git_blob": "be2149ec7a55cff5a0b65502d1dbe16ebecee951"
+    },
+    {
+      "path": "assets/materials/memes/reaction-library/temmie-dawg/dawg-belly-up.webp",
+      "bytes": 63604,
+      "git_blob": "4d5a4e287b4da9080c82fbb704bd26ffcb056fa1"
+    },
+    {
+      "path": "assets/materials/memes/reaction-library/temmie-dawg/dawg-pillow-nap.webp",
+      "bytes": 64968,
+      "git_blob": "f6b2f3fff47c0a51dc5b038306fd85846dd859f8"
+    },
+    {
+      "path": "assets/materials/memes/reaction-library/temmie-dawg/dawg-table-peek.webp",
+      "bytes": 42102,
+      "git_blob": "5bb603f92ddce8c317ac259c1903376e0c1f1b21"
+    },
+    {
+      "path": "assets/materials/memes/reaction-library/temmie-dawg/temmie-box-ambush.webp",
+      "bytes": 36966,
+      "git_blob": "15dd857d5c5898127fb5bead4f821db9fac4b128"
+    },
+    {
+      "path": "assets/materials/memes/reaction-library/temmie-dawg/temmie-curtain-spy.webp",
+      "bytes": 49734,
+      "git_blob": "75a11a679ad7e34b7c2df5911e761f931246e882"
+    },
+    {
+      "path": "assets/materials/memes/reaction-library/temmie-dawg/temmie-squish-face.webp",
+      "bytes": 51280,
+      "git_blob": "07a3e3f2da9ee7e0393d93042832e352b253d50e"
+    },
+    {
+      "path": "assets/materials/photo/brass.webp",
+      "bytes": 40990,
+      "git_blob": "61affedb46065fbdae2152fcd4a88c44961f0792"
+    },
+    {
+      "path": "assets/materials/photo/buttons.webp",
+      "bytes": 21904,
+      "git_blob": "da1fd27db5368b83db5adfc1c9b1a5fe3be267dc"
+    },
+    {
+      "path": "assets/materials/photo/crochet.webp",
+      "bytes": 27140,
+      "git_blob": "01b9ae9b3eb185b7f242ef24f3009d7c1acd3dac"
+    },
+    {
+      "path": "assets/materials/photo/doily-free.webp",
+      "bytes": 74620,
+      "git_blob": "bb927c768b5e745de55c78dbe94da8e9e63bb3f1"
+    },
+    {
+      "path": "assets/materials/photo/doily.webp",
+      "bytes": 36442,
+      "git_blob": "e983418696169be89185976c4ea300dfb07fd6a2"
+    },
+    {
+      "path": "assets/materials/photo/knit-wool.webp",
+      "bytes": 25142,
+      "git_blob": "5927cceb2ea461623d164ed1f599a36ded8db5f7"
+    },
+    {
+      "path": "assets/materials/photo/lace-free.webp",
+      "bytes": 54158,
+      "git_blob": "5c8f7780ed2223a2d88d04fcb710810969c92450"
+    },
+    {
+      "path": "assets/materials/photo/lace-ribbon.webp",
+      "bytes": 30384,
+      "git_blob": "d6464ecff31b17d24e51ca24716b4904b5bd69ac"
+    },
+    {
+      "path": "assets/materials/photo/leather.webp",
+      "bytes": 62594,
+      "git_blob": "51e7151ddb3780317b09c159e540cae214777339"
+    },
+    {
+      "path": "assets/materials/photo/mixed-yarn.webp",
+      "bytes": 23558,
+      "git_blob": "2022c4b0cd80a4e1207b70a4a23ca9e666813b71"
+    },
+    {
+      "path": "assets/materials/photo/padded-velvet.webp",
+      "bytes": 34104,
+      "git_blob": "4e6eade7b6009a0ffe6d375725ff66ab6eaa54f3"
+    },
+    {
+      "path": "assets/materials/photo/plush.webp",
+      "bytes": 20720,
+      "git_blob": "d45ab4c3468141e60fe4c352bbba363b529cb27a"
+    },
+    {
+      "path": "assets/materials/photo/puppet-fur.webp",
+      "bytes": 21422,
+      "git_blob": "6bc2476630d59e67e69c1bbe282d2a1718682642"
+    },
+    {
+      "path": "assets/materials/photo/satin-ribbon.webp",
+      "bytes": 19458,
+      "git_blob": "d4ee7d8062a110080bd87835b41d17085909b080"
+    },
+    {
+      "path": "assets/materials/photo/velvet.webp",
+      "bytes": 22816,
+      "git_blob": "d65abe7c464ff707be2cfae806d898f046812c99"
+    },
+    {
+      "path": "assets/materials/puppet-workbench/about.webp",
+      "bytes": 117584,
+      "git_blob": "4060cd4154b7475c8ea5ae84c174bba4f9d195cd"
+    },
+    {
+      "path": "assets/materials/puppet-workbench/bat-plaque.webp",
+      "bytes": 42808,
+      "git_blob": "2e3246e7ad8d90dacc60796f696796895c9210cc"
+    },
+    {
+      "path": "assets/materials/puppet-workbench/burgundy-felt.webp",
+      "bytes": 6468,
+      "git_blob": "8e6b368667e50c9e02184a10742669ee359fa0eb"
+    },
+    {
+      "path": "assets/materials/puppet-workbench/cinema.webp",
+      "bytes": 132524,
+      "git_blob": "4612e48cb2d485593f770e8a939df2f0136d944e"
+    },
+    {
+      "path": "assets/materials/puppet-workbench/claw-plaque.webp",
+      "bytes": 33518,
+      "git_blob": "29dc816ecdf2cc1ca7b26206bada70b7758a9bac"
+    },
+    {
+      "path": "assets/materials/puppet-workbench/coaching.webp",
+      "bytes": 86056,
+      "git_blob": "f9619da59db567cd1d7c904e7ac887ccb28a2751"
+    },
+    {
+      "path": "assets/materials/puppet-workbench/contact.webp",
+      "bytes": 87362,
+      "git_blob": "8546cd7d919a1273eb477ceeb3f2fbfefc553a3e"
+    },
+    {
+      "path": "assets/materials/puppet-workbench/fang-goblin.webp",
+      "bytes": 51786,
+      "git_blob": "284cd7fd2a14fb612798ab815c55c0d441b46443"
+    },
+    {
+      "path": "assets/materials/puppet-workbench/felt-lettering-reference.webp",
+      "bytes": 299464,
+      "git_blob": "4e36d63d0db5e0cdb5eaac9d5e7535be767fda26"
+    },
+    {
+      "path": "assets/materials/puppet-workbench/floppy-ear-label.webp",
+      "bytes": 33378,
+      "git_blob": "6d35801e7aa372e5238127cff15552e92b78ef6c"
+    },
+    {
+      "path": "assets/materials/puppet-workbench/games.webp",
+      "bytes": 127108,
+      "git_blob": "bfd2192dcab59678e232c15bd0b86c6d716a00cf"
+    },
+    {
+      "path": "assets/materials/puppet-workbench/home.webp",
+      "bytes": 120664,
+      "git_blob": "675b9ae516bae172f4819fa19033e0d6522f1a8b"
+    },
+    {
+      "path": "assets/materials/puppet-workbench/learn.webp",
+      "bytes": 107778,
+      "git_blob": "72bc1d74a66e25ecec32bd34bfc1aef4466cf631"
+    },
+    {
+      "path": "assets/materials/puppet-workbench/loose-button-cream.webp",
+      "bytes": 2512,
+      "git_blob": "65fb0a893a92080d2de32ac11c6816a14b556799"
+    },
+    {
+      "path": "assets/materials/puppet-workbench/loose-button.webp",
+      "bytes": 3072,
+      "git_blob": "a28ff0fa321367a96c10e0f072b27fba6ed34e34"
+    },
+    {
+      "path": "assets/materials/puppet-workbench/loose-eye.webp",
+      "bytes": 2894,
+      "git_blob": "f02c16df51f47d12e989d791dad2eed61a1adea6"
+    },
+    {
+      "path": "assets/materials/puppet-workbench/loose-fang.webp",
+      "bytes": 1436,
+      "git_blob": "4ff1779d76b850d368c8f825dc20354a002c5dc3"
+    },
+    {
+      "path": "assets/materials/puppet-workbench/loose-horn.webp",
+      "bytes": 8416,
+      "git_blob": "78f3b61777ae040627df9c6e68c3cdca4effa400"
+    },
+    {
+      "path": "assets/materials/puppet-workbench/mustard-felt.webp",
+      "bytes": 5512,
+      "git_blob": "ecf9434d1a0597e65f71d88f6c97c354924ebbab"
+    },
+    {
+      "path": "assets/materials/puppet-workbench/newsletter.webp",
+      "bytes": 99178,
+      "git_blob": "385b32c2393aef1f39c5e4edb775f0db91fb2652"
+    },
+    {
+      "path": "assets/materials/puppet-workbench/oatmeal-felt.webp",
+      "bytes": 6378,
+      "git_blob": "0985f83ac2fc08a9f703e1c3308a668bc9dba380"
+    },
+    {
+      "path": "assets/materials/puppet-workbench/patchwork-divider.webp",
+      "bytes": 36624,
+      "git_blob": "dbc43ae34149516431353de54dcb75f040049d38"
+    },
+    {
+      "path": "assets/materials/puppet-workbench/patchwork-label.webp",
+      "bytes": 42314,
+      "git_blob": "9e158ee1eefc6092a19bbd3c6863cfbe4c792bd7"
+    },
+    {
+      "path": "assets/materials/puppet-workbench/plaque-reference-1.webp",
+      "bytes": 504366,
+      "git_blob": "377ece2a30f8f35ee89753daef64bab13854afc3"
+    },
+    {
+      "path": "assets/materials/puppet-workbench/plaque-reference-2.webp",
+      "bytes": 501302,
+      "git_blob": "4770e96d4f1e8c80576a409df073c70cfe341c5f"
+    },
+    {
+      "path": "assets/materials/puppet-workbench/plum-felt.webp",
+      "bytes": 4232,
+      "git_blob": "fc0888045386f18aceb02372ccce74c521d0a2aa"
+    },
+    {
+      "path": "assets/materials/puppet-workbench/public-speaking.webp",
+      "bytes": 92222,
+      "git_blob": "06fbda18dff765db08ee66aa97389198abfe6a7a"
+    },
+    {
+      "path": "assets/materials/puppet-workbench/puppet-site-concept-reference.webp",
+      "bytes": 318540,
+      "git_blob": "af418d5f5ed1640a5006866e9a07f8d26b305174"
+    },
+    {
+      "path": "assets/materials/puppet-workbench/reference-1.webp",
+      "bytes": 511950,
+      "git_blob": "b49c7a4ef27e11e5e0f9953390e14d012544285e"
+    },
+    {
+      "path": "assets/materials/puppet-workbench/reference-2.webp",
+      "bytes": 511234,
+      "git_blob": "84f37ffc34f51ed33eec64073a7902db6ea688a1"
+    },
+    {
+      "path": "assets/materials/puppet-workbench/scatter-1.webp",
+      "bytes": 21540,
+      "git_blob": "75ca81ff8dd50d5f7c0398bed37c0bb838804378"
+    },
+    {
+      "path": "assets/materials/puppet-workbench/scatter-2.webp",
+      "bytes": 17642,
+      "git_blob": "48b0f449792b779dbe99044f3b7f7776b885fa8e"
+    },
+    {
+      "path": "assets/materials/puppet-workbench/shop.webp",
+      "bytes": 60946,
+      "git_blob": "0b7f1db19b227b78a5169b36cd4606f1ed0920c3"
+    },
+    {
+      "path": "assets/materials/puppet-workbench/support-ko-fi.webp",
+      "bytes": 82186,
+      "git_blob": "d4d077f52947e7ea5b40bb521ca50fe26894148c"
+    },
+    {
+      "path": "assets/materials/shelves/tongues-dialects-owl-puppet.webp",
+      "bytes": 165602,
+      "git_blob": "277b851d29574d89527532dddbaac1b05183a1e4"
+    },
+    {
+      "path": "assets/materials/typography/approved-four-way-study.webp",
+      "bytes": 599902,
+      "git_blob": "ac2dc03922a54097104e866feb219585e4e5ee88"
+    },
+    {
+      "path": "assets/materials/velvet-pile.svg",
+      "bytes": 746,
+      "git_blob": "b0da089687db06907fc5ea3be33ca6daba3d424c"
+    },
+    {
+      "path": "assets/materials/velvet-worn.svg",
+      "bytes": 94243,
+      "git_blob": "0dc428b16e62ad20dbbb2377665fd15e5c34e5cd"
+    },
+    {
+      "path": "assets/materials/velvet.svg",
+      "bytes": 502,
+      "git_blob": "7866b6a67cc2d4fcfdd0f949d27dffc12b23a11e"
+    },
+    {
+      "path": "assets/materials/wear-filter.svg",
+      "bytes": 367,
+      "git_blob": "7deb04be0730afcc9201a2960f1f5d561db30c66"
+    },
+    {
+      "path": "assets/materials/wooden-frames/bat-mahogany.webp",
+      "bytes": 88002,
+      "git_blob": "681b029c9ae0767ebb3457caa3d66c82c6331d72"
+    },
+    {
+      "path": "assets/materials/wooden-frames/cathedral-carving.webp",
+      "bytes": 97494,
+      "git_blob": "f6a4f8257e84e21aa1a133cfec6c1621be4e15a5"
+    },
+    {
+      "path": "assets/materials/wooden-frames/frame-reference-sheet.webp",
+      "bytes": 369862,
+      "git_blob": "ffec6759c5b0a9fb1aa0f9ce181bf14a047a4147"
+    },
+    {
+      "path": "assets/materials/wooden-frames/pumpkin-vine.webp",
+      "bytes": 82046,
+      "git_blob": "37fd3541e4f61137ac21c8135895efd400b35fd5"
+    },
+    {
+      "path": "assets/materials/wooden-frames/woodland-root.webp",
+      "bytes": 100364,
+      "git_blob": "1d32fe73698ee766af33fd875f0d336a030b5bc7"
+    },
+    {
+      "path": "assets/reference-archive/2026-12-05/divider-01-monster-seam.webp",
+      "bytes": 155634,
+      "git_blob": "99a709bf7519f8ce8e781b040d6726d87fa0f488"
+    },
+    {
+      "path": "assets/reference-archive/2026-12-05/divider-02-approved.webp",
+      "bytes": 177628,
+      "git_blob": "6b00ea011da5293986346582d94af9fcf4b56de8"
+    },
+    {
+      "path": "assets/reference-archive/2026-12-05/divider-03-congregation.webp",
+      "bytes": 147566,
+      "git_blob": "7643624545d028a145b40962d7b5b185e3594270"
+    },
+    {
+      "path": "assets/reference-archive/2026-12-05/divider-approved-web.webp",
+      "bytes": 180864,
+      "git_blob": "b1d1c3f44c1aaf5d5046232d4d19db024b1fad05"
+    },
+    {
+      "path": "assets/reference-archive/2026-12-05/heading-01-approved.webp",
+      "bytes": 197686,
+      "git_blob": "a987607ae962298e3f3a3039317a73784834a884"
+    },
+    {
+      "path": "assets/reference-archive/2026-12-05/heading-02.webp",
+      "bytes": 204922,
+      "git_blob": "b65b8426b582e536d5fd0a77cd799dabbb572327"
+    },
+    {
+      "path": "assets/reference-archive/2026-12-05/heading-03.webp",
+      "bytes": 329160,
+      "git_blob": "c4c6bc6281ded5e5241de031cd0530472bb63239"
+    },
+    {
+      "path": "assets/reference-archive/2026-12-05/hero-01-librarian.webp",
+      "bytes": 308008,
+      "git_blob": "527b0ae149e94e2c436f858c0f8104f919465f50"
+    },
+    {
+      "path": "assets/reference-archive/2026-12-05/hero-02-librarian-pumpkin.webp",
+      "bytes": 292574,
+      "git_blob": "a7a31857fdedc8c7710d67cda39412e1d56819d0"
+    },
+    {
+      "path": "assets/reference-archive/2026-12-05/hero-03-rabbit.webp",
+      "bytes": 314610,
+      "git_blob": "4f07a0ac71eefbddae8fcf905b5a973eb92f3f30"
+    },
+    {
+      "path": "assets/reference-archive/2026-12-05/pumpkin-01-tall.webp",
+      "bytes": 141248,
+      "git_blob": "f0eeb35e1d4aab8081043014d0f3dd664f363b0b"
+    },
+    {
+      "path": "assets/reference-archive/2026-12-05/pumpkin-02-approved-origin.webp",
+      "bytes": 204610,
+      "git_blob": "ff38f6e120d67ea65ac170280f143bf9157009e1"
+    },
+    {
+      "path": "assets/reference-archive/2026-12-05/pumpkin-03-squat.webp",
+      "bytes": 216614,
+      "git_blob": "dfa65f85fe10545b218a8514fb54389800bac185"
+    },
+    {
+      "path": "assets/reference-archive/2026-12-05/pumpkin-board-01-superseded.webp",
+      "bytes": 496568,
+      "git_blob": "f263f7c57bb9bd8682b0231ce9853e5a559122fb"
+    },
+    {
+      "path": "assets/reference-archive/2026-12-05/pumpkin-board-02-superseded.webp",
+      "bytes": 455078,
+      "git_blob": "be837a484960ba0b30e3705680673d91cd1c9e39"
+    },
+    {
+      "path": "assets/reference-archive/2026-12-05/pumpkin-board-03-approved.webp",
+      "bytes": 336424,
+      "git_blob": "b0838d70aba58d81f29af7309d3f0c94d504fd7e"
+    },
+    {
+      "path": "librarian.svg",
+      "bytes": 1212,
+      "git_blob": "a87de136739bbdc6e286ed13d66c846a232a22c4"
+    },
+    {
+      "path": "rabbit.svg",
+      "bytes": 672,
+      "git_blob": "0d0533f8acf2fab4d3e9df1a1b516246a545eb14"
+    }
+  ]
+}
