@@ -2,7 +2,7 @@
 Static site. Add approved game builds to games/<slug>/index.html and update games.json. Keep IDs, permanent URLs and game save keys stable. Nazar currently links to its existing external build; other games are listed as forthcoming. Never commit secrets or personal data. Cloudflare deploys main. BRAND.md records character and style rules.
 
 ## Voluntary support
-Official Ko-fi profile: https://ko-fi.com/studiosnug. Shared footer and support page link directly to Ko-fi. No payment credentials, webhook secrets, external donation scripts or payment handling in the static site. Merchandise remains forthcoming until a shop is confirmed. New games may include a nonintrusive voluntary support link; never gate free game access behind a donation.
+Official Ko-fi profile: https://ko-fi.com/studiosnug. Shared footer and support page link directly to Ko-fi. No payment credentials, webhook secrets, external donation scripts or payment handling in the static site. The official storefront is https://ko-fi.com/studiosnug/shop; individual product availability is determined by Ko-fi. New games may include a nonintrusive voluntary support link; never gate free game access behind a donation.
 
 ## Editorial standards
 [BRAND.md](BRAND.md) governs visual identity and studio-wide standards. [VOICE.md](VOICE.md) contains Wendy's complete canonical Puppet Gothic writing blueprint. Consult both before drafting or revising public materials, including new games and Ko-fi communications. Keep functional UI text and factual claims clear. Do not deploy internal guide files as website pages.
@@ -20,3 +20,6 @@ The original 84-second film The Library at Midnight is hosted at `/films/the-lib
 
 ## Discovery and publishing
 Follow [standards/DISCOVERY.md](standards/DISCOVERY.md). Update games.json, run `node scripts/discovery.mjs`, commit generated output and run `node scripts/discovery.mjs --check`.
+
+## Music Foundry and creative asset reuse
+Follow [standards/MUSIC-FOUNDRY.md](standards/MUSIC-FOUNDRY.md) when creating original music and other reusable assets. Separate compositions from game runtime, preserve reproducible source data and provenance, and plan optional standalone exports and Ko-fi products without gating free play. Commercial releases require quality and rights checks.
