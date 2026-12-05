@@ -405,3 +405,30 @@ header nav.monster-nav .pumpkin-nav-nest{
   .hero-copy .explore-library-cta.has-explore-library-art .explore-library-art{display:none}
   .hero-copy .explore-library-cta.has-explore-library-art .explore-library-label{position:static;width:auto;height:auto;margin:0;clip-path:none;overflow:visible;white-space:normal}
 }
+
+/* Menu puppets: stronger, directional alpha-contour shadows on the crocheted textile.
+   Keep the links and their focus outlines unfiltered; the shadow belongs to the object. */
+header nav.monster-nav .monster-nav-art{
+ filter:drop-shadow(0 1px .6px #10050af5)
+        drop-shadow(1px 3px 1.6px #10050ad9)
+        drop-shadow(3px 7px 4px #14070caa)
+        drop-shadow(5px 10px 7px #14070c55);
+}
+header nav.monster-nav .pumpkin-nav-nest{
+ filter:drop-shadow(0 1px 1px #10050ae8)
+        drop-shadow(2px 4px 2px #14070cc0)
+        drop-shadow(3px 7px 5px #14070c75);
+}
+header nav.monster-nav a.monster-nav-link:is(:hover,:focus-visible) .monster-nav-art{
+ filter:drop-shadow(0 1px .8px #10050ae8)
+        drop-shadow(2px 5px 2.5px #10050abf)
+        drop-shadow(4px 10px 6px #14070c99);
+}
+@media(max-width:680px){
+ header nav.monster-nav .monster-nav-art,header nav.monster-nav a.monster-nav-link:is(:hover,:focus-visible) .monster-nav-art{
+  filter:drop-shadow(0 1px .6px #10050aee) drop-shadow(1px 3px 1.5px #10050ad9) drop-shadow(2px 5px 3px #14070c99);
+ }
+}
+@media(forced-colors:active){
+ header nav.monster-nav .monster-nav-art,header nav.monster-nav .pumpkin-nav-nest,header nav.monster-nav a.monster-nav-link:is(:hover,:focus-visible) .monster-nav-art{filter:none}
+}
