@@ -73,7 +73,10 @@ header .brand .flourish-tagline img{position:relative;z-index:0;filter:drop-shad
    Objects have stable reading order and individually assigned angles; no random motion. */
 .workbench-home{--workbench-contact:drop-shadow(0 1px 1px #10050ae8) drop-shadow(2px 4px 2px #14070cb0);--workbench-raised:drop-shadow(1px 2px 1px #10050ae0) drop-shadow(4px 9px 6px #14070c88)}
 .workbench-home header .brand.has-hearth-banner .handmade-wordmark{transform:rotate(-1deg);transform-origin:50% 60%}
-.workbench-home header .brand.has-hearth-banner .flourish-tagline{margin-top:clamp(-18px,-1.5vw,-6px)}
+/* Equal vertical spacing on both sides of the stained-glass tagline. */
+.workbench-home header .wrap{--tagline-gap:clamp(12px,1.6vw,22px)}
+.workbench-home header .wrap:has(.has-hearth-banner){row-gap:var(--tagline-gap)}
+.workbench-home header .brand.has-hearth-banner .flourish-tagline{margin-block:var(--tagline-gap) 0}
 .workbench-home header nav.monster-nav{position:relative;max-width:1120px;margin-inline:auto;--nav-tilt:0deg;--nav-shift:0px}
 .workbench-home header nav.monster-nav a:nth-child(1){--nav-tilt:-4deg;--nav-shift:2px}
 .workbench-home header nav.monster-nav a:nth-child(2){--nav-tilt:3deg;--nav-shift:-4px}
@@ -131,7 +134,7 @@ header .brand .flourish-tagline img{position:relative;z-index:0;filter:drop-shad
  .workbench-home .workbench-notices .paper:first-child{transform:rotate(-.7deg)}
 }
 @media(max-width:480px){
- .workbench-home header .brand.has-hearth-banner .flourish-tagline{margin-top:0}
+ .workbench-home header .brand.has-hearth-banner .flourish-tagline{margin-block:var(--tagline-gap) 0}
  .workbench-home header::after{width:calc(100% - 32px)}
  .workbench-home .menagerie-eyebrow img{transform:rotate(-2deg)}
  .workbench-home .educational-title img,.workbench-home .opening-lettering img{transform:none}
@@ -146,7 +149,7 @@ header .brand .flourish-tagline img{position:relative;z-index:0;filter:drop-shad
  .workbench-home .hero-copy .explore-library-cta.has-explore-library-art:is(:hover,:focus-visible){transform:rotate(-3deg)}
 }
 @media(forced-colors:active){
- .workbench-home header .brand.has-hearth-banner .flourish-tagline{margin-top:0}
+ .workbench-home header .brand.has-hearth-banner .flourish-tagline{margin-block:var(--tagline-gap) 0}
  .workbench-home .home-page .puppet-hero,.workbench-home .home-page .workbench-notices{display:flex;flex-direction:column;gap:18px;align-items:stretch;padding-inline:0}
  .workbench-home .home-page .puppet-hero > .menagerie-eyebrow,.workbench-home .home-page .puppet-hero > .hero-cta-center,.workbench-home .home-page .hero-photo.duo-badge.family-portrait,.workbench-home .workbench-notices .paper{margin:0 auto;transform:none;box-shadow:none}
  .workbench-home .workbench-notices .paper{width:100%;padding:16px;box-sizing:border-box}
