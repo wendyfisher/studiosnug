@@ -322,3 +322,6 @@ Owner approved the functional puppet-control family for production: padded fabri
 
 ## The letter i and complete navigation
 The owner established the one-eyed lowercase i from the wide wordmark as an independent recurring character. Preserve the exact [original anatomy master](../assets/characters/letter-i/i-master.webp); consult [reference library](../assets/characters/letter-i/README.md) for supplementary exploratory pose and expression artwork. Home and Cinema now share the scraggly monster plaque family, with a cottage and bat theatre respectively.
+
+## Hearthlit blanket, banner, googly eyes and yarn
+The owner approved the integrated hearthlit banner photograph-style composition and matching red crochet background as a visual master. Use the [hearth materials library](../assets/materials/hearth/README.md), original physical contact lighting and natural shadows; keep one continuous blanket. Use googly eyes liberally as physical craft details, hot-glued yarn for decorative card borders, and preserve readable real controls. The [House Monster](../assets/characters/house-monster/README.md) joins the permanent character collection.

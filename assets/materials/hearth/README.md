@@ -1,0 +1,6 @@
+# Hearthlit materials — owner-approved direction
+- hearth-banner.webp: optimized version of the approved generated Studio Snug composition with stuffed letters resting on red crochet, not a new logo design. Shared header image; live accessible brand text remains authoritative.
+- hearth-crochet.webp: repeating photo-style texture cropped from the approved banner's unobstructed lower blanket; mirrored at edges for continuous tiling. Original crochet assets are retained.
+- googly-reference.webp: photographic-style assortment of loose and fabric-mounted eyes; eyes-moss, eyes-plum, eyes-burgundy, eyes-scraggly are isolated decorative crops. Use freely in new designs with physically credible contact shadows; do not replace canonical character anatomy or obscure text.
+- yarn-reference.webp: photographic-style hot-glued mustard yarn outline and corner studies. yarn-border.webp is the isolated rectangle with visible glue corners, suitable for nine-slice borders on real responsive cards.
+Natural warm directional highlights and ambient/contact shadows unify materials on one crochet surface. Use static lighting, no glow overlays on text, and preserve keyboard focus and forced-color modes. The reference artwork is generated; the fabric sampling and crops are derived from it. Minor matte and repeating-pattern artifacts may remain.

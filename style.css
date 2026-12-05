@@ -242,3 +242,66 @@ header .brand .handmade-wordmark{width:100%;height:auto;max-height:205px;object-
 header .brand.has-handmade-wordmark small{font-size:.95rem;margin-top:5px}
 @media(max-width:680px){header .brand.has-handmade-wordmark>span{width:min(560px,calc(100vw - 105px))}header .brand .handmade-wordmark{max-height:none}header .brand.has-handmade-wordmark small{font-size:.76rem}}
 @media(forced-colors:active){header .brand .handmade-wordmark{display:none}header .brand.has-handmade-wordmark>span{width:auto}}
+
+/* Owner-approved hearthlit banner and matching crochet: one continuous physical setting. */
+:root{
+ --cloth:url('/assets/materials/hearth/hearth-crochet.webp');
+ --hot-yarn:url('/assets/materials/hearth/yarn-border.webp');
+ --eye-moss:url('/assets/materials/hearth/eyes-moss.webp');
+ --eye-plum:url('/assets/materials/hearth/eyes-plum.webp');
+ --eye-burgundy:url('/assets/materials/hearth/eyes-burgundy.webp');
+ --eye-scraggly:url('/assets/materials/hearth/eyes-scraggly.webp');
+ --hearth-contact:drop-shadow(0 1px 1px #18090dee) drop-shadow(1px 4px 3px #14070c88);
+}
+body{
+ background-color:#40101c;
+ background-image:radial-gradient(ellipse 74% 420px at 44% 0%,#e77a392d 0%,#a9342118 48%,transparent 100%),linear-gradient(90deg,#1b09134d 0%,transparent 24%,#d54c2510 54%,#1b09134d 100%),var(--cloth);
+ background-size:100% 1000px,100% 100%,1000px auto;
+ background-repeat:no-repeat,no-repeat,repeat;
+}
+header,footer{background:transparent;box-shadow:none}
+header .brand.has-hearth-banner{display:block;width:100%;max-width:1120px;margin-inline:auto 0}
+header .brand.has-hearth-banner .brand-face{display:none}
+header .brand.has-hearth-banner>span{display:block;width:100%;max-width:none;text-align:center}
+header .brand.has-hearth-banner .handmade-wordmark{
+ width:100%;height:auto;max-height:none;object-fit:contain;filter:none;
+ -webkit-mask-image:linear-gradient(to right,transparent,#000 2.4%,#000 97.6%,transparent),linear-gradient(to bottom,transparent,#000 15%,#000 83%,transparent);
+ mask-image:linear-gradient(to right,transparent,#000 2.4%,#000 97.6%,transparent),linear-gradient(to bottom,transparent,#000 15%,#000 83%,transparent);
+ -webkit-mask-composite:source-in;mask-composite:intersect;
+}
+header .brand.has-hearth-banner small{margin-top:-.5em;position:relative;color:#eddbb9;text-shadow:0 2px 3px #211a20}
+header .wrap:has(.has-hearth-banner){gap:16px;padding-top:5px}
+header nav.monster-nav .monster-nav-art,.game>.icon::after,.shelf-photo::after{filter:brightness(.96) saturate(.97) var(--hearth-contact)}
+header::after,footer::before,.section::before{filter:brightness(.91) saturate(.94) var(--hearth-contact)}
+.card.shelf,.card.game{
+ border:13px solid transparent;border-image:var(--hot-yarn) 54 round;
+ border-radius:0;
+ background-color:#36212e;
+ background-image:linear-gradient(135deg,#9e422c26 0%,transparent 40%,#170b15a0 100%),linear-gradient(#211a2077,#211a20aa),var(--felt-plum);
+ background-size:auto,auto,220px;
+ background-clip:padding-box;
+ box-shadow:0 4px 9px #14070c77;
+}
+.shelf-copy{--shelf-eyes:var(--eye-moss)}
+.shelf:nth-child(4n+2) .shelf-copy{--shelf-eyes:var(--eye-plum)}
+.shelf:nth-child(4n+3) .shelf-copy{--shelf-eyes:var(--eye-scraggly)}
+.shelf:nth-child(4n) .shelf-copy{--shelf-eyes:var(--eye-burgundy)}
+.shelf-copy::before{content:"";display:block;width:63px;height:32px;margin:0 0 6px auto;background:var(--shelf-eyes) center/contain no-repeat;filter:var(--hearth-contact);pointer-events:none}
+.game:nth-child(3n+1) .eyebrow::before,.game:nth-child(3n+2) .eyebrow::before{content:"";display:inline-block;width:36px;height:23px;margin-right:6px;vertical-align:middle;background:var(--eye-plum) center/contain no-repeat;filter:var(--hearth-contact)}
+.game:nth-child(3n+2) .eyebrow::before{background-image:var(--eye-scraggly)}
+@media(max-width:680px){
+ header .brand.has-hearth-banner{margin:0}
+ header .brand.has-hearth-banner small{margin-top:0}
+ .card.shelf,.card.game{border-width:10px}
+ .shelf-copy::before{width:48px;height:24px;margin-bottom:3px}
+ body{background-size:100% 700px,100% 100%,760px auto}
+}
+@media(forced-colors:active){
+ body{background:Canvas!important}
+ header .brand.has-hearth-banner .handmade-wordmark{display:none}
+ header .brand.has-hearth-banner>span{width:auto}
+ header .brand.has-hearth-banner small{color:CanvasText;text-shadow:none}
+ .card.shelf,.card.game{border:1px solid CanvasText;border-image:none;background:Canvas!important;box-shadow:none}
+ .shelf-copy::before,.game .eyebrow::before{display:none!important}
+ header nav.monster-nav .monster-nav-art,.game>.icon::after,.shelf-photo::after,header::after,footer::before,.section::before{filter:none}
+}
