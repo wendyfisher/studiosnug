@@ -1,6 +1,8 @@
 {
-  "release": "studio-snug-hearth-20261205-r2",
+  "release": "studio-snug-hearth-20261205-r3",
   "homepage": "header-tagline-above-navigation",
   "required_asset": "/assets/materials/hearth/playable-ways-to-flourish.webp",
-  "asset_bytes": 423072
+  "asset_bytes": 423072,
+  "menagerie_asset": "/assets/materials/hearth/independent-game-studio-menagerie.png",
+  "menagerie_asset_bytes": 2998522
 }
