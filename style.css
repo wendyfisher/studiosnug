@@ -382,3 +382,9 @@ header nav.monster-nav .pumpkin-nav-nest{
   header nav.monster-nav .pumpkin-nav-nest{display:none}
   header nav.monster-nav a.monster-nav-link[aria-current="page"].has-pumpkin-nest{border-color:Highlight}
 }
+
+/* Owner-approved four-character portrait: shadow follows the physical textile silhouette, never a rectangular image box. */
+.hero-photo.duo-badge.family-portrait{padding:0;background:none;border:0;box-shadow:none;overflow:visible}
+.hero-photo.duo-badge.family-portrait img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;border-radius:0;box-shadow:none;filter:drop-shadow(0 1px 1px #10050aee) drop-shadow(2px 5px 3px #18070bd9) drop-shadow(4px 10px 8px #14040980)}
+@media(max-width:680px){.hero-photo.duo-badge.family-portrait img{filter:drop-shadow(0 1px 1px #10050aee) drop-shadow(1px 3px 2px #18070bd9) drop-shadow(2px 6px 4px #14040980)}}
+@media(forced-colors:active){.hero-photo.duo-badge.family-portrait img{filter:none}}

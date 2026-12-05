@@ -1,8 +1,13 @@
 {
   "baseline_commit": "31df1c3fe07ca4c702fe783400e937122786c012",
-  "scope": "All tracked images through the approved Iggy reference and turnaround archive; excludes future additions",
-  "count": 212,
+  "scope": "All tracked images through the approved Studio Snug family portrait archive; excludes future additions",
+  "count": 214,
   "images": [
+    {
+      "path": "assets/characters/archive/2026-12-05-family-portrait-approved.webp",
+      "bytes": 621296,
+      "git_blob": "1df40745733d9e152869cdb6602ab2274203b051"
+    },
     {
       "path": "assets/characters/house-monster/house-portrait.webp",
       "bytes": 89058,
@@ -97,6 +102,11 @@
       "path": "assets/characters/studio-snug-emblem.webp",
       "bytes": 161566,
       "git_blob": "cb8391cafc3672a77e01d0d58aa12b77d99ee904"
+    },
+    {
+      "path": "assets/characters/studio-snug-family-portrait.webp",
+      "bytes": 621296,
+      "git_blob": "1df40745733d9e152869cdb6602ab2274203b051"
     },
     {
       "path": "assets/characters/studio-snug-framed-duo-no-curtains.webp",

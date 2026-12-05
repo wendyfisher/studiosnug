@@ -1,0 +1,19 @@
+{
+  "approved": "2026-12-05",
+  "production": "assets/characters/studio-snug-family-portrait.webp",
+  "archive": "assets/characters/archive/2026-12-05-family-portrait-approved.webp",
+  "dimensions": [
+    1536,
+    1024
+  ],
+  "bytes": 621296,
+  "git_blob": "1df40745733d9e152869cdb6602ab2274203b051",
+  "sha256": "45f7d339cf66cc5468baec110f5fd533faac3410c96783e333e036113238fc45",
+  "original": {
+    "library_path": "/Studio Snug Reference Archive 2026-12-05/family-portrait-approved-original.png",
+    "bytes": 3665195,
+    "sha256": "a40d01260c8ad1264d8f184705e888dce298551b6a01d460f57134c50b402474"
+  },
+  "processing": "Full source dimensions, quality 90 WebP, alpha quality 100, existing alpha normalized to fully opaque in solid areas; no redrawing or crop.",
+  "rollback": "assets/characters/studio-snug-framed-duo-no-curtains.webp"
+}

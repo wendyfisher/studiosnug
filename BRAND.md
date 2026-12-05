@@ -114,3 +114,7 @@ The homepage game-option shelves and game catalog cards use thick kraft corrugat
 ## Canonical core cast addition — Pumpkin Sprite (2026-12-05)
 
 The owner approved Pumpkin Sprite as a principal reusable import character. Follow `assets/characters/pumpkin-sprite/README.md` and its approved visual board. Iggy is the owner-approved name of the one-eyed lowercase i; use his original wordmark master. Preserve established individual masters for all companion characters.
+
+
+## Owner-approved four-character family portrait (2026-12-05)
+The owner selected the first of three family portrait concepts for the homepage. Use [the four-character portrait](assets/characters/studio-snug-family-portrait.webp) as the group scene, not as a replacement for any individual character anatomy master. The miniature library and padded textile frame feature handmade books, crochet, patchwork, salvaged buttons, a tiny bat, and comic props; Vampire Rabbit's slipped crown is an intentional scene-specific gag. The portrait has genuine exterior alpha transparency, with CSS silhouette-following contact shadows on the existing crochet background. Preserve the preceding framed duo for rollback. The full-resolution WebP and dated archive are identical verified Git blobs; the untouched original PNG and four other concept/material reference PNGs are in the owner's ChatGPT Library under Studio Snug Reference Archive 2026-12-05. See `assets/characters/archive/2026-12-05-family-portrait-checksums.json`.
