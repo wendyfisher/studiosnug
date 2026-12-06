@@ -267,3 +267,7 @@ footer::before{height:calc(.55 * var(--snug-inch));background-size:auto 100%}
 .workbench-home header .restored-knife-tableau .educational-title{margin-left:clamp(24%,calc(6 * var(--snug-inch)),38%)}
 @media(max-width:680px){.workbench-home header .restored-knife-tableau .educational-title{margin-left:34%}}
 @media(forced-colors:active){.workbench-home header .restored-knife-tableau .educational-title{margin-left:0}}
+
+/* Owner-directed order: menu, library invitation, Studio Snug banner, remaining tableau. */
+.workbench-home header>.wrap>.brand{order:0}
+.workbench-home header>.wrap>.restored-knife-tableau{order:1}
