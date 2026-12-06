@@ -3,7 +3,7 @@
   const nav = document.querySelector('header nav[aria-label="Main navigation"]');
   if (!nav) return;
   const dir = '/assets/materials/puppet-workbench/';
-  const artwork = {'/':'home.webp','/films/':'cinema.webp','/games.html':'games.webp','/coaching.html':'coaching.webp','/speaking.html':'public-speaking.webp','/shop.html':'shop.webp','/support.html':'support-ko-fi.webp','/about.html':'about.webp'};
+  const artwork = {'/':'home.webp','/games.html':'games.webp','/shop.html':'shop.webp','/support.html':'support-ko-fi.webp','/about.html':'about.webp'};
   const pending = Array.from(nav.querySelectorAll('a[href]')).filter(a => artwork[a.getAttribute('href')]).map(a => {
     const img = new Image();
     img.alt = ''; img.decoding = 'async'; img.className = 'monster-nav-art'; img.setAttribute('aria-hidden','true');
@@ -14,7 +14,7 @@
     });
   });
   Promise.all(pending).then(items => {
-    if (items.length !== Object.keys(artwork).length || items.some(x => !x)) return;
+    if (items.length === 0 || items.some(x => !x)) return;
     items.forEach(({a,img}) => {
       const label = document.createElement('span');
       label.className = 'monster-nav-label';
@@ -25,7 +25,7 @@
     nav.classList.add('monster-nav');
     // Owner-approved Pumpkin Occupation: decorate only the current plaque.
     // Do not replace, resize or reposition any approved menu artwork.
-    const nests = {"/":{"file":"home.webp","x":50.7,"y":64.7,"v":"9ddf4b0f"},"/games.html":{"file":"games.webp","x":48.75,"y":59.56,"v":"0290d0d1"},"/coaching.html":{"file":"coaching.webp","x":49.77,"y":66.94,"v":"b9968ee3"},"/speaking.html":{"file":"speaking.webp","x":49.77,"y":65.55,"v":"712f4ca3"},"/shop.html":{"file":"shop.webp","x":50.23,"y":45.22,"v":"317e1f70"},"/support.html":{"file":"support.webp","x":55.09,"y":49.09,"v":"0775e152"},"/about.html":{"file":"about.webp","x":48.53,"y":59.09,"v":"cc407d7b"},"/films/":{"file":"cinema.webp","x":49.66,"y":49.55,"v":"d9507d2e"}};
+    const nests = {"/":{"file":"home.webp","x":50.7,"y":64.7,"v":"9ddf4b0f"},"/games.html":{"file":"games.webp","x":48.75,"y":59.56,"v":"0290d0d1"},"/shop.html":{"file":"shop.webp","x":50.23,"y":45.22,"v":"317e1f70"},"/support.html":{"file":"support.webp","x":55.09,"y":49.09,"v":"0775e152"},"/about.html":{"file":"about.webp","x":48.53,"y":59.09,"v":"cc407d7b"}};
     const current = nav.querySelector('a.monster-nav-link[aria-current="page"]');
     const nest = current && nests[current.getAttribute('href')];
     if (nest) {
