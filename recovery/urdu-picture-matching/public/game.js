@@ -1,0 +1,120 @@
+'use strict';
+const roundDurationMs=5000;
+const $=id=>document.getElementById(id),choices=[...document.querySelectorAll('.choice')];
+const nouns={cup:'cup',book:'kitaab',bottle:'botal',key:'chaabi',ball:'gend',bowl:'pyaala'};
+const units=[...Object.keys(nouns),'red','blue','one','two','green','three','yellow','four','black','white'];
+const bands=[['cup','book','bottle'],['key','ball','bowl'],['red','blue'],['one','two'],['green'],['three'],['yellow'],['four'],['black'],['white']];
+const colors=['red','blue','green','yellow','black','white'],numbers=['one','two','three','four'],objects=Object.keys(nouns);
+const group=x=>objects.includes(x)?objects:colors.includes(x)?colors:numbers;
+const runId=new URLSearchParams(location.search).get('run');
+const saveKey=runId && /^[a-z0-9-]{1,64}$/.test(runId)
+ ? 'nazar-practice-v1:'+runId : 'nazar-practice-v1';
+let data={turn:0,seen:{},record:{},mute:false};
+try{let p=JSON.parse(localStorage.getItem(saveKey));if(p&&Number.isInteger(p.turn)&&p.seen&&p.record)data=p}catch{}
+const save=()=>{try{localStorage.setItem(saveKey,JSON.stringify(data))}catch{}};
+function stats(x){return data.record[x]||{hits:0,last:-100,errors:0,views:[]}}
+function learned(x){let s=stats(x);return s.hits>=3&&s.views.length>=2}
+const countWords=['Ek','Do','Teen','Chaar'];
+const colorWords={red:'laal',blue:'neela',green:'hara',yellow:'peela',black:'kaala',white:'safed'};
+data.practiceLevel ||= 0;
+data.matches ||= [];
+data.weak ||= {};
+function combinedSentence(color,quantity){
+ const word=colorWords[color];
+ const adjective=quantity===1?word:word.replace(/a$/,'e');
+ return countWords[quantity-1]+' '+adjective+' cup '+(quantity===1?'hai.':'hain.');
+}
+function progress(){
+ const percent=100*evidence(data.path);
+ const level=displayedLevel();
+ const hue=(level-1)*137.508%360;
+ document.documentElement.style.setProperty('--room-wash','hsl('+hue+' 32% 92%)');
+ document.documentElement.style.setProperty('--room-edge','hsl('+hue+' 33% 79%)');
+ document.documentElement.style.setProperty('--room-angle',(100+(level%9)*8)+'deg');
+ $('wordCount').textContent=Object.keys(data.discovery.known).length+' words learned';
+ $('lvl').textContent='Level '+displayedLevel();
+ $('easier').disabled=displayedLevel()<=1;
+ $('fill').style.width=percent+'%';
+ $('fill').parentNode.setAttribute('aria-valuenow',String(Math.round(percent)));
+}
+const pick=a=>a[Math.floor(Math.random()*a.length)];
+let round,mode='idle',deadline,timer,audio,feedbackJob,armed=false;
+function audioReady(){try{audio ||=new (window.AudioContext||window.webkitAudioContext)();if(audio.state==='suspended')audio.resume().catch(()=>{})}catch{}}
+function tone(ok){if(data.mute)return;if(!ok&&navigator.vibrate)navigator.vibrate([35,35,45]);if(!audio)return;
+ const notes=ok?[[660,0,.24],[880,.09,.36]]:[[112,0,.09],[88,.105,.12]];
+ for(const [hz,delay,length] of notes){let o=audio.createOscillator(),g=audio.createGain(),t=audio.currentTime+delay;o.type=ok?'sine':'triangle';o.frequency.setValueAtTime(hz,t);if(!ok)o.frequency.exponentialRampToValueAtTime(hz*.74,t+length);g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(.12,t+.012);g.gain.exponentialRampToValueAtTime(.0001,t+length);o.connect(g);g.connect(audio.destination);o.start(t);o.stop(t+length+.01)}}
+function levelChime(){
+ if(!audio||data.mute)return;
+ const start=audio.currentTime;
+ [523.25,659.25,783.99,1046.5].forEach((frequency,i)=>{
+   const bell=audio.createOscillator(),gain=audio.createGain(),when=start+i*.095;
+   bell.type='sine';bell.frequency.value=frequency;
+   gain.gain.setValueAtTime(.0001,when);gain.gain.exponentialRampToValueAtTime(.075,when+.015);
+   gain.gain.exponentialRampToValueAtTime(.0001,when+.65);
+   bell.connect(gain);gain.connect(audio.destination);bell.start(when);bell.stop(when+.67);
+ });
+}
+function soundLabel(){$('sound').querySelector('span').textContent=data.mute?'Sound off':'Sound on';$('sound').setAttribute('aria-pressed',String(!data.mute))}
+$('sound').onclick=()=>{data.mute=!data.mute;audioReady();soundLabel();save()};
+function sentence(x,item){if(objects.includes(x))return 'Yeh '+nouns[x]+' hai.';let name=nouns[item];if(numbers.includes(x))return countWords[numbers.indexOf(x)]+' cup '+(x==='one'?'hai.':'hain.');return name[0].toUpperCase()+name.slice(1)+' '+colorWords[x]+' hai.'}
+function design(target,foil){let family=group(target),item=family===objects?target:family===numbers?'cup':pick(['cup','bowl']);let tint=family===colors?target:pick(colors),q=family===numbers?numbers.indexOf(target)+1:1,v=Math.floor(Math.random()*3);return {target,foil,item,tint,q,v,side:Math.random()<.5?0:1,context:family===colors?item+v:family===numbers?tint+v:tint+v}}
+function draw(r){
+ $('canvas').classList.toggle('diagram',Boolean(r.study));
+ if(r.icon)everydayPicture(r.icon);else if(r.study)studyPicture(r);else picture(r.item,r.tint,r.q,r.v);choices.forEach((b,i)=>{b.lastElementChild.textContent=r.answers?r.answers[i]:sentence(i===r.side?r.target:r.foil,r.item);b.className='choice';b.disabled=true});$('art').className='art';$('bar').style.transform='scaleX(1)';$('clock').textContent='◷　'+roundDurationMs/1000+' s'}
+function plan(){
+ const previousLevel=displayedLevel();
+ round=nextInput();save();progress();
+ if(displayedLevel()>previousLevel)levelChime();
+ const key=data.discovery.history[round.lesson]||'old:'+round.lesson;
+ const parents=key==='seeds'||key.startsWith('old:')?[]:concept(key).parents;
+ $('ingredients').textContent=parents.map(id=>concept(id).label).join(' + ');
+ $('ingredients').hidden=!parents.length;
+ draw(round);mode='play';armed=true;$('prompt').textContent='Which sentence fits the picture?';$('scene').textContent='Round '+(data.turn+1);$('action').textContent='Pause';$('status').textContent='Choose with a tap or F (left) or J (right).';choices.forEach(b=>b.disabled=false);deadline=performance.now()+roundDurationMs;tick()
+}
+function tick(){if(mode!=='play')return;let ms=deadline-performance.now();if(ms<=0){answer(-1);return}$('clock').textContent='◷　'+Math.ceil(ms/1000)+' s';$('bar').style.transform='scaleX('+ms/roundDurationMs+')';timer=setTimeout(tick,60)}
+function answer(i){if(mode!=='play'||!armed)return;armed=false;clearTimeout(timer);if(performance.now()>=deadline)i=-1;mode='result';let ok=i===round.side;data.turn++;
+ scoreInput(round,ok);
+ save();progress();choices.forEach(b=>b.disabled=true);if(i>=0)choices[i].classList.add(ok?'good':'bad');if(!ok)choices[round.side].classList.add('good');$('art').classList.add(ok?'good':'bad');$('status').textContent=ok?(round.lesson===data.path.index?'✓ Correct':'✓ Remembered from an earlier level'):i<0?'Time up · See the highlighted sentence.':'See the highlighted sentence.';if(i<0){$('clock').textContent='◷　0 s';$('bar').style.transform='scaleX(0)'}tone(ok);deadline=performance.now()+1000;feedbackJob=setTimeout(plan,1000)}
+choices.forEach((b,i)=>b.onclick=()=>answer(i));document.addEventListener('keydown',e=>{if(e.repeat||e.ctrlKey||e.metaKey||e.altKey)return;
+ const key=e.key.toLowerCase();
+ if(key==='f')answer(0);
+ if(key==='j')answer(1)});
+let paused;
+function pausePractice(){
+ if(mode!=='play'&&mode!=='result')return;
+ paused={phase:mode,remaining:Math.max(0,deadline-performance.now()),status:$('status').textContent,clock:$('clock').textContent};
+ clearTimeout(timer);clearTimeout(feedbackJob);
+ mode='paused';armed=false;
+ choices.forEach(button=>button.disabled=true);
+ $('action').textContent='Play';$('clock').textContent='Paused';$('status').textContent='Practice paused.';
+}
+function resumePractice(){
+ mode=paused.phase;deadline=performance.now()+paused.remaining;
+ $('action').textContent='Pause';$('status').textContent=paused.status;$('clock').textContent=paused.clock;
+ if(mode==='play'){
+   armed=true;choices.forEach(button=>button.disabled=false);tick();
+ }else feedbackJob=setTimeout(plan,paused.remaining);
+ paused=null;
+}
+$('action').onclick=()=>{
+ if(mode==='idle'){audioReady();$('intro').hidden=true;plan()}
+ else if(mode==='paused'){audioReady();resumePractice()}
+ else pausePractice();
+};
+document.addEventListener('visibilitychange',()=>{if(document.hidden)pausePractice()});
+$('easier').onclick=()=>{
+ if(!goBackFive())return;
+ clearTimeout(timer);clearTimeout(feedbackJob);
+ armed=false;audioReady();$('intro').hidden=true;
+ plan();
+};
+$('restart').onclick=()=>{
+ const url=new URL(location.href);
+ url.searchParams.set('run',crypto.randomUUID());
+ clearTimeout(timer);
+ clearTimeout(feedbackJob);
+ location.assign(url.href);
+};
+importProgress();upgradeEvidence();introduceDiscovery();
+draw({target:'cup',foil:'book',item:'cup',tint:'green',q:1,v:1,side:0});soundLabel();progress();
+if(data.discovery.history[data.path.index]==='seeds')draw({item:'bowl',tint:'green',q:1,v:1,side:0,answers:['Yeh pyaala hai.','Yeh doodh hai.']});

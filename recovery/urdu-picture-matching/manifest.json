@@ -1,0 +1,72 @@
+{
+  "source": "https://nazar-urdu-picture-studio.mshathvri.chatgpt.site",
+  "capture_time": "2026-12-06T22:04:14.563977+00:00",
+  "records": [
+    {
+      "url": "https://nazar-urdu-picture-studio.mshathvri.chatgpt.site/",
+      "path": "index.html",
+      "bytes": 8577,
+      "mime": "text/html",
+      "sha256": "86a3ebd4a155737b954a1c869215c3c5ddf36b90c4e956650a77432416ea0130"
+    },
+    {
+      "url": "https://nazar-urdu-picture-studio.mshathvri.chatgpt.site/art.js",
+      "path": "art.js",
+      "bytes": 4526,
+      "mime": "text/javascript",
+      "sha256": "80f8b3779bb741538a56764c5e13131eb25a5a4c06ad8e8d4eaa223c2f2d623b"
+    },
+    {
+      "url": "https://nazar-urdu-picture-studio.mshathvri.chatgpt.site/graph-steps.js",
+      "path": "graph-steps.js",
+      "bytes": 2473,
+      "mime": "text/javascript",
+      "sha256": "95602225691c4194ce0209ee4e11945ab90c021b648375cc09bee431634be17d"
+    },
+    {
+      "url": "https://nazar-urdu-picture-studio.mshathvri.chatgpt.site/curriculum.js",
+      "path": "curriculum.js",
+      "bytes": 8912,
+      "mime": "text/javascript",
+      "sha256": "ab7efc099050415224ad24b565198427d49da95b317020a5920a0e577e5a4231"
+    },
+    {
+      "url": "https://nazar-urdu-picture-studio.mshathvri.chatgpt.site/everyday.js",
+      "path": "everyday.js",
+      "bytes": 1886,
+      "mime": "text/javascript",
+      "sha256": "5b00472712b75d6dda95e7f802e96a0f3704d78bf94df00bddc40b22ecc7144a"
+    },
+    {
+      "url": "https://nazar-urdu-picture-studio.mshathvri.chatgpt.site/progression.js",
+      "path": "progression.js",
+      "bytes": 8237,
+      "mime": "text/javascript",
+      "sha256": "373e4123539f9bde5977db94394a98ad2ea77ad7b0ed3576fc117e4d214a33e1"
+    },
+    {
+      "url": "https://nazar-urdu-picture-studio.mshathvri.chatgpt.site/discovery.js",
+      "path": "discovery.js",
+      "bytes": 9138,
+      "mime": "text/javascript",
+      "sha256": "80aa1641d297a09dc4b413f712822fa93e4def0998479be290097cf1606b81d5"
+    },
+    {
+      "url": "https://nazar-urdu-picture-studio.mshathvri.chatgpt.site/game.js",
+      "path": "game.js",
+      "bytes": 8806,
+      "mime": "text/javascript",
+      "sha256": "364ad69b8e5e96c33ed218ee0b86c0f0c7ebcc0cf5ae13050df878f9c67f61d3"
+    },
+    {
+      "url": "https://nazar-urdu-picture-studio.mshathvri.chatgpt.site/collection.js",
+      "path": "collection.js",
+      "bytes": 2568,
+      "mime": "text/javascript",
+      "sha256": "0f587ba7ef3437bae979644f34d136dd634ba70a92c849c1573c29097e79b500"
+    }
+  ],
+  "failures": [],
+  "unprocessed": 0,
+  "note": "Public frontend snapshot only. No authentication, browser storage, private data or server code collected. Assets with queries require review before self-hosting."
+}
