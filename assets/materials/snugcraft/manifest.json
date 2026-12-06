@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "date": "2026-12-06",
+  "purpose": "Reference only; derive lightweight production assets separately",
+  "format": "WebP quality 88, full 1254x1254 resolution",
+  "images": [
+    {
+      "file": "01-craft-cubby.webp",
+      "git_blob_sha": "cc95bf0f14671d051ba872ed194c0111783b99b2",
+      "bytes": 593580,
+      "width": 1254,
+      "height": 1254,
+      "description": "Nine material families in a workshop cubby; fibers, seams, edges, wood grain and hardware."
+    },
+    {
+      "file": "02-material-swatch-board.webp",
+      "git_blob_sha": "4dad33ef1b2a799404ed4489c0e2e6ca1ab9bc99",
+      "bytes": 666288,
+      "width": 1254,
+      "height": 1254,
+      "description": "Overhead color and construction inventory; felt, crochet, homespun, quilting, hooked wool, wood, card, buttons, cork."
+    },
+    {
+      "file": "03-craft-object-sampler.webp",
+      "git_blob_sha": "8e2523f2255e1e318ba18d3090eafed88d8b9e98",
+      "bytes": 734802,
+      "width": 1254,
+      "height": 1254,
+      "description": "Overhead examples of recognizable objects, shapes, landscape and assembled cork creature."
+    },
+    {
+      "file": "04-workshop-world.webp",
+      "git_blob_sha": "ab3402cbed16141674139776080206c60a94602d",
+      "bytes": 699164,
+      "width": 1254,
+      "height": 1254,
+      "description": "Coherent mixed-material miniature set, lighting, scale, props and believable fabrication."
+    }
+  ]
+}
