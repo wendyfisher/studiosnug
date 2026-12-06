@@ -109,7 +109,8 @@
     "displayName": "Urdu Picture Matching Game",
     "stableId": "nazar",
     "detailPath": "/library/nazar/",
-    "playUrl": "https://nazar-urdu-picture-studio.mshathvri.chatgpt.site/",
-    "scope": "Studio Snug catalog and detail page; external runtime title managed separately"
+    "playUrl": "https://studiosnug.wendywisemanfisher.workers.dev/library/nazar/play/",
+    "scope": "Recovered public frontend, canonical Studio Snug runtime and catalog; original host retained for existing browser saves.",
+    "legacyPlayUrl": "https://nazar-urdu-picture-studio.mshathvri.chatgpt.site/"
   }
 }

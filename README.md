@@ -1,5 +1,5 @@
 # Studio Snug
-Static site. Add approved game builds to games/<slug>/index.html and update games.json. Keep IDs, permanent URLs and game save keys stable. Urdu Picture Matching Game currently links to its existing external build; other games are listed as forthcoming. Never commit secrets or personal data. Cloudflare deploys main. BRAND.md records character and style rules.
+Static site. Add approved game builds to games/<slug>/index.html and update games.json. Keep IDs, permanent URLs and game save keys stable. Urdu Picture Matching Game runs from library/nazar/play/; its original host remains available for existing browser-local saves. Other games are listed as forthcoming. Never commit secrets or personal data. Cloudflare deploys main. BRAND.md records character and style rules.
 
 ## Voluntary support
 Official Ko-fi profile: https://ko-fi.com/studiosnug. Shared footer and support page link directly to Ko-fi. No payment credentials, webhook secrets, external donation scripts or payment handling in the static site. The official storefront is https://ko-fi.com/studiosnug/shop; individual product availability is determined by Ko-fi. New games may include a nonintrusive voluntary support link; never gate free game access behind a donation.
@@ -25,3 +25,6 @@ Follow [standards/DISCOVERY.md](standards/DISCOVERY.md). Update games.json, run 
 
 ## Music Foundry and creative asset reuse
 Follow [standards/MUSIC-FOUNDRY.md](standards/MUSIC-FOUNDRY.md) when creating original music and other reusable assets. Separate compositions from game runtime, preserve reproducible source data and provenance, and plan optional standalone exports and Ko-fi products without gating free play. Commercial releases require quality and rights checks.
+
+### Urdu Picture Matching Game
+The recovered, renamed runtime lives in `library/nazar/play/`. The original public frontend was archived on `recovery/urdu-picture-matching-source`. Preserve `nazar-practice-v1` storage keys and the `run` parameter; browser storage is origin-specific, so older saves remain accessible on the original host via the detail page. Run the naming and runtime QA workflows before changing the game.

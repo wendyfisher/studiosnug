@@ -39,11 +39,13 @@ jobs:
           check library/nazar/ library/nazar/index.html
           check library/yeh-rabbits-vampires-hain/ library/yeh-rabbits-vampires-hain/index.html
           check catalog.js catalog.js
-          play=https://nazar-urdu-picture-studio.mshathvri.chatgpt.site/
+          check library/nazar/play/ library/nazar/play/index.html
+          for js in library/nazar/play/*.js; do check "$js" "$js"; done
+          play=https://studiosnug.wendywisemanfisher.workers.dev/library/nazar/play/
           code=$(curl -sS -L --connect-timeout 8 --max-time 15 -o "$temp/play" -w '%{http_code}' "$play") || code=000
-          echo "External game HTTP status: $code"
+          echo "Canonical game HTTP status: $code"
           if [ "$code" != 200 ]; then
-            echo "::error::External playable game is not reachable"
+            echo "::error::Canonical playable game is not reachable"
             status=1
           else
             python3 - "$temp/play" <<'PY'
@@ -62,9 +64,13 @@ jobs:
           parser=Title()
           parser.feed(Path(sys.argv[1]).read_text(errors='replace'))
           title=' '.join(parser.title.split())
-          print('External document title:', repr(title))
+          print('Canonical document title:', repr(title))
           if 'Urdu Picture Matching Game' not in title:
-              print('::warning::External HTML title does not establish the new name; check rendered game in its original editor.')
+              raise SystemExit('Canonical game title mismatch')
           PY
+            if [ "$?" != 0 ]; then status=1; fi
           fi
+          legacy_status=$(curl -sS -L --connect-timeout 8 --max-time 15 -o /dev/null -w '%{http_code}' "https://nazar-urdu-picture-studio.mshathvri.chatgpt.site/") || legacy_status=000
+          echo "Original host (legacy saved progress): HTTP $legacy_status"
+          if [ "$legacy_status" != 200 ]; then echo "::warning::Legacy host unavailable; existing saves may be inaccessible."; fi
           exit "$status"
