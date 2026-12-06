@@ -72,13 +72,31 @@ header .brand .flourish-tagline img{position:relative;z-index:0;filter:drop-shad
 /* The Librarian's Disorderly Workbench — homepage only. Original artwork stays intact.
    Objects have stable reading order and individually assigned angles; no random motion. */
 .workbench-home{--workbench-contact:drop-shadow(0 1px 1px #10050ae8) drop-shadow(2px 4px 2px #14070cb0);--workbench-raised:drop-shadow(1px 2px 1px #10050ae0) drop-shadow(4px 9px 6px #14070c88)}
-/* The stuffed Studio Snug lettering gives gently under a passing hand. */
-.workbench-home header .brand.has-hearth-banner .handmade-wordmark{transform:rotate(-1deg);transform-origin:50% 60%;transition:transform 280ms cubic-bezier(.2,.75,.35,1)}
-@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
- .workbench-home header .brand.has-hearth-banner .handmade-wordmark:hover{transform:rotate(-.7deg) scale(1.016,.965)}
- .workbench-home header .brand.has-hearth-banner .handmade-wordmark:active{transform:rotate(-.7deg) scale(1.024,.945)}
+/* Independent transparent stuffed lettering: never transform the crochet backing or footprint.
+   Retain the original 1350:578 banner geometry and existing tagline optical alignment. */
+.workbench-home header .brand.has-hearth-banner .stationary-banner-footprint{
+ position:relative;display:block;width:100%;aspect-ratio:1350/578;
 }
-@media(prefers-reduced-motion:reduce){.workbench-home header .brand.has-hearth-banner .handmade-wordmark{transition:none}}
+.workbench-home .stationary-banner-footprint .stuffed-banner-letters{
+ position:absolute;display:block;top:18.5%;left:2%;width:96%;height:auto;max-height:none;
+ transform:rotate(-1deg);transform-origin:50% 60%;
+ transition:transform 280ms cubic-bezier(.2,.75,.35,1);
+ filter:drop-shadow(0 1px .8px #10050af5) drop-shadow(1px 3px 1.8px #10050ad9) drop-shadow(3px 7px 4px #14070caa);
+}
+.workbench-home .stationary-banner-footprint .stuffed-banner-letters[hidden]{display:none}
+.workbench-home .banner-accessible-title{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.workbench-home .stationary-banner-footprint.letters-missing{aspect-ratio:auto;padding-block:28px}
+.workbench-home .letters-missing .banner-accessible-title{position:static;width:auto;height:auto;clip-path:none;white-space:normal;margin:0}
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+ .workbench-home .stationary-banner-footprint .stuffed-banner-letters:hover{transform:rotate(-.7deg) scale(1.016,.965)}
+ .workbench-home .stationary-banner-footprint .stuffed-banner-letters:active{transform:rotate(-.7deg) scale(1.024,.945)}
+}
+@media(prefers-reduced-motion:reduce){.workbench-home .stuffed-banner-letters{transition:none}}
+@media(forced-colors:active){
+ .workbench-home header .brand.has-hearth-banner .stationary-banner-footprint{aspect-ratio:auto;padding-block:12px}
+ .workbench-home .stationary-banner-footprint .stuffed-banner-letters{display:none}
+ .workbench-home .banner-accessible-title{position:static;width:auto;height:auto;clip-path:none;white-space:normal;margin:0}
+}
 
 /* Base header spacing; optical correction below compensates for blank crochet inside wordmark. */
 .workbench-home header .wrap{--tagline-gap:clamp(12px,1.6vw,22px)}
@@ -234,7 +252,7 @@ header .brand .flourish-tagline img{position:relative;z-index:0;filter:drop-shad
 .workbench-home .home-page .library-charm-divider + .workbench-notices{margin-top:12px}
 @media(max-width:680px){.workbench-home .home-page .library-charm-divider{width:100%;transform:none}}
 @media(forced-colors:active){.workbench-home .home-page .library-charm-divider{display:none}}
-</style></head><body class="workbench-home"><a class="skip" href="#main">Skip to content</a><header><div class="wrap"><a class="brand" href="/about.html"><img src="/assets/characters/librarian-monster-display.webp" alt="" class="brand-face" decoding="async" width="64" height="64"><span>Studio Snug<small class="flourish-tagline"><img src="/assets/materials/hearth/official-stained-glass-tagline.webp?v=96aefa3a" alt="Free, cozy educational games for adults that make real life more rewarding." width="1600" height="533" decoding="async" fetchpriority="high" onerror="this.parentElement.textContent=this.alt;this.parentElement.classList.add('tagline-missing')"><svg class="cup-of-eyes" viewBox="0 0 275 235" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+</style></head><body class="workbench-home"><a class="skip" href="#main">Skip to content</a><header><div class="wrap"><a class="brand has-handmade-wordmark has-hearth-banner" href="/about.html"><img src="/assets/characters/librarian-monster-display.webp" alt="" class="brand-face" decoding="async" width="64" height="64"><span><span class="stationary-banner-footprint"><span class="banner-accessible-title">Studio Snug</span><img class="stuffed-banner-letters" src="/assets/materials/handmade-kit/wordmark-monster-wide.webp" alt="" aria-hidden="true" width="1600" height="412" decoding="async" fetchpriority="high" onerror="this.hidden=true;this.parentElement.classList.add('letters-missing')"></span><small class="flourish-tagline"><img src="/assets/materials/hearth/official-stained-glass-tagline.webp?v=96aefa3a" alt="Free, cozy educational games for adults that make real life more rewarding." width="1600" height="533" decoding="async" fetchpriority="high" onerror="this.parentElement.textContent=this.alt;this.parentElement.classList.add('tagline-missing')"><svg class="cup-of-eyes" viewBox="0 0 275 235" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
 <defs>
 <clipPath id="tea-porcelain-clip" clipPathUnits="userSpaceOnUse"><path clip-rule="evenodd" d="M1465 626 C1471 609 1493 594 1517 579 L1558 553 Q1610 528 1652 520 Q1668 514 1676 523 C1684 504 1696 492 1713 490 C1734 488 1753 501 1758 522 C1765 548 1751 579 1730 602 Q1717 617 1702 638 L1698 651 Q1705 656 1707 673 L1715 685 Q1714 696 1696 708 L1664 726 Q1615 747 1584 751 Q1570 755 1569 743 L1579 723 Q1537 720 1508 694 Q1481 671 1465 626 Z M1690 541 Q1694 516 1715 508 Q1734 505 1740 524 Q1747 545 1733 570 L1709 600 Q1700 570 1690 541 Z"/></clipPath>
 
