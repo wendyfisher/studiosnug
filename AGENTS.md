@@ -11,3 +11,7 @@ These apply across this repository.
 Every new visual should look like a camera captured a physically handcrafted, delightfully wonky and expressive creature or miniature set. No generic cartoon mascots, flat SVG substitutes for photographic art, fake material gradients or off-the-shelf dashboard styling. Follow the visual bible's QA gate and provenance rules. Existing educational diagrams, notation, accessible text and controls retain functional precision. Do not publish real personal/pet photos; generated fictional characters may be inspired by descriptions.
 
 Preserve stable game IDs, URLs, storage keys, accessibility, working gameplay, private player data, free play, Ko-fi links and approved character identity. Keep artwork separate from semantics, load optimized assets and test failure fallbacks. Do not rewrite the whole site to restyle one surface. Document creative decisions, approval status, actual tests and live deployment status separately. Commit coherent changes without secrets. Refer to [discovery](standards/DISCOVERY.md) and [music](standards/MUSIC-FOUNDRY.md) standards where applicable.
+
+
+## Owner-approved physical scale
+Follow [Physical Scale and the Virtual Workshop Inch](standards/PHYSICAL-SCALE.md) for all workshop art. Use shared virtual inches; readability and game access take precedence.

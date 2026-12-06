@@ -348,3 +348,7 @@ The owner selected the first of three family portrait concepts for the homepage.
 
 ## Zephyr — owner-established moth character (2026-12-05)
 Zephyr (she/her) is a handmade black-and-amber moth, not an anthropomorphic moth-person. Preserve four layered textile wings with gold botanical embroidery, amber ornaments, black curled antennae, fuzzy featureless head, cream lace, brass filigree and tapered burgundy abdomen. No visible eyes, eyebrows, mouth or fangs, no humanoid features. Her [character bible](../assets/characters/zephyr/README.md), [approved master study](../assets/characters/zephyr/zephyr-master.webp) and [supplementary eight-view turnaround](../assets/characters/zephyr/zephyr-turnaround.webp) govern new artwork, with original approved designs taking priority for ornament and wing shape. Personality and scale are not yet binding lore. Earlier humanoid and bead-eyed versions are rejected.
+
+
+## Owner-approved physical scale
+Follow [Physical Scale and the Virtual Workshop Inch](PHYSICAL-SCALE.md) for all workshop art. Use shared virtual inches; readability and game access take precedence.

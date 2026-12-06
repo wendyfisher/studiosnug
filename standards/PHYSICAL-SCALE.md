@@ -1,0 +1,39 @@
+# Physical scale and the virtual workshop inch
+Owner-approved December 5, 2026. Companion to the Puppet Gothic Visual Bible.
+
+Studio Snug is a continuous overhead still life, not a series of independently enlarged pictures. The sticky jelly knife is eight virtual inches long; the stuffed banner is eighteen inches wide. Keep crochet stitches, pasta, beads, buttons, crumbs and fibers consistent. Respect gravity, overhead camera angle, common lamplight, alpha-contour contact shadows, and deliberate asymmetry. Leave room for evidence of living. Reuse approved art rather than regenerate it.
+
+## Nominal prop widths (virtual inches)
+These are approved design estimates, not measured physical sizes. Calibrate transparent padding visually.
+| Prop | Inches |
+|---|---:|
+| Banner | 18 |
+| Jelly knife | 8 |
+| Stained glass | 22 |
+| Navigation plaques / pumpkin nest | 3.5 / 4.13 |
+| Meet Our Maker | 10 |
+| Wendy Barbie including hair | 3.5 |
+| Beaded name necklace | 14 |
+| Family portrait | 8 (approx. 10 high) |
+| Copper lettering | 14 |
+| Charcoal parchment | 10 |
+| Monster slippers | 6 |
+| Crochet credentials | 18 |
+| Fortune cookie / biscuit | 2.5 |
+| Loose buttons | .25–1 |
+| Game stash | 20 |
+| Game boxes / framed photos | 6 / 8 |
+| Library CTA / menagerie sign | 10 |
+| Timber lettering / quilt / clay / inlay | 12 |
+| Educational title | 14 |
+| Charm garland / monster seam | 18 |
+| Footer maker / fortune slip | 12 / 7 |
+| BOO lettering / home door | 12 / 3 |
+
+Use shared workshop-scale.css after page-local styles. One virtual inch is clamp(12px, 3.8vw, 48px). Multiply by prop inches, cap at available width, preserve aspect ratio, reflow rather than stretch. It is not a promise of monitor life-size. Group small objects around larger ones. Preserve meaningful text, real links, preferred 44px touch targets, contrast, keyboard focus, forced colors and reduced motion. Readable labels and the primary game action override decorative proportions. Embedded gameplay, learning diagrams, video and off-frame theatrical shadows have independent camera/functional scales.
+
+## Physical spaces
+Home: communal workbench. Games: boxes and instruction cards. About: maker craft table. Coaching: journal and tea. Speaking: lectern and programmes. Cinema: miniature theatre. Support: shadow-puppet theatre. Shop: monster market stall. These are art-direction assignments, not authorization to delete existing material.
+
+## QA
+Compare actual visible widths against the knife on desktop and phone; check alpha padding, stitch density, clipping, focus, contrast, 320px reflow and playable links. Initial CSS sizes are nominal, with optical calibration and actual browser verification still required.
