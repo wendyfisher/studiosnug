@@ -352,3 +352,8 @@ Zephyr (she/her) is a handmade black-and-amber moth, not an anthropomorphic moth
 
 ## Owner-approved physical scale
 Follow [Physical Scale and the Virtual Workshop Inch](PHYSICAL-SCALE.md) for all workshop art. Use shared virtual inches; readability and game access take precedence.
+
+
+## 2026-12-06 — The Handmade World (studio-wide governing clarification)
+
+The owner explicitly approved a default in which the **entire visible world is handmade by its inhabitants**: every game and website page, all background/environment layers, outside views, lamps, windows, buildings, natural features and props, not just the puppets and controls. The [Handmade World standard](HANDMADE-WORLD.md) codifies this direction, with the maker's materials inventory, physical fabrication evidence, gentle jam/chocolate smears and other evidence of living, scene construction, reusable prompt and mandatory whole-world audit. Read it before producing any new visual. It controls where older suggestions of ordinary real-world rooms or manufactured scenery conflict with the whole-world requirement. Preserve approved character masters, existing approved layouts and artwork, cultural and educational accuracy, semantic controls, accessibility and reliable gameplay; migrate older scenes in reviewed, reversible passes.

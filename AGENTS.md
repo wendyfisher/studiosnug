@@ -3,10 +3,11 @@ These apply across this repository.
 
 ## Read before touching public-facing art or design
 1. [standards/PUPPET-GOTHIC-VISUAL-BIBLE.md](standards/PUPPET-GOTHIC-VISUAL-BIBLE.md) — PRIMARY visual authority, owner-approved 2026-12-04.
-2. [BRAND.md](BRAND.md) — character continuity, studio standards, site organization.
-3. [VOICE.md](VOICE.md) — canonical Puppet Gothic literary voice. Functional UI stays plain and clear.
-4. [assets/characters/character-guide.md](assets/characters/character-guide.md) — recurring character identity.
-5. Inspect the actual [approved monster puppet images](assets/materials/memes/reaction-library/monster-puppets/) rather than trusting generic style adjectives. Use images as references for generation where possible.
+2. [standards/HANDMADE-WORLD.md](standards/HANDMADE-WORLD.md) — mandatory whole-world construction standard, owner-approved direction 2026-12-06; applies to every game and site page, including backgrounds, visible outdoor scenery, lamps, windows, architecture and props. Build a maker's materials inventory before new scene art.
+3. [BRAND.md](BRAND.md) — character continuity, studio standards, site organization.
+4. [VOICE.md](VOICE.md) — canonical Puppet Gothic literary voice. Functional UI stays plain and clear.
+5. [assets/characters/character-guide.md](assets/characters/character-guide.md) — recurring character identity.
+6. Inspect the actual [approved monster puppet images](assets/materials/memes/reaction-library/monster-puppets/) rather than trusting generic style adjectives. Use images as references for generation where possible.
 
 Every new visual should look like a camera captured a physically handcrafted, delightfully wonky and expressive creature or miniature set. No generic cartoon mascots, flat SVG substitutes for photographic art, fake material gradients or off-the-shelf dashboard styling. Follow the visual bible's QA gate and provenance rules. Existing educational diagrams, notation, accessible text and controls retain functional precision. Do not publish real personal/pet photos; generated fictional characters may be inspired by descriptions.
 
