@@ -1,0 +1,2 @@
+# Irish crochet
+83 independently reusable lossless WebP cutouts with alpha, extracted from the owner-selected first AI-generated photographic-style composition. Includes full composition, lettering alone, three lines, three vines and 75 indexed glyph fragments. Joined letter groups are retained where needed. Manifest records source positions. Homepage uses the full composition with semantic text and image-failure fallback; narrow mobile screens use readable live text. All image blob hashes were checked during transfer.

@@ -1,0 +1,1086 @@
+{
+  "source": "a_highly_detailed_close_up_overhead_still_life.png",
+  "text": "A certified Wayfinder life coach, consultant, public speaker, game designer, and seminarian.",
+  "note": "Glyph pieces are indexed by position, not character identity; touching letters may remain joined. Alpha extracted from original image by color segmentation.",
+  "assets": [
+    {
+      "file": "vine-bottom.webp",
+      "bounds": [
+        347,
+        514,
+        1732,
+        713
+      ],
+      "size": [
+        1385,
+        199
+      ]
+    },
+    {
+      "file": "vine-right.webp",
+      "bounds": [
+        1821,
+        182,
+        2171,
+        631
+      ],
+      "size": [
+        350,
+        449
+      ]
+    },
+    {
+      "file": "vine-left.webp",
+      "bounds": [
+        5,
+        93,
+        289,
+        581
+      ],
+      "size": [
+        284,
+        488
+      ]
+    },
+    {
+      "file": "lettering-line-1.webp",
+      "bounds": [
+        146,
+        17,
+        2073,
+        226
+      ],
+      "size": [
+        1927,
+        209
+      ]
+    },
+    {
+      "file": "lettering-line-2.webp",
+      "bounds": [
+        332,
+        207,
+        1989,
+        391
+      ],
+      "size": [
+        1657,
+        184
+      ]
+    },
+    {
+      "file": "lettering-line-3.webp",
+      "bounds": [
+        278,
+        361,
+        2036,
+        558
+      ],
+      "size": [
+        1758,
+        197
+      ]
+    },
+    {
+      "file": "lettering-complete.webp",
+      "bounds": [
+        146,
+        17,
+        2073,
+        558
+      ],
+      "size": [
+        1927,
+        541
+      ]
+    },
+    {
+      "file": "complete-composition.webp",
+      "bounds": [
+        5,
+        17,
+        2171,
+        713
+      ],
+      "size": [
+        2172,
+        724
+      ]
+    },
+    {
+      "file": "glyphs/line-1-piece-01.webp",
+      "bounds": [
+        146,
+        42,
+        331,
+        223
+      ],
+      "size": [
+        185,
+        181
+      ]
+    },
+    {
+      "file": "glyphs/line-1-piece-02.webp",
+      "bounds": [
+        338,
+        113,
+        398,
+        193
+      ],
+      "size": [
+        60,
+        80
+      ]
+    },
+    {
+      "file": "glyphs/line-1-piece-03.webp",
+      "bounds": [
+        397,
+        110,
+        453,
+        186
+      ],
+      "size": [
+        56,
+        76
+      ]
+    },
+    {
+      "file": "glyphs/line-1-piece-04.webp",
+      "bounds": [
+        451,
+        103,
+        506,
+        179
+      ],
+      "size": [
+        55,
+        76
+      ]
+    },
+    {
+      "file": "glyphs/line-1-piece-05.webp",
+      "bounds": [
+        505,
+        70,
+        552,
+        179
+      ],
+      "size": [
+        47,
+        109
+      ]
+    },
+    {
+      "file": "glyphs/line-1-piece-06.webp",
+      "bounds": [
+        550,
+        69,
+        583,
+        173
+      ],
+      "size": [
+        33,
+        104
+      ]
+    },
+    {
+      "file": "glyphs/line-1-piece-07.webp",
+      "bounds": [
+        568,
+        49,
+        644,
+        203
+      ],
+      "size": [
+        76,
+        154
+      ]
+    },
+    {
+      "file": "glyphs/line-1-piece-08.webp",
+      "bounds": [
+        630,
+        72,
+        664,
+        174
+      ],
+      "size": [
+        34,
+        102
+      ]
+    },
+    {
+      "file": "glyphs/line-1-piece-09.webp",
+      "bounds": [
+        664,
+        98,
+        723,
+        176
+      ],
+      "size": [
+        59,
+        78
+      ]
+    },
+    {
+      "file": "glyphs/line-1-piece-10.webp",
+      "bounds": [
+        724,
+        40,
+        814,
+        176
+      ],
+      "size": [
+        90,
+        136
+      ]
+    },
+    {
+      "file": "glyphs/line-1-piece-11.webp",
+      "bounds": [
+        835,
+        17,
+        1041,
+        184
+      ],
+      "size": [
+        206,
+        167
+      ]
+    },
+    {
+      "file": "glyphs/line-1-piece-12.webp",
+      "bounds": [
+        999,
+        96,
+        1065,
+        177
+      ],
+      "size": [
+        66,
+        81
+      ]
+    },
+    {
+      "file": "glyphs/line-1-piece-13.webp",
+      "bounds": [
+        1031,
+        98,
+        1126,
+        226
+      ],
+      "size": [
+        95,
+        128
+      ]
+    },
+    {
+      "file": "glyphs/line-1-piece-14.webp",
+      "bounds": [
+        1109,
+        46,
+        1192,
+        199
+      ],
+      "size": [
+        83,
+        153
+      ]
+    },
+    {
+      "file": "glyphs/line-1-piece-15.webp",
+      "bounds": [
+        1172,
+        73,
+        1207,
+        174
+      ],
+      "size": [
+        35,
+        101
+      ]
+    },
+    {
+      "file": "glyphs/line-1-piece-16.webp",
+      "bounds": [
+        1210,
+        96,
+        1279,
+        174
+      ],
+      "size": [
+        69,
+        78
+      ]
+    },
+    {
+      "file": "glyphs/line-1-piece-17.webp",
+      "bounds": [
+        1279,
+        44,
+        1351,
+        179
+      ],
+      "size": [
+        72,
+        135
+      ]
+    },
+    {
+      "file": "glyphs/line-1-piece-18.webp",
+      "bounds": [
+        1348,
+        101,
+        1410,
+        180
+      ],
+      "size": [
+        62,
+        79
+      ]
+    },
+    {
+      "file": "glyphs/line-1-piece-19.webp",
+      "bounds": [
+        1407,
+        100,
+        1469,
+        178
+      ],
+      "size": [
+        62,
+        78
+      ]
+    },
+    {
+      "file": "glyphs/line-1-piece-20.webp",
+      "bounds": [
+        1504,
+        49,
+        1542,
+        181
+      ],
+      "size": [
+        38,
+        132
+      ]
+    },
+    {
+      "file": "glyphs/line-1-piece-21.webp",
+      "bounds": [
+        1544,
+        71,
+        1580,
+        180
+      ],
+      "size": [
+        36,
+        109
+      ]
+    },
+    {
+      "file": "glyphs/line-1-piece-22.webp",
+      "bounds": [
+        1549,
+        48,
+        1640,
+        220
+      ],
+      "size": [
+        91,
+        172
+      ]
+    },
+    {
+      "file": "glyphs/line-1-piece-23.webp",
+      "bounds": [
+        1628,
+        104,
+        1693,
+        184
+      ],
+      "size": [
+        65,
+        80
+      ]
+    },
+    {
+      "file": "glyphs/line-1-piece-24.webp",
+      "bounds": [
+        1726,
+        103,
+        1852,
+        184
+      ],
+      "size": [
+        126,
+        81
+      ]
+    },
+    {
+      "file": "glyphs/line-1-piece-25.webp",
+      "bounds": [
+        1852,
+        103,
+        1914,
+        183
+      ],
+      "size": [
+        62,
+        80
+      ]
+    },
+    {
+      "file": "glyphs/line-1-piece-26.webp",
+      "bounds": [
+        1912,
+        110,
+        1969,
+        187
+      ],
+      "size": [
+        57,
+        77
+      ]
+    },
+    {
+      "file": "glyphs/line-1-piece-27.webp",
+      "bounds": [
+        1968,
+        63,
+        2040,
+        193
+      ],
+      "size": [
+        72,
+        130
+      ]
+    },
+    {
+      "file": "glyphs/line-1-piece-28.webp",
+      "bounds": [
+        2042,
+        163,
+        2073,
+        212
+      ],
+      "size": [
+        31,
+        49
+      ]
+    },
+    {
+      "file": "glyphs/line-2-piece-01.webp",
+      "bounds": [
+        332,
+        268,
+        394,
+        351
+      ],
+      "size": [
+        62,
+        83
+      ]
+    },
+    {
+      "file": "glyphs/line-2-piece-02.webp",
+      "bounds": [
+        392,
+        266,
+        455,
+        345
+      ],
+      "size": [
+        63,
+        79
+      ]
+    },
+    {
+      "file": "glyphs/line-2-piece-03.webp",
+      "bounds": [
+        454,
+        260,
+        530,
+        341
+      ],
+      "size": [
+        76,
+        81
+      ]
+    },
+    {
+      "file": "glyphs/line-2-piece-04.webp",
+      "bounds": [
+        530,
+        258,
+        583,
+        342
+      ],
+      "size": [
+        53,
+        84
+      ]
+    },
+    {
+      "file": "glyphs/line-2-piece-05.webp",
+      "bounds": [
+        583,
+        260,
+        657,
+        335
+      ],
+      "size": [
+        74,
+        75
+      ]
+    },
+    {
+      "file": "glyphs/line-2-piece-06.webp",
+      "bounds": [
+        655,
+        214,
+        695,
+        337
+      ],
+      "size": [
+        40,
+        123
+      ]
+    },
+    {
+      "file": "glyphs/line-2-piece-07.webp",
+      "bounds": [
+        691,
+        236,
+        741,
+        336
+      ],
+      "size": [
+        50,
+        100
+      ]
+    },
+    {
+      "file": "glyphs/line-2-piece-08.webp",
+      "bounds": [
+        737,
+        249,
+        883,
+        337
+      ],
+      "size": [
+        146,
+        88
+      ]
+    },
+    {
+      "file": "glyphs/line-2-piece-09.webp",
+      "bounds": [
+        875,
+        231,
+        930,
+        334
+      ],
+      "size": [
+        55,
+        103
+      ]
+    },
+    {
+      "file": "glyphs/line-2-piece-10.webp",
+      "bounds": [
+        931,
+        294,
+        966,
+        353
+      ],
+      "size": [
+        35,
+        59
+      ]
+    },
+    {
+      "file": "glyphs/line-2-piece-11.webp",
+      "bounds": [
+        1001,
+        255,
+        1091,
+        388
+      ],
+      "size": [
+        90,
+        133
+      ]
+    },
+    {
+      "file": "glyphs/line-2-piece-12.webp",
+      "bounds": [
+        1091,
+        257,
+        1167,
+        331
+      ],
+      "size": [
+        76,
+        74
+      ]
+    },
+    {
+      "file": "glyphs/line-2-piece-13.webp",
+      "bounds": [
+        1163,
+        208,
+        1234,
+        332
+      ],
+      "size": [
+        71,
+        124
+      ]
+    },
+    {
+      "file": "glyphs/line-2-piece-14.webp",
+      "bounds": [
+        1234,
+        207,
+        1270,
+        331
+      ],
+      "size": [
+        36,
+        124
+      ]
+    },
+    {
+      "file": "glyphs/line-2-piece-15.webp",
+      "bounds": [
+        1271,
+        227,
+        1305,
+        331
+      ],
+      "size": [
+        34,
+        104
+      ]
+    },
+    {
+      "file": "glyphs/line-2-piece-16.webp",
+      "bounds": [
+        1305,
+        255,
+        1370,
+        334
+      ],
+      "size": [
+        65,
+        79
+      ]
+    },
+    {
+      "file": "glyphs/line-2-piece-17.webp",
+      "bounds": [
+        1407,
+        256,
+        1467,
+        346
+      ],
+      "size": [
+        60,
+        90
+      ]
+    },
+    {
+      "file": "glyphs/line-2-piece-18.webp",
+      "bounds": [
+        1457,
+        255,
+        1596,
+        391
+      ],
+      "size": [
+        139,
+        136
+      ]
+    },
+    {
+      "file": "glyphs/line-2-piece-19.webp",
+      "bounds": [
+        1595,
+        255,
+        1663,
+        341
+      ],
+      "size": [
+        68,
+        86
+      ]
+    },
+    {
+      "file": "glyphs/line-2-piece-20.webp",
+      "bounds": [
+        1656,
+        213,
+        1734,
+        338
+      ],
+      "size": [
+        78,
+        125
+      ]
+    },
+    {
+      "file": "glyphs/line-2-piece-21.webp",
+      "bounds": [
+        1731,
+        262,
+        1792,
+        339
+      ],
+      "size": [
+        61,
+        77
+      ]
+    },
+    {
+      "file": "glyphs/line-2-piece-22.webp",
+      "bounds": [
+        1791,
+        261,
+        1859,
+        339
+      ],
+      "size": [
+        68,
+        78
+      ]
+    },
+    {
+      "file": "glyphs/line-2-piece-23.webp",
+      "bounds": [
+        1851,
+        316,
+        1886,
+        370
+      ],
+      "size": [
+        35,
+        54
+      ]
+    },
+    {
+      "file": "glyphs/line-2-piece-24.webp",
+      "bounds": [
+        1935,
+        258,
+        1989,
+        327
+      ],
+      "size": [
+        54,
+        69
+      ]
+    },
+    {
+      "file": "glyphs/line-3-piece-01.webp",
+      "bounds": [
+        278,
+        406,
+        444,
+        490
+      ],
+      "size": [
+        166,
+        84
+      ]
+    },
+    {
+      "file": "glyphs/line-3-piece-02.webp",
+      "bounds": [
+        442,
+        411,
+        505,
+        491
+      ],
+      "size": [
+        63,
+        80
+      ]
+    },
+    {
+      "file": "glyphs/line-3-piece-03.webp",
+      "bounds": [
+        536,
+        361,
+        618,
+        491
+      ],
+      "size": [
+        82,
+        130
+      ]
+    },
+    {
+      "file": "glyphs/line-3-piece-04.webp",
+      "bounds": [
+        615,
+        409,
+        678,
+        487
+      ],
+      "size": [
+        63,
+        78
+      ]
+    },
+    {
+      "file": "glyphs/line-3-piece-05.webp",
+      "bounds": [
+        675,
+        408,
+        729,
+        491
+      ],
+      "size": [
+        54,
+        83
+      ]
+    },
+    {
+      "file": "glyphs/line-3-piece-06.webp",
+      "bounds": [
+        732,
+        379,
+        766,
+        490
+      ],
+      "size": [
+        34,
+        111
+      ]
+    },
+    {
+      "file": "glyphs/line-3-piece-07.webp",
+      "bounds": [
+        752,
+        403,
+        837,
+        558
+      ],
+      "size": [
+        85,
+        155
+      ]
+    },
+    {
+      "file": "glyphs/line-3-piece-08.webp",
+      "bounds": [
+        837,
+        406,
+        910,
+        483
+      ],
+      "size": [
+        73,
+        77
+      ]
+    },
+    {
+      "file": "glyphs/line-3-piece-09.webp",
+      "bounds": [
+        908,
+        412,
+        965,
+        486
+      ],
+      "size": [
+        57,
+        74
+      ]
+    },
+    {
+      "file": "glyphs/line-3-piece-10.webp",
+      "bounds": [
+        963,
+        409,
+        1032,
+        486
+      ],
+      "size": [
+        69,
+        77
+      ]
+    },
+    {
+      "file": "glyphs/line-3-piece-11.webp",
+      "bounds": [
+        1033,
+        457,
+        1065,
+        514
+      ],
+      "size": [
+        32,
+        57
+      ]
+    },
+    {
+      "file": "glyphs/line-3-piece-12.webp",
+      "bounds": [
+        1108,
+        405,
+        1183,
+        488
+      ],
+      "size": [
+        75,
+        83
+      ]
+    },
+    {
+      "file": "glyphs/line-3-piece-13.webp",
+      "bounds": [
+        1177,
+        366,
+        1334,
+        494
+      ],
+      "size": [
+        157,
+        128
+      ]
+    },
+    {
+      "file": "glyphs/line-3-piece-14.webp",
+      "bounds": [
+        1358,
+        411,
+        1423,
+        495
+      ],
+      "size": [
+        65,
+        84
+      ]
+    },
+    {
+      "file": "glyphs/line-3-piece-15.webp",
+      "bounds": [
+        1421,
+        415,
+        1485,
+        495
+      ],
+      "size": [
+        64,
+        80
+      ]
+    },
+    {
+      "file": "glyphs/line-3-piece-16.webp",
+      "bounds": [
+        1483,
+        412,
+        1593,
+        495
+      ],
+      "size": [
+        110,
+        83
+      ]
+    },
+    {
+      "file": "glyphs/line-3-piece-17.webp",
+      "bounds": [
+        1590,
+        385,
+        1627,
+        495
+      ],
+      "size": [
+        37,
+        110
+      ]
+    },
+    {
+      "file": "glyphs/line-3-piece-18.webp",
+      "bounds": [
+        1627,
+        412,
+        1769,
+        495
+      ],
+      "size": [
+        142,
+        83
+      ]
+    },
+    {
+      "file": "glyphs/line-3-piece-19.webp",
+      "bounds": [
+        1767,
+        413,
+        1827,
+        492
+      ],
+      "size": [
+        60,
+        79
+      ]
+    },
+    {
+      "file": "glyphs/line-3-piece-20.webp",
+      "bounds": [
+        1824,
+        387,
+        1860,
+        496
+      ],
+      "size": [
+        36,
+        109
+      ]
+    },
+    {
+      "file": "glyphs/line-3-piece-21.webp",
+      "bounds": [
+        1860,
+        415,
+        1928,
+        498
+      ],
+      "size": [
+        68,
+        83
+      ]
+    },
+    {
+      "file": "glyphs/line-3-piece-22.webp",
+      "bounds": [
+        1927,
+        417,
+        2005,
+        499
+      ],
+      "size": [
+        78,
+        82
+      ]
+    },
+    {
+      "file": "glyphs/line-3-piece-23.webp",
+      "bounds": [
+        2012,
+        475,
+        2036,
+        498
+      ],
+      "size": [
+        24,
+        23
+      ]
+    }
+  ]
+}
