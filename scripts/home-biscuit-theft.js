@@ -8,6 +8,8 @@
   const main=document.querySelector('.workbench-home main.home-page');
   if(!scene||!glass||!nav||!main)return;
   const svg=scene.querySelector('svg'), biscuit=scene.querySelector('img');
+  // The continuous crochet is the entire header, including the side margins.
+  const header=wrap.closest('header');header.append(scene);
   const forced=matchMedia('(forced-colors:active)'), compact=matchMedia('(max-width:1049px)');
   const NS='http://www.w3.org/2000/svg', base='/assets/materials/mischief/';
   const uri=base+'biscuit-crumbs.webp?v=7a154f6c';
@@ -15,7 +17,7 @@
   const props=[
     ['biscuit',391,332,biscuit,-17],
     ['coffee',463,371,null,9,'nearly-empty-coffee'],
-    ['knife',426,374,null,-24,'jam-knife'],
+    ['knife',426,374,null,12,'jam-knife'],
     ['warning',419,326,null,11,'emergencies-only'],
     ['wrapper',381,337,null,19,'gold-wrapper'],
     ['truffle',349,335,null,-13,'bitten-truffle'],
@@ -66,7 +68,7 @@
   function draw(){
     queued=false;
     if(forced.matches||!glass.complete||!glass.naturalWidth||!crumbReady){scene.hidden=true;extra.style.display='none';return}
-    const root=wrap.getBoundingClientRect(),g=bounds(glass,root);
+    const root=header.getBoundingClientRect(),g=bounds(glass,root),frame=bounds(wrap,root);
     if(!root.width||!g.h)return;
     scene.hidden=false;extra.style.display='';
     canvas(svg,root.width,root.height);
@@ -75,46 +77,73 @@
     const title=wrap.querySelector('.stuffed-banner-letters');
     const brand=title?bounds(title,root):bounds(wrap.querySelector('.brand'),root);
     const blocked=[g,brand,...links];
+    const left=frame.x,right=frame.right,W=frame.w;
+    const topY=Math.max(24,brand.y*.48);
+    // Irregular crumb islands, not rows, arcs or equally spaced breadcrumb paths.
+    // A soft Gaussian falloff creates clumps and isolated outliers, without a hard elliptical edge.
+    function messy(x,y,sx,sy,count,obstacles,scale=1){
+      const normal=()=>Math.sqrt(-2*Math.log(Math.max(.00001,r())))*Math.cos(2*Math.PI*r());
+      let done=0;
+      for(let k=0;k<count*12&&done<count;k++){
+        const xx=x+normal()*sx, yy=y+normal()*sy;
+        const w=(1.6+Math.pow(r(),3)*11)*scale;
+        if(xx<w||yy<w||xx>root.width-w||yy>root.height-w||obstacles.some(p=>near(p,xx,yy,w*.5)))continue;
+        crumb(svg,xx,yy,w,r);done++;
+      }
+    }
     if(compact.matches){
-      // A short, reserved crochet strip directly beneath the glass keeps every prop visible on phones.
-      const y=g.bottom+11, W=root.width;
-      const narrow=W<470;
-      if(narrow){
-        const row1=y+33,row2=y+96;
-        [['biscuit',.11,.17],['coffee',.33,.22],['warning',.60,.23],['wrapper',.85,.20]].forEach(([id,x,w])=>placed.push(put(id,W*x,row1,Math.min(92,W*w),root)));
-        [['knife',.18,.28],['truffle',.51,.17],['note',.79,.29]].forEach(([id,x,w])=>placed.push(put(id,W*x,row2,Math.min(112,W*w),root)));
-      }else{
-        const xs=[.07,.21,.36,.52,.66,.78,.91];
-        ['biscuit','coffee','knife','warning','wrapper','truffle','note'].forEach((id,i)=>placed.push(put(id,W*xs[i],y+56+(i%3-1)*14,Math.min(i===2||i===6?110:92,W*(i===2||i===6?.145:.12)),root)));
-      }
-      cluster(svg,r,root,W*.48,y+60,W*.48,65,60,[...blocked,...placed],.83);
-      links.forEach((p,i)=>{if(i%2===0)cluster(svg,r,root,p.x+p.w*.5,p.bottom+7,p.w*.68,18,5,[...blocked,...placed],.68)});
-    }else{
-      const L=g.x,R=root.width-g.right,S=Math.min(1.12,root.width/1120);
-      const lx=L*.52,rx=g.right+R*.50;
-      const y=g.y,h=g.h;
-      // Biscuit and coffee at the start of the trail; a long sticky knife points back toward the feast.
-      placed.push(put('biscuit',lx*.92,y+h*.08,Math.min(L*.65,87*S),root));
-      placed.push(put('coffee',lx*1.06,y+h*.43,Math.min(L*.82,139*S),root));
-      placed.push(put('knife',lx*.95,y+h*.83,Math.min(L*.87,151*S),root));
-      // Forbidden chocolate, discarded gold, and the evidence left by the witnesses.
-      placed.push(put('warning',rx,y+h*.05,Math.min(R*.83,140*S),root));
-      placed.push(put('wrapper',rx-R*.09,y+h*.39,Math.min(R*.78,126*S),root));
-      placed.push(put('truffle',rx+R*.18,y+h*.56,Math.min(R*.43,65*S),root));
-      placed.push(put('note',rx,y+h*.89,Math.min(R*.9,154*S),root));
+      const y=g.bottom+11, narrow=W<470;
+      // Two genuinely separated objects up on the blanket above the title, not a row of seven below it.
+      const upperKnife=put('knife',left+W*.23,topY,Math.min(106,W*.25),root);
+      const upperNote=put('warning',left+W*.79,topY+5,Math.min(92,W*.23),root);
+      placed.push(upperKnife,upperNote);
+      const biscuitSpot=put('biscuit',left+W*.13,y+30,Math.min(79,W*.20),root);
+      placed.push(biscuitSpot);
+      placed.push(put('coffee',left+W*.45,y+47,Math.min(106,W*.25),root));
+      placed.push(put('wrapper',left+W*.84,y+35,Math.min(97,W*.23),root));
+      placed.push(put('truffle',left+W*.69,y+(narrow?95:83),Math.min(55,W*.13),root));
+      placed.push(put('note',left+W*.34,y+(narrow?110:91),Math.min(118,W*.29),root));
       const obstacles=[...blocked,...placed];
-      // Heavy concentrations around the bitten biscuit, coffee and wrapper, then the escape trail.
-      cluster(svg,r,root,lx,y+h*.18,L*.62,h*.25,37,obstacles);
-      cluster(svg,r,root,rx,y+h*.48,R*.65,h*.34,36,obstacles);
-      cluster(svg,r,root,lx,y+h*.79,L*.58,h*.25,24,obstacles);
-      cluster(svg,r,root,rx,y+h*.87,R*.62,h*.22,19,obstacles);
-      const first=links[0];if(first){
-        const x0=lx,y0=y+h*.04,x1=first.x+first.w*.5,y1=first.bottom+8;
-        for(let k=0;k<10;k++){const t=k/9;cluster(svg,r,root,x0+(x1-x0)*t-18*Math.sin(Math.PI*t),y0+(y1-y0)*t,18,13,4,obstacles,.85)}
-      }
-      links.forEach((p,i)=>{if(i%2===0)cluster(svg,r,root,p.x+p.w*.5,p.bottom+8,p.w*.75,25,9,obstacles,.83)});
-      cluster(svg,r,root,brand.x+brand.w*.08,brand.bottom+7,70,27,12,obstacles,.82);
-      cluster(svg,r,root,brand.x+brand.w*.91,brand.bottom+7,66,25,9,obstacles,.8);
+      // Let photographic crumbs tuck beneath the biscuit's irregular silhouette.
+      const aroundBiscuit=[...blocked,...placed.filter(p=>p!==biscuitSpot)];
+      messy(biscuitSpot.cx+12,biscuitSpot.cy+13,15,9,31,aroundBiscuit,.85);
+      messy(biscuitSpot.cx-18,biscuitSpot.cy-9,12,12,12,aroundBiscuit,.8);
+      messy(upperKnife.cx+upperKnife.w*.40,upperKnife.cy+8,18,13,13,obstacles,.75);
+      messy(left+W*.87,y+72,19,19,27,obstacles,.8);
+      messy(left+W*.49,topY+8,W*.13,10,14,obstacles,.7);
+    }else{
+      const S=Math.min(1.12,W/1120);
+      const L=Math.max(70,g.x-left),R=Math.max(70,right-g.right);
+      // The sticky knife is abandoned on the actual upper crochet, above the banner lettering.
+      // The coffee and warning note occupy different ends of this broad work surface.
+      const knife=put('knife',left+W*.15,topY+3,Math.min(151*S,brand.y*1.16),root);
+      const biscuitSpot=put('biscuit',left+W*.43,topY+7,Math.min(88*S,brand.y*.85),root);
+      const warning=put('warning',left+W*.80,topY-3,Math.min(128*S,brand.y*1.16),root);
+      const coffee=put('coffee',left+L*.43,g.y+g.h*.38,Math.min(L*.81,137*S),root);
+      const wrapper=put('wrapper',g.right+R*.52,g.y+g.h*.32,Math.min(R*.78,124*S),root);
+      const truffle=put('truffle',g.right+R*.68,g.y+g.h*.63,Math.min(R*.42,65*S),root);
+      const note=put('note',g.right+R*.45,g.y+g.h*.88,Math.min(R*.84,145*S),root);
+      placed.push(knife,biscuitSpot,warning,coffee,wrapper,truffle,note);
+      const obstacles=[...blocked,...placed];
+      const aroundBiscuit=[...blocked,...placed.filter(p=>p!==biscuitSpot)];
+      const bx=biscuitSpot.cx,by=biscuitSpot.cy;
+      // One dense messy spill at the bite, a smaller clump opposite, and distant individual fragments.
+      // There is no circular border, spline, or series of evenly spaced dots around the cookie.
+      messy(bx+19*S,by+13*S,15*S,10*S,41,aroundBiscuit);
+      messy(bx-23*S,by+19*S,10*S,16*S,18,aroundBiscuit,.86);
+      messy(bx+48*S,by-14*S,21*S,12*S,12,aroundBiscuit,.74);
+      messy(bx-61*S,by+25*S,17*S,13*S,7,aroundBiscuit,.71);
+      messy(knife.cx+knife.w*.39,knife.cy+13,19*S,14*S,12,obstacles,.85);
+      messy(wrapper.cx-16,wrapper.cy+22,22*S,25*S,30,obstacles);
+      messy(truffle.cx+12,truffle.cy+17,16*S,16*S,14,obstacles,.83);
+      messy(coffee.cx-15,coffee.cy+22,26*S,21*S,19,obstacles,.81);
+      messy(left+W*.64,topY+5,32*S,18*S,13,obstacles,.75);
+      // Stray crumbs on the edges of the blanket; avoid mirror symmetry and navigation labels.
+      messy(left+6,brand.y+brand.h*.32,24,55,14,obstacles,.8);
+      messy(right-8,brand.y+brand.h*.71,23,44,11,obstacles,.72);
+      messy(left+W*.23,brand.bottom+8,44,16,9,obstacles,.72);
+      messy(left+W*.73,brand.bottom+5,38,13,6,obstacles,.65);
+      links.forEach((p,i)=>{if([0,3,6].includes(i))messy(p.x+p.w*(.25+r()*.5),p.bottom+8,23,11,4+i%3,obstacles,.72)});
     }
     // A few fugitives elsewhere on the homepage: gutters and actual gaps, never over copy or controls.
     const mr=main.getBoundingClientRect();if(!mr.width||!mr.height)return;
@@ -132,7 +161,7 @@
   glass.addEventListener('load',schedule);glass.addEventListener('error',()=>{scene.hidden=true});
   props.forEach(p=>{p.node.addEventListener('load',schedule);p.node.addEventListener('error',()=>{p.node.hidden=true})});
   new MutationObserver(schedule).observe(nav,{childList:true,subtree:true,attributes:true,attributeFilter:['class','aria-current']});
-  if(typeof ResizeObserver==='function'){const ro=new ResizeObserver(schedule);ro.observe(wrap);ro.observe(main);ro.observe(glass);ro.observe(nav)}
+  if(typeof ResizeObserver==='function'){const ro=new ResizeObserver(schedule);ro.observe(header);ro.observe(wrap);ro.observe(main);ro.observe(glass);ro.observe(nav)}
   window.addEventListener('resize',schedule,{passive:true});window.addEventListener('load',schedule,{once:true});forced.addEventListener('change',schedule);compact.addEventListener('change',schedule);nav.addEventListener('transitionend',schedule);
   schedule();
 })();
