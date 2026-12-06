@@ -258,3 +258,7 @@ footer::before{height:calc(.55 * var(--snug-inch));background-size:auto 100%}
 .workbench-home header>.vertical-jelly-knife{position:absolute;display:block;z-index:2;pointer-events:none;width:var(--vertical-knife-length,min(96vw,calc(18 * var(--snug-inch))));max-width:none;height:auto;left:var(--vertical-knife-center-x,100px);top:var(--vertical-knife-center-y,400px);margin:0;transform:translate(-50%,-50%) rotate(90deg);transform-origin:center;filter:drop-shadow(0 1px .6px #10050aee) drop-shadow(1px 2px 1.3px #14070cbb) drop-shadow(2px 3px 2.5px #14070c77)}
 .workbench-home header>.vertical-jelly-knife[hidden]{display:none}
 @media(forced-colors:active){.workbench-home header>.vertical-jelly-knife{display:none}}
+
+/* Place the existing large library invitation immediately below the menu. */
+.workbench-home header>.wrap>nav{order:-2}
+.workbench-home header>.wrap>.header-library-invitation{order:-1}
