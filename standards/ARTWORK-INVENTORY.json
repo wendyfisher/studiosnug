@@ -1,12 +1,42 @@
 {
-  "baseline_commit": "31df1c3fe07ca4c702fe783400e937122786c012",
-  "scope": "All tracked images through the approved teacup rabbit CTA archive; excludes future additions",
-  "count": 226,
+  "baseline_commit": "d6664e3e2873082cf28a808097fffe8a25f38f23",
+  "scope": "All tracked raster and SVG image paths in the audited Studio Snug repository, including unused originals, archived variants, reference boards, puppet photos, materials, UI art, and personal portrait.",
+  "count": 243,
   "images": [
     {
       "path": "assets/characters/archive/2026-12-05-family-portrait-approved.webp",
       "bytes": 621296,
       "git_blob": "1df40745733d9e152869cdb6602ab2274203b051"
+    },
+    {
+      "path": "assets/characters/archive/2026-12-05-family-portrait-six-cast-v2.webp",
+      "bytes": 684482,
+      "git_blob": "90a3d858edf667f84166fa542df69aea7a729b44"
+    },
+    {
+      "path": "assets/characters/house-monster/house-critter-concept.webp",
+      "bytes": 407538,
+      "git_blob": "a9986a15ad5403205ecc02d21bf87d4f155796fd"
+    },
+    {
+      "path": "assets/characters/house-monster/house-critter-portrait.webp",
+      "bytes": 131334,
+      "git_blob": "7342b04a805e5a5464cb720307deff6853e4d788"
+    },
+    {
+      "path": "assets/characters/house-monster/house-critter-poses.webp",
+      "bytes": 568196,
+      "git_blob": "4b2ea085ca69334174fdea717eae1952a32516da"
+    },
+    {
+      "path": "assets/characters/house-monster/house-critter-reference.webp",
+      "bytes": 556836,
+      "git_blob": "4aff53194497734f4723ecdd86e4d98589012d54"
+    },
+    {
+      "path": "assets/characters/house-monster/house-critter-turnaround.webp",
+      "bytes": 382720,
+      "git_blob": "0f8665816d674831db7b5bb2a713c14ef6ff4648"
     },
     {
       "path": "assets/characters/house-monster/house-portrait.webp",
@@ -102,6 +132,11 @@
       "path": "assets/characters/studio-snug-emblem.webp",
       "bytes": 161566,
       "git_blob": "cb8391cafc3672a77e01d0d58aa12b77d99ee904"
+    },
+    {
+      "path": "assets/characters/studio-snug-family-portrait-v2.webp",
+      "bytes": 684482,
+      "git_blob": "90a3d858edf667f84166fa542df69aea7a729b44"
     },
     {
       "path": "assets/characters/studio-snug-family-portrait.webp",
@@ -454,9 +489,19 @@
       "git_blob": "7c32b998464f78074e714a1dda9d80575285e266"
     },
     {
+      "path": "assets/materials/hearth/official-stained-glass-tagline.webp",
+      "bytes": 573398,
+      "git_blob": "96aefa3a12c685df0d381523822781431434fdec"
+    },
+    {
       "path": "assets/materials/hearth/playable-ways-to-flourish.webp",
       "bytes": 423072,
       "git_blob": "68a3431c305dc80ad7db2c9f5d0e090eeb2a60a4"
+    },
+    {
+      "path": "assets/materials/hearth/timber-box-lettering.webp",
+      "bytes": 305704,
+      "git_blob": "7f9103b78ed87ede96489531ef1e7d86d3275009"
     },
     {
       "path": "assets/materials/hearth/yarn-border.webp",
@@ -989,6 +1034,41 @@
       "git_blob": "d4d077f52947e7ea5b40bb521ca50fe26894148c"
     },
     {
+      "path": "assets/materials/shelves/game-stash-v2-adulting.webp",
+      "bytes": 80646,
+      "git_blob": "0cb1b14460a7c36fbdc4907c84c9ddc76ff7a128"
+    },
+    {
+      "path": "assets/materials/shelves/game-stash-v2-arts.webp",
+      "bytes": 86532,
+      "git_blob": "88cb1835b30bde5ea00dcde6ba3df4d4c64baaed"
+    },
+    {
+      "path": "assets/materials/shelves/game-stash-v2-fringe.webp",
+      "bytes": 83206,
+      "git_blob": "53da01e816e12771ca2b7bd9aded58e4ad4c8dd3"
+    },
+    {
+      "path": "assets/materials/shelves/game-stash-v2-header.webp",
+      "bytes": 244824,
+      "git_blob": "1bebdfad57c00585f6d84d28fd294fe9dd976179"
+    },
+    {
+      "path": "assets/materials/shelves/game-stash-v2-tongues.webp",
+      "bytes": 86088,
+      "git_blob": "568db049707fcf49bbcb7fc5e2e56ca4bc71fd16"
+    },
+    {
+      "path": "assets/materials/shelves/game-stash-v2-witchery.webp",
+      "bytes": 103846,
+      "git_blob": "659be1dc69650b95ad65b32ef6a07153b0457c4e"
+    },
+    {
+      "path": "assets/materials/shelves/game-stash.webp",
+      "bytes": 749506,
+      "git_blob": "07e826d9c046bd2d68408bee8abc80e581fb8281"
+    },
+    {
       "path": "assets/materials/shelves/tongues-dialects-owl-puppet.webp",
       "bytes": 165602,
       "git_blob": "277b851d29574d89527532dddbaac1b05183a1e4"
@@ -1042,6 +1122,11 @@
       "path": "assets/materials/wooden-frames/woodland-root.webp",
       "bytes": 100364,
       "git_blob": "1d32fe73698ee766af33fd875f0d336a030b5bc7"
+    },
+    {
+      "path": "assets/people/wendy-wiseman-fisher-headshot.webp",
+      "bytes": 236064,
+      "git_blob": "27805d43e2bd1a59e72806b798b1be4794bdc5ee"
     },
     {
       "path": "assets/reference-archive/2026-12-05/divider-01-monster-seam.webp",
