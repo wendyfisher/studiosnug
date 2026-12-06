@@ -153,3 +153,12 @@ footer::before{height:calc(.55 * var(--snug-inch));background-size:auto 100%}
 .workbench-home .home-page .hero-photo.duo-badge.family-portrait{width:min(100%,var(--knife-portrait-width,calc(12 * var(--snug-inch))));max-width:none}
 @media(min-width:1050px){.workbench-home .home-page .puppet-hero{grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr)}}
 @media(max-width:680px){.workbench-home .home-page .hero-photo.duo-badge.family-portrait{width:min(94%,var(--knife-portrait-width,calc(12 * var(--snug-inch))))}}
+
+/* Round one: existing game invitation precedes atmosphere, in DOM and visual order. */
+.workbench-home .home-page .puppet-hero>.game-introduction{display:flex;flex-direction:column;align-items:stretch;justify-content:center;gap:clamp(12px,2vw,24px)}
+.workbench-home .home-page .game-introduction>.hero-cta-center{position:relative;z-index:4;width:100%;margin:0;text-align:center}
+.workbench-home .home-page .workshop-story{position:relative;z-index:1;width:min(100%,calc(14 * var(--snug-inch)));margin:clamp(20px,4vw,48px) auto;display:flex;flex-direction:column;align-items:center;gap:clamp(12px,2vw,24px)}
+.workbench-home .home-page .workshop-story .opening-lettering{margin:0 auto}
+.workbench-home .home-page .workshop-story .magick-parchment{margin-top:0!important}
+@media(min-width:681px){.workbench-home .home-page .puppet-hero{grid-template-rows:auto}.workbench-home .home-page .puppet-hero>.game-introduction,.workbench-home .home-page .puppet-hero>.family-portrait{grid-row:1}}
+@media(max-width:680px){.workbench-home .home-page .workshop-story{max-width:100%}}

@@ -116,7 +116,7 @@
     // A few fugitives elsewhere on the homepage: gutters and actual gaps, never over copy or controls.
     const mr=main.getBoundingClientRect();if(!mr.width||!mr.height)return;
     canvas(extra,mr.width,mr.height);
-    const protectedAreas=[...main.querySelectorAll('.menagerie-eyebrow,.hero-copy:not(.hero-cta-center),.family-portrait,.explore-library-cta,.library-charm-divider,.leash-assemblage,.closing-monster-seam')].map(e=>bounds(e,mr));
+    const protectedAreas=[...main.querySelectorAll('.menagerie-eyebrow,.hero-copy:not(.hero-cta-center),.workshop-story,.family-portrait,.explore-library-cta,.library-charm-divider,.leash-assemblage,.closing-monster-seam')].map(e=>bounds(e,mr));
     const r2=rng(52619), mobile=compact.matches;
     const edge=mobile?12:Math.min(48,mr.width*.055);
     [.06,.19,.35,.48,.67,.82,.95].forEach((t,i)=>{
