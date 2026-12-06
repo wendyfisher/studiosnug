@@ -19,7 +19,7 @@ assert.ok(html.includes('rel="canonical" href="'+detail+'"')); assert.ok(html.in
 const runtime=read('library/nazar/play/index.html'); assert.ok(runtime.includes('<title>'+title+'</title>')); assert.ok(!runtime.includes('__CF$cv$params'));
 for(const [s,type] of [[html,'VideoGame'],[listing,'ItemList']]){
  const raw=s.match(/<script type="application\/ld\+json">(.*?)<\/script>/s); assert.ok(raw);
- const data=JSON.parse(raw[1]), items=data['@graph']??[data], item=items.find(x=>x['@type']===type);
+ const data=JSON.parse(raw[1]), items=data['@graph']??[data], item=items.find(x=>[].concat(x['@type']).includes(type));
  assert.ok(item); if(type==='VideoGame')assert.equal(item.name,title);else assert.ok(item.itemListElement.some(x=>x.name===title&&x.url===detail));
 }
 assert.ok(read('sitemap.xml').includes('<loc>'+detail+'</loc>'));
