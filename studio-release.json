@@ -92,7 +92,7 @@
   "familyPortrait": "Enlarge original family portrait from eight to twelve nominal virtual inches, target two-thirds of rendered knife width, preserve aspect ratio and frame, allow slightly wider portrait column on wide screens.",
   "homeOrder": "Round one: existing educational headline and game library CTA precede family portrait in DOM, side by side on desktop; copper, parchment, timber lettering follow; garland, secret seam and fortune footer preserved. No new artwork or physical scale changes.",
   "homeMischief": "Fit existing biscuit, crumbs, chocolate wrapper, truffle and warning, and note into open header space using rotated collision rectangles and a protected banner/menu/CTA clearance margin. Keep linked chocolate story together, note left, biscuit near knife. Spill to compact lower islands only when full-sized props cannot fit. Garland and fortune footer preserved; remove empty old seam footprint. Banner geometry unchanged.",
-  "playNazar": "Removed direct Nazar badge and its accompanying caption from homepage only. Artwork and game remain in repository; game library links unchanged.",
+  "playNazar": "Removed direct Urdu Picture Matching Game badge and its accompanying caption from homepage only. Artwork and game remain in repository; game library links unchanged.",
   "homeNavigation": "Games first in DOM and own centered row, original game plaque at approved scale with visible Play games label and soft local illumination. Remaining seven original links grouped below; Home current-page pumpkin nest retained. Homepage only.",
   "headerInvitation": "Studio Snug banner immediately follows Explore the Game Library patch in DOM and visual order. Existing knife and seam artwork, menu, heading and library animation preserved.",
   "menuFirst": "Move existing homepage navigation to first position in DOM and flex layout; preserve menu grouping, knife, banner, animated game-library invitation and all other artwork.",
@@ -104,5 +104,12 @@
   "artRedistribution": "Games receives stained glass, Jelly copper sign and timber invitation; About receives framed family portrait and charcoal magick parchment. Home keeps educational title, knife, navigation, banner, library CTA, secret seam, all five caper props, garland and fortune cookie. Caper uses banner rather than relocated stained glass as its readiness anchor; biscuit joins chocolate island. Original images unchanged.",
   "knifeAngle": "Reduce leftward tilt from 18 to 4 degrees, preserving length, top-edge clearance and other objects. No other arrangement changes.",
   "workbenchFinish": "Bring original charm garland into the header below the unchanged banner, shorter and diagonally tilted. Compact fortune-cookie scene at lower right of center and reduced maker label lower left, both original support links retained. Remove old invisible layout space from flow but keep calibration geometry; reserve only actual visible knife depth. Caper collision checks include garland; fallback islands share a row when possible. Homepage only.",
-  "theatre": "Homepage only: three stronger amber lamplight pools, original rabbit silhouette looming from left and mirrored claw shadow from bottom left, subtle slow flame variation, feathered contrast pools beneath current lettering, material-specific hover reactions on visible original artwork and native links. Preserve all artwork, positioning and links; additive transforms, passive decorative pointer hit testing, reduced motion and forced-colors support."
+  "theatre": "Homepage only: three stronger amber lamplight pools, original rabbit silhouette looming from left and mirrored claw shadow from bottom left, subtle slow flame variation, feathered contrast pools beneath current lettering, material-specific hover reactions on visible original artwork and native links. Preserve all artwork, positioning and links; additive transforms, passive decorative pointer hit testing, reduced motion and forced-colors support.",
+  "urduPictureMatchingGame": {
+    "displayName": "Urdu Picture Matching Game",
+    "stableId": "nazar",
+    "detailPath": "/library/nazar/",
+    "playUrl": "https://nazar-urdu-picture-studio.mshathvri.chatgpt.site/",
+    "scope": "Studio Snug catalog and detail page; external runtime title managed separately"
+  }
 }

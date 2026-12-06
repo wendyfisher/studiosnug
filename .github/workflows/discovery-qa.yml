@@ -15,4 +15,5 @@ jobs:
         with:
           node-version: '22'
       - run: node --check catalog.js
+      - run: node scripts/check-urdu-picture-matching.mjs
       - run: node scripts/discovery.mjs --check

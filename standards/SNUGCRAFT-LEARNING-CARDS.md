@@ -1,6 +1,6 @@
 # Snugcraft — learning-card art direction
 **Studio Snug · approved nine-craft vocabulary · 2026-12-06**
-Companion to [The Handmade World](HANDMADE-WORLD.md) and [Puppet Gothic Visual Bible](PUPPET-GOTHIC-VISUAL-BIBLE.md). Snugcraft is the lightweight learning-illustration subsystem, not a replacement for approved characters, interfaces or existing website art. See [reference boards](../assets/materials/snugcraft/README.md), [Chordle](CHORDLE-SNUGCRAFT.md) and [Nazar](NAZAR-SNUGCRAFT.md).
+Companion to [The Handmade World](HANDMADE-WORLD.md) and [Puppet Gothic Visual Bible](PUPPET-GOTHIC-VISUAL-BIBLE.md). Snugcraft is the lightweight learning-illustration subsystem, not a replacement for approved characters, interfaces or existing website art. See [reference boards](../assets/materials/snugcraft/README.md), [Chordle](CHORDLE-SNUGCRAFT.md) and [Urdu Picture Matching Game](NAZAR-SNUGCRAFT.md).
 
 ## Governing illusion
 Everything in the illustrated world is handmade by its inhabitants. Physical texture is convincing, construction is imperfect, objects are legible and instructional meaning is exact. No generic polished cartoon UI, stock-photo scenery, real-world manufactured backdrop or simulated plastic sheen. Preserve coherent camera perspective and warm upper-left illumination, while keeping learning targets sufficiently bright and contrasty. A little glue, exposed thread, thumbtack, worn paint, tape or jam belongs at a plausible joint or contact point, never obscuring an answer.

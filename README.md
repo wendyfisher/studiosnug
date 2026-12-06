@@ -1,5 +1,5 @@
 # Studio Snug
-Static site. Add approved game builds to games/<slug>/index.html and update games.json. Keep IDs, permanent URLs and game save keys stable. Nazar currently links to its existing external build; other games are listed as forthcoming. Never commit secrets or personal data. Cloudflare deploys main. BRAND.md records character and style rules.
+Static site. Add approved game builds to games/<slug>/index.html and update games.json. Keep IDs, permanent URLs and game save keys stable. Urdu Picture Matching Game currently links to its existing external build; other games are listed as forthcoming. Never commit secrets or personal data. Cloudflare deploys main. BRAND.md records character and style rules.
 
 ## Voluntary support
 Official Ko-fi profile: https://ko-fi.com/studiosnug. Shared footer and support page link directly to Ko-fi. No payment credentials, webhook secrets, external donation scripts or payment handling in the static site. The official storefront is https://ko-fi.com/studiosnug/shop; individual product availability is determined by Ko-fi. New games may include a nonintrusive voluntary support link; never gate free game access behind a donation.

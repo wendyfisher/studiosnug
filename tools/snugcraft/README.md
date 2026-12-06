@@ -1,8 +1,8 @@
 # Snugcraft Engine & Workshop 0.2
 
-**Status:** internal engineering prototype, December 6, 2026. Working offline illustration engine and development workshop. Not a released learning game or an approved photorealistic replacement for existing art. No Nazar or Chordle runtime changes. The art consists of textured 2D vector shapes and authored poses; graduate to photographed-looking layered cutouts as art is approved.
+**Status:** internal engineering prototype, December 6, 2026. Working offline illustration engine and development workshop. Not a released learning game or an approved photorealistic replacement for existing art. No Urdu Picture Matching Game or Chordle runtime changes. The art consists of textured 2D vector shapes and authored poses; graduate to photographed-looking layered cutouts as art is approved.
 
-Follow [Snugcraft learning-card art direction](../../standards/SNUGCRAFT-LEARNING-CARDS.md), [Handmade World](../../standards/HANDMADE-WORLD.md), [Nazar](../../standards/NAZAR-SNUGCRAFT.md), and [Chordle](../../standards/CHORDLE-SNUGCRAFT.md). Reference source: [nine craft families](../../assets/materials/snugcraft/README.md). All textures are derived from AI-generated photorealistic reference boards, not actual photographs. The approved monster portraits are untouched. Prototype actors are anonymous fabric dolls, not new canonical character designs.
+Follow [Snugcraft learning-card art direction](../../standards/SNUGCRAFT-LEARNING-CARDS.md), [Handmade World](../../standards/HANDMADE-WORLD.md), [Urdu Picture Matching Game](../../standards/NAZAR-SNUGCRAFT.md), and [Chordle](../../standards/CHORDLE-SNUGCRAFT.md). Reference source: [nine craft families](../../assets/materials/snugcraft/README.md). All textures are derived from AI-generated photorealistic reference boards, not actual photographs. The approved monster portraits are untouched. Prototype actors are anonymous fabric dolls, not new canonical character designs.
 
 ## Run and rebuild
 
