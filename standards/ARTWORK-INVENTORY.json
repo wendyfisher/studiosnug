@@ -1,7 +1,7 @@
 {
   "baseline_commit": "d6664e3e2873082cf28a808097fffe8a25f38f23",
-  "scope": "All tracked raster and SVG image paths in the audited Studio Snug repository, including unused originals, archived variants, reference boards, puppet photos, materials, UI art, and personal portrait.",
-  "count": 243,
+  "scope": "All tracked raster and SVG image paths in the audited Studio Snug repository, including unused originals, archived variants, reference boards, puppet photos, materials, UI art, and personal portrait. Includes the eight Menagerie's Larder mischief cutouts and both original source/reference images (2026-12-05).",
+  "count": 253,
   "images": [
     {
       "path": "assets/characters/archive/2026-12-05-family-portrait-approved.webp",
@@ -742,6 +742,56 @@
       "path": "assets/materials/memes/reaction-library/temmie-dawg/temmie-squish-face.webp",
       "bytes": 51280,
       "git_blob": "07a3e3f2da9ee7e0393d93042832e352b253d50e"
+    },
+    {
+      "path": "assets/materials/mischief/archive/approved-reference.png",
+      "bytes": 2604391,
+      "git_blob": "04f7de6a6f004d4ae78461b721b28b36b2c14d69"
+    },
+    {
+      "path": "assets/materials/mischief/archive/prop-sheet.png",
+      "bytes": 1809722,
+      "git_blob": "1ebb3f633535f3bf07d627772bc89b47350f8bfe"
+    },
+    {
+      "path": "assets/materials/mischief/biscuit-crumbs.webp",
+      "bytes": 40692,
+      "git_blob": "7a154f6cc02e46c9e661d3bd8d843d56639b1d8d"
+    },
+    {
+      "path": "assets/materials/mischief/bitten-biscuit.webp",
+      "bytes": 54298,
+      "git_blob": "bf6a2558a3e0d50977b977cb1ee3291dba7eb130"
+    },
+    {
+      "path": "assets/materials/mischief/bitten-truffle.webp",
+      "bytes": 48878,
+      "git_blob": "2f8aa2a74ea6ca726681a127dc6cec28624faf31"
+    },
+    {
+      "path": "assets/materials/mischief/emergencies-only.webp",
+      "bytes": 63618,
+      "git_blob": "536b4683a2951ca55eabbba25dd8ac7614b52351"
+    },
+    {
+      "path": "assets/materials/mischief/gold-wrapper.webp",
+      "bytes": 55142,
+      "git_blob": "1a8eab172919d9ba72fa347102454ffb357bc2a6"
+    },
+    {
+      "path": "assets/materials/mischief/hes-doing-it-again.webp",
+      "bytes": 80276,
+      "git_blob": "71f275cd3d39234a85be6e70bf440d7271a048af"
+    },
+    {
+      "path": "assets/materials/mischief/jam-knife.webp",
+      "bytes": 33106,
+      "git_blob": "b4d1dc6dd3eb1d046e87e5e0ff3b592e2a453428"
+    },
+    {
+      "path": "assets/materials/mischief/nearly-empty-coffee.webp",
+      "bytes": 53186,
+      "git_blob": "56ff49aa0016ef2dbb160307d2f6b718863b167d"
     },
     {
       "path": "assets/materials/navigation-nests/about.webp",
