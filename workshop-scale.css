@@ -243,3 +243,11 @@ footer::before{height:calc(.55 * var(--snug-inch));background-size:auto 100%}
 @media(min-width:681px){.workbench-home header .restored-knife-tableau .educational-title{width:min(28%,calc(6 * var(--snug-inch)));margin-left:0;margin-bottom:0}}
 @media(max-width:680px){.workbench-home header>.wrap>.restored-knife-tableau{padding:0}.workbench-home header .restored-knife-tableau .educational-title{width:min(42%,calc(6 * var(--snug-inch)));transform:rotate(-9deg);margin-left:3%}}
 @media(forced-colors:active){.workbench-home header .restored-knife-tableau .educational-title{width:100%;transform:none;margin:0;padding:0}.workbench-home header .restored-knife-tableau .educational-title img{display:none}}
+
+/* Preserve the old footprint exactly, while moving the sole interactive seam to the upper right. */
+.workbench-home .seam-position-spacer{visibility:hidden;pointer-events:none!important}
+.workbench-home header .restored-knife-tableau .upper-vertical-seam{position:absolute;z-index:3;top:var(--vertical-seam-top,0px);right:0;margin:0;width:var(--vertical-seam-thickness,44px);height:var(--vertical-seam-length,120px);min-width:0;min-height:0;transform:none;border-radius:8px;overflow:visible}
+.workbench-home header .upper-vertical-seam img{position:absolute;top:50%;left:50%;width:var(--vertical-seam-length,120px);max-width:none;height:auto;transform:translate(-50%,-50%) rotate(90deg);transform-origin:center}
+.workbench-home header .upper-vertical-seam:is(:hover,:focus-visible) img{animation:none;transform:translate(-50%,-50%) rotate(90deg);filter:brightness(1.1) drop-shadow(1px 3px 2px #18070bd9)}
+.workbench-home header .upper-vertical-seam.seam-missing{width:auto;max-width:130px;height:auto}
+@media(forced-colors:active){.workbench-home header .upper-vertical-seam{width:auto;height:auto;max-width:130px;transform:none}.workbench-home header .upper-vertical-seam img{display:none}}

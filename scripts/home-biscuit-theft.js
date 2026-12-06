@@ -155,3 +155,27 @@
   window.addEventListener('resize',schedule,{passive:true});window.addEventListener('load',schedule,{once:true});forced.addEventListener('change',schedule);compact.addEventListener('change',schedule);nav.addEventListener('transitionend',schedule);
   schedule();
 })();
+
+/* Independent, out-of-flow seam positioning. Never resize or move any neighboring object. */
+(() => {
+ const tableau=document.querySelector('.restored-knife-tableau'), seam=tableau?.querySelector('.upper-vertical-seam'), knife=tableau?.querySelector('.horizontal-jam-knife img'), patch=tableau?.querySelector('.educational-title');
+ if(!seam||!knife||!patch)return;
+ const aspect=1600/533;
+ function position(){
+   const t=tableau.getBoundingClientRect(),k=knife.getBoundingClientRect(),p=patch.getBoundingClientRect();
+   if(!t.width||!k.width)return;
+   const gap=8, desired=k.width*4.5/8;
+   const rightGutter=Math.max(0,t.right-k.right-gap);
+   const upperHeight=Math.max(0,k.top-t.top-gap);
+   const upperWidth=Math.max(0,t.right-p.right-gap);
+   const sideLength=Math.min(desired,rightGutter*aspect,Math.max(0,t.height-gap));
+   const aboveLength=Math.min(desired,upperHeight,upperWidth*aspect);
+   const useSide=sideLength>=aboveLength;
+   const length=Math.max(1,useSide?sideLength:aboveLength);
+   seam.style.setProperty('--vertical-seam-length',length+'px');
+   seam.style.setProperty('--vertical-seam-thickness',(length/aspect)+'px');
+   seam.style.setProperty('--vertical-seam-top',(useSide?Math.max(0,k.top-t.top-Math.max(0,length-k.height)/2):0)+'px');
+ }
+ if(typeof ResizeObserver==='function'){const ro=new ResizeObserver(position);[tableau,knife,patch].forEach(e=>ro.observe(e))}
+ knife.addEventListener('load',position);window.addEventListener('resize',position,{passive:true});window.addEventListener('load',position,{once:true});position();
+})();
