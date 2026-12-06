@@ -17,7 +17,6 @@
   const props=[
     ['biscuit',391,332,biscuit,29],
     ['coffee',463,371,null,9,'nearly-empty-coffee'],
-    ['knife',426,374,null,-34,'jam-knife'],
     ['warning',419,326,null,23,'emergencies-only'],
     ['wrapper',381,337,null,19,'gold-wrapper'],
     ['truffle',349,335,null,-13,'bitten-truffle'],
@@ -89,7 +88,8 @@
     const links=[...nav.querySelectorAll('a')].map(a=>bounds(a,root));
     const title=wrap.querySelector('.stuffed-banner-letters');
     const brand=title?bounds(title,root):bounds(wrap.querySelector('.brand'),root);
-    const blocked=[g,brand,...links];
+    const knifeRow=wrap.querySelector('.horizontal-jam-knife');
+    const blocked=[g,brand,...links,...(knifeRow&&!knifeRow.hidden?[bounds(knifeRow,root)]:[])];
     const left=frame.x,right=frame.right,W=frame.w;
     const topY=Math.max(24,brand.y*.48);
     // Irregular crumb islands, not rows, arcs or equally spaced breadcrumb paths.
@@ -107,10 +107,9 @@
     if(compact.matches){
       const y=g.bottom+11, narrow=W<470;
       // Mobile: a low diagonal knife, a high biscuit and a crooked note at the other edge.
-      const upperKnife=putFraming('knife',left+W*.055,brand.y*.78,Math.min(106,W*.23),root);
       const upperNote=putFraming('warning',right-W*.035,brand.y*.57,Math.min(92,W*.21),root);
       const biscuitSpot=putFraming('biscuit',left+W*.57,brand.y*.24,Math.min(69,W*.15),root);
-      placed.push(upperKnife,upperNote,biscuitSpot);
+      placed.push(upperNote,biscuitSpot);
       placed.push(put('coffee',left+W*.45,y+47,Math.min(106,W*.25),root));
       placed.push(put('wrapper',left+W*.84,y+35,Math.min(97,W*.23),root));
       placed.push(put('truffle',left+W*.69,y+(narrow?95:83),Math.min(55,W*.13),root));
@@ -120,7 +119,6 @@
       const aroundBiscuit=[...blocked,...placed.filter(p=>p!==biscuitSpot)];
       messy(biscuitSpot.cx+12,biscuitSpot.cy+13,15,9,31,aroundBiscuit,.85);
       messy(biscuitSpot.cx-18,biscuitSpot.cy-9,12,12,12,aroundBiscuit,.8);
-      messy(upperKnife.cx+upperKnife.w*.40,upperKnife.cy+8,18,13,13,obstacles,.75);
       messy(left+W*.87,y+72,19,19,27,obstacles,.8);
       messy(left+W*.42,topY+6,W*.11,10,14,obstacles,.7);
     }else{
@@ -128,19 +126,16 @@
       const L=Math.max(70,g.x-left),R=Math.max(70,right-g.right);
       // Accidentally frame the lettering: a low left knife, high off-centre biscuit and mid-height
       // right note. Use the actual outer crochet gutters where available; never align their centres.
-      const knifeWidth=Math.min(151*S,brand.y*1.16);
       const noteWidth=Math.min(128*S,brand.y*1.16);
       const leftGutter=brand.x, rightGutter=root.width-brand.right;
-      const knifeY=leftGutter>knifeWidth*1.15?brand.y+brand.h*.22:brand.y*.88;
       const noteY=rightGutter>noteWidth*1.18?brand.y+brand.h*.06:brand.y*.59;
-      const knife=putFraming('knife',Math.min(left+W*.045,brand.x*.62),knifeY,knifeWidth,root);
       const biscuitSpot=putFraming('biscuit',left+W*.59,brand.y*.19,Math.min(88*S,brand.y*.85),root);
       const warning=putFraming('warning',Math.max(right-W*.025,brand.right+rightGutter*.46),noteY,noteWidth,root);
       const coffee=put('coffee',left+L*.43,g.y+g.h*.38,Math.min(L*.81,137*S),root);
       const wrapper=put('wrapper',g.right+R*.52,g.y+g.h*.32,Math.min(R*.78,124*S),root);
       const truffle=put('truffle',g.right+R*.68,g.y+g.h*.63,Math.min(R*.42,65*S),root);
       const note=put('note',g.right+R*.45,g.y+g.h*.88,Math.min(R*.84,145*S),root);
-      placed.push(knife,biscuitSpot,warning,coffee,wrapper,truffle,note);
+      placed.push(biscuitSpot,warning,coffee,wrapper,truffle,note);
       const obstacles=[...blocked,...placed];
       const aroundBiscuit=[...blocked,...placed.filter(p=>p!==biscuitSpot)];
       const bx=biscuitSpot.cx,by=biscuitSpot.cy;
@@ -150,7 +145,6 @@
       messy(bx-23*S,by+19*S,10*S,16*S,18,aroundBiscuit,.86);
       messy(bx+48*S,by-14*S,21*S,12*S,12,aroundBiscuit,.74);
       messy(bx-61*S,by+25*S,17*S,13*S,7,aroundBiscuit,.71);
-      messy(knife.cx+knife.w*.39,knife.cy+13,19*S,14*S,12,obstacles,.85);
       messy(wrapper.cx-16,wrapper.cy+22,22*S,25*S,30,obstacles);
       messy(truffle.cx+12,truffle.cy+17,16*S,16*S,14,obstacles,.83);
       messy(coffee.cx-15,coffee.cy+22,26*S,21*S,19,obstacles,.81);
