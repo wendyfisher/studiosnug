@@ -1,7 +1,7 @@
 {
   "baseline_commit": "d6664e3e2873082cf28a808097fffe8a25f38f23",
-  "scope": "All tracked raster and SVG image paths in the audited Studio Snug repository, including unused originals, archived variants, reference boards, puppet photos, materials, UI art, and personal portrait. Includes the eight Menagerie's Larder mischief cutouts and both original source/reference images (2026-12-05). Includes the approved Unfinished Experiment transparent menagerie sign; older patch preserved. Includes two shadow-puppetry reference sheets (2026-12-05).",
-  "count": 256,
+  "scope": "All tracked raster and SVG image paths in the audited Studio Snug repository, including unused originals, archived variants, reference boards, puppet photos, materials, UI art, and personal portrait. Includes the eight Menagerie's Larder mischief cutouts and both original source/reference images (2026-12-05). Includes the approved Unfinished Experiment transparent menagerie sign; older patch preserved. Includes two shadow-puppetry reference sheets (2026-12-05). Includes the December 5 coppercraft, oil-paint, bench typography and Jelly character archive (27 reference images).",
+  "count": 283,
   "images": [
     {
       "path": "assets/characters/archive/2026-12-05-family-portrait-approved.webp",
@@ -47,6 +47,21 @@
       "path": "assets/characters/house-monster/house-reference.webp",
       "bytes": 217290,
       "git_blob": "b9647113b9872bd71881550c409f5918d18e9df2"
+    },
+    {
+      "path": "assets/characters/jelly/jelly-alternate-button-eye-study.webp",
+      "bytes": 228688,
+      "git_blob": "c4e2010ce9277317676561fb67e2d68a7e65f5af"
+    },
+    {
+      "path": "assets/characters/jelly/jelly-expression-exploration.webp",
+      "bytes": 212178,
+      "git_blob": "42097bcae1a87299942d7cd1b79d7874cde12ba7"
+    },
+    {
+      "path": "assets/characters/jelly/jelly-turnaround.webp",
+      "bytes": 235618,
+      "git_blob": "cffdd5c5c77ac0aab976bde2a20e0c4444e9fff5"
     },
     {
       "path": "assets/characters/letter-i/archive/2026-12-05-iggy-reference-board-approved.webp",
@@ -232,6 +247,126 @@
       "path": "assets/materials/cloth-edge.svg",
       "bytes": 560,
       "git_blob": "5199eaa1de3dd167fae494ae6b335e1df05f3fba"
+    },
+    {
+      "path": "assets/materials/coppercraft/bench-checkerboard-draft-01.webp",
+      "bytes": 429260,
+      "git_blob": "ef635ef34aa6c3749a9c21538fd266727d03982c"
+    },
+    {
+      "path": "assets/materials/coppercraft/bench-checkerboard-draft-02.webp",
+      "bytes": 355784,
+      "git_blob": "7ab4dc47f8aac7372e6409e94365df7ff1755e17"
+    },
+    {
+      "path": "assets/materials/coppercraft/bench-frontal-01.webp",
+      "bytes": 318190,
+      "git_blob": "a30ccef4f1bee2cc92b8033e9d847b0146458b8d"
+    },
+    {
+      "path": "assets/materials/coppercraft/bench-frontal-02.webp",
+      "bytes": 307116,
+      "git_blob": "e03bb6964476389fe4438a0817d8c2a67ba80fe0"
+    },
+    {
+      "path": "assets/materials/coppercraft/bench-frontal-03.webp",
+      "bytes": 332828,
+      "git_blob": "069ce154998d9f9e36f3db01e71b3ed1eb7954d9"
+    },
+    {
+      "path": "assets/materials/coppercraft/bench-frontal-04.webp",
+      "bytes": 295476,
+      "git_blob": "88123725e547d1e2da147d61682e8c46ecb49192"
+    },
+    {
+      "path": "assets/materials/coppercraft/bench-frontal-05.webp",
+      "bytes": 352440,
+      "git_blob": "5dab1cdf960dcd17b0bf84d91e959fdb615e4b61"
+    },
+    {
+      "path": "assets/materials/coppercraft/bench-frontal-06.webp",
+      "bytes": 417982,
+      "git_blob": "9e2f186631d94bbd6c862bb6218ab6677295f522"
+    },
+    {
+      "path": "assets/materials/coppercraft/bench-frontal-07.webp",
+      "bytes": 335906,
+      "git_blob": "5700cb2a7ffa78125fa2906aad7ead34aab5615d"
+    },
+    {
+      "path": "assets/materials/coppercraft/bench-frontal-08.webp",
+      "bytes": 389716,
+      "git_blob": "587af4ccdd80a6cc7008dad65b4630aa33a99754"
+    },
+    {
+      "path": "assets/materials/coppercraft/bench-overhead-01.webp",
+      "bytes": 576930,
+      "git_blob": "d2dec677e9027c8b61d72ba2fdebff6acf26a456"
+    },
+    {
+      "path": "assets/materials/coppercraft/bench-overhead-02.webp",
+      "bytes": 573898,
+      "git_blob": "96f9340c68503f5daf9f65ab216e5c579754cbe5"
+    },
+    {
+      "path": "assets/materials/coppercraft/bench-overhead-03.webp",
+      "bytes": 528102,
+      "git_blob": "609bcb2b3383ab934b93c6140db031a3a662316f"
+    },
+    {
+      "path": "assets/materials/coppercraft/bench-overhead-04-approved-origin.webp",
+      "bytes": 553422,
+      "git_blob": "0c23a7fdaece4fd7c93d236e3e2ea05549d55ffa"
+    },
+    {
+      "path": "assets/materials/coppercraft/bench-overhead-05.webp",
+      "bytes": 507884,
+      "git_blob": "2a050bf9346b56366cec4facc55d38e5e31be5c2"
+    },
+    {
+      "path": "assets/materials/coppercraft/bench-overhead-06.webp",
+      "bytes": 448558,
+      "git_blob": "e05fe054a5875e975aa77fb25e0d37b1e2e478dd"
+    },
+    {
+      "path": "assets/materials/coppercraft/bench-overhead-07.webp",
+      "bytes": 514144,
+      "git_blob": "9e7c4fd2c88e42482714bc1b4a0969097f7e1ea3"
+    },
+    {
+      "path": "assets/materials/coppercraft/bench-transparent-draft.webp",
+      "bytes": 556770,
+      "git_blob": "4fd3f5233e61c3511143e56adab8c80ae04cd08a"
+    },
+    {
+      "path": "assets/materials/coppercraft/copper-material-01.webp",
+      "bytes": 342958,
+      "git_blob": "e1af5db3f4332d7ca8cf9ddd17991e0fdbc1e703"
+    },
+    {
+      "path": "assets/materials/coppercraft/copper-material-02.webp",
+      "bytes": 322610,
+      "git_blob": "c6d850c2784266213d801b4cf85a0cf9aa3730de"
+    },
+    {
+      "path": "assets/materials/coppercraft/copper-material-03.webp",
+      "bytes": 334632,
+      "git_blob": "237168596aad46e70b8f35c94b68caf8417bb521"
+    },
+    {
+      "path": "assets/materials/coppercraft/copper-material-04.webp",
+      "bytes": 368480,
+      "git_blob": "0c35b0ac6ffcd21d6ffbd6d7bcc0b5cdd13c2179"
+    },
+    {
+      "path": "assets/materials/coppercraft/oil-paint-01.webp",
+      "bytes": 385826,
+      "git_blob": "f8d8b908e002a0e30a592a5f05f59ca4eda68baf"
+    },
+    {
+      "path": "assets/materials/coppercraft/oil-paint-02.webp",
+      "bytes": 430944,
+      "git_blob": "97292fec5196586aebf50c836a4ffebd169270f1"
     },
     {
       "path": "assets/materials/crochet-relief.svg",
