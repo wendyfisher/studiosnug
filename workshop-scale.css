@@ -162,3 +162,13 @@ footer::before{height:calc(.55 * var(--snug-inch));background-size:auto 100%}
 .workbench-home .home-page .workshop-story .magick-parchment{margin-top:0!important}
 @media(min-width:681px){.workbench-home .home-page .puppet-hero{grid-template-rows:auto}.workbench-home .home-page .puppet-hero>.game-introduction,.workbench-home .home-page .puppet-hero>.family-portrait{grid-row:1}}
 @media(max-width:680px){.workbench-home .home-page .workshop-story{max-width:100%}}
+
+/* Round two: photographic mischief follows the primary invitation, never masks it. */
+.workbench-home header>.wrap{padding-bottom:0}
+.workbench-home .caper-island{position:relative;width:100%;height:var(--caper-depth,0px);margin:0 auto;pointer-events:none;isolation:isolate}
+.workbench-home .caper-island[hidden]{display:none!important}
+.workbench-home .caper-island>.caper-local{display:block!important;inset:0;overflow:visible}
+.workbench-home .caper-island .biscuit-theft-trail{overflow:hidden}
+.workbench-home .caper-island.caper-chocolate{margin-top:clamp(6px,1vw,16px)}
+.workbench-home .caper-island.caper-lower{margin-top:clamp(4px,1vw,12px)}
+@media(forced-colors:active){.workbench-home .caper-island{display:none!important}}

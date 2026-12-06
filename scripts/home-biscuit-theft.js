@@ -39,6 +39,14 @@
   const ratio={biscuit:3/8,warning:3.5/8,wrapper:2.75/8,truffle:1.5/8,note:4/8};
   const knife=wrap.querySelector('.horizontal-jam-knife img');
   const seam=main.querySelector('.closing-monster-seam');
+  const chocolate=main.querySelector('.caper-chocolate'),lower=main.querySelector('.caper-lower');
+  if(!chocolate||!lower)return;
+  const localLayers=new Map();
+  for(const island of [chocolate,lower]){
+    const layer=document.createElement('div');layer.className='biscuit-theft caper-local';layer.setAttribute('aria-hidden','true');
+    const trail=document.createElementNS(NS,'svg');trail.classList.add('biscuit-theft-trail');layer.append(trail);island.append(layer);localLayers.set(island,{layer,trail});
+  }
+  for(const p of props){if(p.id==='warning'||p.id==='wrapper'||p.id==='truffle')localLayers.get(chocolate).layer.append(p.node);else if(p.id==='note')localLayers.get(lower).layer.append(p.node);}
   function footprint(p,K){
     const w=K*ratio[p.id],h=w*p.h/p.w,a=p.angle*Math.PI/180;
     return {w,h,hx:(Math.abs(Math.cos(a))*w+Math.abs(Math.sin(a))*h)/2,hy:(Math.abs(Math.sin(a))*w+Math.abs(Math.cos(a))*h)/2};
@@ -72,51 +80,65 @@
   }
   function draw(){
     queued=false;
-    if(forced.matches||!glass.complete||!glass.naturalWidth||!crumbReady){scene.hidden=true;extra.style.display='none';return}
+    if(forced.matches||!glass.complete||!glass.naturalWidth||!crumbReady){scene.hidden=true;extra.style.display='none';chocolate.hidden=true;lower.hidden=true;return}
     const K=knife?.getBoundingClientRect().width||0;
     if(!K)return;
     if(seam)seam.style.setProperty('--knife-seam-width',(K*4.5/8)+'px');
     main.style.setProperty('--knife-portrait-width',(K*2/3)+'px');
-    // Two asymmetrical bands of wreckage on the continuous crochet, between
-    // the header and game introduction. Reserve space instead of shrinking props.
+    // Keep the header short: tuck the biscuit beside the glass only if its
+    // full rotated footprint fits. Otherwise give it a small after-hero island.
     const a=footprint(props.find(p=>p.id==='biscuit'),K),b=footprint(props.find(p=>p.id==='warning'),K);
     const c=footprint(props.find(p=>p.id==='wrapper'),K),d=footprint(props.find(p=>p.id==='truffle'),K),e=footprint(props.find(p=>p.id==='note'),K);
-    const gap=Math.max(10,K*.035);
-    const band1=2*Math.max(a.hy,b.hy)+gap*2;
-    const band2=2*Math.max(c.hy,d.hy,e.hy)+gap*2;
-    // Third band on very narrow layouts when rotated bounds cannot fit.
-    const W=wrap.getBoundingClientRect().width;
-    const split=2*(c.hx+d.hx+e.hx)+4*gap>W;
-    const depth=Math.ceil(band1+band2+(split?2*e.hy+gap:0)+gap*2);
-    const value=depth+'px';
-    if(wrap.style.getPropertyValue('--caper-reserve')!==value)wrap.style.setProperty('--caper-reserve',value);
-    const root=header.getBoundingClientRect(),g=bounds(glass,root),frame=bounds(wrap,root);
-    if(!root.width||!g.h)return;
+    const gap=Math.max(12,K*.035),r=rng(81523),crumbScale=K/500;
+    chocolate.hidden=false;lower.hidden=false;
+    wrap.style.removeProperty('--caper-reserve');
+    const root=header.getBoundingClientRect(),g=bounds(glass,root);
+    const biscuitGutter=g.x>=2*a.hx+gap*2&&root.height-g.y>=2*a.hy+gap;
+    const upper=biscuitGutter;
+    const chocolateLayer=localLayers.get(chocolate),lowerLayer=localLayers.get(lower);
+    // Avoid an empty giant header before the game action. On narrow screens
+    // the biscuit joins the chocolate evidence after the hero.
+    const biscuitLayer=upper?scene:chocolateLayer.layer;if(biscuit.parentNode!==biscuitLayer)biscuitLayer.append(biscuit);
+    const widths=()=>chocolate.getBoundingClientRect().width;
+    const W=widths();
+    const items=upper?[b,c,d]:[a,b,c,d];
+    const rows=[];let row=[],used=0;
+    for(const f of items){const needed=2*f.hx+(row.length?gap:0);if(row.length&&used+needed>W-2*gap){rows.push(row);row=[];used=0}row.push(f);used+=2*f.hx+(row.length>1?gap:0)}
+    if(row.length)rows.push(row);
+    const rowHeights=rows.map(row=>2*Math.max(...row.map(f=>f.hy))+2*gap);
+    const height=Math.ceil(rowHeights.reduce((sum,h)=>sum+h,0));
+    chocolate.style.setProperty('--caper-depth',height+'px');
+    lower.style.setProperty('--caper-depth',Math.ceil(2*e.hy+2*gap)+'px');
     scene.hidden=false;extra.style.display='';
     canvas(svg,root.width,root.height);
-    const r=rng(81523),left=frame.x;
-    const top=g.bottom+gap*2;
-    const y1=top+Math.max(a.hy,b.hy);
-    const biscuitSpot=place('biscuit',left+W*.25,y1+gap*.22,K,root);
-    const warning=place('warning',left+W*.76,y1-gap*.15,K,root);
-    const y2=top+band1+Math.max(c.hy,d.hy,e.hy);
-    const wrapper=place('wrapper',left+W*.19,y2+gap*.2,K,root);
-    const truffle=place('truffle',left+W*(split?.62:.46),y2-gap*.25,K,root);
-    const note=place('note',left+W*(split?.57:.77),split?top+band1+band2+e.hy:y2+gap*.18,K,root);
-    const links=[...nav.querySelectorAll('a')].map(x=>bounds(x,root));
-    const blocked=[g,...links,bounds(knife,root),warning,wrapper,truffle,note];
-    const crumbScale=K/500;
-    const bx=biscuitSpot.cx,by=biscuitSpot.cy;
-    // Dense, irregular photographic fragments at the bite; scattered strays.
-    cluster(svg,r,root,bx+a.hx*.65,by+a.hy*.75,K*.12,K*.07,43,blocked,crumbScale);
-    cluster(svg,r,root,bx-a.hx*.68,by+a.hy*.5,K*.065,K*.06,19,blocked,crumbScale*.8);
-    cluster(svg,r,root,wrapper.cx+c.hx*.8,wrapper.cy+c.hy*.7,K*.065,K*.04,18,[...blocked,biscuitSpot],crumbScale*.75);
-    cluster(svg,r,root,truffle.cx+d.hx*.8,truffle.cy+d.hy*.7,K*.045,K*.045,12,[...blocked,biscuitSpot],crumbScale*.7);
-    cluster(svg,r,root,left+W*.48,top+band1-gap*.4,K*.14,K*.025,9,[...blocked,biscuitSpot],crumbScale*.6);
+    if(upper){
+      const spot=place('biscuit',g.x*.48,g.y+a.hy+gap,K,root);
+      cluster(svg,r,root,spot.cx+a.hx*.65,spot.cy+a.hy*.7,K*.10,K*.055,35,[g],crumbScale);
+    }
+    const cr=chocolate.getBoundingClientRect(),lr=lower.getBoundingClientRect();
+    canvas(chocolateLayer.trail,cr.width,cr.height);canvas(lowerLayer.trail,lr.width,lr.height);
+    const ids=new Map([[a,'biscuit'],[b,'warning'],[c,'wrapper'],[d,'truffle']]);
+    let offset=0;const placed=[];
+    rows.forEach((row,i)=>{
+      const total=row.reduce((s,f)=>s+2*f.hx,0)+gap*(row.length-1);
+      let x=(cr.width-total)*(i%2?.62:.38);
+      row.forEach((f,j)=>{
+        const y=offset+rowHeights[i]/2+(j%2?-gap*.25:gap*.18);
+        const spot=place(ids.get(f),x+f.hx,y,K,cr);
+        placed.push({...spot,id:ids.get(f)});
+        x+=2*f.hx+gap;
+      });offset+=rowHeights[i];
+    });
+    for(const spot of placed){
+      if(spot.id==='warning')continue;
+      cluster(chocolateLayer.trail,r,cr,spot.cx+spot.w*.45,spot.cy+spot.h*.4,K*.085,K*.055,spot.id==='biscuit'?39:14,placed.filter(p=>p!==spot),crumbScale*.8);
+    }
+    const last=place('note',lr.width*.66,lr.height*.48,K,lr);
+    cluster(lowerLayer.trail,r,lr,last.x-gap*1.6,last.cy+gap,K*.09,K*.045,13,[last],crumbScale*.65);
     // A few fugitives elsewhere on the homepage: gutters and actual gaps, never over copy or controls.
     const mr=main.getBoundingClientRect();if(!mr.width||!mr.height)return;
     canvas(extra,mr.width,mr.height);
-    const protectedAreas=[...main.querySelectorAll('.menagerie-eyebrow,.hero-copy:not(.hero-cta-center),.workshop-story,.family-portrait,.explore-library-cta,.library-charm-divider,.leash-assemblage,.closing-monster-seam')].map(e=>bounds(e,mr));
+    const protectedAreas=[...main.querySelectorAll('.menagerie-eyebrow,.hero-copy:not(.hero-cta-center),.workshop-story,.caper-island,.family-portrait,.explore-library-cta,.library-charm-divider,.leash-assemblage,.closing-monster-seam')].map(e=>bounds(e,mr));
     const r2=rng(52619), mobile=compact.matches;
     const edge=mobile?12:Math.min(48,mr.width*.055);
     [.06,.19,.35,.48,.67,.82,.95].forEach((t,i)=>{
