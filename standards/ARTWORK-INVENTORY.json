@@ -1,7 +1,7 @@
 {
   "baseline_commit": "d6664e3e2873082cf28a808097fffe8a25f38f23",
-  "scope": "All tracked raster and SVG image paths in the audited Studio Snug repository, including unused originals, archived variants, reference boards, puppet photos, materials, UI art, and personal portrait. Includes the eight Menagerie's Larder mischief cutouts and both original source/reference images (2026-12-05).",
-  "count": 253,
+  "scope": "All tracked raster and SVG image paths in the audited Studio Snug repository, including unused originals, archived variants, reference boards, puppet photos, materials, UI art, and personal portrait. Includes the eight Menagerie's Larder mischief cutouts and both original source/reference images (2026-12-05). Includes the approved Unfinished Experiment transparent menagerie sign; older patch preserved.",
+  "count": 254,
   "images": [
     {
       "path": "assets/characters/archive/2026-12-05-family-portrait-approved.webp",
@@ -487,6 +487,11 @@
       "path": "assets/materials/hearth/independent-game-studio-menagerie.png",
       "bytes": 2998522,
       "git_blob": "7c32b998464f78074e714a1dda9d80575285e266"
+    },
+    {
+      "path": "assets/materials/hearth/menagerie-unfinished-experiment.webp",
+      "bytes": 810232,
+      "git_blob": "ce49b9fd77873eb6ca65987676ec2a51b745ab47"
     },
     {
       "path": "assets/materials/hearth/official-stained-glass-tagline.webp",
