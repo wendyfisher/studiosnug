@@ -29,3 +29,6 @@ The five connected pages under /world-v2/ are an isolated, noindex preview. They
 - Lighthouse or comparable throttled tests; field targets LCP <=2.5s, INP <=200ms, CLS <=0.1 at p75 when data exists. Do not report estimates as measured results.
 - Generate and verify discovery metadata for canonical pages; keep prototype noindex.
 - Check Cloudflare preview build, inspect actual deployed URL and keep rollback available. Do not merge or claim production deployment before review. One coherent scene per change.
+
+## Discovery and sharing
+The [studio-wide sharing standard](SHARING.md), [full engineering manual](AUTONOMOUS-DISCOVERABILITY-AND-SHAREABILITY.txt) and [discovery standard](DISCOVERY.md) govern the redesign. Build user-controlled sharing into the world without breaking its handmade fiction. Public canonical pages require semantic HTML and truthful discovery metadata; the parallel preview remains noindex until a separately approved launch. Share stable canonical URLs, not experimental preview URLs.
