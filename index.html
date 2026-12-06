@@ -72,7 +72,14 @@ header .brand .flourish-tagline img{position:relative;z-index:0;filter:drop-shad
 /* The Librarian's Disorderly Workbench — homepage only. Original artwork stays intact.
    Objects have stable reading order and individually assigned angles; no random motion. */
 .workbench-home{--workbench-contact:drop-shadow(0 1px 1px #10050ae8) drop-shadow(2px 4px 2px #14070cb0);--workbench-raised:drop-shadow(1px 2px 1px #10050ae0) drop-shadow(4px 9px 6px #14070c88)}
-.workbench-home header .brand.has-hearth-banner .handmade-wordmark{transform:rotate(-1deg);transform-origin:50% 60%}
+/* The stuffed Studio Snug lettering gives gently under a passing hand. */
+.workbench-home header .brand.has-hearth-banner .handmade-wordmark{transform:rotate(-1deg);transform-origin:50% 60%;transition:transform 280ms cubic-bezier(.2,.75,.35,1)}
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+ .workbench-home header .brand.has-hearth-banner .handmade-wordmark:hover{transform:rotate(-.7deg) scale(1.016,.965)}
+ .workbench-home header .brand.has-hearth-banner .handmade-wordmark:active{transform:rotate(-.7deg) scale(1.024,.945)}
+}
+@media(prefers-reduced-motion:reduce){.workbench-home header .brand.has-hearth-banner .handmade-wordmark{transition:none}}
+
 /* Base header spacing; optical correction below compensates for blank crochet inside wordmark. */
 .workbench-home header .wrap{--tagline-gap:clamp(12px,1.6vw,22px)}
 .workbench-home header .wrap:has(.has-hearth-banner){row-gap:var(--tagline-gap)}
