@@ -102,3 +102,17 @@ footer::before{height:calc(.55 * var(--snug-inch));background-size:auto 100%}
 .workbench-home .maker-teaser-link:focus-visible,.workbench-about .about-play-return a:focus-visible{outline:3px solid currentColor;outline-offset:4px}
 @media(max-width:680px){.workbench-about .about-maker{margin:20px auto}.workbench-about .about-maker-props{gap:8px}.workbench-about .about-maker h1{font-size:clamp(1.5rem,6vw,2.2rem)}}
 @media(forced-colors:active){.workbench-about .about-maker img,.workbench-home .maker-teaser-link img{display:none}.workbench-about .about-maker h1,.workbench-about .about-maker-name,.workbench-about .about-maker-credentials p{color:CanvasText;text-shadow:none}.workbench-home .maker-teaser-link{color:LinkText}}
+
+/* Stage two: studio philosophy on About; no change to service destinations. */
+.workbench-about .about-philosophy{width:min(100%,calc(18 * var(--snug-inch)));margin:clamp(28px,5vw,64px) auto;text-align:center;color:#f8e8cf}
+.workbench-about .about-philosophy img{display:block;height:auto;max-width:100%;margin:0 auto;filter:drop-shadow(1px 2px 1px #14070cbb) drop-shadow(3px 6px 4px #14070c88)}
+.workbench-about .philosophy-menagerie img{width:min(100%,calc(10 * var(--snug-inch)));transform:rotate(-3deg)}
+.workbench-about .philosophy-quilt img,.workbench-about .philosophy-wonder img{width:min(100%,calc(12 * var(--snug-inch)))}
+.workbench-about .philosophy-quilt img{transform:rotate(2deg)}
+.workbench-about .philosophy-wonder img{transform:rotate(-1deg)}
+.workbench-about .about-philosophy h2{font-size:clamp(1.2rem,3vw,1.8rem);line-height:1.3;color:inherit;margin:.5rem auto 1.3rem;text-shadow:0 2px 4px #14070c}
+.workbench-about .about-philosophy p{line-height:1.6;color:inherit;text-shadow:0 1px 3px #14070c}
+.workbench-about .philosophy-copy{max-width:54ch;margin:1.4rem auto;text-align:left}
+.workbench-home .services-heading{text-align:center;font-size:clamp(1.25rem,3vw,1.8rem);color:#38251c;margin:0 auto 1rem}
+@media(min-width:681px){.workbench-home .home-page .puppet-hero>.hero-copy:not(.hero-cta-center){grid-row:1}.workbench-home .home-page .hero-photo.duo-badge.family-portrait{grid-row:1}.workbench-home .home-page .puppet-hero>.hero-cta-center{grid-row:2}}
+@media(forced-colors:active){.workbench-about .about-philosophy img{display:none}.workbench-about .about-philosophy,.workbench-about .about-philosophy h2,.workbench-about .about-philosophy p,.workbench-home .services-heading{color:CanvasText;text-shadow:none}}
