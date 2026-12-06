@@ -16,3 +16,6 @@ Preserve stable game IDs, URLs, storage keys, accessibility, working gameplay, p
 
 ## Owner-approved physical scale
 Follow [Physical Scale and the Virtual Workshop Inch](standards/PHYSICAL-SCALE.md) for all workshop art. Use shared virtual inches; readability and game access take precedence.
+
+## Mandatory discoverability and player-controlled sharing
+Before creating, changing, auditing or releasing any public page or game, read [the complete discoverability and viral shareability manual](standards/AUTONOMOUS-DISCOVERABILITY-AND-SHAREABILITY.txt), [the Studio Snug implementation standard](standards/SHARING.md) and [DISCOVERY.md](standards/DISCOVERY.md). Organic discoverability and optional player-controlled sharing are architectural requirements, not later marketing tasks. Apply the release checklist, record actual verification and outstanding migration work, preserve accessibility and privacy, and treat platform-specific integrations as conditional. Do not certify implementation solely because these standards exist.
