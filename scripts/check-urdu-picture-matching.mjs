@@ -10,13 +10,13 @@ assert.equal(g.length,1); assert.equal(c.length,1);
 assert.equal(g[0].name,title); assert.equal(g[0].url,play); assert.equal(g[0].status,'published'); assert.equal(g[0].price,0);
 assert.deepEqual(c[0],{...g[0],page:detail});
 for(const p of ['games.html','library/nazar/index.html','library/yeh-rabbits-vampires-hain/index.html']){
- const s=read(p); assert.ok(s.includes(title),p); assert.ok(!/\\bNazar\\b/.test(s),p+' stale public name');
+ const s=read(p); assert.ok(s.includes(title),p); assert.ok(!/\bNazar\b/.test(s),p+' stale public name');
 }
 const html=read('library/nazar/index.html'), listing=read('games.html');
 assert.ok(html.includes('<h1>'+title+'</h1>')); assert.ok(html.includes('href="'+play+'">Play '+title+'</a>'));
 assert.ok(html.includes('rel="canonical" href="'+detail+'"'));
 for(const [s,type] of [[html,'VideoGame'],[listing,'ItemList']]){
- const raw=s.match(/<script type="application\\/ld\\+json">(.*?)<\\/script>/s); assert.ok(raw);
+ const raw=s.match(/<script type="application\/ld\+json">(.*?)<\/script>/s); assert.ok(raw);
  const data=JSON.parse(raw[1]), items=data['@graph']??[data], item=items.find(x=>x['@type']===type);
  assert.ok(item); if(type==='VideoGame')assert.equal(item.name,title);else assert.ok(item.itemListElement.some(x=>x.name===title&&x.url===detail));
 }
