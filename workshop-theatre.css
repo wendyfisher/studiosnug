@@ -1,0 +1,73 @@
+/* Studio Snug: theatrical, noninteractive lamplight and tactile hover reactions.
+   This stylesheet never changes the layout dimensions or positions of artwork. */
+.workbench-home .home-amber-pools{
+ background:
+ radial-gradient(ellipse min(610px,67vw) 440px at 48% 20%,#ffba633c 0%,#e9892930 25%,#c7651718 52%,transparent 100%),
+ radial-gradient(ellipse min(520px,54vw) 430px at 88% 49%,#ffc36a38 0%,#da7c2526 30%,#b65a1510 65%,transparent 100%),
+ radial-gradient(ellipse min(420px,45vw) 290px at 43% 92%,#ffb14b30 0%,#ca641818 44%,transparent 100%);
+ animation:snug-oil-lamp 19s ease-in-out infinite;
+}
+.workbench-home .home-puppet-shadow{color:#0b040d;filter:blur(clamp(5px,.8vw,12px));pointer-events:none}
+.workbench-home .home-puppet-shadow--upper{width:min(760px,66vw);top:1%;left:-20%;right:auto;opacity:.67;transform-origin:10% 70%;animation:snug-loom-left 27s ease-in-out infinite}
+.workbench-home .home-puppet-shadow--lower{width:min(710px,65vw);left:-19%;right:auto;top:auto;bottom:-13%;opacity:.68;transform-origin:50% 90%;animation:snug-loom-paw 33s ease-in-out infinite}
+.workbench-home .home-shadow-vignette{background:radial-gradient(ellipse 78% 75% at 59% 36%,transparent 26%,#12060f38 71%,#0b040d9c 100%),linear-gradient(90deg,#0b040d38,transparent 48%,#14061020)}
+@keyframes snug-oil-lamp{0%,100%{opacity:.86}19%{opacity:.97}37%{opacity:.90}59%{opacity:1}77%{opacity:.91}}
+@keyframes snug-loom-left{0%,100%{opacity:.65;transform:rotate(-2deg)}38%{opacity:.71;transform:translate(8px,3px) rotate(-.5deg)}72%{opacity:.66;transform:translate(3px,-2px) rotate(-1.4deg)}}
+@keyframes snug-loom-paw{0%,100%{opacity:.65;transform:scaleX(-1) rotate(-9deg)}42%{opacity:.72;transform:scaleX(-1) translate(-7px,-4px) rotate(-7deg)}75%{opacity:.67;transform:scaleX(-1) translate(-2px,-1px) rotate(-8deg)}}
+/* Feathered dark pools live behind lettering rather than over the photographs. */
+.workbench-home .stationary-banner-footprint,
+.workbench-home .header-library-invitation,
+.workbench-home .floating-educational-title,
+.workbench-home .compact-workbench-footer .footer-maker,
+.workbench-home .compact-workbench-footer .fortune-messy-tableau{isolation:isolate}
+.workbench-home .stationary-banner-footprint::before,
+.workbench-home .header-library-invitation::before,
+.workbench-home .floating-educational-title::before,
+.workbench-home .compact-workbench-footer .footer-maker::before,
+.workbench-home .compact-workbench-footer .fortune-messy-tableau::before{
+ content:"";position:absolute;inset:-12% -5%;z-index:-1;pointer-events:none;
+ background:radial-gradient(ellipse closest-side,#0c040dbf 0%,#140710a0 47%,#15071150 72%,transparent 100%);
+}
+.workbench-home .header-library-invitation::before{inset:-12% 9%}
+.workbench-home .floating-educational-title::before{inset:-30% -18%}
+.workbench-home .compact-workbench-footer .fortune-messy-tableau::before{inset:-15% -8%}
+.workbench-home nav.home-priority-nav>a{text-shadow:0 1px 3px #10050e,0 0 8px #10050e}
+.workbench-home .floating-educational-title.title-art-missing .heading-text{color:#fff1dc;text-shadow:0 1px 4px #10050d}
+.workbench-home .maker-missing .footer-maker-text,.workbench-home .fortune-missing .fortune-link{color:#fff1dc;text-shadow:0 1px 4px #10050d}
+/* Additive transforms preserve each object's already approved rotation and positioning.
+   Animations are short and return to rest; no layout movement or perpetual hovering. */
+@keyframes snug-soft-squish{0%,100%{transform:scale(1)}24%{transform:scale(.987,.958) rotate(-.65deg)}55%{transform:scale(.965,.992) rotate(.8deg)}79%{transform:scale(.992,.983) rotate(-.3deg)}}
+@keyframes snug-paper-crinkle{0%,100%{transform:scale(1)}23%{transform:scale(.965,.99) skewX(-2deg)}51%{transform:scale(.99,.952) skewX(2deg)}77%{transform:scale(.98,.99) skewX(-.9deg)}}
+@keyframes snug-metal-wobble{0%,100%{transform:rotate(0)}24%{transform:rotate(-1.15deg)}54%{transform:rotate(.95deg)}78%{transform:rotate(-.4deg)}}
+@keyframes snug-cookie-jostle{0%,100%{transform:translate(0,0) rotate(0)}26%{transform:translate(1px,-1px) rotate(-2deg)}58%{transform:translate(-1px,1px) rotate(1.5deg)}}
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+ .workbench-home header nav.home-priority-nav a:is(:hover,:focus-visible) .monster-nav-art,
+ .workbench-home header nav.home-priority-nav a:is(:hover,:focus-visible) .pumpkin-nav-nest,
+ .workbench-home .brand:is(:hover,:focus-visible) .stuffed-banner-letters,
+ .workbench-home .floating-educational-title.snug-reacting img,
+ .workbench-home .garland-under-banner.snug-reacting img{
+ animation:snug-soft-squish .64s ease-in-out 1;animation-composition:add;
+ }
+ .workbench-home header .stationary-banner-footprint .stuffed-banner-letters:hover{transform:rotate(-.7deg)}
+ .workbench-home header .header-library-invitation .explore-library-cta.has-explore-library-art:is(:hover,:focus-visible){animation:snug-soft-squish .68s ease-in-out 1;animation-composition:add;transform:none}
+ .workbench-home header .upper-vertical-seam:is(:hover,:focus-visible) img{animation:snug-soft-squish .68s ease-in-out 1;animation-composition:add}
+ .workbench-home .vertical-jelly-knife.snug-reacting{animation:snug-metal-wobble .62s ease-in-out 1;animation-composition:add}
+ .workbench-home .biscuit-theft .caper-prop[data-prop="wrapper"].snug-reacting,
+ .workbench-home .biscuit-theft .caper-prop[data-prop="warning"].snug-reacting,
+ .workbench-home .biscuit-theft .caper-prop[data-prop="note"].snug-reacting,
+ .workbench-home .compact-workbench-footer .footer-maker.snug-reacting img,
+ .workbench-home .compact-workbench-footer .fortune-messy-tableau:is(:hover,:focus-within)>img{
+ animation:snug-paper-crinkle .55s ease-in-out 1;animation-composition:add;
+ }
+ .workbench-home .biscuit-theft .caper-prop[data-prop="biscuit"].snug-reacting,
+ .workbench-home .biscuit-theft .caper-prop[data-prop="truffle"].snug-reacting,
+ .workbench-home .fortune-cookie-scatter img.snug-reacting{animation:snug-cookie-jostle .49s ease-in-out 1;animation-composition:add}
+ .workbench-home .biscuit-theft-trail .snug-reacting{animation:snug-cookie-jostle .4s ease-in-out 1;animation-composition:add;transform-box:fill-box;transform-origin:center}
+}
+@media(max-width:680px){
+ .workbench-home .home-puppet-shadow--upper{width:85vw;left:-29%;top:2%;filter:blur(6px)}
+ .workbench-home .home-puppet-shadow--lower{width:83vw;left:-29%;right:auto;top:auto;bottom:-5%;filter:blur(7px)}
+ .workbench-home .home-amber-pools{background:radial-gradient(ellipse 85vw 340px at 58% 13%,#ffb85a39,#d676231e 44%,transparent),radial-gradient(ellipse 85vw 370px at 90% 51%,#f8a04b2d,transparent),radial-gradient(ellipse 80vw 250px at 50% 94%,#eaa03e30,transparent)}
+}
+@media(prefers-reduced-motion:reduce){.workbench-home .home-puppet-shadow--upper{transform:rotate(-2deg)}.workbench-home .home-puppet-shadow--lower{transform:scaleX(-1) rotate(-9deg)}.workbench-home .home-amber-pools{opacity:.94}}
+@media(forced-colors:active){.workbench-home .stationary-banner-footprint::before,.workbench-home .header-library-invitation::before,.workbench-home .floating-educational-title::before,.workbench-home .compact-workbench-footer .footer-maker::before,.workbench-home .compact-workbench-footer .fortune-messy-tableau::before{display:none}.workbench-home nav.home-priority-nav>a,.workbench-home .floating-educational-title.title-art-missing .heading-text,.workbench-home .maker-missing .footer-maker-text,.workbench-home .fortune-missing .fortune-link{color:CanvasText;text-shadow:none}}
