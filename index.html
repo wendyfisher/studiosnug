@@ -502,7 +502,82 @@ body.workbench-home{
 @media(max-width:999px){.workbench-home header>.wrap:has(.upper-prop-bank){grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto auto auto auto auto;width:calc(100% - 28px);column-gap:18px;row-gap:8px}.workbench-home header>.wrap>.header-library-invitation{grid-column:1/-1;grid-row:2}.workbench-home header>.wrap>.brand{grid-column:1/-1;grid-row:4}.workbench-home header>.wrap>.restored-knife-tableau{grid-column:1/-1;grid-row:5}.workbench-home .upper-prop-left{grid-column:1;grid-row:3;padding-left:clamp(0px,4vw,40px)}.workbench-home .upper-prop-right{grid-column:2;grid-row:3;padding-right:0}.workbench-home .upper-prop-bank{max-width:240px;width:100%;box-sizing:border-box;justify-self:center;align-self:center;gap:6px}.workbench-home .upper-prop-bank .fortune-link{min-height:0}}
 @media(max-width:520px){.workbench-home .upper-prop-bank .fortune-support .fortune-link{position:static;height:auto;min-height:44px;color:#f8e8cf;text-align:center;line-height:1.2}.workbench-home .upper-prop-bank .fortune-link span{position:static;width:auto;height:auto;clip-path:none;white-space:normal;text-decoration:underline}.workbench-home .upper-prop-bank .fortune-support>img{display:block}.workbench-home .upper-prop-bank .fortune-cookie-scatter{height:42px;order:0}.workbench-home .upper-prop-bank .fortune-support .fortune-link{order:3}}
 @media(forced-colors:active){.workbench-home .upper-prop-bank .caper-prop,.workbench-home .upper-prop-bank .biscuit-theft-trail,.workbench-home .upper-prop-bank .fortune-cookie-scatter,.workbench-home .upper-prop-bank .fortune-support>img,.workbench-home .upper-prop-bank .footer-maker img{display:none}.workbench-home .upper-prop-bank .footer-maker-text,.workbench-home .upper-prop-bank .fortune-link span{position:static;width:auto;height:auto;clip-path:none;white-space:normal}.workbench-home .upper-prop-bank .fortune-support .fortune-link{position:static;height:auto;min-height:44px;color:LinkText;border:1px solid LinkText}.workbench-home .upper-prop-bank .footer-maker,.workbench-home .upper-prop-bank .fortune-support{transform:none;filter:none}}
-</style></head><body class="workbench-home"><div class="home-hearthlight" aria-hidden="true"><div class="home-amber-pools"></div><svg class="home-puppet-shadow home-puppet-shadow--upper" viewBox="0 0 620 640" xmlns="http://www.w3.org/2000/svg" focusable="false">
+</style>
+<style id="knife-scale-refinement">
+/* Preserve the approved central column and the knife/wordmark calibration.
+   The surrounding props use the visible knife's length as their shared ruler. */
+.workbench-home header>.wrap:has(.upper-prop-bank){--knife-unit:clamp(20px,6vw,100px);--prop-clearance:clamp(10px,1.2vw,20px)}
+.workbench-home .upper-prop-bank{gap:var(--prop-clearance);box-sizing:border-box}
+.workbench-home .upper-prop-left{padding-left:clamp(8px,2.8vw,46px);padding-right:8px}
+.workbench-home .upper-prop-right{padding-right:clamp(4px,1vw,16px);padding-left:4px}
+.workbench-home .upper-biscuit-cluster{padding-top:14%;padding-right:0;padding-bottom:7%}
+.workbench-home .upper-biscuit-cluster .caper-prop{width:min(87%,calc(3 * var(--knife-unit)));margin-left:5%;--caper-angle:19deg!important}
+.workbench-home .upper-prop-left [data-prop="note"]{width:min(96%,calc(4 * var(--knife-unit)));margin:5% 0 2% auto;--caper-angle:-8deg!important}
+.workbench-home .upper-prop-bank .footer-maker{width:min(94%,calc(5 * var(--knife-unit)));margin:4% auto 2% 0;transform:rotate(4deg)}
+.workbench-home .upper-chocolate-cluster{grid-template-columns:minmax(0,1.15fr) minmax(0,.8fr);column-gap:clamp(12px,1.25vw,22px);row-gap:var(--prop-clearance);padding:5% 2% 3%;box-sizing:border-box}
+.workbench-home .upper-chocolate-cluster [data-prop="wrapper"]{width:min(98%,calc(2.75 * var(--knife-unit)));--caper-angle:12deg!important}
+.workbench-home .upper-chocolate-cluster [data-prop="truffle"]{width:min(100%,calc(1.5 * var(--knife-unit)));--caper-angle:-10deg!important;margin-top:18%}
+.workbench-home .upper-chocolate-cluster [data-prop="warning"]{width:min(90%,calc(3.5 * var(--knife-unit)));margin:8% 3% 0 0;--caper-angle:13deg!important}
+.workbench-home .upper-chocolate-cluster .biscuit-theft-trail{top:30%;width:86%;left:9%}
+/* Give the clickable vertical monster seam a real footprint in its original right-hand
+   tableau, rather than the old nearly zero-height absolute calibration slot. */
+.workbench-home header>.wrap>.restored-knife-tableau{min-height:calc(3.6 * var(--knife-unit));display:flex;align-items:flex-start;justify-content:center;position:relative}
+.workbench-home header .restored-knife-tableau .upper-vertical-seam{--seam-length:min(calc(3.35 * var(--knife-unit)),54vw);--seam-thickness:calc(var(--seam-length) * .333125);width:var(--seam-thickness);height:var(--seam-length);top:calc(.18 * var(--knife-unit));right:calc(.3 * var(--knife-unit));transform:rotate(7deg);min-width:0;min-height:44px}
+.workbench-home header .restored-knife-tableau .upper-vertical-seam img{width:var(--seam-length)}
+.workbench-home header .garland-under-banner{margin-right:auto;margin-left:auto;max-width:46%}
+@media(max-width:999px){.workbench-home .upper-prop-bank{max-width:300px}.workbench-home .upper-prop-left{padding-left:clamp(0px,2vw,20px);padding-right:4px}.workbench-home header>.wrap>.restored-knife-tableau{min-height:calc(2.9 * var(--knife-unit))}.workbench-home header .restored-knife-tableau .upper-vertical-seam{--seam-length:min(calc(2.7 * var(--knife-unit)),38vw);right:calc(.22 * var(--knife-unit))}}
+@media(forced-colors:active){.workbench-home header>.wrap>.restored-knife-tableau{min-height:44px}.workbench-home header .restored-knife-tableau .upper-vertical-seam{position:relative;top:auto;right:auto;width:auto;height:auto;min-height:44px;transform:none}}
+</style>
+<script>
+/* Read the original hidden knife reference; never resize the ruler itself.
+   Grid spacing accounts for rotations, and the left cluster clears the physical
+   knife if it actually intersects at a particular viewport. */
+document.addEventListener('DOMContentLoaded',()=>{
+ const header=document.querySelector('.workbench-home>header'),wrap=header?.querySelector('.wrap'),reference=header?.querySelector('.knife-layout-reference img'),left=header?.querySelector('.upper-prop-left'),right=header?.querySelector('.upper-prop-right'),knife=header?.querySelector('.vertical-jelly-knife');
+ if(!wrap||!reference||!left||!right||!knife)return;
+ let frame=0,lastWidth=0;
+ const forced=matchMedia('(forced-colors:active)');
+ const intersects=(a,b,p=6)=>a.left<b.right+p&&a.right>b.left-p&&a.top<b.bottom+p&&a.bottom>b.top-p;
+ function layout(){
+   frame=0;
+   const k=reference.getBoundingClientRect().width;
+   if(k>0&&Math.abs(k-lastWidth)>.5){lastWidth=k;wrap.style.setProperty('--knife-unit',(k/8)+'px')}
+   if(forced.matches)return;
+   // Reserve extra vertical space only if the angled prop boxes actually meet.
+   // Keep each bank's reading order and left/right alignment; crumbs can lie near food.
+   for(const bank of [left,right]){
+     const groups=[...bank.children].filter(el=>el.getBoundingClientRect().height>0);
+     for(let i=1;i<groups.length;i++){
+       const prior=groups[i-1],next=groups[i];
+       const a=prior.getBoundingClientRect(),b=next.getBoundingClientRect();
+       if(a.bottom+8>b.top){const add=a.bottom+8-b.top;next.style.marginTop=(parseFloat(getComputedStyle(next).marginTop)||0)+add+'px'}
+     }
+   }
+   // On a narrow viewport the edge knife can intrude into the left-hand bank.
+   // Use its actual visible bounding rectangle rather than sending anything to a footer.
+   // The bank stays in its existing grid cell; a clear section underneath is reserved
+   // only where there is no side clearance.
+   const kr=knife.getBoundingClientRect();
+   if(kr.width>0&&kr.height>0){
+     const pad=8, bank=left.getBoundingClientRect();
+     const items=[...left.querySelectorAll('[data-prop],.footer-maker')].filter(el=>el.getBoundingClientRect().width>0);
+     for(const el of items){
+       const a=el.getBoundingClientRect();
+       if(!intersects(a,kr,pad))continue;
+       const space=bank.right-kr.right-pad;
+       const shift=kr.right+pad-a.left;
+       if(space>=a.width&&a.right+shift<=bank.right+1){el.style.translate=shift+'px 0'}
+     }
+   }
+ }
+ function queue(){if(!frame)frame=requestAnimationFrame(layout)}
+ reference.addEventListener('load',queue);
+ window.addEventListener('resize',()=>{left.querySelectorAll('[data-prop],.footer-maker').forEach(el=>el.style.removeProperty('translate'));queue()},{passive:true});
+ window.addEventListener('load',queue,{once:true});
+ if(typeof ResizeObserver==='function'){const ro=new ResizeObserver(queue);ro.observe(reference);ro.observe(wrap)}
+ queue();
+});
+</script></head><body class="workbench-home"><div class="home-hearthlight" aria-hidden="true"><div class="home-amber-pools"></div><svg class="home-puppet-shadow home-puppet-shadow--upper" viewBox="0 0 620 640" xmlns="http://www.w3.org/2000/svg" focusable="false">
 <g fill="currentColor">
 <!-- Partial silhouette of a scruffy, lop-eared workshop puppet just outside the lamplight. -->
 <path d="M-40 640 L-40 410 Q23 365 104 366 L88 343 114 350 99 321 126 332 114 304 148 322 Q135 281 151 247 L126 228 153 233 141 208 174 225 Q185 194 216 181 C190 151 153 114 133 78 Q116 47 128 24 Q137 8 153 15 L163 6 168 22 181 14 182 33 Q200 50 213 85 Q234 132 257 167 Q279 157 300 165 C318 107 336 48 370 27 Q390 14 404 27 L416 19 415 37 430 32 423 46 Q442 78 415 113 Q392 147 356 181 L374 186 364 199 392 196 379 216 409 219 393 239 Q423 264 419 293 L438 289 426 312 445 315 429 332 Q418 356 388 367 L376 384 367 369 350 377 340 401 324 382 Q290 390 258 374 L244 388 238 369 215 376 225 392 Q252 434 280 471 L299 462 296 483 320 484 304 507 Q341 548 361 640Z"/>
