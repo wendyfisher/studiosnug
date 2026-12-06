@@ -1,0 +1,2 @@
+# BOO stage assets
+Independent AI-generated photographic-style WebP components. monster-approved is the owner-approved full scene; monster-alternate has a rendered checkerboard, not true alpha, and is a reference only. Lettering and door use black backgrounds for dark-stage compositing. Attic is a clean background plate. Composition 1–3 are exploratory flattened layout proofs, not production assets. No page changes in this commit. Use independent HTML layers and respect reduced motion. All ten assets transferred with Git blob hash verification.
