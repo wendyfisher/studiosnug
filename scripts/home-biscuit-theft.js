@@ -179,3 +179,21 @@
  if(typeof ResizeObserver==='function'){const ro=new ResizeObserver(position);[tableau,knife,patch].forEach(e=>ro.observe(e))}
  knife.addEventListener('load',position);window.addEventListener('resize',position,{passive:true});window.addEventListener('load',position,{once:true});position();
 })();
+
+/* The vertical knife is independently positioned; the original measurement
+   image is deliberately retained so the rest of the composition is unchanged. */
+(() => {
+ const header=document.querySelector('.workbench-home header'), nav=header?.querySelector('nav'), ref=header?.querySelector('.knife-layout-reference img'), knife=header?.querySelector('.vertical-jelly-knife');
+ if(!header||!nav||!ref||!knife)return;
+ function position(){
+  const h=header.getBoundingClientRect(), n=nav.getBoundingClientRect(), r=ref.getBoundingClientRect();
+  if(!r.width)return;
+  const length=r.width, thickness=length*693/2169;
+  const top=n.bottom-h.top+5;
+  knife.style.setProperty('--vertical-knife-length',length+'px');
+  knife.style.setProperty('--vertical-knife-center-x',(thickness/2+8)+'px');
+  knife.style.setProperty('--vertical-knife-center-y',(top+length/2)+'px');
+ }
+ if(typeof ResizeObserver==='function'){const ro=new ResizeObserver(position);[header,nav,ref].forEach(e=>ro.observe(e))}
+ ref.addEventListener('load',position);window.addEventListener('resize',position,{passive:true});window.addEventListener('load',position,{once:true});position();
+})();
