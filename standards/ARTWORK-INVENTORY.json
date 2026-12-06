@@ -1,7 +1,7 @@
 {
   "baseline_commit": "d6664e3e2873082cf28a808097fffe8a25f38f23",
-  "scope": "All tracked raster and SVG image paths in the audited Studio Snug repository, including unused originals, archived variants, reference boards, puppet photos, materials, UI art, and personal portrait. Includes the eight Menagerie's Larder mischief cutouts and both original source/reference images (2026-12-05). Includes the approved Unfinished Experiment transparent menagerie sign; older patch preserved.",
-  "count": 254,
+  "scope": "All tracked raster and SVG image paths in the audited Studio Snug repository, including unused originals, archived variants, reference boards, puppet photos, materials, UI art, and personal portrait. Includes the eight Menagerie's Larder mischief cutouts and both original source/reference images (2026-12-05). Includes the approved Unfinished Experiment transparent menagerie sign; older patch preserved. Includes two shadow-puppetry reference sheets (2026-12-05).",
+  "count": 256,
   "images": [
     {
       "path": "assets/characters/archive/2026-12-05-family-portrait-approved.webp",
@@ -1087,6 +1087,16 @@
       "path": "assets/materials/puppet-workbench/support-ko-fi.webp",
       "bytes": 82186,
       "git_blob": "d4d077f52947e7ea5b40bb521ca50fe26894148c"
+    },
+    {
+      "path": "assets/materials/shadow-puppetry/shadow-puppet-character-reference.webp",
+      "bytes": 677802,
+      "git_blob": "bf7e4df7e0a361030cc8dbc89f36a04c14c00564"
+    },
+    {
+      "path": "assets/materials/shadow-puppetry/shadow-puppet-motif-reference.webp",
+      "bytes": 680768,
+      "git_blob": "c571f225a3c6229a387db35765a51470b726e88b"
     },
     {
       "path": "assets/materials/shelves/game-stash-v2-adulting.webp",
