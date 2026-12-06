@@ -142,3 +142,9 @@ footer::before{height:calc(.55 * var(--snug-inch));background-size:auto 100%}
  .workbench-home footer .fortune-support.fortune-messy-tableau .fortune-cookie-scatter{top:auto;bottom:0}
 }
 @media(forced-colors:active){.workbench-home footer .fortune-support.fortune-messy-tableau{margin:14px auto;padding-bottom:0}.workbench-home footer .fortune-messy-tableau>img,.workbench-home footer .fortune-messy-tableau .fortune-cookie-scatter{display:none}}
+
+/* Owner-approved knife calibration. No changes to the reference objects. */
+.workbench-home header>.wrap{padding-bottom:var(--caper-reserve,0px)}
+.workbench-home header>.biscuit-theft:not([hidden]){display:block!important}
+.workbench-home .closing-monster-seam.secret-boo-door{width:min(100%,var(--knife-seam-width,calc(10.125 * var(--snug-inch))));min-height:44px}
+@media(forced-colors:active){.workbench-home header>.wrap{padding-bottom:0}.workbench-home header>.biscuit-theft{display:none!important}}

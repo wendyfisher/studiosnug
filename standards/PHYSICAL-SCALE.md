@@ -19,14 +19,20 @@ These are approved design estimates, not measured physical sizes. Calibrate tran
 | Charcoal parchment | 10 |
 | Monster slippers | 6 |
 | Crochet credentials | 18 |
-| Fortune cookie / biscuit | 2.5 |
+| Fortune cookie | 2.5 |
+| Crumbling biscuit | 6.75 (37.5% of knife) |
+| For Emergencies Only | 7.875 (43.75% of knife) |
+| Bitten truffle | 3.375 (18.75% of knife) |
+| Golden candy wrapper | 6.1875 (34.375% of knife) |
+| He's Doing It Again | 9 (50% of knife) |
 | Loose buttons | .25–1 |
 | Game stash | 20 |
 | Game boxes / framed photos | 6 / 8 |
 | Library CTA / menagerie sign | 10 |
 | Timber lettering / quilt / clay / inlay | 12 |
 | Educational title | 14 |
-| Charm garland / monster seam | 18 |
+| Charm garland | 18 |
+| Monster seam | 10.125 (56.25% of knife) |
 | Footer maker / fortune slip | 12 / 7 |
 | BOO lettering / home door | 12 / 3 |
 
@@ -37,3 +43,6 @@ Home: communal workbench. Games: boxes and instruction cards. About: maker craft
 
 ## QA
 Compare actual visible widths against the knife on desktop and phone; check alpha padding, stitch density, clipping, focus, contrast, 320px reflow and playable links. Initial CSS sizes are nominal, with optical calibration and actual browser verification still required.
+
+## Homepage mischief calibration
+Use the actual rendered knife image width as the reference for the five snack and note props and the secret monster seam. Reserve additional crochet surface rather than arbitrarily shrinking these props. Width ratios apply to image boxes until transparent margins are optically measured; preserve original aspect ratios and contact shadows.

@@ -35,27 +35,19 @@
   function rng(seed){return ()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296}}
   function bounds(el,root){const r=el.getBoundingClientRect();return {x:r.left-root.left,y:r.top-root.top,w:r.width,h:r.height,right:r.right-root.left,bottom:r.bottom-root.top}}
   function near(p,x,y,pad=0){return x>p.x-pad&&x<p.right+pad&&y>p.y-pad&&y<p.bottom+pad}
-  const propInches={biscuit:2.5,warning:3,wrapper:2.5,truffle:1.25,note:3.5};
-  function physicalWidth(id,w){const unit=Math.min(48,Math.max(12,innerWidth*.038));return Math.min(w,(propInches[id]||1)*unit)}
-  function put(id,x,y,w,root){
-    const p=props.find(p=>p.id===id);w=Math.max(12,physicalWidth(id,w));
-    const h=w*p.h/p.w;
-    x=clamp(x,w*.58,root.width-w*.58);y=clamp(y,h*.60,root.height-h*.60);
-    p.node.style.width=w+'px';p.node.style.left=x+'px';p.node.style.top=y+'px';
-    return {x:x-w*.53,y:y-h*.53,right:x+w*.53,bottom:y+h*.53,cx:x,cy:y,w,h};
+  // Ratios of the knife's rendered width, not viewport or spare gutter width.
+  const ratio={biscuit:3/8,warning:3.5/8,wrapper:2.75/8,truffle:1.5/8,note:4/8};
+  const knife=wrap.querySelector('.horizontal-jam-knife img');
+  const seam=main.querySelector('.closing-monster-seam');
+  function footprint(p,K){
+    const w=K*ratio[p.id],h=w*p.h/p.w,a=p.angle*Math.PI/180;
+    return {w,h,hx:(Math.abs(Math.cos(a))*w+Math.abs(Math.sin(a))*h)/2,hy:(Math.abs(Math.sin(a))*w+Math.abs(Math.cos(a))*h)/2};
   }
-  // Keep the three framing props completely inside the crocheted header even when tilted.
-  // Their rotated footprints are used for crumb avoidance, rather than forcing them into a row.
-  function putFraming(id,x,y,w,root){
-    const p=props.find(p=>p.id===id), angle=p.angle*Math.PI/180;
-    w=Math.max(12,physicalWidth(id,w));
-    const h=w*p.h/p.w;
-    const halfX=(Math.abs(Math.cos(angle))*w+Math.abs(Math.sin(angle))*h)/2;
-    const halfY=(Math.abs(Math.sin(angle))*w+Math.abs(Math.cos(angle))*h)/2;
-    x=clamp(x,halfX+5,root.width-halfX-5);
-    y=clamp(y,halfY+5,root.height-halfY-5);
-    p.node.style.width=w+'px';p.node.style.left=x+'px';p.node.style.top=y+'px';
-    return {x:x-halfX,y:y-halfY,right:x+halfX,bottom:y+halfY,cx:x,cy:y,w,h};
+  function place(id,x,y,K,root){
+    const p=props.find(p=>p.id===id),f=footprint(p,K);
+    x=clamp(x,f.hx+8,root.width-f.hx-8);
+    p.node.style.width=f.w+'px';p.node.style.left=x+'px';p.node.style.top=y+'px';
+    return {x:x-f.hx,y:y-f.hy,right:x+f.hx,bottom:y+f.hy,cx:x,cy:y,w:f.w,h:f.h};
   }
   function canvas(el,w,h){el.setAttribute('viewBox','0 0 '+w+' '+h);el.replaceChildren()}
   function crumb(el,x,y,w,r){
@@ -81,79 +73,45 @@
   function draw(){
     queued=false;
     if(forced.matches||!glass.complete||!glass.naturalWidth||!crumbReady){scene.hidden=true;extra.style.display='none';return}
+    const K=knife?.getBoundingClientRect().width||0;
+    if(!K)return;
+    if(seam)seam.style.setProperty('--knife-seam-width',(K*4.5/8)+'px');
+    // Two asymmetrical bands of wreckage on the continuous crochet, between
+    // the header and game introduction. Reserve space instead of shrinking props.
+    const a=footprint(props.find(p=>p.id==='biscuit'),K),b=footprint(props.find(p=>p.id==='warning'),K);
+    const c=footprint(props.find(p=>p.id==='wrapper'),K),d=footprint(props.find(p=>p.id==='truffle'),K),e=footprint(props.find(p=>p.id==='note'),K);
+    const gap=Math.max(10,K*.035);
+    const band1=2*Math.max(a.hy,b.hy)+gap*2;
+    const band2=2*Math.max(c.hy,d.hy,e.hy)+gap*2;
+    // Third band on very narrow layouts when rotated bounds cannot fit.
+    const W=wrap.getBoundingClientRect().width;
+    const split=2*(c.hx+d.hx+e.hx)+4*gap>W;
+    const depth=Math.ceil(band1+band2+(split?2*e.hy+gap:0)+gap*2);
+    const value=depth+'px';
+    if(wrap.style.getPropertyValue('--caper-reserve')!==value)wrap.style.setProperty('--caper-reserve',value);
     const root=header.getBoundingClientRect(),g=bounds(glass,root),frame=bounds(wrap,root);
     if(!root.width||!g.h)return;
     scene.hidden=false;extra.style.display='';
     canvas(svg,root.width,root.height);
-    const r=rng(81523), placed=[];
-    const links=[...nav.querySelectorAll('a')].map(a=>bounds(a,root));
-    const title=wrap.querySelector('.stuffed-banner-letters');
-    const brand=title?bounds(title,root):bounds(wrap.querySelector('.brand'),root);
-    const knifeRow=wrap.querySelector('.horizontal-jam-knife');
-    const blocked=[g,brand,...links,...(knifeRow&&!knifeRow.hidden?[bounds(knifeRow,root)]:[])];
-    const left=frame.x,right=frame.right,W=frame.w;
-    const topY=Math.max(24,brand.y*.48);
-    // Irregular crumb islands, not rows, arcs or equally spaced breadcrumb paths.
-    // A soft Gaussian falloff creates clumps and isolated outliers, without a hard elliptical edge.
-    function messy(x,y,sx,sy,count,obstacles,scale=1){
-      const normal=()=>Math.sqrt(-2*Math.log(Math.max(.00001,r())))*Math.cos(2*Math.PI*r());
-      let done=0;
-      for(let k=0;k<count*12&&done<count;k++){
-        const xx=x+normal()*sx, yy=y+normal()*sy;
-        const w=(1.6+Math.pow(r(),3)*11)*scale;
-        if(xx<w||yy<w||xx>root.width-w||yy>root.height-w||obstacles.some(p=>near(p,xx,yy,w*.5)))continue;
-        crumb(svg,xx,yy,w,r);done++;
-      }
-    }
-    if(compact.matches){
-      const y=g.bottom+11, narrow=W<470;
-      // Mobile: a low diagonal knife, a high biscuit and a crooked note at the other edge.
-      const upperNote=putFraming('warning',right-W*.035,brand.y*.57,Math.min(92,W*.21),root);
-      const biscuitSpot=putFraming('biscuit',left+W*.57,brand.y*.24,Math.min(69,W*.15),root);
-      placed.push(upperNote,biscuitSpot);
-      placed.push(put('wrapper',left+W*.84,y+35,Math.min(97,W*.23),root));
-      placed.push(put('truffle',left+W*.69,y+(narrow?95:83),Math.min(55,W*.13),root));
-      placed.push(put('note',left+W*.34,y+(narrow?110:91),Math.min(118,W*.29),root));
-      const obstacles=[...blocked,...placed];
-      // Let photographic crumbs tuck beneath the biscuit's irregular silhouette.
-      const aroundBiscuit=[...blocked,...placed.filter(p=>p!==biscuitSpot)];
-      messy(biscuitSpot.cx+12,biscuitSpot.cy+13,15,9,31,aroundBiscuit,.85);
-      messy(biscuitSpot.cx-18,biscuitSpot.cy-9,12,12,12,aroundBiscuit,.8);
-      messy(left+W*.87,y+72,19,19,27,obstacles,.8);
-      messy(left+W*.42,topY+6,W*.11,10,14,obstacles,.7);
-    }else{
-      const S=Math.min(1.12,W/1120);
-      const L=Math.max(70,g.x-left),R=Math.max(70,right-g.right);
-      // Accidentally frame the lettering: a low left knife, high off-centre biscuit and mid-height
-      // right note. Use the actual outer crochet gutters where available; never align their centres.
-      const noteWidth=Math.min(128*S,brand.y*1.16);
-      const leftGutter=brand.x, rightGutter=root.width-brand.right;
-      const noteY=rightGutter>noteWidth*1.18?brand.y+brand.h*.06:brand.y*.59;
-      const biscuitSpot=putFraming('biscuit',left+W*.59,brand.y*.19,Math.min(88*S,brand.y*.85),root);
-      const warning=putFraming('warning',Math.max(right-W*.025,brand.right+rightGutter*.46),noteY,noteWidth,root);
-      const wrapper=put('wrapper',g.right+R*.52,g.y+g.h*.32,Math.min(R*.78,124*S),root);
-      const truffle=put('truffle',g.right+R*.68,g.y+g.h*.63,Math.min(R*.42,65*S),root);
-      const note=put('note',g.right+R*.45,g.y+g.h*.88,Math.min(R*.84,145*S),root);
-      placed.push(biscuitSpot,warning,wrapper,truffle,note);
-      const obstacles=[...blocked,...placed];
-      const aroundBiscuit=[...blocked,...placed.filter(p=>p!==biscuitSpot)];
-      const bx=biscuitSpot.cx,by=biscuitSpot.cy;
-      // One dense messy spill at the bite, a smaller clump opposite, and distant individual fragments.
-      // There is no circular border, spline, or series of evenly spaced dots around the cookie.
-      messy(bx+19*S,by+13*S,15*S,10*S,41,aroundBiscuit);
-      messy(bx-23*S,by+19*S,10*S,16*S,18,aroundBiscuit,.86);
-      messy(bx+48*S,by-14*S,21*S,12*S,12,aroundBiscuit,.74);
-      messy(bx-61*S,by+25*S,17*S,13*S,7,aroundBiscuit,.71);
-      messy(wrapper.cx-16,wrapper.cy+22,22*S,25*S,30,obstacles);
-      messy(truffle.cx+12,truffle.cy+17,16*S,16*S,14,obstacles,.83);
-      messy(bx-86*S,by+19*S,32*S,18*S,13,obstacles,.75);
-      // Stray crumbs on the edges of the blanket; avoid mirror symmetry and navigation labels.
-      messy(left+6,brand.y+brand.h*.32,24,55,14,obstacles,.8);
-      messy(right-8,brand.y+brand.h*.71,23,44,11,obstacles,.72);
-      messy(left+W*.23,brand.bottom+8,44,16,9,obstacles,.72);
-      messy(left+W*.73,brand.bottom+5,38,13,6,obstacles,.65);
-      links.forEach((p,i)=>{if([0,3,6].includes(i))messy(p.x+p.w*(.25+r()*.5),p.bottom+8,23,11,4+i%3,obstacles,.72)});
-    }
+    const r=rng(81523),left=frame.x;
+    const top=g.bottom+gap*2;
+    const y1=top+Math.max(a.hy,b.hy);
+    const biscuitSpot=place('biscuit',left+W*.25,y1+gap*.22,K,root);
+    const warning=place('warning',left+W*.76,y1-gap*.15,K,root);
+    const y2=top+band1+Math.max(c.hy,d.hy,e.hy);
+    const wrapper=place('wrapper',left+W*.19,y2+gap*.2,K,root);
+    const truffle=place('truffle',left+W*(split?.62:.46),y2-gap*.25,K,root);
+    const note=place('note',left+W*(split?.57:.77),split?top+band1+band2+e.hy:y2+gap*.18,K,root);
+    const links=[...nav.querySelectorAll('a')].map(x=>bounds(x,root));
+    const blocked=[g,...links,bounds(knife,root),warning,wrapper,truffle,note];
+    const crumbScale=K/500;
+    const bx=biscuitSpot.cx,by=biscuitSpot.cy;
+    // Dense, irregular photographic fragments at the bite; scattered strays.
+    cluster(svg,r,root,bx+a.hx*.65,by+a.hy*.75,K*.12,K*.07,43,blocked,crumbScale);
+    cluster(svg,r,root,bx-a.hx*.68,by+a.hy*.5,K*.065,K*.06,19,blocked,crumbScale*.8);
+    cluster(svg,r,root,wrapper.cx+c.hx*.8,wrapper.cy+c.hy*.7,K*.065,K*.04,18,[...blocked,biscuitSpot],crumbScale*.75);
+    cluster(svg,r,root,truffle.cx+d.hx*.8,truffle.cy+d.hy*.7,K*.045,K*.045,12,[...blocked,biscuitSpot],crumbScale*.7);
+    cluster(svg,r,root,left+W*.48,top+band1-gap*.4,K*.14,K*.025,9,[...blocked,biscuitSpot],crumbScale*.6);
     // A few fugitives elsewhere on the homepage: gutters and actual gaps, never over copy or controls.
     const mr=main.getBoundingClientRect();if(!mr.width||!mr.height)return;
     canvas(extra,mr.width,mr.height);
@@ -170,7 +128,7 @@
   glass.addEventListener('load',schedule);glass.addEventListener('error',()=>{scene.hidden=true});
   props.forEach(p=>{p.node.addEventListener('load',schedule);p.node.addEventListener('error',()=>{p.node.hidden=true})});
   new MutationObserver(schedule).observe(nav,{childList:true,subtree:true,attributes:true,attributeFilter:['class','aria-current']});
-  if(typeof ResizeObserver==='function'){const ro=new ResizeObserver(schedule);ro.observe(header);ro.observe(wrap);ro.observe(main);ro.observe(glass);ro.observe(nav)}
+  if(typeof ResizeObserver==='function'){const ro=new ResizeObserver(schedule);ro.observe(header);ro.observe(wrap);ro.observe(main);ro.observe(glass);ro.observe(nav);if(knife)ro.observe(knife)}
   window.addEventListener('resize',schedule,{passive:true});window.addEventListener('load',schedule,{once:true});forced.addEventListener('change',schedule);compact.addEventListener('change',schedule);nav.addEventListener('transitionend',schedule);
   schedule();
 })();
