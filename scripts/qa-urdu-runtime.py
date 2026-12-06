@@ -125,6 +125,24 @@ with sync_playwright() as p:
     expect(narrow.locator("#timerMode")).to_be_visible()
     assert narrow.evaluate("getComputedStyle(document.querySelector('.track i')).transitionDuration")=="0s"
     narrow.close()
+    art=browser.new_page(viewport={"width":1280,"height":800})
+    art.on("pageerror",lambda e:errors.append(str(e)))
+    art.goto(URL,wait_until="networkidle")
+    expect(art.locator("#host")).to_be_visible()
+    result=art.evaluate("""() => {
+      const times=[];
+      for(const n of concepts.values()){
+        if(!n.icon||n.studyIndex!=null)continue;
+        const start=performance.now();craftIcon(n.icon,n.id);times.push(performance.now()-start);
+      }
+      for(let i=1;i<=craftCast.length;i++)craftHost(i);
+      const raw=document.querySelector('#canvas').getContext('2d').getImageData(600,250,1,1).data;
+      times.sort((a,b)=>a-b);
+      return {count:times.length,p95:times[Math.floor(times.length*.95)],cache:craftPaths.size,pixelAlpha:raw[3]};
+    }""")
+    assert result["count"]>=70 and result["cache"]<=256 and result["pixelAlpha"]>0,result
+    print("Craft rendering measurements (Chromium CI, not a mobile benchmark):",result)
+    art.close()
     assert not errors,errors
     browser.close()
 print("PASS: untimed practice, timeout, wrong choice, duplicate-input prevention, timer persistence, six collection pages, corrupted-save recovery, blocked storage, 320px and reduced motion.")

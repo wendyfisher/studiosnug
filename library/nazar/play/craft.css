@@ -26,3 +26,13 @@ button:focus-visible,a:focus-visible{outline:3px solid #ffd47b!important;outline
 @media(max-width:380px){.picture-row{grid-template-columns:minmax(0,1fr) 54px;gap:8px}.choice{flex-direction:column;align-items:flex-start}.level #host{display:none}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
 @media(forced-colors:active){.choice,.art,.level,.brand{outline:1px solid CanvasText}.choice.good{border:4px solid Highlight}.choice.bad{border:4px dashed CanvasText}}
+
+/* Mobile: prioritize the entire picture over the decorative host and avoid clipping.
+   The desktop keeps its right-hand level panel. */
+@media(max-width:600px){
+ .picture-row{grid-template-columns:minmax(0,1fr);gap:9px}
+ .level{display:grid;grid-template-columns:auto minmax(40px,1fr) auto;gap:8px;align-items:center;text-align:left;padding:6px 9px;min-height:35px}
+ .level #host{display:none}.level b{white-space:nowrap}.level .track{margin:0}#wordCount{margin:0;text-align:right}
+ .art canvas,.art canvas.diagram{height:auto;aspect-ratio:1200/510}
+}
+.heading:after{content:"";width:34px;height:13px;background:linear-gradient(110deg,#d7b98766,#f2ddb278,#bda16b55);border:1px solid #d9bb8944;transform:rotate(-8deg);clip-path:polygon(0 7%,97% 0,91% 22%,100% 40%,93% 64%,100% 97%,3% 89%,8% 72%,0 50%,6% 28%);pointer-events:none;flex-shrink:0}

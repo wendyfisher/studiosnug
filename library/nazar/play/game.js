@@ -73,9 +73,10 @@ function soundLabel(){$('sound').querySelector('span').textContent=data.mute?'So
 $('sound').onclick=()=>{data.mute=!data.mute;audioReady();soundLabel();save()};
 function sentence(x,item){if(objects.includes(x))return 'Yeh '+nouns[x]+' hai.';let name=nouns[item];if(numbers.includes(x))return countWords[numbers.indexOf(x)]+' cup '+(x==='one'?'hai.':'hain.');return name[0].toUpperCase()+name.slice(1)+' '+colorWords[x]+' hai.'}
 function design(target,foil){let family=group(target),item=family===objects?target:family===numbers?'cup':pick(['cup','bowl']);let tint=family===colors?target:pick(colors),q=family===numbers?numbers.indexOf(target)+1:1,v=Math.floor(Math.random()*3);return {target,foil,item,tint,q,v,side:Math.random()<.5?0:1,context:family===colors?item+v:family===numbers?tint+v:tint+v}}
+let cardEntrance;
 function draw(r){
  $('canvas').classList.toggle('diagram',Boolean(r.study));
- if(r.icon)everydayPicture(r.icon,r.semantic);else if(r.study)studyPicture(r);else picture(r.item,r.tint,r.q,r.v);choices.forEach((b,i)=>{b.lastElementChild.textContent=r.answers?r.answers[i]:sentence(i===r.side?r.target:r.foil,r.item);b.className='choice';b.disabled=true});$('art').className='art';$('bar').style.transform='scaleX(1)';$('clock').textContent=untimed?'Untimed':'◷　'+roundDurationMs/1000+' s'}
+ if(r.icon)everydayPicture(r.icon,r.semantic);else if(r.study)studyPicture(r);else picture(r.item,r.tint,r.q,r.v);choices.forEach((b,i)=>{b.lastElementChild.textContent=r.answers?r.answers[i]:sentence(i===r.side?r.target:r.foil,r.item);b.className='choice';b.disabled=true});$('art').className='art';const visual=$('canvas');if(visual.animate&&typeof matchMedia==='function'&&!matchMedia('(prefers-reduced-motion: reduce)').matches){cardEntrance?.cancel();cardEntrance=visual.animate([{transform:'translateY(1px) rotate(-.2deg)'},{transform:'none'}],{duration:120,easing:'ease-out'});} $('bar').style.transform='scaleX(1)';$('clock').textContent=untimed?'Untimed':'◷　'+roundDurationMs/1000+' s'}
 function plan(){
  const previousLevel=displayedLevel();
  round=nextInput();save();progress();

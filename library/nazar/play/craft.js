@@ -2,15 +2,29 @@
    Semantic geometry is authored; seeded fiber marks never alter identity.
    No frame loop, network requests or runtime generative services. */
 const craftPaths=new Map();
+let feltPattern;
+function feltGrain(){
+ if(feltPattern!==undefined)return feltPattern;
+ if(typeof document.createElement!=='function')return null;
+ const tile=document.createElement('canvas');tile.width=96;tile.height=96;
+ const t=tile.getContext('2d');let seed=921;
+ const rand=()=>((seed=(Math.imul(seed,1664525)+1013904223)>>>0)/4294967296);
+ for(let i=0;i<1700;i++){
+   const x=rand()*96,y=rand()*96,len=1+rand()*3,angle=rand()*Math.PI*2;
+   t.strokeStyle=i%3?'#fff4d442':'#2c1c2240';t.lineWidth=.55+rand()*.55;t.beginPath();t.moveTo(x,y);t.lineTo(x+Math.cos(angle)*len,y+Math.sin(angle)*len);t.stroke();
+ }
+ feltPattern=ctx.createPattern(tile,'repeat')||null;return feltPattern;
+}
 function cut(d,fill,edge='#463029',stitch='#e0b98b',w=3){
  let p=craftPaths.get(d);if(!p){p=new Path2D(d);if(craftPaths.size>=256)craftPaths.delete(craftPaths.keys().next().value);craftPaths.set(d,p)}
  ctx.save();ctx.lineJoin='round';ctx.lineCap='round';ctx.shadowColor='#35201855';ctx.shadowBlur=5;ctx.shadowOffsetY=5;ctx.fillStyle=fill;ctx.fill(p);ctx.shadowColor='transparent';
+ if(stitch){const texture=feltGrain();if(texture){ctx.save();ctx.globalAlpha=.65;ctx.fillStyle=texture;ctx.fill(p);ctx.restore()}}
  if(edge){ctx.strokeStyle=edge;ctx.lineWidth=w;ctx.stroke(p)}
  if(stitch){ctx.strokeStyle=stitch;ctx.lineWidth=1.4;ctx.setLineDash([4,7]);ctx.stroke(p);ctx.setLineDash([])}
  ctx.restore();
 }
 function disc(x,y,rx,ry,col,edge='#463029',stitch=null){
- ctx.save();ctx.beginPath();ctx.ellipse(x,y,rx,ry,0,0,Math.PI*2);ctx.fillStyle=col;ctx.fill();if(edge){ctx.strokeStyle=edge;ctx.lineWidth=3;ctx.stroke()}if(stitch){ctx.setLineDash([4,6]);ctx.strokeStyle=stitch;ctx.lineWidth=1.4;ctx.stroke()}ctx.restore();
+ ctx.save();ctx.beginPath();ctx.ellipse(x,y,rx,ry,0,0,Math.PI*2);ctx.fillStyle=col;ctx.fill();if(stitch&&rx>=15){const texture=feltGrain();if(texture){ctx.save();ctx.globalAlpha=.65;ctx.fillStyle=texture;ctx.fill();ctx.restore()}}if(edge){ctx.strokeStyle=edge;ctx.lineWidth=3;ctx.stroke()}if(stitch){ctx.setLineDash([4,6]);ctx.strokeStyle=stitch;ctx.lineWidth=1.4;ctx.stroke()}ctx.restore();
 }
 function thread(d,color='#573b31',w=5,dash=[]){ctx.save();ctx.strokeStyle=color;ctx.lineWidth=w;ctx.lineCap='round';ctx.lineJoin='round';ctx.setLineDash(dash);ctx.stroke(new Path2D(d));ctx.restore()}
 function tack(x,y){disc(x,y,8,8,'#b98841','#6f492a');disc(x-2,y-3,3,2,'#ffe4a1',null)}
@@ -100,7 +114,7 @@ function craftObject(id,tint='#ab4d40'){
  peel:()=>{obj.banana();P('M-20 -17Q-54 44 -88 70L-72 89Q-17 59 9 0Z','#e6be49');L('M-72 74L-13 -10',cream,3)},
  cut:()=>{ctx.save();ctx.translate(-43,20);ctx.scale(.65,.65);obj.apple();ctx.translate(125,-40);ctx.rotate(.65);obj.knife();ctx.restore();L('M-44 -18L-44 67',cream,5)},
  grow:()=>{ctx.save();ctx.translate(-53,25);ctx.scale(.55,.55);obj.seed();ctx.translate(185,-35);obj.plant();ctx.restore();L('M-12 0L28 0',green,6);P('M29 -10L45 0L29 10Z',green)},
- unlock:()=>{obj.lock();P('M-61 -22L59 -21L57 73L-61 75Z',gold);E(0,10,9,9,dark);L('M0 16L0 36',dark,6);ctx.save();ctx.translate(75,-33);ctx.rotate(-.5);ctx.scale(.55,.55);obj.key();ctx.restore()},
+ unlock:()=>{L('M-32 -17L-32 -49Q-32 -94 4 -94Q37 -94 37 -57',dark,17);P('M-61 -22L59 -21L57 73L-61 75Z',gold);E(0,10,9,9,dark);L('M0 16L0 36',dark,6);ctx.save();ctx.translate(80,-32);ctx.rotate(-.5);ctx.scale(.55,.55);obj.key();ctx.restore()},
  walk:()=>{actor('jam',0,-5,.9);L('M-78 69L-108 76M-82 40L-112 43',rust,5);L('M-48 94L-10 65M22 70L72 91',dark,13)}
  };
  function animal(type){E(0,40,48,42,type==='cat'?'#b88b59':type==='dog'?'#976c4d':'#b4a29a',dark,cream);
@@ -119,7 +133,7 @@ const craftIcons={
 const swatches={'🔴':'#c44239','🟢':'#387c4b','🟡':'#e9c336','⚪':'#faf5e6','🔵':'#315f98','⚫':'#27262a'};
 const craftTints={red:'#c44239',blue:'#315f98',green:'#387c4b',yellow:'#e9c336',black:'#27262a',white:'#faf5e6'};
 function craftIcon(icon,semantic){
- craftBackdrop();ctx.save();ctx.translate(600,259);ctx.scale(1.85,1.85);
+ craftBackdrop();ctx.save();ctx.translate(600,259);ctx.scale(1.93,1.93);
  if(swatches[icon])craftObject('swatch',swatches[icon]);else if(semantic==='glass')craftObject('glass');else if(semantic==='grow')craftObject('grow');else if(semantic==='night'){cut('M-92 -75L92 -75L92 75L-92 75Z','#34334b');craftObject('moon')}else if(semantic==='combined'){ctx.translate(-43,0);ctx.scale(.65,.65);craftObject('swatch',craftTints.red);ctx.translate(135,0);craftObject('swatch',craftTints.red)}else craftObject(craftIcons[icon]||icon);
  ctx.restore();
 }
@@ -127,7 +141,7 @@ function craftStillLife(item,color,quantity,variant,comparison){
  craftBackdrop();
  const draw=(id,x,scale)=>{ctx.save();ctx.translate(x,263);ctx.scale(scale,scale);craftObject(id,craftTints[color]||'#a85c43');ctx.restore()};
  if(comparison){draw(item,comparison.swap?780:420,comparison.large===1?1.85:comparison.large===-1?.9:1.45);draw(comparison.other,comparison.swap?420:780,comparison.large===-1?1.85:comparison.large===1?.9:1.45)}
- else{const scale=quantity===1?1.85:quantity===2?1.55:quantity===3?1.24:1.05;const step=quantity<=2?300:245;for(let i=0;i<quantity;i++)draw(item,600+(i-(quantity-1)/2)*step,scale)}
+ else{const scale=quantity===1?1.93:quantity===2?1.55:quantity===3?1.24:1.05;const step=quantity<=2?300:245;for(let i=0;i<quantity;i++)draw(item,600+(i-(quantity-1)/2)*step,scale)}
 }
 // Canon-derived puppet silhouettes; stage host is independent of the current answer.
 function actor(id,x,y,s=1){
