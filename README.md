@@ -26,3 +26,6 @@ Follow [standards/MUSIC-FOUNDRY.md](standards/MUSIC-FOUNDRY.md) when creating or
 
 ### Urdu Picture Matching Game
 The recovered, renamed runtime lives in `library/nazar/play/`. The original public frontend was archived on `recovery/urdu-picture-matching-source`. Preserve `nazar-practice-v1` storage keys and the `run` parameter; browser storage is origin-specific, so older saves remain accessible on the original host via the detail page. Run the naming and runtime QA workflows before changing the game.
+
+## Organic discovery and sharing
+All website and game development follows the [complete engineering manual](standards/AUTONOMOUS-DISCOVERABILITY-AND-SHAREABILITY.txt) and [mandatory Studio Snug sharing standard](standards/SHARING.md). Organic discovery, canonical game links, accessible user-controlled sharing and applicable game-specific artifacts belong in the development and release process from the outset. Track remaining migration work; do not imply that a documented requirement is already implemented.
