@@ -54,7 +54,9 @@ for(let i=0;i<formal.length;i++){
 }
 function concept(id){
  if(concepts.has(id))return concepts.get(id);
+ if(typeof id!=='string'||!/^n:[1-9][0-9]*$/.test(id))throw Error('Unknown discovery concept: '+String(id));
  const value=Number(id.slice(2));
+ if(!Number.isSafeInteger(value)||value<5)throw Error('Invalid numeric concept: '+id);
  return {id,label:numberWords(value),icon:'',kind:'number',value,parents:[value===5?'four':'n:'+String(value-1),'one'],studyIndex:numericStart+value-5};
 }
 function oldConcepts(i){
@@ -115,7 +117,16 @@ function discoveryRound(key){
        const foil=pick(peers),yes=Math.random()<.5,target=yes?key:foil,alternative=yes?foil:key;
        const r=design(target,alternative);r.yes=yes;return r;
      }
-     return {item:shown,tint:isColor?key:pick(colors),q,v:data.turn%3,side,answers,yes:shown==='cup'};
+     // First value in a family: do not award mastery for choosing between two
+     // sentences that both contain the new word. Contrast a property-only card
+     // against a known, visually distinct noun. Subsequent values use same-family foils.
+     const anchor=isColor?'cup':'pair';
+     const yes=Math.random()<.5;
+     const targetCaption=isColor?'Yeh '+colorWords[key]+' rang hai.':'Yeh '+concept(key).label+' hai.';
+     const anchorCaption=nounCaption(anchor);
+     answers[side]=yes?targetCaption:anchorCaption;
+     answers[1-side]=yes?anchorCaption:targetCaption;
+     return {...(yes?{icon:concept(key).icon}:objectVisual(anchor)),side,answers,yes};
    }
  }
  const target=key==='seeds'?'bowl':key;

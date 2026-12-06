@@ -1,5 +1,6 @@
 'use strict';
 const roundDurationMs=5000;
+let untimed=false;
 const $=id=>document.getElementById(id),choices=[...document.querySelectorAll('.choice')];
 const nouns={cup:'cup',book:'kitaab',bottle:'botal',key:'chaabi',ball:'gend',bowl:'pyaala'};
 const units=[...Object.keys(nouns),'red','blue','one','two','green','three','yellow','four','black','white'];
@@ -10,12 +11,25 @@ const runId=new URLSearchParams(location.search).get('run');
 const saveKey=runId && /^[a-z0-9-]{1,64}$/.test(runId)
  ? 'nazar-practice-v1:'+runId : 'nazar-practice-v1';
 let data={turn:0,seen:{},record:{},mute:false};
-try{let p=JSON.parse(localStorage.getItem(saveKey));if(p&&Number.isInteger(p.turn)&&p.seen&&p.record)data=p}catch{}
-const save=()=>{try{localStorage.setItem(saveKey,JSON.stringify(data))}catch{}};
+function validSave(p){
+ const obj=v=>v!==null&&typeof v==='object'&&!Array.isArray(v);
+ if(!obj(p)||!Number.isSafeInteger(p.turn)||p.turn<0||!obj(p.seen)||!obj(p.record))return false;
+ if(p.path!==undefined){
+   const q=p.path;if(!obj(q)||!Number.isSafeInteger(q.index)||q.index<0||!Array.isArray(q.scores)||!obj(q.reviews))return false;
+   if(q.inputVersion===1&&(!Array.isArray(q.outcomes)||!Number.isFinite(q.anchorWords)))return false;
+   if(Object.values(q.reviews).some(r=>!obj(r)||!Number.isFinite(r.due)||!Number.isFinite(r.interval)||r.interval<=0))return false;
+ }
+ if(p.discovery!==undefined&&(!obj(p.discovery)||!obj(p.discovery.known)||!obj(p.discovery.history)||!Number.isSafeInteger(p.discovery.nextNumber)||p.discovery.nextNumber<5||Object.values(p.discovery.history).some(v=>typeof v!=='string')))return false;
+ return true;
+}
+try{const raw=localStorage.getItem(saveKey);if(raw!==null){let candidate;try{candidate=JSON.parse(raw)}catch{}if(validSave(candidate))data=candidate;else try{localStorage.setItem(saveKey+':invalid-backup',raw)}catch{}}}catch{}
+let storageAvailable=true;
+const save=()=>{try{localStorage.setItem(saveKey,JSON.stringify(data));storageAvailable=true}catch{storageAvailable=false}const warning=$('saveWarning');if(warning)warning.hidden=storageAvailable;};
 function stats(x){return data.record[x]||{hits:0,last:-100,errors:0,views:[]}}
 function learned(x){let s=stats(x);return s.hits>=3&&s.views.length>=2}
 const countWords=['Ek','Do','Teen','Chaar'];
 const colorWords={red:'laal',blue:'neela',green:'hara',yellow:'peela',black:'kaala',white:'safed'};
+untimed=data.untimed===true;
 data.practiceLevel ||= 0;
 data.matches ||= [];
 data.weak ||= {};
@@ -60,7 +74,7 @@ function sentence(x,item){if(objects.includes(x))return 'Yeh '+nouns[x]+' hai.';
 function design(target,foil){let family=group(target),item=family===objects?target:family===numbers?'cup':pick(['cup','bowl']);let tint=family===colors?target:pick(colors),q=family===numbers?numbers.indexOf(target)+1:1,v=Math.floor(Math.random()*3);return {target,foil,item,tint,q,v,side:Math.random()<.5?0:1,context:family===colors?item+v:family===numbers?tint+v:tint+v}}
 function draw(r){
  $('canvas').classList.toggle('diagram',Boolean(r.study));
- if(r.icon)everydayPicture(r.icon);else if(r.study)studyPicture(r);else picture(r.item,r.tint,r.q,r.v);choices.forEach((b,i)=>{b.lastElementChild.textContent=r.answers?r.answers[i]:sentence(i===r.side?r.target:r.foil,r.item);b.className='choice';b.disabled=true});$('art').className='art';$('bar').style.transform='scaleX(1)';$('clock').textContent='◷　'+roundDurationMs/1000+' s'}
+ if(r.icon)everydayPicture(r.icon);else if(r.study)studyPicture(r);else picture(r.item,r.tint,r.q,r.v);choices.forEach((b,i)=>{b.lastElementChild.textContent=r.answers?r.answers[i]:sentence(i===r.side?r.target:r.foil,r.item);b.className='choice';b.disabled=true});$('art').className='art';$('bar').style.transform='scaleX(1)';$('clock').textContent=untimed?'Untimed':'◷　'+roundDurationMs/1000+' s'}
 function plan(){
  const previousLevel=displayedLevel();
  round=nextInput();save();progress();
@@ -69,13 +83,13 @@ function plan(){
  const parents=key==='seeds'||key.startsWith('old:')?[]:concept(key).parents;
  $('ingredients').textContent=parents.map(id=>concept(id).label).join(' + ');
  $('ingredients').hidden=!parents.length;
- draw(round);mode='play';armed=true;$('prompt').textContent='Which sentence fits the picture?';$('scene').textContent='Round '+(data.turn+1);$('action').textContent='Pause';$('status').textContent='Choose with a tap or F (left) or J (right).';choices.forEach(b=>b.disabled=false);deadline=performance.now()+roundDurationMs;tick()
+ draw(round);mode='play';armed=true;$('prompt').textContent='Which sentence fits the picture?';$('scene').textContent='Round '+(data.turn+1);$('action').textContent='Pause';$('status').textContent='Choose with a tap or F (left) or J (right).';choices.forEach(b=>b.disabled=false);deadline=untimed?Infinity:performance.now()+roundDurationMs;tick()
 }
-function tick(){if(mode!=='play')return;let ms=deadline-performance.now();if(ms<=0){answer(-1);return}$('clock').textContent='◷　'+Math.ceil(ms/1000)+' s';$('bar').style.transform='scaleX('+ms/roundDurationMs+')';timer=setTimeout(tick,60)}
+function tick(){if(mode!=='play')return;if(untimed){$('clock').textContent='Untimed';$('bar').style.transform='scaleX(1)';return}let ms=deadline-performance.now();if(ms<=0){answer(-1);return}$('clock').textContent='◷　'+Math.ceil(ms/1000)+' s';$('bar').style.transform='scaleX('+ms/roundDurationMs+')';timer=setTimeout(tick,60)}
 function answer(i){if(mode!=='play'||!armed)return;armed=false;clearTimeout(timer);if(performance.now()>=deadline)i=-1;mode='result';let ok=i===round.side;data.turn++;
  scoreInput(round,ok);
  save();progress();choices.forEach(b=>b.disabled=true);if(i>=0)choices[i].classList.add(ok?'good':'bad');if(!ok)choices[round.side].classList.add('good');$('art').classList.add(ok?'good':'bad');$('status').textContent=ok?(round.lesson===data.path.index?'✓ Correct':'✓ Remembered from an earlier level'):i<0?'Time up · See the highlighted sentence.':'See the highlighted sentence.';if(i<0){$('clock').textContent='◷　0 s';$('bar').style.transform='scaleX(0)'}tone(ok);deadline=performance.now()+1000;feedbackJob=setTimeout(plan,1000)}
-choices.forEach((b,i)=>b.onclick=()=>answer(i));document.addEventListener('keydown',e=>{if(e.repeat||e.ctrlKey||e.metaKey||e.altKey)return;
+choices.forEach((b,i)=>b.onclick=()=>answer(i));document.addEventListener('keydown',e=>{if(e.repeat||e.ctrlKey||e.metaKey||e.altKey||e.isComposing||e.target?.closest?.('input,textarea,select,[contenteditable=true]'))return;
  const key=e.key.toLowerCase();
  if(key==='f')answer(0);
  if(key==='j')answer(1)});
@@ -96,6 +110,13 @@ function resumePractice(){
  }else feedbackJob=setTimeout(plan,paused.remaining);
  paused=null;
 }
+function timerLabel(){$('timerMode').textContent=untimed?'Untimed practice':'5-second timer';$('timerMode').setAttribute('aria-pressed',String(untimed))}
+$('timerMode').onclick=()=>{
+ untimed=!untimed;data.untimed=untimed;timerLabel();save();
+ if(mode==='play'){clearTimeout(timer);deadline=untimed?Infinity:performance.now()+roundDurationMs;tick()}
+ if(mode==='paused'&&paused.phase==='play'){paused.remaining=untimed?Infinity:roundDurationMs;paused.clock=untimed?'Untimed':'◷　5 s'}
+ if(mode==='idle')$('clock').textContent=untimed?'Untimed':'◷　5 s';
+};
 $('action').onclick=()=>{
  if(mode==='idle'){audioReady();$('intro').hidden=true;plan()}
  else if(mode==='paused'){audioReady();resumePractice()}
@@ -104,6 +125,7 @@ $('action').onclick=()=>{
 document.addEventListener('visibilitychange',()=>{if(document.hidden)pausePractice()});
 $('easier').onclick=()=>{
  if(!goBackFive())return;
+ paused=null;
  clearTimeout(timer);clearTimeout(feedbackJob);
  armed=false;audioReady();$('intro').hidden=true;
  plan();
@@ -115,6 +137,6 @@ $('restart').onclick=()=>{
  clearTimeout(feedbackJob);
  location.assign(url.href);
 };
-importProgress();upgradeEvidence();introduceDiscovery();
+importProgress();upgradeEvidence();introduceDiscovery();timerLabel();save();
 draw({target:'cup',foil:'book',item:'cup',tint:'green',q:1,v:1,side:0});soundLabel();progress();
 if(data.discovery.history[data.path.index]==='seeds')draw({item:'bowl',tint:'green',q:1,v:1,side:0,answers:['Yeh pyaala hai.','Yeh doodh hai.']});
