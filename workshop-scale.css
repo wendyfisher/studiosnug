@@ -210,3 +210,10 @@ footer::before{height:calc(.55 * var(--snug-inch));background-size:auto 100%}
 @keyframes snug-library-wiggle-hover{0%,100%{transform:rotate(-1deg)}25%{transform:rotate(1.7deg)}65%{transform:rotate(-2deg)}}
 @media(prefers-reduced-motion:reduce){.workbench-home header .header-library-invitation .explore-library-cta.has-explore-library-art,.workbench-home header .header-library-invitation .explore-library-cta.has-explore-library-art:is(:hover,:focus-visible){animation:none;transform:none;transition:none}}
 @media(forced-colors:active){.workbench-home header .header-library-invitation .explore-library-cta.has-explore-library-art{animation:none;transform:none;filter:none;width:auto;border:1px solid LinkText;padding:12px}.workbench-home header .header-library-invitation .explore-library-art{display:none}.workbench-home header .header-library-invitation .explore-library-label{position:static;width:auto;height:auto;clip:auto;clip-path:none;white-space:normal;color:LinkText}}
+
+/* Owner-directed homepage order: menu first, then knife, banner and library invitation. */
+.workbench-home header>.wrap>nav{order:-1}
+.workbench-home header>.wrap>.horizontal-jam-knife{order:0}
+.workbench-home header>.wrap>.brand{order:1}
+.workbench-home header>.wrap>.header-library-invitation{order:2}
+.workbench-home header>.wrap>.header-glass-link{order:4}
