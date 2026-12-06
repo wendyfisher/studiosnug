@@ -1,54 +1,11 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,nofollow">
-<meta name="description" content="A new Studio Snug workshop scene: free, cozy educational games for adults that make real life more rewarding.">
-<title>Studio Snug · Workshop threshold (design prototype)</title>
-<style>
-:root{color-scheme:dark;--ink:#2d1917;--cream:#fff1da;--amber:#f8c57b;--paper:#e9c99c;--plum:#321a2a;--shadow:0 8px 14px #160b0e90}
-*{box-sizing:border-box}body{margin:0;background:#321a2a url('/assets/materials/photo/velvet.webp') repeat;background-size:280px;color:var(--cream);font:1.05rem/1.55 Georgia,serif}
-a{color:inherit;text-underline-offset:.22em}a:focus-visible,summary:focus-visible{outline:3px solid #ffdb91;outline-offset:5px}a:focus-visible{position:relative;z-index:5}img{display:block;max-width:100%;height:auto}h1,h2,p{margin:0}h2{font-weight:normal;line-height:1.12}.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.skip{position:absolute;left:1rem;top:-10rem;background:#fff3d6;color:#201210;padding:1rem;z-index:30}.skip:focus{top:1rem}
-.site-head{max-width:76rem;margin:auto;padding:.65rem clamp(1rem,4vw,3rem);display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;border-bottom:1px solid #c6a27870}.site-head a,.wayfinder a{display:inline-flex;align-items:center;min-height:44px;padding:.3rem .45rem}.site-head .direct{font-weight:bold;color:#ffdc9a}.wayfinder{display:flex;flex-wrap:wrap;gap:.2rem 1rem;margin:0;padding:0;list-style:none}
-.scene{max-width:76rem;margin:auto;padding:clamp(1rem,4vw,3rem);position:relative;isolation:isolate}
-.threshold{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(.55rem,1.6vw,1.2rem);align-items:center;min-height:min(36rem,72vh)}
-.name{grid-column:1/9;grid-row:1;align-self:end;z-index:2;transform:rotate(-1.5deg)}.name img{width:100%;filter:drop-shadow(0 3px 3px #17090d90)}.name .text-logo{display:none}.name img[hidden]+.text-logo{display:block;font-size:clamp(2.5rem,6vw,5rem)}
-.letter{grid-column:1/6;grid-row:2;align-self:start;position:relative;z-index:2;padding:clamp(1.3rem,3vw,2.8rem);color:var(--ink);background:#e6c394 url('/assets/materials/hearth/cardboard-surface.webp') center/300px;box-shadow:var(--shadow);transform:rotate(-2deg);border-radius:1% 2% 1% 2%}.letter .eyebrow{font:700 .75rem/1.5 system-ui,sans-serif;letter-spacing:.13em;text-transform:uppercase;margin-bottom:.65rem}.letter p{font-size:clamp(1.3rem,2.6vw,2.1rem);line-height:1.24;font-weight:bold}.letter small{display:block;margin-top:1rem;font-size:1rem;line-height:1.4}
-.game-door{grid-column:6/13;grid-row:2/4;align-self:center;text-align:center;position:relative;z-index:1;transform:rotate(2deg);text-decoration:none;padding:.4rem;display:block;min-width:0}.game-door img{width:100%;filter:drop-shadow(0 6px 4px #130a0eb8);transition:transform .18s ease}.game-door:hover img,.game-door:focus-visible img{transform:translateY(-3px)}.game-door span{display:inline-block;margin-top:.25rem;padding:.55rem 1rem;min-height:44px;color:#ffdda4;text-decoration:underline;font:700 1.13rem/1.6 Georgia,serif}.game-door img[hidden]{display:none}
-.mischief{grid-column:2/6;grid-row:3;display:flex;align-items:center;gap:.7rem;justify-content:center;position:relative;transform:rotate(4deg);pointer-events:none}.mischief img:first-child{width:clamp(3rem,9vw,6.4rem)}.mischief img:last-child{width:clamp(5rem,13vw,9rem)}.mischief img{filter:drop-shadow(0 3px 2px #16080bb0)}
-.map{position:relative;margin-top:1rem;padding:clamp(1.4rem,4.5vw,4rem);background:#dfb98a url('/assets/materials/hearth/cardboard-surface.webp') repeat;background-size:360px;color:var(--ink);box-shadow:0 9px 16px #16080e9c;border-radius:2% .6% 1% 1.5%;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(1rem,3vw,2.5rem);align-items:center}
-.map h2{grid-column:1/13;font-size:clamp(1.8rem,3.3vw,2.8rem);border-bottom:1px dashed #6d382c;padding-bottom:.8rem}.map h3{font-weight:normal;font-size:clamp(1.25rem,2vw,1.65rem);margin:0 0 .3rem}.map p{font-size:1rem}.map a{min-height:44px;display:inline-flex;align-items:center;font-weight:bold}.map a:focus-visible{outline-color:#612014}
-.maker{grid-column:1/7;grid-row:2/4;transform:rotate(-1.2deg)}.maker img{width:100%;margin-bottom:.75rem;filter:drop-shadow(0 5px 3px #58332455)}.directions{grid-column:8/13;grid-row:2/4;padding:1rem 1.2rem;background:#e7c99f url('/assets/materials/maritime/paper.webp') center/300px;box-shadow:0 5px 10px #603a2a55;transform:rotate(-2deg)}.directions ul{list-style:none;margin:.25rem 0 0;padding:0}.directions li{border-top:1px dashed #774c37}.secret{grid-column:1/13;grid-row:4;font-size:1rem;align-self:end}.secret p{font-style:italic}.secret a{font-weight:normal}
-.site-foot{max-width:76rem;margin:0 auto;padding:1rem clamp(1rem,4vw,3rem) 2rem;display:flex;flex-wrap:wrap;gap:1rem 2rem;justify-content:space-between;color:#ffe5bb}.site-foot a{display:inline-flex;align-items:center;min-height:44px}
-@media(max-width:700px){.threshold{display:flex;flex-direction:column;min-height:0;align-items:stretch;gap:1rem}.name{align-self:stretch}.letter{align-self:stretch;transform:rotate(-.6deg);padding:1.25rem}.game-door{transform:rotate(.8deg);order:0}.mischief{display:none}.map{display:flex;flex-direction:column;align-items:stretch;gap:1.5rem;padding:1.2rem}.map h2{width:100%}.maker,.directions,.secret{transform:none}.maker img{width:min(100%,22rem)}.site-head{gap:.1rem}.wayfinder{gap:0 .4rem}.wayfinder a{font-size:.9rem}.site-head .direct{padding-left:.45rem}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
-@media(forced-colors:active){.letter,.map,.directions{background:Canvas;color:CanvasText;border:1px solid CanvasText}.game-door span,.site-head .direct,.site-foot{color:LinkText}a:focus-visible{outline-color:Highlight}}
-</style>
-</head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="site-head">
-<a class="direct" href="/games.html">Play free games</a>
-<nav aria-label="Workshop directions"><ul class="wayfinder">
-<li><a href="/">Home</a></li><li><a href="/about.html">About</a></li><li><a href="/shop.html">Shop</a></li><li><a href="/support.html">Support</a></li>
-</ul></nav>
-</header>
-<main id="main" class="scene">
-<section class="threshold" aria-label="Welcome to the workshop">
-<h1 class="name"><span class="sr">Studio Snug</span><img src="/assets/materials/handmade-kit/wordmark-monster-wide.webp" alt="" width="1600" height="412" fetchpriority="high" decoding="async" onerror="this.hidden=true"><span class="text-logo" aria-hidden="true">Studio Snug</span></h1>
-<div class="letter"><p class="eyebrow">A note from the workbench</p><p>Free, cozy educational games for adults that make real life more rewarding.</p><small>Come learn a little something, make a little mischief, and leave the biscuits where we can see them.</small></div>
-<a class="game-door" href="/games.html"><img src="/assets/materials/shelves/game-stash-v2-header.webp" alt="" width="1352" height="420" decoding="async" onerror="this.hidden=true"><span>Explore the game library</span></a>
-<div class="mischief" aria-hidden="true"><img src="/assets/materials/mischief/bitten-biscuit.webp" alt="" width="391" height="332" loading="lazy" decoding="async" onerror="this.hidden=true"><img src="/assets/materials/mischief/hes-doing-it-again.webp" alt="" width="514" height="352" loading="lazy" decoding="async" onerror="this.hidden=true"></div>
-</section>
-<section class="map" aria-labelledby="map-title">
-<h2 id="map-title">There are other things in this workshop.</h2>
-<article class="maker"><img src="/assets/materials/meet-our-maker.webp" alt="" width="1774" height="887" loading="lazy" decoding="async" onerror="this.hidden=true"><h3>The maker's corner</h3><p>Meet the person who makes the games and the creatures who claim to supervise her.</p><a href="/about.html">Meet our maker</a></article>
-
-<div class="directions"><h3>More doors</h3><ul><li><a href="/shop.html">Shop</a></li><li><a href="/support.html">Support Studio Snug</a></li></ul></div>
-<div class="secret"><p>Someone has sewn a suspicious opening into the fabric.</p><a href="/boo.html">Investigate the secret</a></div>
-</section>
-</main>
-<footer class="site-foot"><span>Studio Snug · Made by beasts.</span><a href="https://ko-fi.com/studiosnug">Buy the Librarian a Coffee</a></footer>
-</body>
-</html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>The workshop threshold · Studio Snug II</title><meta name="description" content="Free, cozy educational games for adults that make real life more rewarding."><link rel="stylesheet" href="/world-v2/world.css?v=2"><link rel="icon" href="/assets/characters/vampire-rabbit-display.webp" type="image/webp"></head>
+<body><a class="skip" href="#main">Skip to content</a><header class="world-nav"><a class="home-mark" href="/world-v2/">Studio Snug · The workshop</a><nav aria-label="Workshop directions"><ul><li><a href="/world-v2/" aria-current="page">Home</a></li><li><a href="/world-v2/games.html">Games</a></li><li><a href="/world-v2/about.html">About</a></li><li><a href="/world-v2/shop.html">Shop</a></li><li><a href="/world-v2/support.html">Support</a></li></ul></nav></header><main id="main"><section class="scene threshold" aria-label="Welcome to the workshop"><h1 class="wordmark"><span class="sr">Studio Snug</span><img class="prop" src="/assets/materials/handmade-kit/wordmark-monster-wide.webp" width="1600" height="412" alt=""  fetchpriority="high" decoding="async" onerror="this.hidden=true"><span class="fallback" aria-hidden="true">Studio Snug</span></h1>
+<div class="paper welcome-note"><p class="eyebrow">A note left on the workbench</p><p class="tagline">Free, cozy educational games for adults that make real life more rewarding.</p><p class="whisper">Pull a stool up to the blaze. The beasts have been making things again.</p></div>
+<a class="game-gate" href="/world-v2/games.html"><img class="prop" src="/assets/materials/shelves/game-stash-v2-header.webp" width="1372" height="420" alt=""  decoding="async" onerror="this.hidden=true"><span class="gate-label">Explore the game library</span></a>
+<div class="crumbs" aria-hidden="true"><img class="prop" src="/assets/materials/mischief/bitten-biscuit.webp" width="391" height="332" alt="" loading="lazy" decoding="async" onerror="this.hidden=true"><img class="prop" src="/assets/materials/mischief/hes-doing-it-again.webp" width="514" height="352" alt="" loading="lazy" decoding="async" onerror="this.hidden=true"></div></section>
+<section class="scene" aria-labelledby="doors"><div class="desk"><h2 id="doors">There are other things in this workshop.</h2>
+<a class="door-link maker-door" href="/world-v2/about.html"><img class="prop" src="/assets/materials/meet-our-maker.webp" width="1774" height="887" alt="" loading="lazy" decoding="async" onerror="this.hidden=true"><strong>Meet our maker</strong><small>A human, six beasts, and an unreasonable quantity of glue.</small></a>
+<a class="door-link shop-door" href="/world-v2/shop.html"><img class="prop" src="/assets/materials/puppet-workbench/shop.webp" width="501" height="279" alt="" loading="lazy" decoding="async" onerror="this.hidden=true"><strong>Visit the curiosity shop</strong><small>Small treasures from the scrap bins.</small></a>
+<a class="door-link support-door" href="/world-v2/support.html"><img class="prop" src="/assets/materials/puppet-workbench/support-ko-fi.webp" width="486" height="332" alt="" loading="lazy" decoding="async" onerror="this.hidden=true"><strong>Support Studio Snug</strong><small>The kettle has been making a distressing noise.</small></a>
+<div class="secret"><div><p>There is something moving behind the stitching.</p><a href="/boo.html">Investigate the secret seam</a></div><img class="prop" src="/assets/materials/dividers/monster-seam.webp" width="1600" height="533" alt="" loading="lazy" decoding="async" onerror="this.hidden=true"></div></div></section></main><footer class="world-foot"><span>Studio Snug · Made by beasts.</span><a href="https://ko-fi.com/studiosnug">Buy the Librarian a Coffee</a><a href="/world-v2/">Back to the workshop</a></footer></body></html>
