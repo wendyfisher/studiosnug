@@ -77,18 +77,21 @@ header .brand .flourish-tagline img{position:relative;z-index:0;filter:drop-shad
 .workbench-home header .wrap{--tagline-gap:clamp(12px,1.6vw,22px)}
 .workbench-home header .wrap:has(.has-hearth-banner){row-gap:var(--tagline-gap)}
 .workbench-home header .brand.has-hearth-banner .flourish-tagline{margin-block:var(--tagline-gap) 0}
-.workbench-home header nav.monster-nav{position:relative;max-width:1120px;margin-inline:auto;--nav-tilt:0deg;--nav-shift:0px}
-.workbench-home header nav.monster-nav a:nth-child(1){--nav-tilt:-4deg;--nav-shift:2px}
-.workbench-home header nav.monster-nav a:nth-child(2){--nav-tilt:3deg;--nav-shift:-4px}
-.workbench-home header nav.monster-nav a:nth-child(3){--nav-tilt:-2deg;--nav-shift:2px}
-.workbench-home header nav.monster-nav a:nth-child(4){--nav-tilt:4deg;--nav-shift:5px}
-.workbench-home header nav.monster-nav a:nth-child(5){--nav-tilt:1.5deg;--nav-shift:-3px}
-.workbench-home header nav.monster-nav a:nth-child(6){--nav-tilt:-3.5deg;--nav-shift:3px}
-.workbench-home header nav.monster-nav a:nth-child(7){--nav-tilt:2.5deg;--nav-shift:-2px}
-.workbench-home header nav.monster-nav a:nth-child(8){--nav-tilt:-2deg;--nav-shift:1px}
-.workbench-home header nav.monster-nav a:not(.has-pumpkin-nest) .monster-nav-art{transform:translateY(var(--nav-shift)) rotate(var(--nav-tilt));transition:transform .18s ease}
-.workbench-home header nav.monster-nav a:not(.has-pumpkin-nest):is(:hover,:focus-visible) .monster-nav-art{transform:translateY(-2px) rotate(0deg)}
-/* The occupied home plaque and its pumpkin nest remain aligned. */
+/* Loose handmade plaque arrangement: move each whole link with its artwork and current-page nest. */
+.workbench-home header nav.monster-nav{position:relative;max-width:1120px;margin-inline:auto;--nav-tilt:0deg;--nav-shift:0px;--nav-drift:0px;--nav-wonk:1;column-gap:14px;row-gap:26px;padding-block:9px 13px}
+.workbench-home header nav.monster-nav a:nth-child(1){--nav-tilt:-9deg;--nav-shift:9px;--nav-drift:1px}
+.workbench-home header nav.monster-nav a:nth-child(2){--nav-tilt:7deg;--nav-shift:-11px;--nav-drift:-3px}
+.workbench-home header nav.monster-nav a:nth-child(3){--nav-tilt:-5deg;--nav-shift:3px;--nav-drift:2px}
+.workbench-home header nav.monster-nav a:nth-child(4){--nav-tilt:11deg;--nav-shift:12px;--nav-drift:2px}
+.workbench-home header nav.monster-nav a:nth-child(5){--nav-tilt:-3deg;--nav-shift:-8px;--nav-drift:-2px}
+.workbench-home header nav.monster-nav a:nth-child(6){--nav-tilt:-10deg;--nav-shift:7px;--nav-drift:1px}
+.workbench-home header nav.monster-nav a:nth-child(7){--nav-tilt:8deg;--nav-shift:-12px;--nav-drift:3px}
+.workbench-home header nav.monster-nav a:nth-child(8){--nav-tilt:-6deg;--nav-shift:4px;--nav-drift:-1px}
+.workbench-home header nav.monster-nav a.monster-nav-link{transform:translate(calc(var(--nav-drift)*var(--nav-wonk)),calc(var(--nav-shift)*var(--nav-wonk))) rotate(calc(var(--nav-tilt)*var(--nav-wonk)));transform-origin:50% 52%;transition:transform .18s ease}
+.workbench-home header nav.monster-nav a.monster-nav-link:is(:hover,:focus-visible){z-index:2;transform:translate(calc(var(--nav-drift)*var(--nav-wonk)),calc(var(--nav-shift)*var(--nav-wonk) - 3px)) rotate(calc(var(--nav-tilt)*var(--nav-wonk)*.55))}
+@media(max-width:950px){.workbench-home header nav.monster-nav{--nav-wonk:.65;column-gap:16px;row-gap:22px;padding-block:6px 9px}}
+@media(max-width:480px){.workbench-home header nav.monster-nav{--nav-wonk:.38;column-gap:12px;row-gap:16px;padding-block:4px 6px}}
+/* The occupied home plaque and its pumpkin nest move as one object. */
 .workbench-home header::after{width:min(880px,calc(100% - 44px));margin-top:-5px;transform:rotate(-.9deg)}
 .workbench-home main.home-page{padding-top:clamp(20px,2.8vw,38px);padding-bottom:46px}
 .workbench-home .home-page .puppet-hero{position:relative;isolation:isolate;margin-top:0;margin-bottom:32px;column-gap:clamp(16px,2.1vw,28px);row-gap:18px}
@@ -144,8 +147,8 @@ header .brand .flourish-tagline img{position:relative;z-index:0;filter:drop-shad
  .workbench-home .workbench-notices .paper:first-child{transform:none}
 }
 @media(prefers-reduced-motion:reduce){
- .workbench-home header nav.monster-nav .monster-nav-art,.workbench-home .hero-copy .explore-library-cta.has-explore-library-art{transition:none!important}
- .workbench-home header nav.monster-nav a:not(.has-pumpkin-nest):is(:hover,:focus-visible) .monster-nav-art{transform:translateY(var(--nav-shift)) rotate(var(--nav-tilt))}
+ .workbench-home header nav.monster-nav a.monster-nav-link,.workbench-home .hero-copy .explore-library-cta.has-explore-library-art{transition:none!important}
+ .workbench-home header nav.monster-nav a.monster-nav-link:is(:hover,:focus-visible){transform:translate(calc(var(--nav-drift)*var(--nav-wonk)),calc(var(--nav-shift)*var(--nav-wonk))) rotate(calc(var(--nav-tilt)*var(--nav-wonk)))}
  .workbench-home .hero-copy .explore-library-cta.has-explore-library-art:is(:hover,:focus-visible){transform:rotate(-3deg)}
 }
 @media(forced-colors:active){
@@ -189,6 +192,8 @@ header .brand .flourish-tagline img{position:relative;z-index:0;filter:drop-shad
 .workbench-home .zephyr-treasures .treasure-thread{filter:drop-shadow(.7px 1px .6px #10060dc0)}
 @media(min-width:1100px){.workbench-home header .brand.has-hearth-banner .flourish-tagline:not(.tagline-missing) .zephyr-treasures{display:block}}
 @media(forced-colors:active){.workbench-home header .brand.has-hearth-banner .flourish-tagline .zephyr-treasures{display:none!important}}
+
+@media(forced-colors:active){.workbench-home header nav.monster-nav a.monster-nav-link,.workbench-home header nav.monster-nav a.monster-nav-link:is(:hover,:focus-visible){transform:none;transition:none}.workbench-home header nav.monster-nav{gap:10px;padding-block:0}}
 </style></head><body class="workbench-home"><a class="skip" href="#main">Skip to content</a><header><div class="wrap"><a class="brand" href="/about.html"><img src="/assets/characters/librarian-monster-display.webp" alt="" class="brand-face" decoding="async" width="64" height="64"><span>Studio Snug<small class="flourish-tagline"><img src="/assets/materials/hearth/official-stained-glass-tagline.webp?v=96aefa3a" alt="Free, cozy educational games for adults that make real life more rewarding." width="1600" height="533" decoding="async" fetchpriority="high" onerror="this.parentElement.textContent=this.alt;this.parentElement.classList.add('tagline-missing')"><svg class="cup-of-eyes" viewBox="0 0 275 235" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
 <defs>
 <clipPath id="tea-porcelain-clip" clipPathUnits="userSpaceOnUse"><path clip-rule="evenodd" d="M1465 626 C1471 609 1493 594 1517 579 L1558 553 Q1610 528 1652 520 Q1668 514 1676 523 C1684 504 1696 492 1713 490 C1734 488 1753 501 1758 522 C1765 548 1751 579 1730 602 Q1717 617 1702 638 L1698 651 Q1705 656 1707 673 L1715 685 Q1714 696 1696 708 L1664 726 Q1615 747 1584 751 Q1570 755 1569 743 L1579 723 Q1537 720 1508 694 Q1481 671 1465 626 Z M1690 541 Q1694 516 1715 508 Q1734 505 1740 524 Q1747 545 1733 570 L1709 600 Q1700 570 1690 541 Z"/></clipPath>
