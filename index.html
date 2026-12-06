@@ -13,664 +13,109 @@
 <meta name="twitter:image" content="https://studiosnug.wendywisemanfisher.workers.dev/assets/characters/studio-snug-emblem.webp">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://studiosnug.wendywisemanfisher.workers.dev/#studio","name":"Studio Snug","url":"https://studiosnug.wendywisemanfisher.workers.dev/","founder":{"@type":"Person","name":"Wendy Wiseman Fisher"}},{"@type":"WebSite","name":"Studio Snug","url":"https://studiosnug.wendywisemanfisher.workers.dev/","publisher":{"@id":"https://studiosnug.wendywisemanfisher.workers.dev/#studio"}}]}</script>
 <!-- discovery:head:end -->
-<script src="/monster-navigation.js?v=restore-games-r1" defer></script><style>
-/* Approved luminous stained-glass tagline: under Studio Snug, above the menu. */
-header .header-glass-link .flourish-tagline,header .header-glass-link .flourish-tagline{display:block;width:min(100%,780px);margin:0 auto 4px;line-height:1;text-shadow:none}
-header .header-glass-link .flourish-tagline img{display:block;width:100%;height:auto;object-fit:contain;filter:drop-shadow(0 1px 1px #18090dee) drop-shadow(1px 4px 3px #14070c88) drop-shadow(0 0 4px #f5a33444)}
-@media(max-width:680px){header .header-glass-link .flourish-tagline,header .header-glass-link .flourish-tagline{width:min(100%,540px);margin:0 auto 4px}}
-/* Ground both the header braid and the homepage section dividers. */
-header::after,.home-page .section::before{filter:brightness(.94) saturate(.97) drop-shadow(0 1px 1px #10050a) drop-shadow(1px 3px 1.5px #18070bd9) drop-shadow(2px 5px 3px #140409a0)}
-@media(max-width:680px){header::after,.home-page .section::before{filter:brightness(.94) saturate(.97) drop-shadow(0 1px .6px #10050a) drop-shadow(1px 2px 1.2px #18070bc9) drop-shadow(1px 3px 2px #14040980)}}
-@media(forced-colors:active){header .header-glass-link .flourish-tagline img{filter:none}header::after,.home-page .section::before{filter:none}}
-/* Small handmade studio sign, resting on the existing crochet. */
-.home-page .puppet-hero > .menagerie-eyebrow{margin:0 0 14px;line-height:1;max-width:100%}
-.home-page .puppet-hero > .menagerie-eyebrow img{display:block;width:100%;height:auto;object-fit:contain;filter:drop-shadow(0 1px 1px #10050ae8) drop-shadow(1px 3px 2px #18070baf) drop-shadow(2px 5px 4px #14040970)}
-@media(max-width:680px){.home-page .puppet-hero > .menagerie-eyebrow{margin-bottom:12px}.home-page .puppet-hero > .menagerie-eyebrow img{filter:drop-shadow(0 1px 1px #10050ad9) drop-shadow(1px 3px 2px #18070b99)}}
-@media(forced-colors:active){.home-page .puppet-hero > .menagerie-eyebrow img{filter:none}}
-
-/* Monster Seam: approved transparent textile divider beneath homepage navigation. */
-header::after{width:min(1120px,calc(100% - 52px));height:auto;aspect-ratio:1600/533;background-image:url('/assets/materials/dividers/monster-seam.webp?v=22559e0e');background-size:contain;background-position:center;background-repeat:no-repeat}
-@media(max-width:680px){header::after{width:calc(100% - 28px)}}
-
-/* Owner-approved handmade H1, with real heading text for assistive technology and search. */
-.home-page .hero-copy h1.educational-title{position:relative;margin:0 0 16px;line-height:1.1;letter-spacing:normal}
-.educational-title .heading-text{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);clip-path:inset(50%);white-space:nowrap;border:0}
-.educational-title img{display:block;width:100%;height:auto;object-fit:contain;filter:drop-shadow(0 1px 1px #10050ae8) drop-shadow(1px 3px 2px #18070baf) drop-shadow(2px 5px 4px #14040970)}
-@media(forced-colors:active){.educational-title img{display:none}.educational-title .heading-text{position:static;width:auto;height:auto;margin:0;overflow:visible;clip:auto;clip-path:none;white-space:normal}}
-
-
-/* Six-character portrait: preserve the full transparent gilded frame and native proportions. */
-.home-page .hero-photo.duo-badge.family-portrait{align-self:center;justify-self:center;width:100%;max-width:490px;min-width:0;margin:0;padding:0;background:none;border:0;box-shadow:none;overflow:visible}
-.home-page .hero-photo.duo-badge.family-portrait img{display:block;width:100%;height:auto;aspect-ratio:auto;object-fit:contain;border-radius:0;box-shadow:none;filter:drop-shadow(2px 5px 3px #18070bad) drop-shadow(4px 9px 7px #14040970)}
-@media(max-width:680px){.home-page .hero-photo.duo-badge.family-portrait{max-width:400px}.home-page .hero-photo.duo-badge.family-portrait img{filter:drop-shadow(1px 3px 2px #18070bad) drop-shadow(2px 6px 4px #14040970)}}
-@media(forced-colors:active){.home-page .hero-photo.duo-badge.family-portrait img{filter:none}}
-
-/* Alignment only: retain both approved patch assets, dimensions and shadows. */
-.home-page .puppet-hero > .menagerie-eyebrow{margin-inline:auto;text-align:center}
-.home-page .puppet-hero > .menagerie-eyebrow img{margin-inline:auto}
-.home-page .puppet-hero > .hero-cta-center{text-align:center;grid-column:1/-1;width:100%;margin:0}
-.home-page .puppet-hero > .menagerie-eyebrow{grid-column:1/-1;justify-self:center;width:min(100%,480px);margin:0}
-.home-page .puppet-hero{row-gap:clamp(14px,2.4vw,28px)}
-@media(max-width:680px){.home-page .puppet-hero{row-gap:18px}.home-page .puppet-hero > .menagerie-eyebrow{margin:0}}
-
-/* The original bookish letterpress composition, individually cut out over the crochet. */
-.home-page .hero-copy .opening-lettering{position:relative;max-width:none;line-height:1.35;margin:0 0 16px}
-.opening-lettering img{display:block;width:100%;height:auto;object-fit:contain;filter:drop-shadow(0 1px 1px #10050ae8) drop-shadow(1px 3px 2px #18070baf) drop-shadow(2px 5px 4px #14040970)}
-.opening-lettering .opening-text{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);clip-path:inset(50%);white-space:nowrap;border:0}
-.opening-lettering img[hidden]{display:none}
-.opening-lettering.opening-missing .opening-text{position:static;width:auto;height:auto;margin:0;overflow:visible;clip:auto;clip-path:none;white-space:normal}
-@media(forced-colors:active){.opening-lettering img{display:none}.opening-lettering .opening-text{position:static;width:auto;height:auto;margin:0;overflow:visible;clip:auto;clip-path:none;white-space:normal}}
-
-header .header-glass-link .flourish-tagline.tagline-missing{font-size:1rem;line-height:1.4;color:inherit;text-align:center}
-
-/* Stained-glass tagline contrast: feathered textile darkness and alpha-shaped shadows. */
-header .header-glass-link .flourish-tagline{position:relative;isolation:isolate;--tagline-shade:.45}
-header .header-glass-link .flourish-tagline:not(.tagline-missing)::before{content:"";position:absolute;inset:-12% -5%;z-index:-1;pointer-events:none;background:radial-gradient(ellipse closest-side,rgba(16,6,13,var(--tagline-shade)) 0%,rgba(16,6,13,var(--tagline-shade)) 60%,rgba(16,6,13,0) 100%)}
-header .header-glass-link .flourish-tagline img{position:relative;z-index:0;filter:drop-shadow(0 1px 1px #10060de8) drop-shadow(0 0 2px #10060dc0) drop-shadow(1px 4px 4px #14070ca0) drop-shadow(0 0 4px #f5a33444)}
-@media(forced-colors:active){header .header-glass-link .flourish-tagline::before{display:none}header .header-glass-link .flourish-tagline img{filter:none}}
-
-/* The Librarian's Disorderly Workbench — homepage only. Original artwork stays intact.
-   Objects have stable reading order and individually assigned angles; no random motion. */
-.workbench-home{--workbench-contact:drop-shadow(0 1px 1px #10050ae8) drop-shadow(2px 4px 2px #14070cb0);--workbench-raised:drop-shadow(1px 2px 1px #10050ae0) drop-shadow(4px 9px 6px #14070c88)}
-/* Independent transparent stuffed lettering: never transform the crochet backing or footprint.
-   Retain the original 1350:578 banner geometry and existing tagline optical alignment. */
-.workbench-home header .brand.has-hearth-banner .stationary-banner-footprint{
- position:relative;display:block;width:100%;aspect-ratio:1350/578;
+<script src="/monster-navigation.js?v=restore-games-r1" defer></script>
+<style id="composed-workbench">
+/* One photographic tabletop, with no legacy collision engine or phantom calibration art.
+   All desktop dimensions are proportions of the same 1200 x 540 design surface.
+   Knife and wordmark are both 440 units wide before rotation. */
+body.workbench-home{margin:0;min-height:100vh;background-color:#48182a;background-image:radial-gradient(ellipse at 50% 30%,#f2ad6321,transparent 68%),var(--cloth);background-size:100% 100%,min(1000px,100vw) auto;background-repeat:no-repeat,repeat;color:#f8e8cf}
+.workbench-home .snug-composition{background:none;border:0;box-shadow:none;padding:0;position:relative}
+.workbench-home .snug-composition::after{display:none!important;content:none!important}
+.workbench-home .scene-wrap{width:min(1400px,calc(100% - 32px));margin:0 auto;padding:14px 0 4px;box-sizing:border-box}
+.workbench-home .snug-composition nav.home-priority-nav{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));align-items:center;justify-items:center;gap:clamp(7px,1vw,14px);width:100%;max-width:1180px;margin:0 auto 12px;padding:0 4px 7px;box-sizing:border-box;overflow:visible}
+.workbench-home .snug-composition nav.home-priority-nav>a{display:grid;place-items:center;width:100%;min-width:0;min-height:44px;box-sizing:border-box;text-align:center;transform:rotate(var(--nav-angle,0deg));position:relative}
+.workbench-home .snug-composition nav.home-priority-nav>a:nth-child(1){--nav-angle:-4deg}
+.workbench-home .snug-composition nav.home-priority-nav>a:nth-child(2){--nav-angle:3deg}
+.workbench-home .snug-composition nav.home-priority-nav>a:nth-child(3){--nav-angle:-2deg}
+.workbench-home .snug-composition nav.home-priority-nav>a:nth-child(4){--nav-angle:4deg}
+.workbench-home .snug-composition nav.home-priority-nav>a:nth-child(5){--nav-angle:-3deg}
+.workbench-home .snug-composition nav.home-priority-nav>a:nth-child(6){--nav-angle:2deg}
+.workbench-home .snug-composition nav.home-priority-nav>a:nth-child(7){--nav-angle:-3deg}
+.workbench-home .snug-composition nav.home-priority-nav>a:nth-child(8){--nav-angle:3deg}
+.workbench-home .snug-composition nav.monster-nav .monster-nav-art{width:100%;max-width:146px;filter:drop-shadow(0 2px 1px #190910a0) drop-shadow(1px 3px 2px #19091060)}
+.workbench-home .snug-composition nav.monster-nav .pumpkin-nav-nest{width:105%;max-width:none}
+.workbench-home .workbench-scene{position:relative;width:100%;aspect-ratio:1200/540;isolation:isolate;--contact:drop-shadow(0 1px .8px #1a0810b0) drop-shadow(2px 3px 2px #1a081078)}
+.workbench-home .scene-piece{position:absolute;left:var(--x);top:var(--y);width:var(--w);transform:translate(-50%,-50%) rotate(var(--a));transform-origin:50% 50%;min-width:0;box-sizing:border-box}
+.workbench-home .scene-piece>img,.workbench-home .scene-piece>a>img,.workbench-home .scene-piece .footer-maker img,.workbench-home .scene-piece .garland-under-banner img,.workbench-home .scene-piece h1 img{display:block;width:100%;height:auto;max-width:none;filter:var(--contact)}
+.workbench-home .scene-piece img[hidden]{display:none!important}
+.workbench-home .scene-knife,.workbench-home .scene-biscuit,.workbench-home .scene-wrapper,.workbench-home .scene-truffle,.workbench-home .scene-note,.workbench-home .scene-warning,.workbench-home .scene-cookie,.workbench-home .scene-biscuit-crumbs,.workbench-home .scene-chocolate-crumbs,.workbench-home .scene-divider{pointer-events:none}
+.workbench-home .scene-piece .brand.has-hearth-banner{width:100%;max-width:none;margin:0;display:block;white-space:normal}
+.workbench-home .scene-piece .brand.has-hearth-banner>span,.workbench-home .scene-piece .stationary-banner-footprint{display:block;position:relative;width:100%;height:auto;max-width:none}
+.workbench-home .scene-piece .brand-face{display:none}
+.workbench-home .scene-piece .stuffed-banner-letters{display:block;width:100%;height:auto;position:static;filter:drop-shadow(0 1px .6px #190910b0) drop-shadow(1px 3px 2px #19091080)}
+.workbench-home .scene-piece .banner-accessible-title,.workbench-home .scene-piece .heading-text,.workbench-home .scene-piece .footer-maker-text,.workbench-home .scene-piece .seam-fallback,.workbench-home .scene-piece .fortune-link span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.workbench-home .scene-piece .letters-missing .banner-accessible-title,.workbench-home .scene-piece .title-art-missing .heading-text,.workbench-home .scene-piece .maker-missing .footer-maker-text,.workbench-home .scene-piece .seam-missing .seam-fallback,.workbench-home .scene-piece .fortune-missing .fortune-link span{position:static;width:auto;height:auto;clip-path:none;white-space:normal}
+.workbench-home .scene-title h1{margin:0;padding:0;font-size:clamp(12px,2vw,24px);line-height:1.2}
+.workbench-home .scene-invitation .hero-copy,.workbench-home .scene-invitation .explore-library-cta{display:block;width:100%;max-width:none;margin:0;text-align:center}
+.workbench-home .scene-invitation .hero-copy .explore-library-cta.has-explore-library-art{padding:0;border:0;background:none;box-shadow:none;filter:var(--contact);transform:none}
+.workbench-home .scene-invitation .explore-library-art{width:100%;height:auto}
+.workbench-home .scene-piece .footer-maker,.workbench-home .scene-piece .garland-under-banner{display:block;width:100%;margin:0}
+.workbench-home .scene-piece .biscuit-theft-trail{display:block;width:100%;height:auto;overflow:visible;filter:drop-shadow(0 1px .5px #19091090)}
+.workbench-home .scene-seam .upper-vertical-seam{display:block;width:100%;position:relative;margin:0;min-height:44px;border-radius:7px}
+.workbench-home .scene-seam .upper-vertical-seam img{filter:drop-shadow(0 1px .5px #190910b0) drop-shadow(1px 1px 1px #19091060)}
+.workbench-home .scene-seam .upper-vertical-seam:hover img{filter:brightness(1.08) drop-shadow(0 1px 1px #19091090)}
+.workbench-home .scene-fortune .fortune-support{position:relative;display:block;width:100%;margin:0;padding:0;background:none;box-shadow:none}
+.workbench-home .scene-fortune .fortune-support>img{display:block;width:100%;height:auto;filter:var(--contact)}
+.workbench-home .scene-fortune .fortune-link{position:absolute;left:2%;right:2%;height:50%;border:0;padding:0;min-height:0;background:none;display:block;text-decoration:none;z-index:2}
+.workbench-home .scene-fortune .fortune-studio{top:0}
+.workbench-home .scene-fortune .fortune-coffee{top:50%}
+.workbench-home .scene-fortune .fortune-link:hover{background:#fff3c41a}
+.workbench-home .scene-fortune .fortune-missing .fortune-link{position:static;height:auto;min-height:44px;text-align:center;color:#f8e8cf}
+.workbench-home .scene-cookie .fortune-cookie-scatter{position:relative;width:100%;aspect-ratio:225/68;overflow:visible}
+.workbench-home .scene-cookie .fortune-cookie-scatter img{position:absolute;left:var(--x);top:var(--y);width:var(--w);height:auto;transform:translate(-50%,-50%) rotate(var(--r));filter:var(--contact)}
+.workbench-home .scene-piece a:focus-visible{outline:3px dashed #ffe3a7;outline-offset:4px}
+.workbench-home main.home-page:empty{padding:0;min-height:0;height:0}
+@keyframes composed-biscuit{0%,78%,100%{transform:none}82%{transform:translateY(-2px) rotate(-3deg)}88%{transform:rotate(2deg)}94%{transform:rotate(-1deg)}}
+@keyframes composed-wrapper{0%,72%,100%{transform:none;filter:var(--contact)}78%{transform:scale(1.025,.98) rotate(-2deg);filter:brightness(1.12) var(--contact)}85%{transform:scale(.98,1.02) rotate(2deg)}92%{transform:rotate(-1deg)}}
+@keyframes composed-truffle{0%,78%,100%{transform:none}84%{transform:rotate(5deg)}90%{transform:rotate(-3deg)}95%{transform:rotate(1deg)}}
+.workbench-home .scene-biscuit img{animation:composed-biscuit 8.2s ease-in-out infinite}
+.workbench-home .scene-wrapper img{animation:composed-wrapper 6.7s -2s ease-in-out infinite}
+.workbench-home .scene-truffle img{animation:composed-truffle 9.4s -4s ease-in-out infinite}
+@media(min-width:760px) and (max-height:800px){.workbench-home .scene-wrap{width:min(1280px,calc(100% - 32px),calc((100svh - 130px)*2.22));min-width:min(740px,calc(100% - 32px));padding-top:8px}.workbench-home .snug-composition nav.home-priority-nav{margin-bottom:6px}}
+/* On a phone, readability wins over compressing the still life into illegible miniatures.
+   Keep all components in the same upper scene, with two loose columns. */
+@media(max-width:759px){
+ .workbench-home .scene-wrap{width:calc(100% - 24px);padding:10px 0 20px}
+ .workbench-home .snug-composition nav.home-priority-nav{grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-bottom:18px}
+ .workbench-home .workbench-scene{display:grid;aspect-ratio:auto;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(8px,2.5vw,20px);align-items:center;justify-items:center}
+ .workbench-home .scene-piece{position:relative;left:auto;top:auto;width:100%;transform:rotate(var(--a));grid-column:span 2}
+ .workbench-home .scene-invitation{grid-column:1/-1;grid-row:1;width:min(86%,430px)}
+ .workbench-home .scene-brand{grid-column:1/-1;grid-row:2;width:min(88%,440px)}
+ .workbench-home .scene-title{grid-column:2/6;grid-row:3;width:min(95%,270px)}
+ .workbench-home .scene-divider{grid-column:1/-1;grid-row:4;width:84%}
+ .workbench-home .scene-knife{grid-column:1;grid-row:5/8;width:100%;height:100%;transform:none;min-height:220px}
+ .workbench-home .scene-knife img{position:absolute;top:50%;left:50%;width:min(260px,65vw);max-width:none;transform:translate(-50%,-50%) rotate(-94deg)}
+ .workbench-home .scene-biscuit{grid-column:2/4;grid-row:5;width:78%}
+ .workbench-home .scene-wrapper{grid-column:4/6;grid-row:5;width:75%}
+ .workbench-home .scene-truffle{grid-column:6;grid-row:5;width:73%}
+ .workbench-home .scene-biscuit-crumbs{grid-column:2/4;grid-row:6;width:85%}
+ .workbench-home .scene-chocolate-crumbs{grid-column:4/6;grid-row:6;width:82%}
+ .workbench-home .scene-note{grid-column:2/4;grid-row:7;width:95%}
+ .workbench-home .scene-warning{grid-column:4/6;grid-row:7;width:91%}
+ .workbench-home .scene-label{grid-column:1/4;grid-row:8;width:84%}
+ .workbench-home .scene-fortune{grid-column:4/6;grid-row:8;width:100%}
+ .workbench-home .scene-cookie{grid-column:4/6;grid-row:9;width:100%}
+ .workbench-home .scene-seam{grid-column:6;grid-row:7/10;width:100%;height:100%;min-height:125px;transform:none}
+ .workbench-home .scene-seam .upper-vertical-seam{position:absolute;width:min(155px,38vw);top:50%;left:50%;transform:translate(-50%,-50%) rotate(97deg)}
+ .workbench-home .scene-fortune .fortune-support>img{margin-bottom:5px}
+ .workbench-home .scene-fortune .fortune-link{position:static;min-height:44px;height:auto;text-align:center;color:#f8e8cf;line-height:1.25}
+ .workbench-home .scene-fortune .fortune-link span{position:static;width:auto;height:auto;clip-path:none;white-space:normal;font-size:.78rem;text-decoration:underline}
 }
-.workbench-home .stationary-banner-footprint .stuffed-banner-letters{
- position:absolute;display:block;top:18.5%;left:2%;width:96%;height:auto;max-height:none;
- transform:rotate(-1deg);transform-origin:50% 60%;
- transition:transform 280ms cubic-bezier(.2,.75,.35,1);
- filter:drop-shadow(0 1px .8px #10050af5) drop-shadow(1px 3px 1.8px #10050ad9) drop-shadow(3px 7px 4px #14070caa);
-}
-.workbench-home .stationary-banner-footprint .stuffed-banner-letters[hidden]{display:none}
-.workbench-home .banner-accessible-title{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-.workbench-home .stationary-banner-footprint.letters-missing{aspect-ratio:auto;padding-block:28px}
-.workbench-home .letters-missing .banner-accessible-title{position:static;width:auto;height:auto;clip-path:none;white-space:normal;margin:0}
-@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
- .workbench-home .stationary-banner-footprint .stuffed-banner-letters:hover{transform:rotate(-.7deg) scale(1.016,.965)}
- .workbench-home .stationary-banner-footprint .stuffed-banner-letters:active{transform:rotate(-.7deg) scale(1.024,.945)}
-}
-@media(prefers-reduced-motion:reduce){.workbench-home .stuffed-banner-letters{transition:none}}
-@media(forced-colors:active){
- .workbench-home header .brand.has-hearth-banner .stationary-banner-footprint{aspect-ratio:auto;padding-block:12px}
- .workbench-home .stationary-banner-footprint .stuffed-banner-letters{display:none}
- .workbench-home .banner-accessible-title{position:static;width:auto;height:auto;clip-path:none;white-space:normal;margin:0}
-}
-
-/* Base header spacing; optical correction below compensates for blank crochet inside wordmark. */
-.workbench-home header .wrap{--tagline-gap:clamp(12px,1.6vw,22px)}
-.workbench-home header .wrap:has(.has-hearth-banner){row-gap:var(--tagline-gap)}
-.workbench-home header .header-glass-link .flourish-tagline{margin-block:var(--tagline-gap) 0}
-/* Loose handmade plaque arrangement: move each whole link with its artwork and current-page nest. */
-.workbench-home header nav.monster-nav{position:relative;max-width:1120px;margin-inline:auto;--nav-tilt:0deg;--nav-shift:0px;--nav-drift:0px;--nav-wonk:1;column-gap:14px;row-gap:26px;padding-block:9px 13px}
-.workbench-home header nav.monster-nav a:nth-child(1){--nav-tilt:-9deg;--nav-shift:9px;--nav-drift:1px}
-.workbench-home header nav.monster-nav a:nth-child(2){--nav-tilt:7deg;--nav-shift:-11px;--nav-drift:-3px}
-.workbench-home header nav.monster-nav a:nth-child(3){--nav-tilt:-5deg;--nav-shift:3px;--nav-drift:2px}
-.workbench-home header nav.monster-nav a:nth-child(4){--nav-tilt:11deg;--nav-shift:12px;--nav-drift:2px}
-.workbench-home header nav.monster-nav a:nth-child(5){--nav-tilt:-3deg;--nav-shift:-8px;--nav-drift:-2px}
-.workbench-home header nav.monster-nav a:nth-child(6){--nav-tilt:-10deg;--nav-shift:7px;--nav-drift:1px}
-.workbench-home header nav.monster-nav a:nth-child(7){--nav-tilt:8deg;--nav-shift:-12px;--nav-drift:3px}
-.workbench-home header nav.monster-nav a:nth-child(8){--nav-tilt:-6deg;--nav-shift:4px;--nav-drift:-1px}
-.workbench-home header nav.monster-nav a.monster-nav-link{transform:translate(calc(var(--nav-drift)*var(--nav-wonk)),calc(var(--nav-shift)*var(--nav-wonk))) rotate(calc(var(--nav-tilt)*var(--nav-wonk)));transform-origin:50% 52%;transition:transform .18s ease}
-.workbench-home header nav.monster-nav a.monster-nav-link:is(:hover,:focus-visible){z-index:2;transform:translate(calc(var(--nav-drift)*var(--nav-wonk)),calc(var(--nav-shift)*var(--nav-wonk) - 3px)) rotate(calc(var(--nav-tilt)*var(--nav-wonk)*.55))}
-@media(max-width:950px){.workbench-home header nav.monster-nav{--nav-wonk:.65;column-gap:16px;row-gap:22px;padding-block:6px 9px}}
-@media(max-width:480px){.workbench-home header nav.monster-nav{--nav-wonk:.38;column-gap:12px;row-gap:16px;padding-block:4px 6px}}
-/* The occupied home plaque and its pumpkin nest move as one object. */
-.workbench-home header::after{width:min(880px,calc(100% - 44px));margin-top:-5px;transform:rotate(-.9deg)}
-.workbench-home main.home-page{padding-top:clamp(20px,2.8vw,38px);padding-bottom:46px}
-.workbench-home .home-page .puppet-hero{position:relative;isolation:isolate;margin-top:0;margin-bottom:32px;column-gap:clamp(16px,2.1vw,28px);row-gap:18px}
-.workbench-home .home-page .puppet-hero > .menagerie-eyebrow{position:relative;z-index:3}
-.workbench-home .menagerie-eyebrow img{position:relative;z-index:1;transform:rotate(-4deg);filter:var(--workbench-contact)}
-.workbench-home .home-page .hero-copy h1.educational-title{margin-bottom:12px}
-.workbench-home .educational-title img{transform:rotate(-2deg);filter:var(--workbench-contact)}
-.workbench-home .home-page .hero-copy .opening-lettering{width:90%;margin:0 auto 16px}
-.workbench-home .opening-lettering img{transform:rotate(2.5deg);filter:var(--workbench-contact)}
-.workbench-home .hero-copy .lede{position:relative;margin-bottom:0;max-width:36em;line-height:1.58;text-shadow:0 1px 3px #14070c}
-.workbench-home .home-page .hero-photo.duo-badge.family-portrait{position:relative;z-index:1;max-width:560px;transform:rotate(4deg);transform-origin:50% 50%}
-.workbench-home .home-page .hero-photo.duo-badge.family-portrait img{position:relative;z-index:1;filter:drop-shadow(0 1px 1px #10050aee) drop-shadow(3px 7px 4px #18070bce) drop-shadow(6px 13px 9px #14040988)}
-.workbench-home .home-page .puppet-hero > .hero-cta-center{position:relative;z-index:4}
-.workbench-home .hero-copy .explore-library-cta.has-explore-library-art{width:min(92%,850px);margin-top:0;transform:rotate(-3deg);transform-origin:55% 45%;filter:drop-shadow(0 1px 1px #10050af2) drop-shadow(2px 5px 3px #14070cd9) drop-shadow(5px 11px 7px #14070c99);transition:transform .18s ease,filter .18s ease}
-.workbench-home .hero-copy .explore-library-cta.has-explore-library-art:is(:hover,:focus-visible){transform:translateY(-3px) rotate(-1deg);filter:brightness(1.08) var(--workbench-raised)}
-/* The remaining coaching notice is a standalone handmade object. */
-.workbench-home .home-page .workbench-notices{position:relative;isolation:isolate;align-items:start;gap:22px;margin-top:20px;margin-bottom:12px}
-.workbench-home .workbench-notices .paper{position:relative;min-width:0;overflow-wrap:break-word;box-shadow:2px 4px 3px #14070c9c,5px 9px 11px #14070c65}
-.workbench-home .workbench-notices .paper:first-child{z-index:1;transform:rotate(-1.5deg)}
-.workbench-home .workbench-notices .paper h2{margin-top:0}
-.workbench-home .workbench-notices::before{transform:rotate(.8deg)}
-/* Existing craft scraps: alpha cutouts, noninteractive, no layout footprint. */
-.workbench-home .menagerie-eyebrow::before,.workbench-home .family-portrait::before,.workbench-home .hero-cta-center::after,.workbench-home .workbench-notices .paper:first-child::after{content:"";position:absolute;display:none;background-position:center;background-size:contain;background-repeat:no-repeat;pointer-events:none;filter:var(--workbench-contact)}
-@media(min-width:960px){
- .workbench-home .home-page .puppet-hero{grid-template-columns:minmax(0,1.03fr) minmax(0,1fr);grid-template-rows:auto auto auto;align-items:start;max-width:1140px;margin-inline:auto;padding:6px 16px 16px}
- .workbench-home .home-page .puppet-hero > .menagerie-eyebrow{grid-column:1;grid-row:1;justify-self:end;align-self:end;width:min(88%,440px);margin:12px -38px 0 0}
- .workbench-home .home-page .puppet-hero > .hero-copy:not(.hero-cta-center){grid-column:1;grid-row:2;align-self:center;position:relative;z-index:2;padding:4px 12px 0 0}
- .workbench-home .home-page .hero-photo.duo-badge.family-portrait{grid-column:2;grid-row:1/3;align-self:center;justify-self:center;width:100%;margin:12px 0}
- .workbench-home .home-page .puppet-hero > .hero-cta-center{grid-column:1/-1;grid-row:3;justify-self:center;align-self:start;width:100%;margin:16px 0 12px;text-align:center}
- .workbench-home .home-page .workbench-notices{grid-template-columns:minmax(0,1fr);gap:0;max-width:780px;margin-inline:auto;padding-inline:14px}
- .workbench-home .workbench-notices .paper:first-child{padding-right:clamp(28px,4vw,58px)}
- .workbench-home .menagerie-eyebrow::before{display:block;width:47px;height:47px;right:8%;top:-12px;transform:rotate(13deg);background-image:url('/assets/materials/puppet-workbench/loose-eye.webp')}
- .workbench-home .family-portrait::before{display:block;width:68%;height:62px;left:9%;bottom:-17px;transform:rotate(-8deg);background-image:url('/assets/materials/dividers/tangle.webp')}
- .workbench-home .hero-cta-center::after{display:block;width:34px;height:40px;left:max(5%,calc(50% - 360px));bottom:-13px;transform:rotate(26deg);background-image:url('/assets/materials/puppet-workbench/loose-fang.webp');z-index:-1}
- .workbench-home .workbench-notices .paper:first-child::after{display:block;width:35px;height:35px;right:12px;top:-13px;transform:rotate(22deg);background-image:url('/assets/materials/puppet-workbench/loose-button-cream.webp');z-index:3}
-}
-@media(max-width:959px){
- .workbench-home .home-page .puppet-hero{grid-template-columns:minmax(0,1fr);max-width:650px;margin-inline:auto;row-gap:18px}
- .workbench-home .home-page .puppet-hero > .menagerie-eyebrow{width:min(88%,420px);margin:0 auto}
- .workbench-home .home-page .hero-photo.duo-badge.family-portrait{width:min(89%,440px);transform:rotate(2deg);margin:3px auto}
- .workbench-home .home-page .puppet-hero > .hero-cta-center{margin:10px 0 6px;width:100%}
- .workbench-home .home-page .workbench-notices{grid-template-columns:minmax(0,1fr);max-width:650px;margin-inline:auto;gap:24px}
- .workbench-home .workbench-notices .paper:first-child{transform:rotate(-.7deg)}
-}
-@media(max-width:480px){
- .workbench-home header .header-glass-link .flourish-tagline{margin-block:var(--tagline-gap) 0}
- .workbench-home header::after{width:calc(100% - 32px)}
- .workbench-home .menagerie-eyebrow img{transform:rotate(-2deg)}
- .workbench-home .educational-title img,.workbench-home .opening-lettering img{transform:none}
- .workbench-home .home-page .hero-photo.duo-badge.family-portrait{transform:rotate(1.4deg)}
- .workbench-home .hero-copy .explore-library-cta.has-explore-library-art{transform:rotate(-1.5deg)}
- .workbench-home .home-page .puppet-hero > .hero-cta-center{margin-top:0}
- .workbench-home .workbench-notices .paper:first-child{transform:none}
-}
-@media(prefers-reduced-motion:reduce){
- .workbench-home header nav.monster-nav a.monster-nav-link,.workbench-home .hero-copy .explore-library-cta.has-explore-library-art{transition:none!important}
- .workbench-home header nav.monster-nav a.monster-nav-link:is(:hover,:focus-visible){transform:translate(calc(var(--nav-drift)*var(--nav-wonk)),calc(var(--nav-shift)*var(--nav-wonk))) rotate(calc(var(--nav-tilt)*var(--nav-wonk)))}
- .workbench-home .hero-copy .explore-library-cta.has-explore-library-art:is(:hover,:focus-visible){transform:rotate(-3deg)}
-}
-@media(forced-colors:active){
- .workbench-home header .header-glass-link .flourish-tagline{margin-block:var(--tagline-gap) 0}
- .workbench-home .home-page .puppet-hero,.workbench-home .home-page .workbench-notices{display:flex;flex-direction:column;gap:18px;align-items:stretch;padding-inline:0}
- .workbench-home .home-page .puppet-hero > .menagerie-eyebrow,.workbench-home .home-page .puppet-hero > .hero-cta-center,.workbench-home .home-page .hero-photo.duo-badge.family-portrait,.workbench-home .workbench-notices .paper{margin:0 auto;transform:none;box-shadow:none}
- .workbench-home .workbench-notices .paper{width:100%;padding:16px;box-sizing:border-box}
- .workbench-home .menagerie-eyebrow::before,.workbench-home .family-portrait::before,.workbench-home .hero-cta-center::after,.workbench-home .workbench-notices .paper:first-child::after{display:none!important}
- .workbench-home .menagerie-eyebrow img,.workbench-home .educational-title img,.workbench-home .opening-lettering img,.workbench-home .home-page .hero-photo.duo-badge.family-portrait img{filter:none;transform:none}
-}
-
-/* Prominent freestanding game-library patch: full-width row, no overlap with readable copy. */
-@media(max-width:480px){.workbench-home .hero-copy .explore-library-cta.has-explore-library-art{width:94%}}
-@media(forced-colors:active){.workbench-home .hero-copy .explore-library-cta.has-explore-library-art{width:auto;transform:none!important}}
-
-
-
-/* Learning Without the Leash — cardboard, loose manuscript and salvaged ransom-note letters. */
-.workbench-home .home-page .workbench-notices{max-width:850px;padding:24px 18px 18px;margin-top:36px;border:0}
-.workbench-home .home-page .workbench-notices::before,.workbench-home .home-page .workbench-notices::after{display:none}
-.workbench-home .leash-assemblage{position:relative;isolation:isolate;min-width:0;box-sizing:border-box;margin:0 auto;width:100%;padding:clamp(12px,2.6vw,28px);border:clamp(24px,4vw,42px) solid #b27b40;border-image:url('/assets/materials/hearth/cardboard-yarn-edge.webp') 76 74 82 74 round;background:#b98a57 url('/assets/materials/hearth/cardboard-surface.webp') center/380px auto;background-clip:padding-box;transform:rotate(-1.6deg);filter:drop-shadow(0 2px 1px #160810e8) drop-shadow(4px 9px 5px #14070caa) drop-shadow(6px 14px 10px #14070c55)}
-.workbench-home .leash-title{position:relative;isolation:isolate;display:block;color:#f6e2bb;margin:-33px -8px 18px;padding:clamp(13px,2.5vw,24px) clamp(8px,2vw,21px);transform:rotate(2.4deg);filter:drop-shadow(0 1px 1px #18090ee8) drop-shadow(3px 6px 3px #18090eb0);line-height:1}
-.workbench-home .leash-title::before{content:"";position:absolute;inset:0;z-index:-1;background:#632a3f url('/assets/materials/puppet-workbench/burgundy-felt.webp') center/165px 120px;clip-path:polygon(0 5%,12% 1%,26% 4%,44% 0,65% 3%,83% 1%,99% 5%,100% 94%,87% 98%,69% 96%,51% 100%,30% 96%,12% 99%,1% 94%)}
-.workbench-home .leash-title::after{content:"";position:absolute;inset:7px 8px;border:2px dashed #c18e55a8;border-radius:2px 5px 4px 2px;z-index:-1;pointer-events:none}
-.workbench-home .leash-heading-text{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-.workbench-home .salvaged-heading{display:flex;flex-direction:column;align-items:center;gap:7px;--letter-height:clamp(26px,4.4vw,48px)}
-.workbench-home .salvaged-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;column-gap:clamp(8px,1.6vw,17px);row-gap:5px;max-width:100%}
-.workbench-home .salvaged-row:first-child{--letter-height:clamp(34px,5.5vw,65px)}
-.workbench-home .salvaged-word{display:inline-flex;align-items:center;justify-content:center;gap:1px;white-space:nowrap}
-.workbench-home .salvaged-letter{display:inline-block;flex:none;width:calc(var(--letter-height)*var(--letter-width));height:calc(var(--letter-height)*var(--letter-size));transform:translateY(var(--letter-shift)) rotate(var(--letter-angle));transform-origin:50% 60%;filter:drop-shadow(0 1px .5px #12080ce0) drop-shadow(1px 2px 1.3px #14070cc5) drop-shadow(2px 4px 2px #14070c60)}
-.workbench-home .salvaged-letter svg{display:block;width:100%;height:100%;overflow:hidden}
-.workbench-home .salvaged-clipping svg{clip-path:polygon(4% 1%,96% 3%,100% 95%,1% 99%,0 48%)}
-.workbench-home .leash-manuscript{position:relative;box-sizing:border-box;padding:clamp(20px,3.8vw,38px);color:#3d291d;background:#e6cba1;background-image:linear-gradient(#f3e2bd55,#ecd5ae70),url('/assets/materials/handmade-kit/stitched-paper.webp');background-size:100% 100%,150% 175%;background-position:center;clip-path:polygon(0 2%,18% 1%,38% 2%,65% 0,83% 1%,100% 2%,99% 50%,100% 97%,76% 99%,54% 98%,33% 100%,16% 98%,1% 99%);transform:rotate(-.8deg);line-height:1.65;font-size:clamp(16px,1.7vw,19px)}
-.workbench-home .leash-manuscript p:first-child{font-style:italic;font-size:1.14em;margin-top:0}
-.workbench-home .leash-manuscript a{color:#69243c;font-weight:bold;text-decoration:underline;text-underline-offset:.22em}
-.workbench-home .leash-manuscript a:hover{color:#3c1524}
-.workbench-home .leash-button-weight,.workbench-home .leash-spare-fang{position:absolute;pointer-events:none;z-index:3;filter:drop-shadow(0 1px .5px #10060dee) drop-shadow(2px 4px 2px #14070cb0)}
-.workbench-home .leash-button-weight{width:clamp(23px,3vw,36px);aspect-ratio:1;top:29%;right:9px;background:url('/assets/materials/puppet-workbench/loose-button.webp') center/contain no-repeat;transform:rotate(23deg)}
-.workbench-home .leash-spare-fang{width:19px;height:31px;bottom:1px;left:-7px;background:url('/assets/materials/puppet-workbench/loose-fang.webp') center/contain no-repeat;transform:rotate(-33deg)}
-@media(max-width:680px){.workbench-home .home-page .workbench-notices{padding:24px 10px 12px}.workbench-home .leash-assemblage{padding:12px;transform:rotate(-.7deg);border-width:24px}.workbench-home .leash-title{margin:-25px -5px 13px;transform:rotate(1deg)}.workbench-home .leash-manuscript{padding:20px 14px;transform:none}.workbench-home .salvaged-row{column-gap:9px}.workbench-home .salvaged-heading{--letter-height:clamp(24px,5vw,39px)}.workbench-home .salvaged-row:first-child{--letter-height:clamp(29px,6.4vw,48px)}}
-@media(max-width:390px){.workbench-home .leash-assemblage{border-width:18px;padding:8px}.workbench-home .leash-title{padding:12px 7px}.workbench-home .salvaged-heading{--letter-height:23px}.workbench-home .salvaged-row:first-child{--letter-height:29px}}
-@media(forced-colors:active){.workbench-home .leash-assemblage,.workbench-home .leash-title,.workbench-home .leash-manuscript{color:CanvasText!important;background:Canvas!important;border-image:none;filter:none;transform:none;clip-path:none}.workbench-home .leash-assemblage{border:1px solid CanvasText}.workbench-home .leash-title::before,.workbench-home .leash-title::after,.workbench-home .salvaged-heading,.workbench-home .leash-button-weight,.workbench-home .leash-spare-fang{display:none}.workbench-home .leash-heading-text{position:static;width:auto;height:auto;clip-path:none;white-space:normal;margin:0}.workbench-home .leash-manuscript a{color:LinkText}}
-
-/* Freestanding charm garland: wider than the manuscript, not constrained by its frame. */
-.workbench-home .home-page .library-charm-divider{width:min(100%,1120px);margin:clamp(14px,2vw,26px) auto 0;pointer-events:none;transform:rotate(.55deg)}
-.workbench-home .home-page .library-charm-divider img{display:block;width:100%;height:auto;filter:brightness(.94) saturate(.97) drop-shadow(0 1px 1px #10050a) drop-shadow(1px 3px 1.5px #18070bd9) drop-shadow(2px 5px 3px #140409a0)}
-.workbench-home .home-page .library-charm-divider + .workbench-notices{margin-top:12px}
-@media(max-width:680px){.workbench-home .home-page .library-charm-divider{width:100%;transform:none}}
-@media(forced-colors:active){.workbench-home .home-page .library-charm-divider{display:none}}
-
-/* Oil lamp on the puppet-maker's bench. The crochet, artwork and text never move
-   with the lighting. Separate noninteractive atmosphere beneath the content. */
-body.workbench-home{
- position:relative;isolation:isolate;min-height:100vh;
- background-color:#32101c;
- background-image:linear-gradient(110deg,rgba(15,5,13,.35),rgba(49,17,25,.18) 45%,rgba(19,6,15,.49)),var(--cloth);
- background-size:100% 100%,1000px auto;
- background-repeat:no-repeat,repeat;
-}
-.workbench-home .home-hearthlight{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none;user-select:none}
-.workbench-home>header,.workbench-home>main,.workbench-home>footer{position:relative;z-index:1}
-.workbench-home .home-amber-pools,.workbench-home .home-shadow-vignette{position:absolute;inset:0;pointer-events:none}
-.workbench-home .home-amber-pools{
- background:
- radial-gradient(ellipse min(590px,65vw) 410px at 12% 245px,rgba(222,126,36,.24),rgba(185,83,22,.13) 32%,rgba(139,51,14,.045) 65%,transparent 100%),
- radial-gradient(ellipse min(620px,58vw) 540px at 83% 45%,rgba(213,113,27,.125),rgba(160,61,19,.055) 43%,transparent 100%),
- radial-gradient(ellipse min(430px,43vw) 390px at 14% 75%,rgba(201,105,22,.10),rgba(160,61,19,.035) 45%,transparent 100%);
- animation:home-lamp-breathe 31s ease-in-out infinite;
-}
-.workbench-home .home-puppet-shadow{position:absolute;display:block;overflow:visible;height:auto;filter:blur(8px);color:#110710;pointer-events:none;transform-origin:15% 72%}
-.workbench-home .home-puppet-shadow--upper{width:min(670px,61vw);top:40px;left:-205px;opacity:.40;animation:home-lamp-shadow 31s ease-in-out infinite}
-.workbench-home .home-puppet-shadow--lower{width:min(580px,48vw);right:-145px;top:51%;opacity:.30;filter:blur(11px);transform-origin:86% 70%;animation:home-lamp-shadow-lower 43s ease-in-out infinite}
-.workbench-home .home-shadow-vignette{
- background:radial-gradient(ellipse 78% 60% at 50% 45%,transparent 35%,rgba(24,9,19,.14) 73%,rgba(14,5,13,.51) 100%),
- linear-gradient(180deg,rgba(18,6,13,.10),transparent 25%,transparent 80%,rgba(15,5,13,.32));
-}
-@keyframes home-lamp-breathe{0%,100%{opacity:.94}27%{opacity:1}53%{opacity:.96}78%{opacity:.985}}
-@keyframes home-lamp-shadow{0%,100%{opacity:.40;transform:rotate(-1deg)}27%{opacity:.43;transform:translate(3px,1px) rotate(-.5deg)}53%{opacity:.405;transform:translate(1px,0) rotate(-.85deg)}78%{opacity:.42;transform:translate(2px,1px) rotate(-.65deg)}}
-@keyframes home-lamp-shadow-lower{0%,100%{opacity:.30;transform:rotate(-8deg)}48%{opacity:.325;transform:translate(-3px,1px) rotate(-7.5deg)}}
-/* Readability: stationary feathered shadow behind glass and exposed textile text.
-   Do not darken the paper manuscript itself (its lettering is dark). */
-.workbench-home header .header-glass-link .flourish-tagline{--tagline-shade:.56}
-.workbench-home header .header-glass-link .flourish-tagline:not(.tagline-missing)::before{inset:-15% -8%}
-.workbench-home .puppet-hero>.hero-copy:not(.hero-cta-center){position:relative;isolation:isolate}
-.workbench-home .puppet-hero>.hero-copy:not(.hero-cta-center)::before{
- content:"";position:absolute;inset:-9% -7% -12%;z-index:-1;pointer-events:none;
- background:radial-gradient(ellipse closest-side,rgba(16,6,13,.58) 0%,rgba(16,6,13,.49) 57%,rgba(16,6,13,.19) 84%,transparent 100%);
-}
-.workbench-home .hero-copy .lede{color:#f8e8cf;text-shadow:0 1px 2px #10050cf5,0 2px 5px #10050ccc}
-.workbench-home .educational-title img,.workbench-home .opening-lettering img{filter:drop-shadow(0 1px 1px #10050af2) drop-shadow(0 0 2px #10050ab0) drop-shadow(2px 4px 3px #14070cb0)}
-.workbench-home .leash-manuscript{color:#362218}
-.workbench-home .leash-manuscript a{color:#5b1e33}
-@media(max-width:680px){
- .workbench-home .home-puppet-shadow--upper{width:77vw;top:25px;left:-105px;filter:blur(5px)}
- .workbench-home .home-puppet-shadow--lower{width:65vw;right:-80px;top:58%;filter:blur(7px)}
- .workbench-home .home-amber-pools{background:radial-gradient(ellipse 80vw 340px at 9% 180px,rgba(222,126,36,.19),rgba(185,83,22,.085) 38%,transparent 100%),radial-gradient(ellipse 75vw 400px at 92% 46%,rgba(213,113,27,.09),transparent 100%),radial-gradient(ellipse 70vw 300px at 12% 77%,rgba(201,105,22,.075),transparent 100%)}
- .workbench-home .puppet-hero>.hero-copy:not(.hero-cta-center)::before{inset:-7% -3% -9%}
-}
-@media(prefers-reduced-motion:reduce){
- .workbench-home .home-amber-pools,.workbench-home .home-puppet-shadow{animation:none!important}
- .workbench-home .home-amber-pools{opacity:.96}
- .workbench-home .home-puppet-shadow--lower{transform:rotate(-8deg)}
-}
-@media(forced-colors:active){
- .workbench-home .home-hearthlight,.workbench-home .puppet-hero>.hero-copy:not(.hero-cta-center)::before{display:none!important}
- body.workbench-home{background:Canvas!important}
- .workbench-home .hero-copy .lede,.workbench-home .leash-manuscript{color:CanvasText!important;text-shadow:none}
- .workbench-home .leash-manuscript a{color:LinkText}
- .workbench-home .educational-title img,.workbench-home .opening-lettering img{filter:none}
-}
-
-/* Header reading and visual order: stuffed title, crooked menu, stained glass.
-   Shorten only the title's empty lower footprint; keep its letter size and top placement. */
-.workbench-home header .brand.has-hearth-banner .stationary-banner-footprint{aspect-ratio:1350/490}
-.workbench-home .stationary-banner-footprint .stuffed-banner-letters{top:21.82%}
-.workbench-home header nav{width:100%}
-.workbench-home header .header-glass-link{display:block;flex:0 0 100%;width:100%;min-width:0;text-decoration:none;color:inherit;text-align:center;margin:clamp(6px,1vw,14px) auto 0}
-.workbench-home header .header-glass-link .flourish-tagline{margin:0 auto 4px}
-.workbench-home header .header-glass-link:focus-visible{outline:3px dashed #ffe3a7;outline-offset:5px}
-@media(forced-colors:active){.workbench-home header .brand.has-hearth-banner .stationary-banner-footprint{aspect-ratio:auto}.workbench-home header .header-glass-link .flourish-tagline{margin:0 auto 4px}}
-
-/* Move the original Monster Seam from the header to the foot of the workbench. */
-.workbench-home header::after{display:none!important;content:none}
-.workbench-home .closing-monster-seam{width:min(100%,880px);margin:clamp(18px,2.5vw,32px) auto 0;transform:rotate(-.9deg);pointer-events:none}
-.workbench-home .closing-monster-seam img{display:block;width:100%;height:auto;filter:brightness(.94) saturate(.97) drop-shadow(0 1px 1px #10050a) drop-shadow(1px 3px 1.5px #18070bd9) drop-shadow(2px 5px 3px #140409a0)}
-.workbench-home .closing-monster-seam[hidden]{display:none}
-@media(max-width:680px){.workbench-home .closing-monster-seam{width:100%;transform:none}.workbench-home .closing-monster-seam img{filter:brightness(.94) saturate(.97) drop-shadow(0 1px .6px #10050a) drop-shadow(1px 2px 1.2px #18070bc9) drop-shadow(1px 3px 2px #14040980)}}
-@media(forced-colors:active){.workbench-home .closing-monster-seam{display:none}}
-/* Hide only the old suede-like patchwork footer trim; retain the Monster Seam. */
-.workbench-home footer::before{display:none!important;content:none}
-
-/* Evidence of Living / Evidence of Mischief — The Great Biscuit Theft.
-   Separate alpha cutouts on the crochet; never overlap navigation or glass text. */
-.workbench-home header>.wrap{position:relative}
-.workbench-home .biscuit-theft{position:absolute;inset:0;z-index:0;pointer-events:none;user-select:none;overflow:hidden}
-.workbench-home .biscuit-theft[hidden]{display:none!important}
-.workbench-home .biscuit-theft-trail{position:absolute;inset:0;width:100%;height:100%;overflow:hidden;filter:drop-shadow(0 1px .6px #10050ac0) drop-shadow(1px 2px 1px #14070c99)}
-.workbench-home .biscuit-theft-biscuit{position:absolute;display:block;height:auto;transform:translate(-50%,-50%) rotate(-13deg);filter:drop-shadow(0 1px .7px #10050ae8) drop-shadow(2px 4px 2px #14070cc0) drop-shadow(4px 7px 4px #14070c77)}
-.workbench-home header>.wrap>.brand,.workbench-home header>.wrap>nav,.workbench-home header>.wrap>.header-glass-link{position:relative;z-index:1}
-@media(max-width:1049px),(forced-colors:active){.workbench-home .biscuit-theft{display:none!important}}
-
-/* Great Biscuit & Chocolate Caper — original alpha-cutout food, notes and plentiful crumbs. */
-.workbench-home .biscuit-theft .caper-prop{position:absolute;display:block;height:auto;max-width:none;transform:translate(-50%,-50%) rotate(var(--caper-angle,0deg));filter:drop-shadow(0 1px .7px #10050ae8) drop-shadow(2px 4px 2px #14070cc0) drop-shadow(4px 7px 4px #14070c77);pointer-events:none}
-.workbench-home .biscuit-theft .caper-prop[hidden]{display:none!important}
-.workbench-home .caper-escaped-crumbs{position:absolute;inset:0;width:100%;height:100%;z-index:0;overflow:hidden;pointer-events:none;user-select:none;filter:drop-shadow(0 1px .5px #10050acc) drop-shadow(1px 1px .8px #14070c88)}
-.workbench-home main.home-page{position:relative}
-@media(min-width:1050px){.workbench-home header .header-glass-link .flourish-tagline{width:min(780px,calc(100% - 310px))}}
-@media(max-width:1049px) and (forced-colors:none){
- .workbench-home header>.wrap{padding-bottom:130px}
- .workbench-home .biscuit-theft:not([hidden]){display:block!important}
-}
-@media(max-width:520px) and (forced-colors:none){.workbench-home header>.wrap{padding-bottom:155px}}
-@media(forced-colors:active){.workbench-home .caper-escaped-crumbs{display:none!important}}
-
-/* The crime scene extends over the entire continuous crocheted header, not just the glass gutters. */
-.workbench-home header>.wrap:has(.has-hearth-banner){padding-top:clamp(24px,3vw,43px)}
-.workbench-home header>.biscuit-theft{inset:0;z-index:0}
-.workbench-home .biscuit-theft .caper-prop[data-prop="knife"]{filter:drop-shadow(0 1px .55px #10050af5) drop-shadow(1px 2px 1px #14070cdd) drop-shadow(3px 5px 2.5px #14070c99)}
-@media(max-width:1049px) and (forced-colors:none){.workbench-home header>.wrap:has(.has-hearth-banner){padding-top:68px}}
-@media(forced-colors:active){.workbench-home header>.wrap:has(.has-hearth-banner){padding-top:5px}}
-
-/* Owner-approved Jelly copper lettering. Original alpha and photographic shadows retained. */
-.workbench-home .hero-copy .bench-lettering{width:min(100%,510px);max-width:none;margin:4px auto 0;line-height:1.15;position:relative}
-.workbench-home .bench-lettering img{display:block;width:100%;height:auto;object-fit:contain;filter:drop-shadow(1px 2px 1px #14070c9c)}
-.workbench-home .bench-lettering img[hidden]{display:none}
-.bench-lettering .bench-text{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);clip-path:inset(50%);white-space:nowrap;border:0}
-.bench-lettering.bench-missing .bench-text{position:static;width:auto;height:auto;margin:0;overflow:visible;clip:auto;clip-path:none;white-space:normal}
-@media(forced-colors:active){.workbench-home .bench-lettering img{display:none}.bench-lettering .bench-text{position:static;width:auto;height:auto;margin:0;overflow:visible;clip:auto;clip-path:none;white-space:normal}}
-
-/* Owner-approved charcoal parchment, with accessible literal text and failure fallback. */
-.workbench-home .hero-copy .magick-parchment{width:min(100%,610px);max-width:none;margin:1em auto 0;transform:rotate(-1deg)}
-.workbench-home .magick-parchment img{filter:drop-shadow(1px 2px 1px #14070caa) drop-shadow(3px 5px 3px #14070c77)}
-@media(forced-colors:active){.workbench-home .hero-copy .magick-parchment{transform:none}}
-
-/* Approved Victorian crazy-quilt heading: photographic alpha, accessible H2 and failure fallback. */
-.workbench-home .leash-title.quilt-title{padding:0;margin:-30px -8px 16px;transform:rotate(1.2deg);background:none;filter:drop-shadow(1px 2px 1px #18090ed9) drop-shadow(3px 6px 3px #18090e99)}
-.workbench-home .leash-title.quilt-title::before,.workbench-home .leash-title.quilt-title::after{display:none}
-.workbench-home .leash-quilt-art{display:block;width:100%;height:auto;object-fit:contain}
-.workbench-home .leash-quilt-art[hidden]{display:none}
-.workbench-home .quilt-title.quilt-missing .leash-heading-text{position:static;width:auto;height:auto;margin:0;clip-path:none;white-space:normal;display:block;padding:12px;line-height:1.2}
-@media(max-width:680px){.workbench-home .leash-title.quilt-title{margin:-22px -5px 12px}}
-@media(forced-colors:active){.workbench-home .leash-title.quilt-title{transform:none;filter:none}.workbench-home .leash-quilt-art{display:none}}
-
-/* Clay lettering rests directly on the continuous crocheted workbench. */
-.workbench-home .leash-assemblage{border:0;border-image:none;background:none;padding:0;transform:none;filter:none;box-shadow:none}
-.workbench-home .leash-manuscript{background:none;background-image:none;clip-path:none;transform:none;color:#f8e8cf;padding:clamp(8px,2vw,20px);text-shadow:0 1px 3px #14070c,0 2px 5px #14070c;box-shadow:none}
-.workbench-home .leash-manuscript a,.workbench-home .leash-manuscript a:hover{color:#f5d19b}
-.workbench-home .leash-button-weight,.workbench-home .leash-spare-fang{display:none}
-.workbench-home .leash-title.quilt-title{margin:0 auto 16px;max-width:640px}
-.workbench-home .leash-manuscript .wonder-clay{position:relative;margin:0 auto 20px;font-style:normal;max-width:820px}
-.workbench-home .wonder-clay img{display:block;width:100%;height:auto;filter:drop-shadow(1px 2px 1px #14070cbb) drop-shadow(3px 5px 3px #14070c88)}
-.workbench-home .wonder-clay img[hidden]{display:none}
-.workbench-home .wonder-text{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-.workbench-home .wonder-missing .wonder-text{position:static;width:auto;height:auto;margin:0;clip-path:none;white-space:normal}
-@media(forced-colors:active){.workbench-home .wonder-clay img{display:none}.workbench-home .wonder-text{position:static;width:auto;height:auto;margin:0;clip-path:none;white-space:normal}.workbench-home .leash-manuscript a{color:LinkText}}
-
-/* Approved Feral Art Nouveau pietra dura: independent photographic artifact. */
-.workbench-home .leash-manuscript .services-inlay{position:relative;max-width:720px;margin:18px auto 24px;transform:rotate(-.65deg)}
-.workbench-home .services-inlay img{display:block;width:100%;height:auto;filter:drop-shadow(0 2px 1px #14070cdd) drop-shadow(3px 6px 4px #14070c99)}
-.workbench-home .services-inlay img[hidden]{display:none}
-.workbench-home .services-inlay-text{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-.workbench-home .inlay-missing .services-inlay-text{position:static;width:auto;height:auto;margin:0;clip-path:none;white-space:normal}
-@media(max-width:480px){.workbench-home .leash-manuscript .services-inlay{transform:none;margin:14px auto 20px}}
-@media(forced-colors:active){.workbench-home .leash-manuscript .services-inlay{transform:none}.workbench-home .services-inlay img{display:none}.workbench-home .services-inlay-text{position:static;width:auto;height:auto;margin:0;clip-path:none;white-space:normal}}
-
-/* Approved mismatched monster slippers: native links with accessible names and independent transparent art. */
-.workbench-home .monster-slipper-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:center;gap:clamp(6px,2vw,24px);max-width:650px;margin:18px auto 8px}
-.workbench-home .monster-slipper-links .monster-slipper-link{position:relative;display:flex;align-items:center;justify-content:center;min-width:0;min-height:44px;padding:4px;text-decoration:none;border-radius:18px;transition:transform .18s ease,filter .18s ease;transform:rotate(-3deg);filter:drop-shadow(1px 3px 2px #14070caa) drop-shadow(3px 7px 5px #14070c77)}
-.workbench-home .monster-slipper-links .slipper-speaking{transform:rotate(3deg)}
-.workbench-home .monster-slipper-link img{display:block;max-width:100%;width:auto;height:auto;max-height:clamp(115px,30vw,300px);object-fit:contain}
-.workbench-home .monster-slipper-link img[hidden]{display:none}
-.workbench-home .monster-slipper-link:hover{transform:rotate(0deg) translateY(-3px);filter:brightness(1.09) drop-shadow(2px 6px 4px #14070caa)}
-.workbench-home .monster-slipper-link:active{transform:scale(.97)}
-.workbench-home .monster-slipper-link:focus-visible{outline:3px solid #f5d19b;outline-offset:4px}
-.workbench-home .slipper-label{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-.workbench-home .slipper-missing .slipper-label{position:static;width:auto;height:auto;margin:0;clip-path:none;white-space:normal;text-decoration:underline}
-@media(prefers-reduced-motion:reduce){.workbench-home .monster-slipper-links .monster-slipper-link{transition:none;transform:none}}
-@media(forced-colors:active){.workbench-home .monster-slipper-links .monster-slipper-link{transform:none;filter:none;border:1px solid LinkText;color:LinkText}.workbench-home .monster-slipper-link img{display:none}.workbench-home .slipper-label{position:static;width:auto;height:auto;margin:0;clip-path:none;white-space:normal;text-decoration:underline}}
-
-
-/* Owner-approved independent maker workshop props. */
-.workbench-home .creator-felt .maker-craft-sign{width:min(100%,570px);margin:0 auto 8px;filter:drop-shadow(1px 3px 1px #14070cbb) drop-shadow(4px 7px 4px #14070c88)}
-.workbench-home .creator-felt .maker-doll{width:min(67%,370px);margin:0 auto;filter:drop-shadow(2px 4px 2px #14070cbb) drop-shadow(5px 9px 5px #14070c88)}
-.workbench-home .creator-felt .maker-name-garland{width:100%;margin:0 auto;filter:drop-shadow(1px 2px 1px #14070cbb) drop-shadow(3px 5px 3px #14070c88)}
-/* Owner-selected felt creator assemblage, with visible full credentials. */
-.workbench-home .creator-felt{position:relative;max-width:780px;margin:22px auto 26px;text-align:center}
-.workbench-home .creator-felt img{display:block;width:100%;height:auto;filter:drop-shadow(1px 2px 1px #14070caa) drop-shadow(3px 5px 3px #14070c88)}
-.workbench-home .creator-felt img[hidden]{display:none}
-.workbench-home .creator-felt-title{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-.workbench-home .creator-felt-bio{color:#f8e8cf;font-size:clamp(16px,2vw,20px);line-height:1.5;margin:12px auto 0;max-width:38em;text-shadow:0 1px 3px #14070c,0 2px 5px #14070c}
-.workbench-home .creator-missing .creator-felt-title{position:static;width:auto;height:auto;margin:0;clip-path:none;white-space:normal}
-@media(forced-colors:active){.workbench-home .creator-felt img{display:none}.workbench-home .creator-felt-title{position:static;width:auto;height:auto;margin:0;clip-path:none;white-space:normal}.workbench-home .creator-felt-bio{color:CanvasText;text-shadow:none}}
-
-.workbench-home footer .footer-maker{position:relative;display:block;flex:1 1 480px;min-width:0;max-width:720px;margin:8px auto}
-.workbench-home .footer-maker img{display:block;width:100%;height:auto;filter:drop-shadow(1px 2px 1px #14070caa) drop-shadow(3px 5px 3px #14070c77)}
-.workbench-home .footer-maker img[hidden]{display:none}
-.workbench-home .footer-maker-text{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-.workbench-home .maker-missing .footer-maker-text{position:static;width:auto;height:auto;margin:0;clip-path:none;white-space:normal}
-@media(max-width:680px){.workbench-home footer .footer-maker{flex-basis:auto;width:100%}}
-@media(forced-colors:active){.workbench-home .footer-maker img{display:none}.workbench-home .footer-maker-text{position:static;width:auto;height:auto;margin:0;clip-path:none;white-space:normal}}
-
-.workbench-home .closing-monster-seam.secret-boo-door{display:block;pointer-events:auto;cursor:pointer;position:relative;min-height:44px;border-radius:12px;text-decoration:none}
-.workbench-home .secret-boo-door img{transform-origin:50% 55%;transition:filter .3s ease}
-.workbench-home .secret-boo-door:hover img,.workbench-home .secret-boo-door:focus-visible img{animation:seam-stir .85s ease-in-out 1;filter:brightness(1.06) drop-shadow(1px 3px 2px #18070bd9) drop-shadow(2px 5px 3px #140409a0)}
-@keyframes seam-stir{0%,100%{transform:none}25%{transform:scale(1.008,.975) rotate(.35deg)}55%{transform:scale(.994,1.025) rotate(-.4deg)}80%{transform:scale(1.002,.99)}}
-.workbench-home .secret-boo-door:focus-visible{outline:3px solid #f5d19b;outline-offset:5px}
-.workbench-home .secret-boo-door .seam-fallback{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-.workbench-home .secret-boo-door img[hidden]{display:none}
-.workbench-home .secret-boo-door.seam-missing .seam-fallback{position:static;width:auto;height:auto;clip-path:none;display:block;text-align:center;padding:12px;color:#f8e8cf;text-decoration:underline}
-@media(prefers-reduced-motion:reduce){.workbench-home .secret-boo-door img{animation:none!important;transition:none}}
-@media(forced-colors:active){.workbench-home .closing-monster-seam.secret-boo-door{display:block;transform:none;border:1px solid LinkText}.workbench-home .secret-boo-door img{display:none}.workbench-home .secret-boo-door .seam-fallback{position:static;width:auto;height:auto;clip-path:none;display:block;padding:12px;text-align:center;color:LinkText}}
-
-/* Original fortune paper, isolated from its photographic background. Two real links. */
-.workbench-home footer .fortune-support{position:relative;display:block;flex:1 1 340px;max-width:500px;min-width:0;width:100%;margin:14px auto;transform:rotate(-1.8deg);filter:drop-shadow(0 2px 1px #170b0cbb) drop-shadow(2px 5px 3px #170b0c88)}
-.workbench-home footer .fortune-support img{display:block;width:100%;height:auto;pointer-events:none}
-.workbench-home footer .fortune-support img[hidden]{display:none}
-.workbench-home footer .fortune-support .fortune-link{position:absolute;left:3%;right:3%;display:block;min-height:0;padding:0;border:0;background:none;border-radius:4px;text-decoration:none}
-.workbench-home .fortune-studio{top:4%;height:53%}
-.workbench-home .fortune-coffee{top:57%;height:40%}
-.workbench-home .fortune-link span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-.workbench-home .fortune-link:hover{background:#fff3c41a!important}
-.workbench-home .fortune-link:focus-visible{outline:2px solid #5e291b;outline-offset:-2px;box-shadow:0 0 0 2px #ffdf9d}
-.workbench-home footer .fortune-missing .fortune-link{position:static;height:auto;min-height:44px;padding:10px;text-align:center;color:#f8e8cf}
-.workbench-home .fortune-missing .fortune-link span{position:static;width:auto;height:auto;clip-path:none;white-space:normal;text-decoration:underline}
-@media(max-width:680px){.workbench-home footer .fortune-support{flex-basis:auto;max-width:100%;transform:none;min-width:0}.workbench-home footer .fortune-support img{min-height:100px;object-fit:fill}}
-@media(forced-colors:active){.workbench-home footer .fortune-support{transform:none;filter:none}.workbench-home footer .fortune-support img{display:none}.workbench-home footer .fortune-support .fortune-link{position:static;height:auto;min-height:44px;padding:10px;text-align:center;color:LinkText;border:1px solid LinkText}.workbench-home .fortune-link span{position:static;width:auto;height:auto;clip-path:none;white-space:normal;text-decoration:underline}}
-/* Separate photographic cookie fragments; the existing fortune links stay above the props. */
-.workbench-home footer .fortune-support{margin:30px auto 38px;isolation:isolate}
-.workbench-home footer .fortune-support .fortune-cookie-scatter{position:absolute;inset:-20px 0;pointer-events:none;z-index:-1}
-.workbench-home footer .fortune-support .fortune-cookie-scatter img{position:absolute;left:var(--x);top:var(--y);width:var(--w);height:auto;min-height:0;object-fit:contain;transform:translate(-50%,-50%) rotate(var(--r));filter:drop-shadow(1px 2px 1px #100508aa)}
-.workbench-home footer .fortune-support .fortune-cookie-scatter img[hidden]{display:none}
-@media(forced-colors:active){.workbench-home footer .fortune-cookie-scatter{display:none}}
-
-.workbench-home header .brand.has-hearth-banner{margin-inline:auto}
-.workbench-home header .brand.has-hearth-banner .stationary-banner-footprint{aspect-ratio:1/.3265}
-.workbench-home .stationary-banner-footprint .stuffed-banner-letters{top:24.26%}
-.workbench-home header .horizontal-jam-knife{position:relative;flex:0 0 min(96%,1075.2px);width:min(96%,1075.2px);aspect-ratio:2169/693;margin:0 auto;pointer-events:none;z-index:1}
-.workbench-home header .horizontal-jam-knife img{position:absolute;display:block;left:0;top:0;width:100%;height:auto;max-width:none;transform:none;filter:drop-shadow(0 1px .6px #10050aee) drop-shadow(1px 2px 1.3px #14070cbb) drop-shadow(2px 3px 2.5px #14070c77)}
-.workbench-home header .horizontal-jam-knife[hidden]{display:none}
-.workbench-home header nav.monster-nav{margin-top:0;padding-top:0}
-@media(forced-colors:active){.workbench-home header .horizontal-jam-knife{display:none}.workbench-home header .brand.has-hearth-banner .stationary-banner-footprint{aspect-ratio:auto}}
-
-/* Owner-selected Irish crochet, extracted from the original photographic-style composition. */
-.workbench-home .creator-felt .crochet-bio{position:relative;width:100%;max-width:none;margin:16px auto 0}
-.workbench-home .creator-felt .crochet-bio img{display:block;width:100%;height:auto;filter:drop-shadow(0 1px .6px #14070ce8) drop-shadow(1px 2px 1.3px #14070caa)}
-.workbench-home .creator-felt .crochet-bio img[hidden]{display:none}
-.workbench-home .crochet-bio-text{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-.workbench-home .crochet-missing .crochet-bio-text{position:static;width:auto;height:auto;clip-path:none;white-space:normal}
-@media(max-width:480px){.workbench-home .creator-felt .crochet-bio-text{position:static;width:auto;height:auto;clip-path:none;white-space:normal;display:block;font-size:16px;margin-bottom:8px}.workbench-home .creator-felt .crochet-bio img{display:none}}
-@media(forced-colors:active){.workbench-home .creator-felt .crochet-bio img{display:none}.workbench-home .crochet-bio-text{position:static;width:auto;height:auto;clip-path:none;white-space:normal}}
-</style><link rel="stylesheet" href="/workshop-scale.css?v=finished-workbench-r1"><link rel="stylesheet" href="/workshop-theatre.css?v=amber-monsters-r1"><style id="upper-workbench-composition">
-/* Dedicated upper side spaces: no collision-driven fallback below the header. */
-.workbench-home header>.wrap:has(.upper-prop-bank){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.65fr) minmax(0,1fr);grid-template-rows:auto auto auto auto;width:min(1640px,calc(100% - 48px));column-gap:clamp(12px,2vw,34px);row-gap:clamp(4px,1vw,12px);align-items:center;padding-bottom:8px}
-.workbench-home header>.wrap>nav.home-priority-nav{grid-column:1/-1;grid-row:1}
-.workbench-home header>.wrap>.header-library-invitation{grid-column:2;grid-row:2;margin:0 auto}
-.workbench-home header>.wrap>.brand{grid-column:2;grid-row:3;min-width:0}
-.workbench-home header>.wrap>.restored-knife-tableau{grid-column:2;grid-row:4}
-.workbench-home .upper-prop-bank{position:relative;z-index:3;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:clamp(8px,1vw,16px);align-self:center;pointer-events:none}
-.workbench-home .upper-prop-left{grid-column:1;grid-row:2/5;padding-left:clamp(12px,4vw,72px)}
-.workbench-home .upper-prop-right{grid-column:3;grid-row:2/5;padding-right:clamp(8px,2vw,34px)}
-.workbench-home .upper-prop-bank .caper-prop{position:relative;display:block;width:auto;max-width:100%;height:auto;transform:rotate(var(--caper-angle));filter:var(--workbench-raised);pointer-events:none}
-.workbench-home .upper-prop-bank img[hidden]{display:none!important}
-.workbench-home .upper-biscuit-cluster{position:relative;width:100%;padding-top:16%;padding-right:16%;box-sizing:border-box}
-.workbench-home .upper-biscuit-cluster .caper-prop{width:68%;margin-left:5%}
-.workbench-home .upper-prop-left [data-prop="note"]{width:84%;margin:0 0 0 auto}
-.workbench-home .upper-prop-bank .biscuit-theft-trail{position:absolute;inset:auto;pointer-events:none;overflow:visible;filter:var(--workbench-contact)}
-.workbench-home .upper-biscuit-cluster .biscuit-theft-trail{width:100%;height:auto;top:0;right:0}
-.workbench-home .upper-chocolate-cluster{position:relative;display:grid;grid-template-columns:1fr .65fr;align-items:center;gap:8px;width:100%;padding-bottom:4px}
-.workbench-home .upper-chocolate-cluster [data-prop="wrapper"]{width:86%;justify-self:center}
-.workbench-home .upper-chocolate-cluster [data-prop="truffle"]{width:76%;justify-self:start;margin-top:12%}
-.workbench-home .upper-chocolate-cluster [data-prop="warning"]{grid-column:1/-1;width:70%;justify-self:end;margin-right:12%;margin-top:10%}
-.workbench-home .upper-chocolate-cluster .biscuit-theft-trail{width:92%;height:auto;top:28%;left:5%}
-.workbench-home .upper-prop-bank .footer-maker{display:block;position:relative;width:68%;margin:8px auto 0 0;transform:rotate(3deg);filter:var(--workbench-contact)}
-.workbench-home .upper-prop-bank .footer-maker img{display:block;width:100%;height:auto}
-.workbench-home .upper-prop-bank .fortune-support{position:relative;display:block;isolation:isolate;width:100%;max-width:100%;margin:3px auto 0;padding:0;transform:rotate(-4deg);pointer-events:auto}
-.workbench-home .upper-prop-bank .fortune-support>img{display:block;width:100%;height:auto;position:relative;z-index:1;filter:var(--workbench-raised);pointer-events:none}
-.workbench-home .upper-prop-bank .fortune-link{position:absolute;left:3%;right:3%;display:block;min-height:0;padding:0;border:0;background:none;z-index:2;border-radius:4px}
-.workbench-home .upper-prop-bank .fortune-cookie-scatter{position:relative;width:100%;height:clamp(42px,6vw,78px);margin-top:3px;pointer-events:none;order:2}
-.workbench-home .upper-prop-bank .fortune-support{display:flex;flex-direction:column}
-.workbench-home .upper-prop-bank .fortune-support .fortune-studio{top:0;height:calc((100% - clamp(42px,6vw,78px) - 3px)*.55)}
-.workbench-home .upper-prop-bank .fortune-support .fortune-coffee{top:calc((100% - clamp(42px,6vw,78px) - 3px)*.55);height:calc((100% - clamp(42px,6vw,78px) - 3px)*.45)}
-.workbench-home .upper-prop-bank .fortune-cookie-scatter img{position:absolute;left:var(--x);top:calc(var(--y)*.72);width:var(--w);height:auto;transform:translate(-50%,-50%) rotate(var(--r));filter:var(--workbench-contact)}
-.workbench-home .upper-prop-bank .fortune-missing .fortune-link{position:static;height:auto;min-height:44px;color:#f8e8cf;text-align:center}
-.workbench-home main.home-page:empty{padding:0;min-height:0}
-@media(min-width:1000px){.workbench-home .upper-prop-left{align-self:start;margin-top:0}.workbench-home .upper-prop-right{align-self:start;margin-top:clamp(8px,2vw,28px)}}
-@media(max-width:999px){.workbench-home header>.wrap:has(.upper-prop-bank){grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto auto auto auto auto;width:calc(100% - 28px);column-gap:18px;row-gap:8px}.workbench-home header>.wrap>.header-library-invitation{grid-column:1/-1;grid-row:2}.workbench-home header>.wrap>.brand{grid-column:1/-1;grid-row:4}.workbench-home header>.wrap>.restored-knife-tableau{grid-column:1/-1;grid-row:5}.workbench-home .upper-prop-left{grid-column:1;grid-row:3;padding-left:clamp(0px,4vw,40px)}.workbench-home .upper-prop-right{grid-column:2;grid-row:3;padding-right:0}.workbench-home .upper-prop-bank{max-width:240px;width:100%;box-sizing:border-box;justify-self:center;align-self:center;gap:6px}.workbench-home .upper-prop-bank .fortune-link{min-height:0}}
-@media(max-width:520px){.workbench-home .upper-prop-bank .fortune-support .fortune-link{position:static;height:auto;min-height:44px;color:#f8e8cf;text-align:center;line-height:1.2}.workbench-home .upper-prop-bank .fortune-link span{position:static;width:auto;height:auto;clip-path:none;white-space:normal;text-decoration:underline}.workbench-home .upper-prop-bank .fortune-support>img{display:block}.workbench-home .upper-prop-bank .fortune-cookie-scatter{height:42px;order:0}.workbench-home .upper-prop-bank .fortune-support .fortune-link{order:3}}
-@media(forced-colors:active){.workbench-home .upper-prop-bank .caper-prop,.workbench-home .upper-prop-bank .biscuit-theft-trail,.workbench-home .upper-prop-bank .fortune-cookie-scatter,.workbench-home .upper-prop-bank .fortune-support>img,.workbench-home .upper-prop-bank .footer-maker img{display:none}.workbench-home .upper-prop-bank .footer-maker-text,.workbench-home .upper-prop-bank .fortune-link span{position:static;width:auto;height:auto;clip-path:none;white-space:normal}.workbench-home .upper-prop-bank .fortune-support .fortune-link{position:static;height:auto;min-height:44px;color:LinkText;border:1px solid LinkText}.workbench-home .upper-prop-bank .footer-maker,.workbench-home .upper-prop-bank .fortune-support{transform:none;filter:none}}
-</style>
-<style id="knife-scale-refinement">
-/* Preserve the approved central column and the knife/wordmark calibration.
-   The surrounding props use the visible knife's length as their shared ruler. */
-.workbench-home header>.wrap:has(.upper-prop-bank){--knife-unit:clamp(20px,6vw,100px);--prop-clearance:clamp(10px,1.2vw,20px)}
-.workbench-home .upper-prop-bank{gap:var(--prop-clearance);box-sizing:border-box}
-.workbench-home .upper-prop-left{padding-left:clamp(8px,2.8vw,46px);padding-right:8px}
-.workbench-home .upper-prop-right{padding-right:clamp(4px,1vw,16px);padding-left:4px}
-.workbench-home .upper-biscuit-cluster{padding-top:14%;padding-right:0;padding-bottom:7%}
-.workbench-home .upper-biscuit-cluster .caper-prop{width:min(87%,calc(3 * var(--knife-unit)));margin-left:5%;--caper-angle:19deg!important}
-.workbench-home .upper-prop-left [data-prop="note"]{width:min(96%,calc(4 * var(--knife-unit)));margin:5% 0 2% auto;--caper-angle:-8deg!important}
-.workbench-home .upper-prop-bank .footer-maker{width:min(94%,calc(5 * var(--knife-unit)));margin:4% auto 2% 0;transform:rotate(4deg)}
-.workbench-home .upper-chocolate-cluster{grid-template-columns:minmax(0,1.15fr) minmax(0,.8fr);column-gap:clamp(12px,1.25vw,22px);row-gap:var(--prop-clearance);padding:5% 2% 3%;box-sizing:border-box}
-.workbench-home .upper-chocolate-cluster [data-prop="wrapper"]{width:min(98%,calc(2.75 * var(--knife-unit)));--caper-angle:12deg!important}
-.workbench-home .upper-chocolate-cluster [data-prop="truffle"]{width:min(100%,calc(1.5 * var(--knife-unit)));--caper-angle:-10deg!important;margin-top:18%}
-.workbench-home .upper-chocolate-cluster [data-prop="warning"]{width:min(90%,calc(3.5 * var(--knife-unit)));margin:8% 3% 0 0;--caper-angle:13deg!important}
-.workbench-home .upper-chocolate-cluster .biscuit-theft-trail{top:30%;width:86%;left:9%}
-/* Give the clickable vertical monster seam a real footprint in its original right-hand
-   tableau, rather than the old nearly zero-height absolute calibration slot. */
-.workbench-home header>.wrap>.restored-knife-tableau{min-height:calc(3.6 * var(--knife-unit));display:flex;align-items:flex-start;justify-content:center;position:relative}
-.workbench-home header .restored-knife-tableau .upper-vertical-seam{--seam-length:min(calc(3.35 * var(--knife-unit)),54vw);--seam-thickness:calc(var(--seam-length) * .333125);width:var(--seam-thickness);height:var(--seam-length);top:calc(.18 * var(--knife-unit));right:calc(.3 * var(--knife-unit));transform:rotate(7deg);min-width:0;min-height:44px}
-.workbench-home header .restored-knife-tableau .upper-vertical-seam img{width:var(--seam-length)}
-.workbench-home header .garland-under-banner{margin-right:auto;margin-left:auto;max-width:46%}
-@media(max-width:999px){.workbench-home .upper-prop-bank{max-width:300px}.workbench-home .upper-prop-left{padding-left:clamp(0px,2vw,20px);padding-right:4px}.workbench-home header>.wrap>.restored-knife-tableau{min-height:calc(2.9 * var(--knife-unit))}.workbench-home header .restored-knife-tableau .upper-vertical-seam{--seam-length:min(calc(2.7 * var(--knife-unit)),38vw);right:calc(.22 * var(--knife-unit))}}
-@media(forced-colors:active){.workbench-home header>.wrap>.restored-knife-tableau{min-height:44px}.workbench-home header .restored-knife-tableau .upper-vertical-seam{position:relative;top:auto;right:auto;width:auto;height:auto;min-height:44px;transform:none}}
-</style>
-<script>
-/* Read the original hidden knife reference; never resize the ruler itself.
-   Grid spacing accounts for rotations, and the left cluster clears the physical
-   knife if it actually intersects at a particular viewport. */
-document.addEventListener('DOMContentLoaded',()=>{
- const header=document.querySelector('.workbench-home>header'),wrap=header?.querySelector('.wrap'),reference=header?.querySelector('.knife-layout-reference img'),left=header?.querySelector('.upper-prop-left'),right=header?.querySelector('.upper-prop-right'),knife=header?.querySelector('.vertical-jelly-knife');
- if(!wrap||!reference||!left||!right||!knife)return;
- let frame=0,lastWidth=0;
- const forced=matchMedia('(forced-colors:active)');
- const intersects=(a,b,p=6)=>a.left<b.right+p&&a.right>b.left-p&&a.top<b.bottom+p&&a.bottom>b.top-p;
- function layout(){
-   frame=0;
-   const k=reference.getBoundingClientRect().width;
-   if(k>0&&Math.abs(k-lastWidth)>.5){lastWidth=k;wrap.style.setProperty('--knife-unit',(k/8)+'px')}
-   if(forced.matches)return;
-   // Reset calculated spacing before recalculating, so repeated resizes do not accumulate it.
-   for(const bank of [left,right])for(const el of bank.children)el.style.removeProperty('margin-top');
-   left.querySelectorAll('[data-prop],.footer-maker').forEach(el=>el.style.removeProperty('translate'));
-   // Reserve extra vertical space only if the angled prop boxes actually meet.
-   // Keep each bank's reading order and left/right alignment; crumbs can lie near food.
-   for(const bank of [left]){
-     const groups=[...bank.children].filter(el=>el.getBoundingClientRect().height>0);
-     for(let i=1;i<groups.length;i++){
-       const prior=groups[i-1],next=groups[i];
-       const a=prior.getBoundingClientRect(),b=next.getBoundingClientRect();
-       if(a.bottom+8>b.top){const add=a.bottom+8-b.top;next.style.marginTop=(parseFloat(getComputedStyle(next).marginTop)||0)+add+'px'}
-     }
-   }
-   // Use the actual alpha silhouette, not the knife's largely transparent rotated
-   // rectangle, when negotiating the narrow left gutter. If lateral space is
-   // exhausted, stagger a group lower in the same bank, preserving its order.
-   const kr=knife.getBoundingClientRect();
-   let points=null;
-   if(knife.complete&&knife.naturalWidth&&kr.width&&kr.height){
-     try{
-       const c=document.createElement('canvas');c.width=220;c.height=Math.max(1,Math.round(220*knife.naturalHeight/knife.naturalWidth));
-       const ctx=c.getContext('2d',{willReadFrequently:true});ctx.drawImage(knife,0,0,c.width,c.height);
-       const pixels=ctx.getImageData(0,0,c.width,c.height).data;
-       const m=new DOMMatrixReadOnly(getComputedStyle(knife).transform),cx=(kr.left+kr.right)/2,cy=(kr.top+kr.bottom)/2;
-       points=[];
-       for(let y=0;y<c.height;y++)for(let x=0;x<c.width;x++){
-         if(pixels[(y*c.width+x)*4+3]<48)continue;
-         const u=((x+.5)/c.width-.5)*knife.offsetWidth,v=((y+.5)/c.height-.5)*knife.offsetHeight;
-         points.push([cx+m.a*u+m.c*v,cy+m.b*u+m.d*v]);
-       }
-     }catch(e){points=null}
-   }
-   const hits=(r,pad=9)=>{
-     if(!kr.width||!kr.height||!intersects(r,kr,pad))return false;
-     if(!points||!points.length)return true;
-     return points.some(([x,y])=>x>=r.left-pad&&x<=r.right+pad&&y>=r.top-pad&&y<=r.bottom+pad);
-   };
-   const bank=left.getBoundingClientRect();
-   const groups=[...left.children].filter(el=>el.getBoundingClientRect().height>0);
-   for(const group of groups){
-     const prop=group.matches('[data-prop],.footer-maker')?group:group.querySelector('[data-prop]');
-     if(!prop)continue;
-     const a=prop.getBoundingClientRect();
-     if(!hits(a))continue;
-     const offsets=[0];
-     for(let d=5;d<bank.width;d+=5)offsets.push(d,-d);
-     const move=(r,x,y)=>({left:r.left+x,right:r.right+x,top:r.top+y,bottom:r.bottom+y,width:r.width,height:r.height});
-     let chosen=null;
-     for(let dy=0;dy<=Math.ceil(kr.height+24);dy+=5){
-       for(const dx of offsets){
-         if(a.left+dx<bank.left+5||a.right+dx>bank.right-5)continue;
-         if(!hits(move(a,dx,dy))){chosen={dx,dy};break}
-       }
-       if(chosen)break;
-     }
-     if(!chosen)chosen={dx:0,dy:Math.max(0,kr.bottom+12-a.top)};
-     if(chosen.dy)group.style.marginTop=(parseFloat(getComputedStyle(group).marginTop)||0)+chosen.dy+'px';
-     if(chosen.dx)prop.style.translate=chosen.dx+'px 0';
-   }
- }
- function queue(){if(!frame)frame=requestAnimationFrame(layout)}
- reference.addEventListener('load',queue);knife.addEventListener('load',queue);
- window.addEventListener('resize',queue,{passive:true});
- window.addEventListener('load',queue,{once:true});
- if(typeof ResizeObserver==='function'){const ro=new ResizeObserver(queue);ro.observe(reference);ro.observe(wrap)}
- queue();
-});
-</script>
-<style id="edge-seam-mischief">
-/* Preserve the current knife/wordmark ruler and the three-column composition.
-   The right edge is a dedicated lane, not an overlay on the chocolate or links. */
-.workbench-home header>.wrap:has(.upper-prop-bank){row-gap:clamp(10px,1.4vw,22px)}
-.workbench-home header>.wrap>nav.home-priority-nav{max-width:1240px;width:100%;column-gap:clamp(10px,1.25vw,20px);row-gap:14px;padding:12px 8px 24px;box-sizing:border-box;--nav-wonk:.72}
-.workbench-home header nav.home-priority-nav>a.monster-nav-link{min-height:52px;padding:2px;min-width:0}
-.workbench-home header nav.home-priority-nav>a.monster-nav-link .monster-nav-art{width:min(100%,calc(3.85 * var(--snug-inch)))}
-.workbench-home header nav.home-priority-nav>a.monster-nav-link .pumpkin-nav-nest{width:min(113%,calc(4.5 * var(--snug-inch)))}
-.workbench-home .upper-prop-left{padding-left:clamp(4px,1.6vw,28px)}
-.workbench-home .upper-prop-bank .footer-maker{width:min(100%,calc(6.2 * var(--knife-unit)));max-width:none;margin:7% auto 3% 0;transform:rotate(4deg)}
-.workbench-home header>.wrap>.restored-knife-tableau{min-height:0;padding-bottom:clamp(12px,2vw,30px)}
-.workbench-home header .garland-under-banner{width:min(78%,calc(13 * var(--snug-inch)));max-width:78%;margin:clamp(22px,3vw,40px) auto;transform:rotate(-4deg)}
-/* Keep the original chocolate pair across the top of the right bank.
-   The seam starts under that pair and continues along the fortune and note. */
-.workbench-home .upper-prop-right{display:grid;grid-template-columns:minmax(0,1fr) minmax(38px,34%);grid-template-rows:auto auto auto;align-items:start;align-content:start;column-gap:clamp(8px,1.05vw,18px);row-gap:clamp(16px,1.7vw,28px);padding-right:0}
-.workbench-home .upper-prop-right .upper-chocolate-cluster{grid-column:1/-1;grid-row:1;padding:6% 7% 12%;column-gap:clamp(16px,1.6vw,26px);row-gap:0}
-.workbench-home .upper-prop-right .upper-chocolate-cluster .biscuit-theft-trail{top:auto;bottom:-5%;width:86%;left:8%}
-.workbench-home .upper-prop-right>[data-prop="warning"]{grid-column:1;grid-row:2;align-self:center;justify-self:center;width:min(95%,calc(3.5 * var(--knife-unit)));margin:7% auto 3%;--caper-angle:11deg!important}
-.workbench-home .upper-prop-right>.fortune-support{grid-column:1;grid-row:3;width:100%;margin:3% 0 0;align-self:start}
-.workbench-home .edge-seam-slot{grid-column:2;grid-row:2/4;align-self:stretch;justify-self:stretch;display:flex;align-items:flex-start;justify-content:center;min-width:0;pointer-events:none;padding-top:8px;padding-bottom:12px;box-sizing:border-box}
-.workbench-home header .edge-seam-slot .upper-vertical-seam{position:relative;top:auto;right:auto;left:auto;display:block;width:min(70%,calc(4.65 * var(--knife-unit) * .333125));height:auto;aspect-ratio:533/1600;min-height:44px;min-width:0;max-width:none;margin:0;transform:rotate(7deg);transform-origin:center;overflow:visible;pointer-events:auto;z-index:4;isolation:isolate}
-.workbench-home header .edge-seam-slot .upper-vertical-seam img{position:absolute;display:block;top:50%;left:50%;width:auto;max-width:none;height:100%;aspect-ratio:1600/533;object-fit:contain;transform:translate(-50%,-50%) rotate(90deg);filter:drop-shadow(0 1px .45px #10050adf) drop-shadow(1px 2px 1px #14070c90)}
-/* The horizontal source is rotated into a vertical seam: image height equals the
-   unrotated narrow anchor width, while image width equals the anchor length. */
-.workbench-home header .edge-seam-slot .upper-vertical-seam img{height:auto;width:301%;aspect-ratio:1600/533}
-.workbench-home header .edge-seam-slot .upper-vertical-seam:is(:hover,:focus-visible) img{transform:translate(-50%,-50%) rotate(90deg);filter:brightness(1.08) drop-shadow(0 1px .6px #10050ae0) drop-shadow(1px 2px 1px #14070c99)}
-.workbench-home header .edge-seam-slot .upper-vertical-seam::before{content:"";position:absolute;inset:5% 6%;background:radial-gradient(ellipse closest-side,#15070d33,transparent);z-index:-1;pointer-events:none}
-.workbench-home header .edge-seam-slot .upper-vertical-seam.seam-missing{width:100%;aspect-ratio:auto;height:auto;color:#f8e8cf;transform:none}
-/* Occasional independent little movements, with quiet pauses. No sound or reflow. */
-@keyframes bench-biscuit-jostle{0%,74%,100%{transform:rotate(19deg)}78%{transform:translateY(-3px) rotate(16deg)}83%{transform:translateY(1px) rotate(21deg)}88%{transform:rotate(18deg)}}
-@keyframes bench-wrapper-crinkle{0%,68%,100%{transform:rotate(12deg) scale(1);filter:var(--workbench-raised)}73%{transform:rotate(10deg) scale(1.025,.98);filter:brightness(1.12) var(--workbench-raised)}79%{transform:rotate(14deg) scale(.98,1.025);filter:brightness(1.03) var(--workbench-raised)}86%{transform:rotate(11deg) scale(1.01,.995);filter:var(--workbench-raised)}}
-@keyframes bench-truffle-rock{0%,76%,100%{transform:rotate(-10deg)}81%{transform:translateY(-1px) rotate(-6deg)}86%{transform:rotate(-13deg)}91%{transform:rotate(-8deg)}}
-.workbench-home .upper-biscuit-cluster [data-prop="biscuit"]{animation:bench-biscuit-jostle 8.2s ease-in-out infinite;animation-delay:-1.1s;transform-origin:52% 62%}
-.workbench-home .upper-chocolate-cluster [data-prop="wrapper"]{animation:bench-wrapper-crinkle 6.7s ease-in-out infinite;animation-delay:-2.7s;transform-origin:50% 50%}
-.workbench-home .upper-chocolate-cluster [data-prop="truffle"]{animation:bench-truffle-rock 9.4s ease-in-out infinite;animation-delay:-4.2s;transform-origin:54% 70%}
-@media(max-width:999px){.workbench-home header>.wrap>nav.home-priority-nav{grid-template-columns:repeat(4,minmax(0,1fr));overflow:visible;max-width:650px;padding:12px 10px 22px;--nav-wonk:.44}.workbench-home .upper-prop-right{grid-template-columns:minmax(0,1fr) minmax(36px,30%);column-gap:8px;row-gap:14px}.workbench-home header>.wrap>.restored-knife-tableau{min-height:0}.workbench-home header .garland-under-banner{width:min(78%,calc(13 * var(--snug-inch)));max-width:78%}}
-@media(max-width:520px){.workbench-home header>.wrap>nav.home-priority-nav{grid-template-columns:repeat(4,minmax(0,1fr));column-gap:8px;row-gap:12px}.workbench-home header nav.home-priority-nav>a.monster-nav-link{min-width:0;min-height:44px}.workbench-home .upper-prop-right{grid-template-columns:minmax(0,1fr) minmax(26px,27%);column-gap:6px}.workbench-home .upper-prop-right .upper-chocolate-cluster{column-gap:12px}.workbench-home .upper-prop-right>.fortune-support .fortune-link{overflow-wrap:anywhere}}
-@media(prefers-reduced-motion:reduce),(forced-colors:active){.workbench-home .upper-biscuit-cluster [data-prop="biscuit"],.workbench-home .upper-chocolate-cluster [data-prop="wrapper"],.workbench-home .upper-chocolate-cluster [data-prop="truffle"]{animation:none!important}}
-@media(forced-colors:active){.workbench-home .upper-prop-right{display:flex;flex-direction:column}.workbench-home .edge-seam-slot{width:100%;padding:0}.workbench-home header .edge-seam-slot .upper-vertical-seam{width:auto;height:auto;aspect-ratio:auto;transform:none;border:1px solid LinkText}.workbench-home header .edge-seam-slot .upper-vertical-seam img,.workbench-home header .edge-seam-slot .upper-vertical-seam::before{display:none}.workbench-home header .edge-seam-slot .seam-fallback{position:static;width:auto;height:auto;clip-path:none;padding:12px;display:block;color:LinkText}}
-</style></head><body class="workbench-home"><div class="home-hearthlight" aria-hidden="true"><div class="home-amber-pools"></div><svg class="home-puppet-shadow home-puppet-shadow--upper" viewBox="0 0 620 640" xmlns="http://www.w3.org/2000/svg" focusable="false">
-<g fill="currentColor">
-<!-- Partial silhouette of a scruffy, lop-eared workshop puppet just outside the lamplight. -->
-<path d="M-40 640 L-40 410 Q23 365 104 366 L88 343 114 350 99 321 126 332 114 304 148 322 Q135 281 151 247 L126 228 153 233 141 208 174 225 Q185 194 216 181 C190 151 153 114 133 78 Q116 47 128 24 Q137 8 153 15 L163 6 168 22 181 14 182 33 Q200 50 213 85 Q234 132 257 167 Q279 157 300 165 C318 107 336 48 370 27 Q390 14 404 27 L416 19 415 37 430 32 423 46 Q442 78 415 113 Q392 147 356 181 L374 186 364 199 392 196 379 216 409 219 393 239 Q423 264 419 293 L438 289 426 312 445 315 429 332 Q418 356 388 367 L376 384 367 369 350 377 340 401 324 382 Q290 390 258 374 L244 388 238 369 215 376 225 392 Q252 434 280 471 L299 462 296 483 320 484 304 507 Q341 548 361 640Z"/>
-<!-- Crooked horn and wisps break the silhouette, not a cartoon face. -->
-<path d="M164 222 Q105 202 90 159 Q73 127 99 112 Q86 148 121 160 Q157 170 182 203Z"/>
-<path d="M396 265 Q430 247 455 259 Q433 266 417 286Z"/>
-<path d="M135 356 Q109 365 81 343 Q105 344 122 328Z"/>
-<path d="M340 366 L363 388 347 361Z"/>
-<path d="M165 430 L195 421 176 449 209 436 184 466 218 452 192 484 226 472 200 512Z"/>
-</g>
-<g fill="none" stroke="currentColor" stroke-width="3.8" stroke-linecap="round">
-<path d="M112 314 Q72 300 57 321 T21 339 M146 235 Q89 217 65 240 M218 181 Q206 156 228 140 M394 228 Q443 212 464 232 T508 235 M423 327 Q470 346 494 327 M226 396 Q292 400 315 436 T389 448 Q429 427 451 448 T439 488 M288 521 Q330 542 330 576 T389 608"/>
-<path d="M103 402 Q50 447 71 487 T119 509 Q146 481 113 476 T101 538 Q111 563 149 573"/>
-</g></svg><svg class="home-puppet-shadow home-puppet-shadow--lower" viewBox="0 0 500 520" xmlns="http://www.w3.org/2000/svg" focusable="false">
-<g fill="currentColor">
-<!-- A stuffed paw, bent felt claws and trailing yarn cast a second, incomplete shadow. -->
-<path d="M500 520 H208 Q209 459 255 411 L234 403 255 390 237 377 264 369 Q243 333 219 305 L199 310 207 292 Q168 262 146 227 Q126 195 145 185 Q156 177 177 198 L185 190 190 213 Q215 241 244 258 L256 246 Q240 194 227 150 Q212 102 233 92 Q251 82 268 119 L277 111 281 139 Q294 177 310 209 L328 207 Q336 163 340 124 Q345 89 363 95 Q382 101 378 140 L390 132 386 159 Q384 201 385 226 L401 231 Q429 203 452 188 Q474 174 485 187 Q494 201 471 225 L486 228 466 245 Q443 274 437 303 L451 315 432 325 450 341 428 348 Q449 383 500 402Z"/>
-<path d="M144 194 Q113 182 111 151 Q136 156 155 182Z M235 106 Q214 76 222 55 Q247 72 250 99Z M345 102 Q348 69 369 57 Q376 82 365 106Z M468 189 Q491 156 512 160 Q500 188 481 201Z"/>
-<path d="M260 372 L226 356 248 350 232 329 260 341Z M437 314 L466 295 458 321 484 314 462 339Z"/>
-</g>
-<g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round">
-<path d="M252 396 Q172 390 143 439 T67 450 Q40 419 74 400 T125 426 Q130 472 77 498 T-12 483 M427 345 Q461 360 475 348 M246 323 Q210 341 181 330 M277 416 Q228 473 256 505"/>
-</g></svg><div class="home-shadow-vignette"></div></div><a class="skip" href="#main">Skip to content</a><header><h1 class="educational-title floating-educational-title"><span class="heading-text">Free Educational Games for a More Playful Life.</span><img src="/assets/materials/hearth/free-educational-games.webp?v=a058664f" alt="Free Educational Games for a More Playful Life." aria-hidden="true" width="1440" height="535" decoding="async" fetchpriority="high" onerror="this.hidden=true;this.parentElement.classList.add('title-art-missing')"></h1><img class="vertical-jelly-knife" src="/assets/materials/mischief/jam-knife-horizontal.webp?v=72b1ef23" alt="" aria-hidden="true" width="2169" height="693" decoding="async" onerror="this.hidden=true"><div class="wrap"><nav aria-label="Main navigation" class="home-priority-nav"><a class="primary-game-nav" href="/games.html">Play games</a><a href="/" aria-current="page">Home</a><a href="/about.html">About</a><a href="/films/">Cinema</a><a href="/coaching.html">Coaching</a><a href="/speaking.html">Speaking</a><a href="/shop.html">Shop</a><a href="/support.html">Support</a></nav><div class="hero-copy header-library-invitation"><a class="button explore-library-cta" href="/games.html">Explore the game library</a></div><a class="brand has-handmade-wordmark has-hearth-banner" href="/about.html"><img src="/assets/characters/librarian-monster-display.webp" alt="" class="brand-face" decoding="async" width="64" height="64"><span><span class="stationary-banner-footprint"><span class="banner-accessible-title">Studio Snug</span><img class="stuffed-banner-letters" src="/assets/materials/handmade-kit/wordmark-monster-wide.webp" alt="" aria-hidden="true" width="1600" height="412" decoding="async" fetchpriority="high" onerror="this.hidden=true;this.parentElement.classList.add('letters-missing')"></span></span></a><div class="header-knife-tableau restored-knife-tableau"><div class="tableau-calibration" aria-hidden="true"><div class="educational-title educational-position-spacer" aria-hidden="true"><span class="heading-text">Free Educational Games for a More Playful Life.</span><img src="/assets/materials/hearth/free-educational-games.webp?v=a058664f" alt="Free Educational Games for a More Playful Life." aria-hidden="true" width="1440" height="535" decoding="async" fetchpriority="high" onerror="this.hidden=true;this.parentElement.classList.add('title-art-missing')"></div><div class="horizontal-jam-knife knife-layout-reference" aria-hidden="true"><img src="/assets/materials/mischief/jam-knife-horizontal.webp?v=72b1ef23" width="2169" height="693" alt="" decoding="async" onerror="this.parentElement.hidden=true"></div></div><div class="library-charm-divider garland-under-banner" aria-hidden="true"><img src="/assets/materials/dividers/garland.webp" alt="" width="1505" height="112" decoding="async"></div></div><div class="upper-prop-bank upper-prop-left"><div class="upper-biscuit-cluster"><svg class="biscuit-theft-trail upper-biscuit-crumbs" viewBox="0 0 190 80" aria-hidden="true" focusable="false"><svg x="9.5" y="62.8" width="5.3" height="6.2" viewBox="117 133 17 20" overflow="hidden" transform="rotate(257 9.5 62.8)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="12.4" y="63.3" width="5.9" height="5.7" viewBox="155 81 57 55" overflow="hidden" transform="rotate(344 12.4 63.3)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="17.9" y="68.0" width="4.9" height="5.2" viewBox="200 182 18 19" overflow="hidden" transform="rotate(318 17.9 68.0)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="24.7" y="65.7" width="2.4" height="2.4" viewBox="172 169 16 16" overflow="hidden" transform="rotate(241 24.7 65.7)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="32.5" y="54.4" width="2.0" height="1.4" viewBox="183 6 96 65" overflow="hidden" transform="rotate(226 32.5 54.4)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="38.1" y="51.1" width="7.8" height="5.2" viewBox="183 6 96 65" overflow="hidden" transform="rotate(99 38.1 51.1)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="37.6" y="52.6" width="2.0" height="1.6" viewBox="120 47 25 20" overflow="hidden" transform="rotate(40 37.6 52.6)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="38.4" y="47.2" width="2.0" height="2.1" viewBox="200 182 18 19" overflow="hidden" transform="rotate(35 38.4 47.2)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="47.7" y="59.3" width="2.3" height="2.3" viewBox="172 169 16 16" overflow="hidden" transform="rotate(157 47.7 59.3)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="46.8" y="47.3" width="7.0" height="6.0" viewBox="5 277 29 25" overflow="hidden" transform="rotate(280 46.8 47.3)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="59.5" y="54.6" width="5.8" height="5.8" viewBox="131 322 22 22" overflow="hidden" transform="rotate(278 59.5 54.6)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="54.5" y="53.0" width="2.0" height="1.9" viewBox="281 54 34 32" overflow="hidden" transform="rotate(41 54.5 53.0)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="62.9" y="43.5" width="2.3" height="2.3" viewBox="131 322 22 22" overflow="hidden" transform="rotate(9 62.9 43.5)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="72.6" y="42.6" width="6.2" height="6.2" viewBox="131 322 22 22" overflow="hidden" transform="rotate(315 72.6 42.6)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="73.2" y="42.8" width="6.9" height="6.4" viewBox="281 54 34 32" overflow="hidden" transform="rotate(327 73.2 42.8)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="78.2" y="41.6" width="2.0" height="2.1" viewBox="200 182 18 19" overflow="hidden" transform="rotate(214 78.2 41.6)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="83.8" y="45.2" width="2.9" height="2.7" viewBox="281 54 34 32" overflow="hidden" transform="rotate(187 83.8 45.2)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="80.2" y="42.5" width="2.4" height="2.0" viewBox="42 291 49 42" overflow="hidden" transform="rotate(137 80.2 42.5)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="94.0" y="41.6" width="3.0" height="2.4" viewBox="120 47 25 20" overflow="hidden" transform="rotate(32 94.0 41.6)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="97.5" y="28.1" width="2.9" height="2.7" viewBox="101 172 78 74" overflow="hidden" transform="rotate(103 97.5 28.1)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="96.7" y="26.6" width="8.5" height="9.0" viewBox="200 182 18 19" overflow="hidden" transform="rotate(194 96.7 26.6)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="99.9" y="37.9" width="4.2" height="4.0" viewBox="155 81 57 55" overflow="hidden" transform="rotate(206 99.9 37.9)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="108.5" y="30.4" width="2.4" height="2.1" viewBox="42 291 49 42" overflow="hidden" transform="rotate(276 108.5 30.4)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="106.8" y="25.0" width="5.4" height="6.4" viewBox="117 133 17 20" overflow="hidden" transform="rotate(301 106.8 25.0)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="109.3" y="31.1" width="5.4" height="3.7" viewBox="183 6 96 65" overflow="hidden" transform="rotate(129 109.3 31.1)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="122.2" y="30.0" width="4.7" height="4.4" viewBox="233 81 22 21" overflow="hidden" transform="rotate(196 122.2 30.0)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="123.2" y="16.9" width="2.3" height="2.5" viewBox="200 182 18 19" overflow="hidden" transform="rotate(330 123.2 16.9)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="124.1" y="20.0" width="3.9" height="4.6" viewBox="117 133 17 20" overflow="hidden" transform="rotate(273 124.1 20.0)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="133.1" y="18.5" width="7.0" height="6.7" viewBox="233 81 22 21" overflow="hidden" transform="rotate(343 133.1 18.5)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="138.6" y="23.0" width="4.3" height="4.5" viewBox="200 182 18 19" overflow="hidden" transform="rotate(97 138.6 23.0)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="141.8" y="12.4" width="5.8" height="5.0" viewBox="42 291 49 42" overflow="hidden" transform="rotate(17 141.8 12.4)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="149.8" y="14.5" width="3.1" height="3.3" viewBox="200 182 18 19" overflow="hidden" transform="rotate(175 149.8 14.5)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="151.3" y="11.2" width="2.1" height="2.1" viewBox="131 322 22 22" overflow="hidden" transform="rotate(96 151.3 11.2)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="157.4" y="7.8" width="4.1" height="3.3" viewBox="120 47 25 20" overflow="hidden" transform="rotate(46 157.4 7.8)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="152.6" y="11.1" width="4.0" height="3.9" viewBox="233 81 22 21" overflow="hidden" transform="rotate(350 152.6 11.1)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg></svg><img class="caper-prop" data-prop="biscuit" src="/assets/materials/mischief/bitten-biscuit.webp?v=bf6a2558" width="391" height="332" alt="" aria-hidden="true" decoding="async" style="--caper-angle:29deg" onerror="this.hidden=true"></div><img class="caper-prop" data-prop="note" src="/assets/materials/mischief/hes-doing-it-again.webp" width="514" height="352" alt="" aria-hidden="true" decoding="async" style="--caper-angle:-9deg" onerror="this.hidden=true"><span class="footer-maker"><span class="footer-maker-text">Studio Snug · Free, cozy educational games for adults that make real life more rewarding. Made by beasts.</span><img src="/assets/materials/hearth/footer-makers-label.webp?v=d73ddc55" width="1600" height="533" alt="" aria-hidden="true" decoding="async" loading="eager" onerror="this.hidden=true;this.parentElement.classList.add('maker-missing')"></span></div><div class="upper-prop-bank upper-prop-right"><div class="upper-chocolate-cluster"><img class="caper-prop" data-prop="wrapper" src="/assets/materials/mischief/gold-wrapper.webp" width="381" height="337" alt="" aria-hidden="true" decoding="async" style="--caper-angle:19deg" onerror="this.hidden=true"><img class="caper-prop" data-prop="truffle" src="/assets/materials/mischief/bitten-truffle.webp" width="349" height="335" alt="" aria-hidden="true" decoding="async" style="--caper-angle:-13deg" onerror="this.hidden=true"><svg class="biscuit-theft-trail upper-chocolate-crumbs" viewBox="0 0 190 80" aria-hidden="true" focusable="false"><svg x="167.4" y="36.0" width="3.5" height="3.3" viewBox="281 54 34 32" overflow="hidden" transform="rotate(323 167.4 36.0)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="87.7" y="40.9" width="6.4" height="4.3" viewBox="239 107 80 54" overflow="hidden" transform="rotate(211 87.7 40.9)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="63.0" y="9.3" width="6.9" height="8.1" viewBox="117 133 17 20" overflow="hidden" transform="rotate(331 63.0 9.3)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="112.1" y="38.7" width="4.7" height="3.8" viewBox="120 47 25 20" overflow="hidden" transform="rotate(289 112.1 38.7)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="141.7" y="48.8" width="3.1" height="2.7" viewBox="42 291 49 42" overflow="hidden" transform="rotate(132 141.7 48.8)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="41.0" y="10.2" width="2.0" height="1.7" viewBox="42 291 49 42" overflow="hidden" transform="rotate(31 41.0 10.2)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="81.5" y="31.1" width="6.0" height="5.9" viewBox="216 220 45 44" overflow="hidden" transform="rotate(311 81.5 31.1)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="39.1" y="57.0" width="2.4" height="2.1" viewBox="5 277 29 25" overflow="hidden" transform="rotate(30 39.1 57.0)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="102.5" y="59.8" width="3.2" height="3.2" viewBox="172 169 16 16" overflow="hidden" transform="rotate(26 102.5 59.8)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="107.1" y="25.6" width="7.8" height="7.4" viewBox="101 172 78 74" overflow="hidden" transform="rotate(56 107.1 25.6)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="43.1" y="47.4" width="2.3" height="2.2" viewBox="101 172 78 74" overflow="hidden" transform="rotate(296 43.1 47.4)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="54.0" y="65.6" width="8.9" height="9.4" viewBox="200 182 18 19" overflow="hidden" transform="rotate(63 54.0 65.6)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="29.2" y="52.6" width="5.5" height="5.8" viewBox="200 182 18 19" overflow="hidden" transform="rotate(360 29.2 52.6)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="143.6" y="48.3" width="2.4" height="2.3" viewBox="233 81 22 21" overflow="hidden" transform="rotate(50 143.6 48.3)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="84.0" y="27.2" width="2.1" height="1.4" viewBox="183 6 96 65" overflow="hidden" transform="rotate(57 84.0 27.2)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="146.0" y="40.4" width="2.2" height="1.9" viewBox="5 277 29 25" overflow="hidden" transform="rotate(268 146.0 40.4)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="158.9" y="57.8" width="3.9" height="3.7" viewBox="281 54 34 32" overflow="hidden" transform="rotate(188 158.9 57.8)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="55.4" y="40.4" width="8.9" height="6.1" viewBox="183 6 96 65" overflow="hidden" transform="rotate(87 55.4 40.4)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="33.0" y="16.5" width="3.4" height="3.6" viewBox="200 182 18 19" overflow="hidden" transform="rotate(136 33.0 16.5)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="147.8" y="14.6" width="2.2" height="2.2" viewBox="172 169 16 16" overflow="hidden" transform="rotate(122 147.8 14.6)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="58.9" y="26.9" width="2.7" height="2.3" viewBox="42 291 49 42" overflow="hidden" transform="rotate(198 58.9 26.9)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="79.2" y="24.9" width="7.5" height="7.1" viewBox="101 172 78 74" overflow="hidden" transform="rotate(206 79.2 24.9)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="140.6" y="35.2" width="3.7" height="3.6" viewBox="216 220 45 44" overflow="hidden" transform="rotate(58 140.6 35.2)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="160.1" y="18.1" width="2.0" height="1.4" viewBox="239 107 80 54" overflow="hidden" transform="rotate(35 160.1 18.1)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg></svg></div><img class="caper-prop" data-prop="warning" src="/assets/materials/mischief/emergencies-only.webp" width="419" height="326" alt="" aria-hidden="true" decoding="async" style="--caper-angle:23deg" onerror="this.hidden=true"><div class="edge-seam-slot"><a class="closing-monster-seam secret-boo-door upper-vertical-seam" href="/boo.html" aria-label="Discover a secret"><img src="/assets/materials/dividers/monster-seam.webp?v=22559e0e" alt="" width="1600" height="533" decoding="async" onerror="this.hidden=true;this.parentElement.classList.add('seam-missing')"><span class="seam-fallback">Discover a secret</span></a></div><div class="footer-support fortune-support fortune-messy-tableau"><div class="fortune-cookie-scatter" aria-hidden="true"><img src="/assets/materials/food/fortune-cookie/shell-01.webp?v=cd76984e" alt="" loading="eager" decoding="async" style="--x:13%;--y:59%;--w:17%;--r:-33deg" onerror="this.hidden=true"><img src="/assets/materials/food/fortune-cookie/shell-03.webp?v=56473d4e" alt="" loading="eager" decoding="async" style="--x:81%;--y:76%;--w:19%;--r:48deg" onerror="this.hidden=true"><img src="/assets/materials/food/fortune-cookie/shard-05.webp?v=46bbb8e3" alt="" loading="eager" decoding="async" style="--x:23%;--y:81%;--w:8%;--r:72deg" onerror="this.hidden=true"><img src="/assets/materials/food/fortune-cookie/shard-08.webp?v=b682768c" alt="" loading="eager" decoding="async" style="--x:91%;--y:48%;--w:7%;--r:-47deg" onerror="this.hidden=true"><img src="/assets/materials/food/fortune-cookie/shard-12.webp?v=74a6d8ea" alt="" loading="eager" decoding="async" style="--x:64%;--y:85%;--w:5%;--r:19deg" onerror="this.hidden=true"><img src="/assets/materials/food/fortune-cookie/crumb-18.webp?v=9bdd3b9e" alt="" loading="eager" decoding="async" style="--x:9%;--y:79%;--w:2.8%;--r:12deg" onerror="this.hidden=true"><img src="/assets/materials/food/fortune-cookie/crumb-22.webp?v=af8843e0" alt="" loading="eager" decoding="async" style="--x:18%;--y:73%;--w:2.1%;--r:-25deg" onerror="this.hidden=true"><img src="/assets/materials/food/fortune-cookie/crumb-25.webp?v=bf7407d4" alt="" loading="eager" decoding="async" style="--x:30%;--y:87%;--w:1.8%;--r:65deg" onerror="this.hidden=true"><img src="/assets/materials/food/fortune-cookie/crumb-32.webp?v=1016162d" alt="" loading="eager" decoding="async" style="--x:75%;--y:60%;--w:2.4%;--r:22deg" onerror="this.hidden=true"><img src="/assets/materials/food/fortune-cookie/crumb-35.webp?v=13295a08" alt="" loading="eager" decoding="async" style="--x:88%;--y:89%;--w:2%;--r:-14deg" onerror="this.hidden=true"><img src="/assets/materials/food/fortune-cookie/crumb-40.webp?v=5fb73d86" alt="" loading="eager" decoding="async" style="--x:73%;--y:91%;--w:1.5%;--r:38deg" onerror="this.hidden=true"><img src="/assets/materials/food/fortune-cookie/crumb-47.webp?v=308c42f4" alt="" loading="eager" decoding="async" style="--x:94%;--y:69%;--w:1%;--r:60deg" onerror="this.hidden=true"><img src="/assets/materials/food/fortune-cookie/crumb-52.webp?v=d2a33fb8" alt="" loading="eager" decoding="async" style="--x:27%;--y:69%;--w:1.2%;--r:9deg" onerror="this.hidden=true"><img src="/assets/materials/food/fortune-cookie/crumb-58.webp?v=1f96aabb" alt="" loading="eager" decoding="async" style="--x:49%;--y:95%;--w:1%;--r:-10deg" onerror="this.hidden=true"></div><img src="/assets/materials/hearth/footer-fortune-slip.webp?v=0b9b06ad" width="1300" height="360" alt="" aria-hidden="true" loading="eager" decoding="async" onerror="this.hidden=true;this.parentElement.classList.add('fortune-missing')"><a class="fortune-link fortune-studio" href="/support.html"><span>Support the Studio</span></a><a class="fortune-link fortune-coffee" href="https://ko-fi.com/studiosnug"><span>Buy the Librarian a Coffee</span></a></div></div></div></header><main class="wrap home-page" id="main"></main><script src="/scripts/home-biscuit-theft.js?v=finished-workbench-r1" defer></script><script src="/scripts/workshop-tactile.js?v=amber-monsters-r1" defer></script></body></html>
+@media(prefers-reduced-motion:reduce){.workbench-home .scene-piece img{animation:none!important;transition:none!important}}
+@media(forced-colors:active){body.workbench-home{background:Canvas!important}.workbench-home .workbench-scene{display:flex;flex-direction:column;aspect-ratio:auto;gap:12px}.workbench-home .scene-piece{position:static;width:100%;transform:none}.workbench-home .scene-piece:has(>img),.workbench-home .scene-cookie,.workbench-home .scene-divider,.workbench-home .scene-biscuit-crumbs,.workbench-home .scene-chocolate-crumbs{display:none}.workbench-home .scene-piece img{display:none!important}.workbench-home .scene-piece .banner-accessible-title,.workbench-home .scene-piece .heading-text,.workbench-home .scene-piece .footer-maker-text,.workbench-home .scene-piece .seam-fallback,.workbench-home .scene-piece .fortune-link span{position:static;width:auto;height:auto;clip-path:none;white-space:normal;color:CanvasText}.workbench-home .scene-fortune .fortune-link,.workbench-home .scene-seam .upper-vertical-seam{position:static;width:auto;height:auto;min-height:44px;transform:none;border:1px solid LinkText}.workbench-home .scene-seam{min-height:44px;height:auto}}
+</style></head><body class="workbench-home"><a class="skip" href="#main">Skip to content</a><header class="snug-composition"><div class="scene-wrap"><nav aria-label="Main navigation" class="home-priority-nav"><a class="primary-game-nav" href="/games.html">Play games</a><a href="/" aria-current="page">Home</a><a href="/about.html">About</a><a href="/films/">Cinema</a><a href="/coaching.html">Coaching</a><a href="/speaking.html">Speaking</a><a href="/shop.html">Shop</a><a href="/support.html">Support</a></nav><div class="workbench-scene" data-layout="composed-r1"><div class="scene-piece scene-knife" style="--x:7.416666666666667%;--y:49.81481481481481%;--w:36.666666666666664%;--a:-94deg"><img class="vertical-jelly-knife" src="/assets/materials/mischief/jam-knife-horizontal.webp?v=72b1ef23" alt="" aria-hidden="true" width="2169" height="693" decoding="async" onerror="this.hidden=true"></div>
+<div class="scene-piece scene-biscuit" style="--x:23.416666666666668%;--y:18.88888888888889%;--w:13.75%;--a:12deg"><img class="caper-prop" data-prop="biscuit" src="/assets/materials/mischief/bitten-biscuit.webp?v=bf6a2558" width="391" height="332" alt="" aria-hidden="true" decoding="async" style="--caper-angle:29deg" onerror="this.hidden=true"></div>
+<div class="scene-piece scene-biscuit-crumbs" style="--x:23.083333333333332%;--y:36.29629629629629%;--w:13.083333333333334%;--a:-6deg"><svg class="biscuit-theft-trail upper-biscuit-crumbs" viewBox="0 0 190 80" aria-hidden="true" focusable="false"><svg x="9.5" y="62.8" width="5.3" height="6.2" viewBox="117 133 17 20" overflow="hidden" transform="rotate(257 9.5 62.8)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="12.4" y="63.3" width="5.9" height="5.7" viewBox="155 81 57 55" overflow="hidden" transform="rotate(344 12.4 63.3)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="17.9" y="68.0" width="4.9" height="5.2" viewBox="200 182 18 19" overflow="hidden" transform="rotate(318 17.9 68.0)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="24.7" y="65.7" width="2.4" height="2.4" viewBox="172 169 16 16" overflow="hidden" transform="rotate(241 24.7 65.7)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="32.5" y="54.4" width="2.0" height="1.4" viewBox="183 6 96 65" overflow="hidden" transform="rotate(226 32.5 54.4)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="38.1" y="51.1" width="7.8" height="5.2" viewBox="183 6 96 65" overflow="hidden" transform="rotate(99 38.1 51.1)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="37.6" y="52.6" width="2.0" height="1.6" viewBox="120 47 25 20" overflow="hidden" transform="rotate(40 37.6 52.6)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="38.4" y="47.2" width="2.0" height="2.1" viewBox="200 182 18 19" overflow="hidden" transform="rotate(35 38.4 47.2)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="47.7" y="59.3" width="2.3" height="2.3" viewBox="172 169 16 16" overflow="hidden" transform="rotate(157 47.7 59.3)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="46.8" y="47.3" width="7.0" height="6.0" viewBox="5 277 29 25" overflow="hidden" transform="rotate(280 46.8 47.3)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="59.5" y="54.6" width="5.8" height="5.8" viewBox="131 322 22 22" overflow="hidden" transform="rotate(278 59.5 54.6)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="54.5" y="53.0" width="2.0" height="1.9" viewBox="281 54 34 32" overflow="hidden" transform="rotate(41 54.5 53.0)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="62.9" y="43.5" width="2.3" height="2.3" viewBox="131 322 22 22" overflow="hidden" transform="rotate(9 62.9 43.5)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="72.6" y="42.6" width="6.2" height="6.2" viewBox="131 322 22 22" overflow="hidden" transform="rotate(315 72.6 42.6)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="73.2" y="42.8" width="6.9" height="6.4" viewBox="281 54 34 32" overflow="hidden" transform="rotate(327 73.2 42.8)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="78.2" y="41.6" width="2.0" height="2.1" viewBox="200 182 18 19" overflow="hidden" transform="rotate(214 78.2 41.6)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="83.8" y="45.2" width="2.9" height="2.7" viewBox="281 54 34 32" overflow="hidden" transform="rotate(187 83.8 45.2)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="80.2" y="42.5" width="2.4" height="2.0" viewBox="42 291 49 42" overflow="hidden" transform="rotate(137 80.2 42.5)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="94.0" y="41.6" width="3.0" height="2.4" viewBox="120 47 25 20" overflow="hidden" transform="rotate(32 94.0 41.6)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="97.5" y="28.1" width="2.9" height="2.7" viewBox="101 172 78 74" overflow="hidden" transform="rotate(103 97.5 28.1)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="96.7" y="26.6" width="8.5" height="9.0" viewBox="200 182 18 19" overflow="hidden" transform="rotate(194 96.7 26.6)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="99.9" y="37.9" width="4.2" height="4.0" viewBox="155 81 57 55" overflow="hidden" transform="rotate(206 99.9 37.9)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="108.5" y="30.4" width="2.4" height="2.1" viewBox="42 291 49 42" overflow="hidden" transform="rotate(276 108.5 30.4)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="106.8" y="25.0" width="5.4" height="6.4" viewBox="117 133 17 20" overflow="hidden" transform="rotate(301 106.8 25.0)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="109.3" y="31.1" width="5.4" height="3.7" viewBox="183 6 96 65" overflow="hidden" transform="rotate(129 109.3 31.1)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="122.2" y="30.0" width="4.7" height="4.4" viewBox="233 81 22 21" overflow="hidden" transform="rotate(196 122.2 30.0)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="123.2" y="16.9" width="2.3" height="2.5" viewBox="200 182 18 19" overflow="hidden" transform="rotate(330 123.2 16.9)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="124.1" y="20.0" width="3.9" height="4.6" viewBox="117 133 17 20" overflow="hidden" transform="rotate(273 124.1 20.0)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="133.1" y="18.5" width="7.0" height="6.7" viewBox="233 81 22 21" overflow="hidden" transform="rotate(343 133.1 18.5)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="138.6" y="23.0" width="4.3" height="4.5" viewBox="200 182 18 19" overflow="hidden" transform="rotate(97 138.6 23.0)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="141.8" y="12.4" width="5.8" height="5.0" viewBox="42 291 49 42" overflow="hidden" transform="rotate(17 141.8 12.4)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="149.8" y="14.5" width="3.1" height="3.3" viewBox="200 182 18 19" overflow="hidden" transform="rotate(175 149.8 14.5)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="151.3" y="11.2" width="2.1" height="2.1" viewBox="131 322 22 22" overflow="hidden" transform="rotate(96 151.3 11.2)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="157.4" y="7.8" width="4.1" height="3.3" viewBox="120 47 25 20" overflow="hidden" transform="rotate(46 157.4 7.8)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="152.6" y="11.1" width="4.0" height="3.9" viewBox="233 81 22 21" overflow="hidden" transform="rotate(350 152.6 11.1)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg></svg></div>
+<div class="scene-piece scene-note" style="--x:23.833333333333332%;--y:54.07407407407407%;--w:17.5%;--a:-8deg"><img class="caper-prop" data-prop="note" src="/assets/materials/mischief/hes-doing-it-again.webp" width="514" height="352" alt="" aria-hidden="true" decoding="async" style="--caper-angle:-9deg" onerror="this.hidden=true"></div>
+<div class="scene-piece scene-label" style="--x:24.083333333333332%;--y:81.1111111111111%;--w:18.833333333333332%;--a:4deg"><span class="footer-maker"><span class="footer-maker-text">Studio Snug · Free, cozy educational games for adults that make real life more rewarding. Made by beasts.</span><img src="/assets/materials/hearth/footer-makers-label.webp?v=d73ddc55" width="1600" height="533" alt="" aria-hidden="true" decoding="async" loading="eager" onerror="this.hidden=true;this.parentElement.classList.add('maker-missing')"></span></div>
+<div class="scene-piece scene-invitation" style="--x:50.833333333333336%;--y:20.37037037037037%;--w:35.833333333333336%;--a:-2deg"><div class="hero-copy header-library-invitation"><a class="button explore-library-cta" href="/games.html">Explore the game library</a></div></div>
+<div class="scene-piece scene-brand" style="--x:50.833333333333336%;--y:49.81481481481481%;--w:36.666666666666664%;--a:-1deg"><a class="brand has-handmade-wordmark has-hearth-banner" href="/about.html"><img src="/assets/characters/librarian-monster-display.webp" alt="" class="brand-face" decoding="async" width="64" height="64"><span><span class="stationary-banner-footprint"><span class="banner-accessible-title">Studio Snug</span><img class="stuffed-banner-letters" src="/assets/materials/handmade-kit/wordmark-monster-wide.webp" alt="" aria-hidden="true" width="1600" height="412" decoding="async" fetchpriority="high" onerror="this.hidden=true;this.parentElement.classList.add('letters-missing')"></span></span></a></div>
+<div class="scene-piece scene-title" style="--x:50.833333333333336%;--y:71.1111111111111%;--w:22.5%;--a:6deg"><h1 class="educational-title floating-educational-title"><span class="heading-text">Free Educational Games for a More Playful Life.</span><img src="/assets/materials/hearth/free-educational-games.webp?v=a058664f" alt="Free Educational Games for a More Playful Life." aria-hidden="true" width="1440" height="535" decoding="async" fetchpriority="high" onerror="this.hidden=true;this.parentElement.classList.add('title-art-missing')"></h1></div>
+<div class="scene-piece scene-divider" style="--x:50.833333333333336%;--y:91.29629629629629%;--w:40.833333333333336%;--a:-3deg"><div class="library-charm-divider garland-under-banner" aria-hidden="true"><img src="/assets/materials/dividers/garland.webp" alt="" width="1505" height="112" decoding="async"></div></div>
+<div class="scene-piece scene-wrapper" style="--x:76.83333333333333%;--y:18.703703703703702%;--w:11.833333333333334%;--a:12deg"><img class="caper-prop" data-prop="wrapper" src="/assets/materials/mischief/gold-wrapper.webp" width="381" height="337" alt="" aria-hidden="true" decoding="async" style="--caper-angle:19deg" onerror="this.hidden=true"></div>
+<div class="scene-piece scene-truffle" style="--x:88%;--y:21.11111111111111%;--w:6.916666666666667%;--a:-10deg"><img class="caper-prop" data-prop="truffle" src="/assets/materials/mischief/bitten-truffle.webp" width="349" height="335" alt="" aria-hidden="true" decoding="async" style="--caper-angle:-13deg" onerror="this.hidden=true"></div>
+<div class="scene-piece scene-chocolate-crumbs" style="--x:81.66666666666667%;--y:32.77777777777778%;--w:12.5%;--a:5deg"><svg class="biscuit-theft-trail upper-chocolate-crumbs" viewBox="0 0 190 80" aria-hidden="true" focusable="false"><svg x="167.4" y="36.0" width="3.5" height="3.3" viewBox="281 54 34 32" overflow="hidden" transform="rotate(323 167.4 36.0)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="87.7" y="40.9" width="6.4" height="4.3" viewBox="239 107 80 54" overflow="hidden" transform="rotate(211 87.7 40.9)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="63.0" y="9.3" width="6.9" height="8.1" viewBox="117 133 17 20" overflow="hidden" transform="rotate(331 63.0 9.3)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="112.1" y="38.7" width="4.7" height="3.8" viewBox="120 47 25 20" overflow="hidden" transform="rotate(289 112.1 38.7)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="141.7" y="48.8" width="3.1" height="2.7" viewBox="42 291 49 42" overflow="hidden" transform="rotate(132 141.7 48.8)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="41.0" y="10.2" width="2.0" height="1.7" viewBox="42 291 49 42" overflow="hidden" transform="rotate(31 41.0 10.2)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="81.5" y="31.1" width="6.0" height="5.9" viewBox="216 220 45 44" overflow="hidden" transform="rotate(311 81.5 31.1)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="39.1" y="57.0" width="2.4" height="2.1" viewBox="5 277 29 25" overflow="hidden" transform="rotate(30 39.1 57.0)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="102.5" y="59.8" width="3.2" height="3.2" viewBox="172 169 16 16" overflow="hidden" transform="rotate(26 102.5 59.8)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="107.1" y="25.6" width="7.8" height="7.4" viewBox="101 172 78 74" overflow="hidden" transform="rotate(56 107.1 25.6)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="43.1" y="47.4" width="2.3" height="2.2" viewBox="101 172 78 74" overflow="hidden" transform="rotate(296 43.1 47.4)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="54.0" y="65.6" width="8.9" height="9.4" viewBox="200 182 18 19" overflow="hidden" transform="rotate(63 54.0 65.6)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="29.2" y="52.6" width="5.5" height="5.8" viewBox="200 182 18 19" overflow="hidden" transform="rotate(360 29.2 52.6)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="143.6" y="48.3" width="2.4" height="2.3" viewBox="233 81 22 21" overflow="hidden" transform="rotate(50 143.6 48.3)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="84.0" y="27.2" width="2.1" height="1.4" viewBox="183 6 96 65" overflow="hidden" transform="rotate(57 84.0 27.2)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="146.0" y="40.4" width="2.2" height="1.9" viewBox="5 277 29 25" overflow="hidden" transform="rotate(268 146.0 40.4)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="158.9" y="57.8" width="3.9" height="3.7" viewBox="281 54 34 32" overflow="hidden" transform="rotate(188 158.9 57.8)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="55.4" y="40.4" width="8.9" height="6.1" viewBox="183 6 96 65" overflow="hidden" transform="rotate(87 55.4 40.4)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="33.0" y="16.5" width="3.4" height="3.6" viewBox="200 182 18 19" overflow="hidden" transform="rotate(136 33.0 16.5)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="147.8" y="14.6" width="2.2" height="2.2" viewBox="172 169 16 16" overflow="hidden" transform="rotate(122 147.8 14.6)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="58.9" y="26.9" width="2.7" height="2.3" viewBox="42 291 49 42" overflow="hidden" transform="rotate(198 58.9 26.9)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="79.2" y="24.9" width="7.5" height="7.1" viewBox="101 172 78 74" overflow="hidden" transform="rotate(206 79.2 24.9)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="140.6" y="35.2" width="3.7" height="3.6" viewBox="216 220 45 44" overflow="hidden" transform="rotate(58 140.6 35.2)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg><svg x="160.1" y="18.1" width="2.0" height="1.4" viewBox="239 107 80 54" overflow="hidden" transform="rotate(35 160.1 18.1)"><image href="/assets/materials/mischief/biscuit-crumbs.webp?v=7a154f6c" width="324" height="362"/></svg></svg></div>
+<div class="scene-piece scene-warning" style="--x:78.75%;--y:48.51851851851851%;--w:15.416666666666666%;--a:11deg"><img class="caper-prop" data-prop="warning" src="/assets/materials/mischief/emergencies-only.webp" width="419" height="326" alt="" aria-hidden="true" decoding="async" style="--caper-angle:23deg" onerror="this.hidden=true"></div>
+<div class="scene-piece scene-fortune" style="--x:78.75%;--y:72.4074074074074%;--w:18.583333333333332%;--a:-4deg"><div class="footer-support fortune-support fortune-messy-tableau"><img src="/assets/materials/hearth/footer-fortune-slip.webp?v=0b9b06ad" width="1300" height="360" alt="" aria-hidden="true" loading="eager" decoding="async" onerror="this.hidden=true;this.parentElement.classList.add('fortune-missing')"><a class="fortune-link fortune-studio" href="/support.html"><span>Support the Studio</span></a><a class="fortune-link fortune-coffee" href="https://ko-fi.com/studiosnug"><span>Buy the Librarian a Coffee</span></a></div></div>
+<div class="scene-piece scene-cookie" style="--x:78.75%;--y:86.1111111111111%;--w:18.75%;--a:0deg"><div class="fortune-cookie-scatter" aria-hidden="true"><img src="/assets/materials/food/fortune-cookie/shell-01.webp?v=cd76984e" alt="" loading="eager" decoding="async" style="--x:13%;--y:59%;--w:17%;--r:-33deg" onerror="this.hidden=true"><img src="/assets/materials/food/fortune-cookie/shell-03.webp?v=56473d4e" alt="" loading="eager" decoding="async" style="--x:81%;--y:76%;--w:19%;--r:48deg" onerror="this.hidden=true"><img src="/assets/materials/food/fortune-cookie/shard-05.webp?v=46bbb8e3" alt="" loading="eager" decoding="async" style="--x:23%;--y:81%;--w:8%;--r:72deg" onerror="this.hidden=true"><img src="/assets/materials/food/fortune-cookie/shard-08.webp?v=b682768c" alt="" loading="eager" decoding="async" style="--x:91%;--y:48%;--w:7%;--r:-47deg" onerror="this.hidden=true"><img src="/assets/materials/food/fortune-cookie/shard-12.webp?v=74a6d8ea" alt="" loading="eager" decoding="async" style="--x:64%;--y:85%;--w:5%;--r:19deg" onerror="this.hidden=true"><img src="/assets/materials/food/fortune-cookie/crumb-18.webp?v=9bdd3b9e" alt="" loading="eager" decoding="async" style="--x:9%;--y:79%;--w:2.8%;--r:12deg" onerror="this.hidden=true"><img src="/assets/materials/food/fortune-cookie/crumb-22.webp?v=af8843e0" alt="" loading="eager" decoding="async" style="--x:18%;--y:73%;--w:2.1%;--r:-25deg" onerror="this.hidden=true"><img src="/assets/materials/food/fortune-cookie/crumb-25.webp?v=bf7407d4" alt="" loading="eager" decoding="async" style="--x:30%;--y:87%;--w:1.8%;--r:65deg" onerror="this.hidden=true"><img src="/assets/materials/food/fortune-cookie/crumb-32.webp?v=1016162d" alt="" loading="eager" decoding="async" style="--x:75%;--y:60%;--w:2.4%;--r:22deg" onerror="this.hidden=true"><img src="/assets/materials/food/fortune-cookie/crumb-35.webp?v=13295a08" alt="" loading="eager" decoding="async" style="--x:88%;--y:89%;--w:2%;--r:-14deg" onerror="this.hidden=true"><img src="/assets/materials/food/fortune-cookie/crumb-40.webp?v=5fb73d86" alt="" loading="eager" decoding="async" style="--x:73%;--y:91%;--w:1.5%;--r:38deg" onerror="this.hidden=true"><img src="/assets/materials/food/fortune-cookie/crumb-47.webp?v=308c42f4" alt="" loading="eager" decoding="async" style="--x:94%;--y:69%;--w:1%;--r:60deg" onerror="this.hidden=true"><img src="/assets/materials/food/fortune-cookie/crumb-52.webp?v=d2a33fb8" alt="" loading="eager" decoding="async" style="--x:27%;--y:69%;--w:1.2%;--r:9deg" onerror="this.hidden=true"><img src="/assets/materials/food/fortune-cookie/crumb-58.webp?v=1f96aabb" alt="" loading="eager" decoding="async" style="--x:49%;--y:95%;--w:1%;--r:-10deg" onerror="this.hidden=true"></div></div>
+<div class="scene-piece scene-seam" style="--x:94.58333333333333%;--y:65%;--w:20.666666666666668%;--a:97deg"><a class="closing-monster-seam secret-boo-door upper-vertical-seam" href="/boo.html" aria-label="Discover a secret"><img src="/assets/materials/dividers/monster-seam.webp?v=22559e0e" alt="" width="1600" height="533" decoding="async" onerror="this.hidden=true;this.parentElement.classList.add('seam-missing')"><span class="seam-fallback">Discover a secret</span></a></div></div></div></header><main class="wrap home-page" id="main"></main></body></html>
