@@ -88,48 +88,48 @@ function load(a){if(cache.has(a.src))return cache.get(a.src);const p=new Promise
 // Scenario-first comedy. The visible prop and the caption share a semantic anchor.
 // Randomness is confined to visual details and compatible joke variants.
 const SCENES=[
-{id:"biscuit",name:"The biscuit theft",mood:"embarrassed",prop:"biscuit",pose:"guilt",jokes:[["when i remember the biscuit was for someone else","there are crumbs. there are witnesses."],["me denying any involvement in the biscuit incident","the evidence is attached to my face"],["i was asked to guard the biscuits","the investigation is ongoing"]]},
-{id:"yarn",name:"Yarn acquisition incident",mood:"unhinged",prop:"yarn",pose:"ecstatic",jokes:[["me buying one ball of yarn","the yarn has acquired relatives"],["when the hobby acquires a hobby","i shall need another cupboard"],["i have enough yarn","a statement made under duress"]]},
-{id:"tea",name:"The teacup tower",mood:"dorky",prop:"cups",pose:"wobble",jokes:[["me making one cup of tea","the committee has ordered seven"],["i can carry all of these in one trip","famous last words"],["when someone asks if i have enough mugs","the tower speaks for itself"]]},
-{id:"paperclip",name:"A very small grudge",mood:"sinister",prop:"clip",pose:"scheme",jokes:[["when they say this meeting could take another hour","i have acquired a paperclip"],["my villain origin story","someone borrowed my last paperclip"],["me guarding the stationery cupboard","the tiny iron treasure is mine"]]},
-{id:"blanket",name:"The blanket burrow",mood:"cozy",prop:"blanket",pose:"sleep",jokes:[["me after canceling plans i secretly wanted to cancel","the blanket has claimed me"],["my evening itinerary","become a small textile parcel"],["i am unavailable for further developments","the burrito has sealed itself"]]},
-{id:"books",name:"The midnight footnote",mood:"unhinged",prop:"books",pose:"ecstatic",jokes:[["me looking up one little fact at midnight","the bibliography has become a habitat"],["i was going to bed","then i discovered a footnote"],["one very casual new interest","bring forth the entire archive"]]},
-{id:"toast",name:"Toast emergency",mood:"embarrassed",prop:"toast",pose:"panic",jokes:[["me attempting a simple breakfast","the toast has filed a complaint"],["recipe said two minutes","the bread has entered its charcoal era"],["i have made toast","the smoke has made other arrangements"]]},
-{id:"hat",name:"The hat catastrophe",mood:"dorky",prop:"hat",pose:"wobble",jokes:[["me trying to look like a respectable adult","the hat is doing its best"],["i ordered a hat online","the dimensions were spiritual"],["when the outfit looked better in my head","it is now a very small roof"]]},
-{id:"cake",name:"Cake evidence",mood:"embarrassed",prop:"cake",pose:"guilt",jokes:[["when i remember the cake was for someone else","there is no cake. there are witnesses."],["i have not touched the cake","the frosting is a coincidence"],["me standing near the crime scene","with absolutely ordinary icing on my paws"]]},
-{id:"lamp",name:"The lamplight vigil",mood:"cozy",prop:"lamp",pose:"sleep",jokes:[["my plans for the evening","sit beneath the lamp and be a little beast"],["when the last obligation leaves the building","just me and my tiny light"],["a perfectly adequate existence","one warm lamp. no sudden tasks."]]},
-{id:"jam",name:"The jam catastrophe",mood:"embarrassed",prop:"jam",pose:"guilt",jokes:[["me opening the jam very carefully","the jam has achieved freedom"],["i have not been in the preserves cupboard","the purple evidence is circumstantial"],["when the lid says easy open","the entire beast is now a condiment"]]},
-{id:"sock",name:"The sock mystery",mood:"dorky",prop:"sock",pose:"wobble",jokes:[["me after doing all the laundry","one sock remains. the other has ascended."],["the washing machine has demanded tribute","i offer one sock"],["i put both socks in the machine","the machine has chosen to withhold information"]]}
+{"id":"biscuit","name":"The biscuit theft","mood":"embarrassed","prop":"biscuit","pose":"guilt","jokes":[["When I remember the biscuit was for someone else:","There are crumbs. There are witnesses."],["Me denying any involvement in the biscuit incident:","The evidence is attached to my face."],["I was asked to guard the biscuits.","The investigation is ongoing."]]},
+{"id":"yarn","name":"Yarn acquisition incident","mood":"unhinged","prop":"yarn","pose":"ecstatic","jokes":[["Me buying one ball of yarn:","The yarn has acquired relatives."],["When the hobby acquires a hobby:","I shall need another cupboard."],["I have enough yarn.","A statement made under duress."]]},
+{"id":"tea","name":"The teacup tower","mood":"dorky","prop":"cups","pose":"wobble","jokes":[["Me making one cup of tea:","The committee has ordered seven."],["I can carry all of these in one trip.","Famous last words."],["When someone asks if I have enough mugs:","The tower speaks for itself."]]},
+{"id":"paperclip","name":"A very small grudge","mood":"sinister","prop":"clip","pose":"scheme","jokes":[["When they say this meeting could take another hour:","I have acquired a paperclip."],["My villain origin story:","Someone borrowed my last paperclip."],["Me guarding the stationery cupboard:","The tiny iron treasure is mine."]]},
+{"id":"blanket","name":"The blanket burrow","mood":"cozy","prop":"blanket","pose":"sleep","jokes":[["Me after canceling plans I secretly wanted to cancel:","The blanket has claimed me."],["My evening itinerary:","Become a small textile parcel."],["I am unavailable for further developments.","The burrito has sealed itself."]]},
+{"id":"books","name":"The midnight footnote","mood":"unhinged","prop":"books","pose":"ecstatic","jokes":[["Me looking up one little fact at midnight:","The bibliography has become a habitat."],["I was going to bed.","Then I discovered a footnote."],["One very casual new interest:","Bring forth the entire archive."]]},
+{"id":"toast","name":"Toast emergency","mood":"embarrassed","prop":"toast","pose":"panic","jokes":[["Me attempting a simple breakfast:","The toast has filed a complaint."],["Recipe said two minutes.","The bread has entered its charcoal era."],["I have made toast.","The smoke has made other arrangements."]]},
+{"id":"hat","name":"The hat catastrophe","mood":"dorky","prop":"hat","pose":"wobble","jokes":[["Me trying to look like a respectable adult:","The hat is doing its best."],["I ordered a hat online.","The dimensions were spiritual."],["When the outfit looked better in my head:","It is now a very small roof."]]},
+{"id":"cake","name":"Cake evidence","mood":"embarrassed","prop":"cake","pose":"guilt","jokes":[["When I remember the cake was for someone else:","There is no cake. There are witnesses."],["I have not touched the cake.","The frosting is a coincidence."],["Me standing near the crime scene:","With absolutely ordinary icing on my paws."]]},
+{"id":"lamp","name":"The lamplight vigil","mood":"cozy","prop":"lamp","pose":"sleep","jokes":[["My plans for the evening:","Sit beneath the lamp and be a little beast."],["When the last obligation leaves the building:","Just me and my tiny light."],["A perfectly adequate existence:","One warm lamp. No sudden tasks."]]},
+{"id":"jam","name":"The jam catastrophe","mood":"embarrassed","prop":"jam","pose":"guilt","jokes":[["Me opening the jam very carefully:","The jam has achieved freedom."],["I have not been in the preserves cupboard.","The purple evidence is circumstantial."],["When the lid says easy open:","The entire beast is now a condiment."]]},
+{"id":"sock","name":"The sock mystery","mood":"dorky","prop":"sock","pose":"wobble","jokes":[["Me after doing all the laundry:","One sock remains. The other has ascended."],["The washing machine has demanded tribute.","I offer one sock."],["I put both socks in the machine.","The machine has chosen to withhold information."]]}
 ];
 const SCENE_PAIRS=[
- {a:"blanket",b:"books",jokes:[["me at 9 pm: a sensible bedtime","me at 3 am: the entire bibliography"],["the plan: sleep","the footnote: absolutely not"]]},
- {a:"tea",b:"toast",jokes:[["expectation: a civilized breakfast","reality: charcoal and accusations"],["me making tea","me making toast"]]},
- {a:"blanket",b:"yarn",jokes:[["me planning a restful evening","me acquiring enough yarn to insulate the house"],["one quiet evening","one new craft obsession"]]},
- {a:"biscuit",b:"cake",jokes:[["when i say i won't have a snack","when i discover the cake"],["the biscuit investigation","the subsequent cake investigation"]]},
- {a:"lamp",b:"paperclip",jokes:[["me when nobody interrupts my evening","me when someone schedules a meeting"],["before the email","after the email"]]},
- {a:"sock",b:"hat",jokes:[["me attempting to find matching socks","me deciding to wear the hat instead"],["the outfit in my imagination","the outfit that emerged"]]}
+{"a":"blanket","b":"books","jokes":[["Me at 9 PM: a sensible bedtime.","Me at 3 AM: the entire bibliography."],["The plan: sleep.","The footnote: absolutely not."]]},
+{"a":"tea","b":"toast","jokes":[["Expectation: a civilized breakfast.","Reality: charcoal and accusations."],["Me making tea.","Me making toast."]]},
+{"a":"blanket","b":"yarn","jokes":[["Me planning a restful evening.","Me acquiring enough yarn to insulate the house."],["One quiet evening.","One new craft obsession."]]},
+{"a":"biscuit","b":"cake","jokes":[["When I say I won't have a snack.","When I discover the cake."],["The biscuit investigation.","The subsequent cake investigation."]]},
+{"a":"lamp","b":"paperclip","jokes":[["Me when nobody interrupts my evening.","Me when someone schedules a meeting."],["Before the email.","After the email."]]},
+{"a":"sock","b":"hat","jokes":[["Me attempting to find matching socks.","Me deciding to wear the hat instead."],["The outfit in my imagination.","The outfit that emerged."]]}
 ];
 const STILL_JOKES={
-"button-eye-cat":[["when someone asks what i did all day","my button eyes have seen things"],["me receiving instructions","the eyes are present. the brain is not."]],
-"horned-cat-gremlin":[["when the hobby shop has a sale","unhand me. i must investigate."],["me arriving at the group chat","with both paws and a terrible idea"]],
-"two-cat-disaster":[["us after agreeing to be responsible adults","a regrettable amount of confidence"],["when you and your friend have the same terrible idea","the committee is unanimous"]],
-"box-cat-tragedy":[["me when the delivery is not for me","the box is all i have left"],["when i buy something online and only like the box","my new home"]],
-"flour-catastrophe":[["recipe said a light dusting of flour","the kitchen has entered a new geological age"],["me making one little biscuit","the flour has achieved atmospheric dispersal"]],
-"crooked-eye-goblin":[["me discovering a new hobby","i have become a problem for the entire household"],["when somebody asks about my current obsession","you have opened the wrong door"]],
-"toaster-incident":[["me making a perfectly ordinary breakfast","the toaster has other plans"],["the recipe said lightly toasted","the toaster heard a challenge"]],
-"tea-tower":[["i can carry all these mugs in one trip","the evidence suggests otherwise"],["when someone asks how much tea i drink","the tower is not available for comment"]],
-"cake-scandal":[["when i remember the cake was for someone else","there is no cake. there are witnesses."],["me saying i haven't touched the cake","while standing beside the evidence"]],
-"tiny-hat-tragedy":[["me after purchasing the wrong size hat","the hat is now my entire personality"],["the outfit in my head","the tiny hat in reality"]],
-"pumpkin":[["me guarding the last biscuit","approach at your own peril"],["when somebody suggests taking the decorations down","the pumpkin has objections"]],
-"librarian":[["when somebody asks about the book i am reading","drag your stool closer. this may take a while."],["my plans for tonight","a cup of tea and the entire library"]],
-"jelly":[["me when somebody says just one more task","the beast declines"],["when the human approaches my favourite spot","i have teeth and a legal claim"]],
-"jam":[["when the group chat gets interesting","i have arrived with my entire face"],["me attempting to contain my enthusiasm","the tongue has escaped"]],
-"preserves":[["me listening very carefully","not a single coherent thought behind these buttons"],["when i pretend i know what is happening","the buttons are doing their best"]],
-"iggy":[["me observing the group chat without participating","one eye. infinite judgment."],["my morning routine","stare into the mug until the world makes sense"]],
-"zephyr":[["me when the warm little lamp turns on","i have abandoned all other plans"],["my evening itinerary","approach the light. remain exquisite."]],
-"rabbit-carrot":[["when the snack is bigger than expected","the feast has been secured"],["me buying a carrot as a responsible adult","i shall defend it with my life"]],
-"rabbit-scheme":[["when somebody says the meeting is optional","i have already vanished"],["me contemplating the last biscuit","a perfectly harmless expression"]],
-"rabbit-tea":[["when the first sip of tea reaches the marrow","the beast has returned"],["me before my tea has cooled","no patience. only teeth."]]
+"button-eye-cat":[["When someone asks what I did all day:","My button eyes have seen things."],["Me receiving instructions:","The eyes are present. The brain is not."]],
+"horned-cat-gremlin":[["When the hobby shop has a sale:","Unhand me. I must investigate."],["Me arriving at the group chat:","With both paws and a terrible idea."]],
+"two-cat-disaster":[["Us after agreeing to be responsible adults:","A regrettable amount of confidence."],["When you and your friend have the same terrible idea:","The committee is unanimous."]],
+"box-cat-tragedy":[["Me when the delivery is not for me:","The box is all I have left."],["When I buy something online and only like the box:","My new home."]],
+"flour-catastrophe":[["Recipe said a light dusting of flour.","The kitchen has entered a new geological age."],["Me making one little biscuit:","The flour has achieved atmospheric dispersal."]],
+"crooked-eye-goblin":[["Me discovering a new hobby:","I have become a problem for the entire household."],["When somebody asks about my current obsession:","You have opened the wrong door."]],
+"toaster-incident":[["Me making a perfectly ordinary breakfast:","The toaster has other plans."],["The recipe said lightly toasted.","The toaster heard a challenge."]],
+"tea-tower":[["I can carry all these mugs in one trip.","The evidence suggests otherwise."],["When someone asks how much tea I drink:","The tower is not available for comment."]],
+"cake-scandal":[["When I remember the cake was for someone else:","There is no cake. There are witnesses."],["Me saying I haven't touched the cake:","While standing beside the evidence."]],
+"tiny-hat-tragedy":[["Me after purchasing the wrong size hat:","The hat is now my entire personality."],["The outfit in my head:","The tiny hat in reality."]],
+"pumpkin":[["Me guarding the last biscuit:","Approach at your own peril."],["When somebody suggests taking the decorations down:","The pumpkin has objections."]],
+"librarian":[["When somebody asks about the book I am reading:","Drag your stool closer. This may take a while."],["My plans for tonight:","A cup of tea and the entire library."]],
+"jelly":[["Me when somebody says just one more task:","The beast declines."],["When the human approaches my favourite spot:","I have teeth and a legal claim."]],
+"jam":[["When the group chat gets interesting:","I have arrived with my entire face."],["Me attempting to contain my enthusiasm:","The tongue has escaped."]],
+"preserves":[["Me listening very carefully:","Not a single coherent thought behind these buttons."],["When I pretend I know what is happening:","The buttons are doing their best."]],
+"iggy":[["Me observing the group chat without participating:","One eye. Infinite judgment."],["My morning routine:","Stare into the mug until the world makes sense."]],
+"zephyr":[["Me when the warm little lamp turns on:","I have abandoned all other plans."],["My evening itinerary:","Approach the light. Remain exquisite."]],
+"rabbit-carrot":[["When the snack is bigger than expected:","The feast has been secured."],["Me buying a carrot as a responsible adult:","I shall defend it with my life."]],
+"rabbit-scheme":[["When somebody says the meeting is optional:","I have already vanished."],["Me contemplating the last biscuit:","A perfectly harmless expression."]],
+"rabbit-tea":[["When the first sip of tea reaches the marrow:","The beast has returned."],["Me before my tea has cooled:","No patience. Only teeth."]]
 };
 const sceneBy=id=>SCENES.find(s=>s.id===id)||SCENES[0];
 function seed32(){return (Math.random()*4294967296)>>>0}
@@ -227,7 +227,7 @@ function render(canvas,im,a,im2,b,top,bottom,fmt,theme){
  if(fmt==="comparison")H=1080;
  canvas.width=W;canvas.height=H+F;ctx=canvas.getContext("2d");ctx.imageSmoothingQuality="high";const dark=theme==="dark"&&fmt==="social";ctx.fillStyle=dark?"#151515":"#fff";ctx.fillRect(0,0,W,H+F);
  if(fmt==="social"){text(ctx,t,40,bar/2,W-80,bar-36,{left:true,max:50,color:dark?"#fff":"#111"});crop(ctx,im,a,0,bar,W,H-bar,true)}
- else if(fmt==="macro"){crop(ctx,im,a,0,0,W,H);const o={font:"Impact, Arial Black, Arial, sans-serif",weight:"900",stroke:true,color:"#fff",max:80};text(ctx,top.toUpperCase(),W/2,128,W-50,232,o);text(ctx,bottom.toUpperCase(),W/2,H-125,W-50,225,o)}
+ else if(fmt==="macro"){crop(ctx,im,a,0,0,W,H);const o={font:"Impact, Arial Black, Arial, sans-serif",weight:"900",stroke:true,color:"#fff",max:80};text(ctx,top,W/2,128,W-50,232,o);text(ctx,bottom,W/2,H-125,W-50,225,o)}
  else{for(const [i,photo,asset,caption] of [[0,im,a,top],[1,im2,b,bottom]]){const y=i*540;crop(ctx,photo,asset,0,y,500,538,true);text(ctx,caption,528,y+270,398,495,{left:true,max:52})}ctx.fillStyle="#111";ctx.fillRect(0,538,W,4)}
  ctx.fillStyle=dark?"#151515":"#fff";ctx.fillRect(0,H,W,F);ctx.font="16px Arial, sans-serif";ctx.textAlign="right";ctx.textBaseline="middle";ctx.fillStyle=dark?"#ccc":"#555";ctx.fillText("studiosnug.wendywisemanfisher.workers.dev/monster-memes/",W-12,H+F/2,W-24);
 }
