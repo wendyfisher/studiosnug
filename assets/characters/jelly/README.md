@@ -1,12 +1,11 @@
 # Jelly
 
-Officially named by Wendy on December 5, 2026. Jelly is nonbinary; use they/them pronouns.
+Canon since December 5, 2026. Nonbinary, they/them. Leftmost character in the [approved trio portrait](../conserves-trio/canon-group.webp).
 
-## Visual identity
-- Owner-selected origin: [overhead concept 04](../../materials/coppercraft/bench-overhead-04-approved-origin.webp). This is the authoritative visual origin.
-- Scraggly gray and purple fur, unruly fibers, large ragged ears, curled furry tail, claws and fangs; wicked and adorable rather than polished or gory.
-- Signature mischief: enthusiastically gnawing hammered copper lettering.
-- [Six-angle turnaround](jelly-turnaround.webp): front, rear, both sides, three-quarter, overhead. A generated interpretation, subordinate to the original image where details differ.
-- [Expression exploration](jelly-expression-exploration.webp) and [button-eye alternate](jelly-alternate-button-eye-study.webp) are exploratory, not approved replacements for their original eyes or body.
+![Canon portrait](canon-portrait.webp)
 
-Maintain the handmade physical puppet look, visible fibers, textile seams, and believable lighting. Do not assume Jelly is Vampire Rabbit or a replacement for existing cast members.
+Fierce and adorable kitten-like creature: compact body, upright triangular ragged ears with plum cloth interiors, gray and purple scraggly fibers, expressive cream eyes with dark pupils and knitted brows, purple nose, two visible ivory fangs, large soft purple paws, curled fuzzy tail. Famous for gnawing hammered copper lettering.
+
+[Six-angle origin study](jelly-turnaround.webp) includes front, rear, profiles, three-quarter and overhead. [Original copper composition](../../materials/coppercraft/bench-overhead-04-approved-origin.webp) remains a historical source. The previous expression and button-eye studies are now origin references for Jam and Preserves respectively, not Jelly variants. Their original file paths are retained for archival compatibility.
+
+Photorealistic photograph of a physically handmade puppet: actual yarn and tangled long-pile fibers, stitched textile seams, irregular stuffing, frayed cloth, tactile eyes and teeth. Feral and adorable, never slick CGI or generic cartoon. The approved trio portrait overrides any earlier exploratory differences. Do not merge the characters.
