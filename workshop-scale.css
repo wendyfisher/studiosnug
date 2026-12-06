@@ -217,3 +217,6 @@ footer::before{height:calc(.55 * var(--snug-inch));background-size:auto 100%}
 .workbench-home header>.wrap>.brand{order:1}
 .workbench-home header>.wrap>.header-library-invitation{order:2}
 .workbench-home header>.wrap>.header-glass-link{order:4}
+
+/* Seven original secondary plaques remain; the large furry library invitation is the Games entrance. */
+.workbench-home header nav.home-priority-nav:not(:has(.primary-game-nav)){row-gap:clamp(8px,1.2vw,16px)}
