@@ -1,0 +1,45 @@
+name: Urdu game runtime QA
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'library/nazar/play/**'
+      - 'scripts/qa-urdu-runtime.py'
+      - '.github/workflows/urdu-runtime-qa.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check all recovered JavaScript
+        run: |
+          for f in library/nazar/play/*.js; do node --check "$f"; done
+      - name: Install browser test runtime
+        run: |
+          python3 -m pip install playwright
+          python3 -m playwright install --with-deps chromium
+      - name: Test local build
+        run: |
+          python3 -m http.server 8765 >/tmp/urdu-http.log 2>&1 &
+          python3 scripts/qa-urdu-runtime.py
+      - name: Check exact deployed game and browser behavior
+        run: |
+          set -eu
+          url=https://studiosnug.wendywisemanfisher.workers.dev/library/nazar/play/
+          for i in {1..12}; do
+            if curl -fsSL --max-time 15 "$url?v=$GITHUB_SHA" -o /tmp/urdu-live && cmp -s /tmp/urdu-live library/nazar/play/index.html; then break; fi
+            sleep 10
+          done
+          cmp /tmp/urdu-live library/nazar/play/index.html
+          for f in library/nazar/play/*.js; do
+            curl -fsSL --max-time 15 "$url$(basename "$f")?v=$GITHUB_SHA" -o /tmp/urdu-js
+            cmp "$f" /tmp/urdu-js
+          done
+          python3 scripts/qa-urdu-runtime.py "$url"
