@@ -3,7 +3,7 @@
 (() => {
   const wrap=document.querySelector('.workbench-home header>.wrap');
   const scene=wrap?.querySelector('.biscuit-theft');
-  const glass=wrap?.querySelector('.header-glass-link .flourish-tagline img');
+  const glass=wrap?.querySelector('.stuffed-banner-letters');
   const nav=wrap?.querySelector('nav[aria-label="Main navigation"]');
   const main=document.querySelector('.workbench-home main.home-page');
   if(!scene||!glass||!nav||!main)return;
@@ -93,7 +93,7 @@
     chocolate.hidden=false;lower.hidden=false;
     wrap.style.removeProperty('--caper-reserve');
     const root=header.getBoundingClientRect(),g=bounds(glass,root);
-    const biscuitGutter=g.x>=2*a.hx+gap*2&&root.height-g.y>=2*a.hy+gap;
+    const biscuitGutter=false;
     const upper=biscuitGutter;
     const chocolateLayer=localLayers.get(chocolate),lowerLayer=localLayers.get(lower);
     // Avoid an empty giant header before the game action. On narrow screens
