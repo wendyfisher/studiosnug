@@ -81,3 +81,24 @@ footer::before{height:calc(.55 * var(--snug-inch));background-size:auto 100%}
 .workbench-home .creator-felt{grid-template-columns:minmax(0,10fr) minmax(0,7.875fr)}
 .workbench-home .creator-felt .maker-doll{width:min(100%,calc(7.875 * var(--snug-inch)))}
 @media(forced-colors:active){.workbench-home .creator-felt{display:block}}
+
+/* Maker's personal workbench: full assembly on About, compact link on Home. */
+.workbench-about .about-maker{width:min(100%,calc(22 * var(--snug-inch)));margin:clamp(20px,4vw,48px) auto;text-align:center}
+.workbench-about .about-maker h1,.workbench-about .about-maker-name{color:#f8e8cf;text-shadow:0 2px 4px #14070c;line-height:1.25;margin:.6em auto}
+.workbench-about .about-maker-props{display:grid;grid-template-columns:minmax(0,10fr) minmax(0,7.875fr);align-items:center;justify-items:center;gap:calc(.5 * var(--snug-inch));margin-inline:auto;width:min(100%,calc(18.5 * var(--snug-inch)))}
+.workbench-about .about-maker img{display:block;height:auto;max-width:100%;object-fit:contain;filter:drop-shadow(1px 2px 1px #14070cbb) drop-shadow(3px 6px 4px #14070c88)}
+.workbench-about .about-maker .maker-craft-sign{width:min(100%,calc(10 * var(--snug-inch)));transform:rotate(-3deg)}
+.workbench-about .about-maker .maker-doll{width:min(100%,calc(7.875 * var(--snug-inch)));transform:rotate(5deg)}
+.workbench-about .about-maker .maker-name-garland{grid-column:1/-1;width:min(100%,calc(14 * var(--snug-inch)));margin:0 auto}
+.workbench-about .about-maker-credentials{width:min(100%,calc(18 * var(--snug-inch)));margin:0 auto}
+.workbench-about .about-maker-credentials img{width:100%;margin:auto}
+.workbench-about .about-maker-credentials p{color:#f8e8cf;line-height:1.5;text-shadow:0 1px 3px #14070c;font-size:1rem}
+.workbench-about .about-human{margin-block:clamp(20px,4vw,48px)}
+.workbench-about .about-play-return{text-align:center;margin:2rem auto}
+.workbench-home .maker-teaser{margin:18px auto;text-align:center}
+.workbench-home .maker-teaser-link{display:flex;align-items:center;justify-content:center;gap:12px;min-height:44px;width:fit-content;max-width:100%;margin:auto;padding:8px;color:#38251c;text-decoration:underline;font-weight:700;line-height:1.4}
+.workbench-home .maker-teaser-link img{display:block;width:min(30%,calc(7.875 * var(--snug-inch)),96px);height:auto;flex-shrink:0;filter:drop-shadow(1px 2px 1px #14070caa) drop-shadow(2px 4px 3px #14070c88)}
+.workbench-home .maker-teaser-link span{max-width:22ch}
+.workbench-home .maker-teaser-link:focus-visible,.workbench-about .about-play-return a:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+@media(max-width:680px){.workbench-about .about-maker{margin:20px auto}.workbench-about .about-maker-props{gap:8px}.workbench-about .about-maker h1{font-size:clamp(1.5rem,6vw,2.2rem)}}
+@media(forced-colors:active){.workbench-about .about-maker img,.workbench-home .maker-teaser-link img{display:none}.workbench-about .about-maker h1,.workbench-about .about-maker-name,.workbench-about .about-maker-credentials p{color:CanvasText;text-shadow:none}.workbench-home .maker-teaser-link{color:LinkText}}
