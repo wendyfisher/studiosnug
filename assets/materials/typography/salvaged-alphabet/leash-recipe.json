@@ -1,0 +1,380 @@
+{
+  "heading": "Learning Without the Leash",
+  "note": "Non-destructive SVG viewBox salvage from existing generated photographic artwork. Crop coordinates are initial manually selected windows, not standalone extracted files. Original source files remain unchanged.",
+  "sources": {
+    "wood": {
+      "path": "assets/materials/hearth/timber-box-lettering.webp",
+      "width": 1600,
+      "height": 533
+    },
+    "glass": {
+      "path": "assets/materials/hearth/official-stained-glass-tagline.webp",
+      "width": 1600,
+      "height": 533
+    },
+    "plush": {
+      "path": "assets/materials/hearth/playable-ways-to-flourish.webp",
+      "width": 1440,
+      "height": 480
+    },
+    "print": {
+      "path": "assets/materials/hearth/free-educational-games.webp",
+      "width": 1440,
+      "height": 535
+    },
+    "felt": {
+      "path": "assets/materials/puppet-workbench/felt-lettering-reference.webp",
+      "width": 1280,
+      "height": 853
+    },
+    "study": {
+      "path": "assets/materials/typography/approved-four-way-study.webp",
+      "width": 1536,
+      "height": 1024
+    }
+  },
+  "words": [
+    {
+      "word": "Learning",
+      "glyphs": [
+        {
+          "letter": "L",
+          "source": "print",
+          "viewBox": [
+            960,
+            304,
+            66,
+            103
+          ],
+          "angle": -8,
+          "scale": 1.04,
+          "baselineShift": 2,
+          "backed": true
+        },
+        {
+          "letter": "e",
+          "source": "glass",
+          "viewBox": [
+            499,
+            16,
+            104,
+            112
+          ],
+          "angle": 7,
+          "scale": 0.93,
+          "baselineShift": -1,
+          "backed": false
+        },
+        {
+          "letter": "a",
+          "source": "wood",
+          "viewBox": [
+            414,
+            65,
+            98,
+            119
+          ],
+          "angle": -5,
+          "scale": 0.9,
+          "baselineShift": 3,
+          "backed": false
+        },
+        {
+          "letter": "r",
+          "source": "wood",
+          "viewBox": [
+            182,
+            78,
+            74,
+            91
+          ],
+          "angle": 4,
+          "scale": 0.87,
+          "baselineShift": 0,
+          "backed": false
+        },
+        {
+          "letter": "n",
+          "source": "glass",
+          "viewBox": [
+            762,
+            123,
+            98,
+            105
+          ],
+          "angle": -5,
+          "scale": 0.94,
+          "baselineShift": -2,
+          "backed": false
+        },
+        {
+          "letter": "i",
+          "source": "wood",
+          "viewBox": [
+            582,
+            45,
+            39,
+            130
+          ],
+          "angle": 8,
+          "scale": 0.97,
+          "baselineShift": 0,
+          "backed": false
+        },
+        {
+          "letter": "n",
+          "source": "study",
+          "viewBox": [
+            1081,
+            84,
+            115,
+            149
+          ],
+          "angle": 3,
+          "scale": 1,
+          "baselineShift": 1,
+          "backed": true
+        },
+        {
+          "letter": "g",
+          "source": "wood",
+          "viewBox": [
+            300,
+            60,
+            105,
+            145
+          ],
+          "angle": -7,
+          "scale": 1.03,
+          "baselineShift": 4,
+          "backed": false
+        }
+      ]
+    },
+    {
+      "word": "Without",
+      "glyphs": [
+        {
+          "letter": "W",
+          "source": "plush",
+          "viewBox": [
+            777,
+            5,
+            200,
+            184
+          ],
+          "angle": -5,
+          "scale": 1.13,
+          "baselineShift": -1,
+          "backed": false
+        },
+        {
+          "letter": "i",
+          "source": "study",
+          "viewBox": [
+            705,
+            17,
+            76,
+            215
+          ],
+          "angle": 7,
+          "scale": 1.03,
+          "baselineShift": 0,
+          "backed": true
+        },
+        {
+          "letter": "t",
+          "source": "wood",
+          "viewBox": [
+            521,
+            47,
+            67,
+            130
+          ],
+          "angle": -6,
+          "scale": 0.95,
+          "baselineShift": 2,
+          "backed": false
+        },
+        {
+          "letter": "h",
+          "source": "wood",
+          "viewBox": [
+            908,
+            365,
+            64,
+            123
+          ],
+          "angle": 3,
+          "scale": 0.99,
+          "baselineShift": 0,
+          "backed": false
+        },
+        {
+          "letter": "o",
+          "source": "glass",
+          "viewBox": [
+            830,
+            9,
+            100,
+            119
+          ],
+          "angle": -7,
+          "scale": 0.97,
+          "baselineShift": 2,
+          "backed": false
+        },
+        {
+          "letter": "u",
+          "source": "wood",
+          "viewBox": [
+            151,
+            232,
+            80,
+            99
+          ],
+          "angle": 5,
+          "scale": 0.91,
+          "baselineShift": 0,
+          "backed": false
+        },
+        {
+          "letter": "t",
+          "source": "plush",
+          "viewBox": [
+            1215,
+            43,
+            84,
+            133
+          ],
+          "angle": 7,
+          "scale": 1.01,
+          "baselineShift": -1,
+          "backed": false
+        }
+      ]
+    },
+    {
+      "word": "the",
+      "glyphs": [
+        {
+          "letter": "t",
+          "source": "glass",
+          "viewBox": [
+            278,
+            329,
+            60,
+            87
+          ],
+          "angle": -6,
+          "scale": 0.86,
+          "baselineShift": 1,
+          "backed": false
+        },
+        {
+          "letter": "h",
+          "source": "wood",
+          "viewBox": [
+            909,
+            365,
+            63,
+            123
+          ],
+          "angle": 5,
+          "scale": 0.96,
+          "baselineShift": 0,
+          "backed": false
+        },
+        {
+          "letter": "e",
+          "source": "glass",
+          "viewBox": [
+            601,
+            22,
+            99,
+            99
+          ],
+          "angle": -4,
+          "scale": 0.86,
+          "baselineShift": 2,
+          "backed": false
+        }
+      ]
+    },
+    {
+      "word": "Leash",
+      "glyphs": [
+        {
+          "letter": "L",
+          "source": "print",
+          "viewBox": [
+            961,
+            305,
+            65,
+            102
+          ],
+          "angle": 5,
+          "scale": 1.08,
+          "baselineShift": 0,
+          "backed": true
+        },
+        {
+          "letter": "e",
+          "source": "wood",
+          "viewBox": [
+            1398,
+            378,
+            101,
+            124
+          ],
+          "angle": -7,
+          "scale": 0.94,
+          "baselineShift": 2,
+          "backed": false
+        },
+        {
+          "letter": "a",
+          "source": "glass",
+          "viewBox": [
+            1008,
+            326,
+            80,
+            93
+          ],
+          "angle": 4,
+          "scale": 0.91,
+          "baselineShift": -1,
+          "backed": false
+        },
+        {
+          "letter": "s",
+          "source": "plush",
+          "viewBox": [
+            927,
+            204,
+            144,
+            193
+          ],
+          "angle": -6,
+          "scale": 1.04,
+          "baselineShift": 3,
+          "backed": false
+        },
+        {
+          "letter": "h",
+          "source": "plush",
+          "viewBox": [
+            1065,
+            182,
+            159,
+            226
+          ],
+          "angle": 5,
+          "scale": 1.08,
+          "baselineShift": -1,
+          "backed": false
+        }
+      ]
+    }
+  ]
+}
