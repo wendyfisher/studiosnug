@@ -42,4 +42,114 @@
 .workbench-about header::after{display:none!important;content:none}
 .workbench-about header .wrap{justify-content:center;padding-top:clamp(16px,2.5vw,30px);padding-bottom:12px}
 .workbench-about main#main{padding-top:clamp(22px,3vw,40px)}
-</style></head><body class="workbench-about"><a class="skip" href="#main">Skip to content</a><header><div class="wrap"><nav aria-label="Main navigation"><a href="/">Home</a><a href="/games.html">Games</a><a href="/coaching.html">Coaching</a><a href="/speaking.html">Speaking</a><a href="/shop.html">Shop</a><a href="/support.html">Support</a><a href="/about.html" aria-current="page">About</a><a href="/films/">Cinema</a></nav></div></header><main class="wrap" id="main"><div class="hero"><article><h1>Wendy Wiseman Fisher</h1><p class="lede">Game Designer, Theologian, Life Coach</p><p>Wendy makes real life more weird, playful, and rewarding. She's a certified Wayfinder Life Coach through MBI, a seminarian at Pacific School of Religion, an artist, and a game designer. She lives in Livermore, CA with her kiddo and her two cats.</p><p class="witch-aside" style="margin-top:1.75em;font-style:italic">(Also, she is, like, an actual witch.)</p></article><figure class="room-photo"><img src="/assets/people/wendy-wiseman-fisher-headshot.webp?v=27805d43" alt="Portrait of Wendy Wiseman Fisher" width="1101" height="1376" decoding="async"></figure></div></main><footer><div class="wrap"><span>Studio Snug</span><div class="footer-support"><a href="/support.html">Support the studio</a><a class="button kofi-tip" href="https://ko-fi.com/studiosnug">Buy the Librarian a Coffee <span class="kofi-label">· Ko-fi</span></a></div></div></footer></body></html>
+
+/* Witch's study at twilight. Light moves, not the actual crochet or photograph.
+   The atmospheric layers are decorative and below all content and hit targets. */
+body.workbench-about{
+ position:relative;isolation:isolate;min-height:100vh;
+ background-color:#32101c;
+ background-image:linear-gradient(110deg,rgba(15,5,13,.38),rgba(49,17,25,.24) 45%,rgba(19,6,15,.52)),var(--cloth);
+ background-size:100% 100%,1000px auto;
+ background-repeat:no-repeat,repeat;
+}
+.workbench-about .about-hearthlight{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none;user-select:none}
+.workbench-about header,.workbench-about main,.workbench-about footer{position:relative;z-index:1}
+.workbench-about .about-amber-pools,.workbench-about .about-shadow-vignette{position:absolute;inset:0;pointer-events:none}
+.workbench-about .about-amber-pools{
+ background:
+ radial-gradient(ellipse min(780px,76vw) 460px at 23% 16%,rgba(255,177,77,.39) 0%,rgba(209,110,42,.23) 37%,rgba(166,70,30,.09) 66%,transparent 100%),
+ radial-gradient(ellipse min(570px,55vw) 520px at 72% 42%,rgba(241,156,63,.23) 0%,rgba(180,84,36,.15) 42%,transparent 100%),
+ radial-gradient(ellipse min(490px,48vw) 360px at 94% 76%,rgba(242,166,75,.17) 0%,rgba(180,86,43,.07) 50%,transparent 100%);
+ animation:about-amber-breathe 23s ease-in-out infinite;
+}
+.workbench-about .about-herb-shadow{position:absolute;display:block;overflow:visible;width:min(850px,76vw);height:auto;filter:blur(7px);color:#120711;opacity:.46;transform-origin:10% 0%;pointer-events:none}
+.workbench-about .about-herb-shadow--upper{top:-130px;left:-170px;animation:about-herb-sway 29s ease-in-out infinite}
+.workbench-about .about-herb-shadow--lower{right:-155px;bottom:5%;width:min(660px,59vw);opacity:.32;filter:blur(10px);transform:rotate(180deg)}
+.workbench-about .about-shadow-vignette{
+ background:radial-gradient(ellipse 80% 76% at 49% 44%,transparent 32%,rgba(24,9,19,.11) 68%,rgba(14,5,13,.56) 100%),
+ linear-gradient(180deg,rgba(18,6,13,.12),transparent 25%,transparent 76%,rgba(15,5,13,.37));
+}
+@keyframes about-amber-breathe{0%,100%{opacity:.88}48%{opacity:1}72%{opacity:.92}}
+@keyframes about-herb-sway{0%,100%{transform:rotate(-1.5deg) translate(0,0)}50%{transform:rotate(.5deg) translate(5px,2px)}}
+/* Readable lettering is above the lighting; keep the portrait pixels untouched. */
+.workbench-about main .hero article{color:#f7e8cd;text-shadow:0 1px 1px #180910,0 2px 5px #180910bb}
+.workbench-about main .hero article h1{color:#ffe7ba}
+.workbench-about main .hero article .lede{color:#f4d9ae}
+.workbench-about main .hero article .witch-aside{color:#f4d6a5}
+.workbench-about main .room-photo{
+ background-color:#c9a16a;
+ background-image:linear-gradient(135deg,#f2d4a0 0%,#d2ac77 34%,#b78b58 72%,#aa7d4d 100%);
+ box-shadow:1px 2px 2px #160811e8,4px 7px 5px #180a10bf,9px 15px 15px #16071180;
+}
+@media(max-width:680px){
+ .workbench-about .about-herb-shadow--upper{top:-65px;left:-75px;width:88vw;opacity:.33;filter:blur(5px)}
+ .workbench-about .about-herb-shadow--lower{right:-85px;bottom:12%;width:70vw;opacity:.25;filter:blur(7px)}
+ .workbench-about .about-amber-pools{background:radial-gradient(ellipse 90vw 410px at 18% 13%,rgba(255,177,77,.31),rgba(209,110,42,.15) 43%,transparent 100%),radial-gradient(ellipse 80vw 550px at 81% 56%,rgba(241,156,63,.22),rgba(180,84,36,.09) 55%,transparent 100%)}
+}
+@media(prefers-reduced-motion:reduce){
+ .workbench-about .about-amber-pools,.workbench-about .about-herb-shadow{animation:none!important}
+ .workbench-about .about-amber-pools{opacity:.94}
+}
+@media(forced-colors:active){
+ .workbench-about .about-hearthlight{display:none}
+ body.workbench-about{background:Canvas!important}
+ .workbench-about main .hero article,.workbench-about main .hero article h1,.workbench-about main .hero article .lede,.workbench-about main .hero article .witch-aside{color:CanvasText;text-shadow:none}
+ .workbench-about main .room-photo{background:Canvas;box-shadow:none;border:1px solid CanvasText}
+}
+</style></head><body class="workbench-about"><div class="about-hearthlight" aria-hidden="true">
+<div class="about-amber-pools"></div>
+<svg class="about-herb-shadow about-herb-shadow--upper" viewBox="0 0 620 640" xmlns="http://www.w3.org/2000/svg" focusable="false"><g fill="currentColor" stroke="currentColor" stroke-linecap="round">
+ <path d="M35 -35 C93 84 152 151 247 239 S420 401 520 558" fill="none" stroke-width="8"/>
+ <path d="M87 75 Q163 78 255 115 M140 150 Q120 235 156 308 M218 212 Q311 204 365 155 M287 279 Q264 353 295 421 M373 370 Q449 358 509 312 M439 458 Q414 508 439 574" fill="none" stroke-width="3.7"/>
+ <g stroke="none">
+ <path d="M124 99 Q154 41 227 36 Q221 91 124 99Z"/>
+ <path d="M169 100 Q214 71 274 102 Q228 134 169 100Z"/>
+ <path d="M131 169 Q72 147 59 86 Q117 92 131 169Z"/>
+ <path d="M140 208 Q89 211 67 266 Q124 264 140 208Z"/>
+ <path d="M151 255 Q193 263 203 324 Q153 317 151 255Z"/>
+ <path d="M234 220 Q276 153 337 141 Q316 196 234 220Z"/>
+ <path d="M302 187 Q341 119 392 118 Q373 168 302 187Z"/>
+ <path d="M272 280 Q214 256 194 202 Q258 217 272 280Z"/>
+ <path d="M277 329 Q226 337 217 392 Q267 382 277 329Z"/>
+ <path d="M295 383 Q340 402 339 463 Q293 440 295 383Z"/>
+ <path d="M366 370 Q399 307 461 297 Q444 355 366 370Z"/>
+ <path d="M425 356 Q484 346 538 364 Q483 395 425 356Z"/>
+ <path d="M416 432 Q354 418 331 365 Q394 378 416 432Z"/>
+ <path d="M427 503 Q378 506 365 558 Q411 555 427 503Z"/>
+ <path d="M444 542 Q490 552 507 607 Q457 599 444 542Z"/>
+ <path d="M502 527 Q518 472 575 448 Q571 508 502 527Z"/>
+ </g>
+ <g fill="none" stroke-width="2.6">
+ <path d="M-25 74 Q24 119 48 202 Q75 276 53 370 M29 135 Q77 130 108 165 M46 197 Q10 219 -4 259 M61 259 Q94 285 108 328 M62 303 Q28 321 11 366"/>
+ </g>
+ <g stroke="none">
+ <path d="M36 153 Q78 124 116 149 Q83 174 36 153Z"/><path d="M46 207 Q2 187 -18 149 Q32 158 46 207Z"/><path d="M53 249 Q12 252 -7 295 Q32 290 53 249Z"/><path d="M65 283 Q111 294 123 341 Q79 323 65 283Z"/><path d="M56 330 Q23 338 7 381 Q45 371 56 330Z"/>
+ </g></g></svg>
+<svg class="about-herb-shadow about-herb-shadow--lower" viewBox="0 0 620 640" xmlns="http://www.w3.org/2000/svg" focusable="false"><g fill="currentColor" stroke="currentColor" stroke-linecap="round">
+ <path d="M35 -35 C93 84 152 151 247 239 S420 401 520 558" fill="none" stroke-width="8"/>
+ <path d="M87 75 Q163 78 255 115 M140 150 Q120 235 156 308 M218 212 Q311 204 365 155 M287 279 Q264 353 295 421 M373 370 Q449 358 509 312 M439 458 Q414 508 439 574" fill="none" stroke-width="3.7"/>
+ <g stroke="none">
+ <path d="M124 99 Q154 41 227 36 Q221 91 124 99Z"/>
+ <path d="M169 100 Q214 71 274 102 Q228 134 169 100Z"/>
+ <path d="M131 169 Q72 147 59 86 Q117 92 131 169Z"/>
+ <path d="M140 208 Q89 211 67 266 Q124 264 140 208Z"/>
+ <path d="M151 255 Q193 263 203 324 Q153 317 151 255Z"/>
+ <path d="M234 220 Q276 153 337 141 Q316 196 234 220Z"/>
+ <path d="M302 187 Q341 119 392 118 Q373 168 302 187Z"/>
+ <path d="M272 280 Q214 256 194 202 Q258 217 272 280Z"/>
+ <path d="M277 329 Q226 337 217 392 Q267 382 277 329Z"/>
+ <path d="M295 383 Q340 402 339 463 Q293 440 295 383Z"/>
+ <path d="M366 370 Q399 307 461 297 Q444 355 366 370Z"/>
+ <path d="M425 356 Q484 346 538 364 Q483 395 425 356Z"/>
+ <path d="M416 432 Q354 418 331 365 Q394 378 416 432Z"/>
+ <path d="M427 503 Q378 506 365 558 Q411 555 427 503Z"/>
+ <path d="M444 542 Q490 552 507 607 Q457 599 444 542Z"/>
+ <path d="M502 527 Q518 472 575 448 Q571 508 502 527Z"/>
+ </g>
+ <g fill="none" stroke-width="2.6">
+ <path d="M-25 74 Q24 119 48 202 Q75 276 53 370 M29 135 Q77 130 108 165 M46 197 Q10 219 -4 259 M61 259 Q94 285 108 328 M62 303 Q28 321 11 366"/>
+ </g>
+ <g stroke="none">
+ <path d="M36 153 Q78 124 116 149 Q83 174 36 153Z"/><path d="M46 207 Q2 187 -18 149 Q32 158 46 207Z"/><path d="M53 249 Q12 252 -7 295 Q32 290 53 249Z"/><path d="M65 283 Q111 294 123 341 Q79 323 65 283Z"/><path d="M56 330 Q23 338 7 381 Q45 371 56 330Z"/>
+ </g></g></svg>
+<div class="about-shadow-vignette"></div></div><a class="skip" href="#main">Skip to content</a><header><div class="wrap"><nav aria-label="Main navigation"><a href="/">Home</a><a href="/games.html">Games</a><a href="/coaching.html">Coaching</a><a href="/speaking.html">Speaking</a><a href="/shop.html">Shop</a><a href="/support.html">Support</a><a href="/about.html" aria-current="page">About</a><a href="/films/">Cinema</a></nav></div></header><main class="wrap" id="main"><div class="hero"><article><h1>Wendy Wiseman Fisher</h1><p class="lede">Game Designer, Theologian, Life Coach</p><p>Wendy makes real life more weird, playful, and rewarding. She's a certified Wayfinder Life Coach through MBI, a seminarian at Pacific School of Religion, an artist, and a game designer. She lives in Livermore, CA with her kiddo and her two cats.</p><p class="witch-aside" style="margin-top:1.75em;font-style:italic">(Also, she is, like, an actual witch.)</p></article><figure class="room-photo"><img src="/assets/people/wendy-wiseman-fisher-headshot.webp?v=27805d43" alt="Portrait of Wendy Wiseman Fisher" width="1101" height="1376" decoding="async"></figure></div></main><footer><div class="wrap"><span>Studio Snug</span><div class="footer-support"><a href="/support.html">Support the studio</a><a class="button kofi-tip" href="https://ko-fi.com/studiosnug">Buy the Librarian a Coffee <span class="kofi-label">· Ko-fi</span></a></div></div></footer></body></html>
