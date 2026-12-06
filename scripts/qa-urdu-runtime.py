@@ -48,6 +48,84 @@ with sync_playwright() as p:
         mobile.locator(".choice").nth(side).click()
         expect(mobile.locator("#status")).to_contain_text("Correct")
         mobile.close()
+    # Fresh contexts isolate all test-only state from real learner data.
+    timed=browser.new_page(viewport={"width":1024,"height":768})
+    timed.on("pageerror",lambda e:errors.append(str(e)))
+    timed.goto(URL,wait_until="networkidle")
+    expect(timed.locator("#timerMode")).to_have_text("5-second timer")
+    timed.locator("#timerMode").click()
+    expect(timed.locator("#timerMode")).to_have_text("Untimed practice")
+    timed.locator("#action").click()
+    expect(timed.locator("#clock")).to_have_text("Untimed")
+    timed.wait_for_timeout(5200)
+    assert timed.evaluate("data.turn")==0
+    timed.locator("#action").click()
+    expect(timed.locator("#clock")).to_have_text("Paused")
+    timed.locator("#action").click()
+    expect(timed.locator("#clock")).to_have_text("Untimed")
+    wrong=1-timed.evaluate("round.side")
+    timed.locator(".choice").nth(wrong).click()
+    expect(timed.locator("#status")).to_contain_text("See the highlighted sentence")
+    expect(timed.locator(".choice.good")).to_have_count(1)
+    expect(timed.locator(".choice.bad")).to_have_count(1)
+    # No duplicate scoring during the feedback interval.
+    turn=timed.evaluate("data.turn")
+    timed.keyboard.press("f")
+    timed.keyboard.press("j")
+    assert timed.evaluate("data.turn")==turn
+    timed.reload(wait_until="networkidle")
+    expect(timed.locator("#timerMode")).to_have_text("Untimed practice")
+    timed.locator("#timerMode").click()
+    timed.locator("#action").click()
+    expect(timed.locator("#status")).to_contain_text("Time up",timeout=7000)
+    assert timed.evaluate("data.turn")==turn+1
+    timed.close()
+
+    collection=browser.new_page()
+    collection.on("pageerror",lambda e:errors.append(str(e)))
+    collection.goto(URL,wait_until="networkidle")
+    collection.evaluate("data.discovery.known=Object.fromEntries([...concepts.keys()].map(id=>[id,true])); progress()")
+    collection.locator("#wordCount").click()
+    expect(collection.locator("#cards figure")).to_have_count(24)
+    expect(collection.locator("#prev")).to_be_disabled()
+    pages=1
+    while collection.locator("#next").is_enabled():
+        collection.locator("#next").click()
+        pages+=1
+        assert pages<=10
+    assert pages==6
+    expect(collection.locator("#next")).to_be_disabled()
+    collection.locator("#prev").click()
+    expect(collection.locator("#next")).to_be_enabled()
+    collection.close()
+
+    broken=browser.new_page()
+    broken.on("pageerror",lambda e:errors.append(str(e)))
+    broken.add_init_script("localStorage.setItem('nazar-practice-v1', '{broken json')")
+    broken.goto(URL,wait_until="networkidle")
+    expect(broken.locator("#action")).to_have_text("Begin practice")
+    assert broken.evaluate("localStorage.getItem('nazar-practice-v1:invalid-backup')")=="{broken json"
+    assert broken.evaluate("data.turn")==0
+    broken.close()
+
+    blocked=browser.new_page()
+    blocked.on("pageerror",lambda e:errors.append(str(e)))
+    blocked.add_init_script("Storage.prototype.setItem=function(){throw new DOMException('Test quota','QuotaExceededError')}")
+    blocked.goto(URL,wait_until="networkidle")
+    expect(blocked.locator("#saveWarning")).to_be_visible()
+    blocked.locator("#action").click()
+    blocked.locator(".choice").nth(blocked.evaluate("round.side")).click()
+    expect(blocked.locator("#status")).to_contain_text("Correct")
+    blocked.close()
+
+    narrow=browser.new_page(viewport={"width":320,"height":640},reduced_motion="reduce")
+    narrow.on("pageerror",lambda e:errors.append(str(e)))
+    narrow.goto(URL,wait_until="networkidle")
+    assert narrow.evaluate("document.documentElement.scrollWidth <= innerWidth"),"Horizontal overflow at 320px"
+    expect(narrow.locator("#timerMode")).to_be_visible()
+    assert narrow.evaluate("getComputedStyle(document.querySelector('.track i')).transitionDuration")=="0s"
+    narrow.close()
     assert not errors,errors
     browser.close()
+print("PASS: untimed practice, timeout, wrong choice, duplicate-input prevention, timer persistence, six collection pages, corrupted-save recovery, blocked storage, 320px and reduced motion.")
 print("PASS: renamed game, script initialization, canvas, keyboard, click, timer pause, collection, reload persistence, new-run restart, desktop and mobile.")
