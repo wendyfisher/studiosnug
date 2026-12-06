@@ -302,6 +302,8 @@ body.workbench-home{
 .workbench-home .closing-monster-seam[hidden]{display:none}
 @media(max-width:680px){.workbench-home .closing-monster-seam{width:100%;transform:none}.workbench-home .closing-monster-seam img{filter:brightness(.94) saturate(.97) drop-shadow(0 1px .6px #10050a) drop-shadow(1px 2px 1.2px #18070bc9) drop-shadow(1px 3px 2px #14040980)}}
 @media(forced-colors:active){.workbench-home .closing-monster-seam{display:none}}
+/* Hide only the old suede-like patchwork footer trim; retain the Monster Seam. */
+.workbench-home footer::before{display:none!important;content:none}
 </style></head><body class="workbench-home"><div class="home-hearthlight" aria-hidden="true"><div class="home-amber-pools"></div><svg class="home-puppet-shadow home-puppet-shadow--upper" viewBox="0 0 620 640" xmlns="http://www.w3.org/2000/svg" focusable="false">
 <g fill="currentColor">
 <!-- Partial silhouette of a scruffy, lop-eared workshop puppet just outside the lamplight. -->
