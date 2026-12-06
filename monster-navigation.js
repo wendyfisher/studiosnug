@@ -14,7 +14,7 @@
     });
   });
   Promise.all(pending).then(items => {
-    if (items.length !== (nav.classList.contains("home-priority-nav") && !nav.querySelector('a[href="/games.html"]') ? Object.keys(artwork).length - 1 : Object.keys(artwork).length) || items.some(x => !x)) return;
+    if (items.length !== Object.keys(artwork).length || items.some(x => !x)) return;
     items.forEach(({a,img}) => {
       const label = document.createElement('span');
       label.className = 'monster-nav-label';
