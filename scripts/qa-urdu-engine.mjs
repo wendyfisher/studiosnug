@@ -11,7 +11,7 @@ let state=123456789;const random=()=>((state=(Math.imul(state,1664525)+101390422
 const math=Object.create(Math);math.random=random;
 const context=vm.createContext({console,Math:math,document,localStorage,location:{search:''},URLSearchParams,Path2D:class{},window:{},navigator:{},performance:{now:()=>0},setTimeout:()=>0,clearTimeout(){}});
 const root='library/nazar/play/';
-for(const name of ['art','graph-steps','curriculum','everyday','progression','discovery','game'])vm.runInContext(readFileSync(root+name+'.js','utf8'),context,{filename:name+'.js'});
+for(const name of ['craft','art','graph-steps','curriculum','everyday','progression','discovery','game'])vm.runInContext(readFileSync(root+name+'.js','utf8'),context,{filename:name+'.js'});
 const run=src=>vm.runInContext(src,context);
 const audit=run(`(()=>{
  const problems=[],seen=new Set(),reached=new Set();
@@ -22,8 +22,10 @@ const audit=run(`(()=>{
  while(changed){changed=false;for(const n of concepts.values())if(!all[n.id]&&n.parents.every(p=>all[p])){all[n.id]=true;changed=true}}
  for(const n of concepts.values())if(!all[n.id])problems.push('unreachable '+n.id);
  for(const n of concepts.values()){
+   if(n.icon&&n.studyIndex==null&&n.id!=='combined'){try{craftIcon(n.icon,n.id)}catch(e){problems.push('craft '+n.id+' '+e.message)}}
    if(n.studyIndex==null&&n.id!=='combined'&&!objects.includes(n.id)&&!n.icon)problems.push('missing icon '+n.id);
  }
+ for(const id of craftCast){try{actor(id,0,0)}catch(e){problems.push('cast '+id+' '+e.message)}}
  let rounds=0,review=0,correct=0,errors=0,masteredAt=[];
  // A learner making occasional mistakes should still reach the numeric extension.
  for(let i=0;i<16000;i++){

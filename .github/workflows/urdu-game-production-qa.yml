@@ -40,6 +40,7 @@ jobs:
           check library/yeh-rabbits-vampires-hain/ library/yeh-rabbits-vampires-hain/index.html
           check catalog.js catalog.js
           check library/nazar/play/ library/nazar/play/index.html
+          check library/nazar/play/craft.css library/nazar/play/craft.css
           for js in library/nazar/play/*.js; do check "$js" "$js"; done
           play=https://studiosnug.wendywisemanfisher.workers.dev/library/nazar/play/
           code=$(curl -sS -L --connect-timeout 8 --max-time 15 -o "$temp/play" -w '%{http_code}' "$play") || code=000

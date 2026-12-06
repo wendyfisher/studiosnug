@@ -25,9 +25,4 @@ function everydayRound(index){
  answers[side]=caption(shown);answers[1-side]=caption(shown===focus?other:focus);
  return {icon:shown[1],side,answers};
 }
-function everydayPicture(icon){
- ctx.save();ctx.fillStyle='#f4e9cf';ctx.fillRect(0,0,1200,510);
- ctx.fillStyle='#e1cba2';ctx.beginPath();ctx.ellipse(600,395,135,13,0,0,Math.PI*2);ctx.fill();
- ctx.font='225px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif';
- ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillStyle='#244f45';ctx.fillText(icon,600,265);ctx.restore();
-}
+function everydayPicture(icon,semantic){craftIcon(icon,semantic)}

@@ -38,7 +38,7 @@ jobs:
             sleep 10
           done
           cmp /tmp/urdu-live library/nazar/play/index.html
-          for f in library/nazar/play/*.js; do
+          for f in library/nazar/play/*.js library/nazar/play/*.css; do
             curl -fsSL --max-time 15 "$url$(basename "$f")?v=$GITHUB_SHA" -o /tmp/urdu-js
             cmp "$f" /tmp/urdu-js
           done

@@ -41,9 +41,10 @@ function combinedSentence(color,quantity){
 function progress(){
  const percent=100*evidence(data.path);
  const level=displayedLevel();
- const hue=(level-1)*137.508%360;
- document.documentElement.style.setProperty('--room-wash','hsl('+hue+' 32% 92%)');
- document.documentElement.style.setProperty('--room-edge','hsl('+hue+' 33% 79%)');
+ const hue=((level-1)*137.508+294)%360;
+ document.documentElement.style.setProperty('--room-wash','hsl('+hue+' 25% 25%)');
+ document.documentElement.style.setProperty('--room-edge','hsl('+hue+' 32% 12%)');
+ craftHost(level);
  document.documentElement.style.setProperty('--room-angle',(100+(level%9)*8)+'deg');
  $('wordCount').textContent=Object.keys(data.discovery.known).length+' words learned';
  $('lvl').textContent='Level '+displayedLevel();
@@ -74,7 +75,7 @@ function sentence(x,item){if(objects.includes(x))return 'Yeh '+nouns[x]+' hai.';
 function design(target,foil){let family=group(target),item=family===objects?target:family===numbers?'cup':pick(['cup','bowl']);let tint=family===colors?target:pick(colors),q=family===numbers?numbers.indexOf(target)+1:1,v=Math.floor(Math.random()*3);return {target,foil,item,tint,q,v,side:Math.random()<.5?0:1,context:family===colors?item+v:family===numbers?tint+v:tint+v}}
 function draw(r){
  $('canvas').classList.toggle('diagram',Boolean(r.study));
- if(r.icon)everydayPicture(r.icon);else if(r.study)studyPicture(r);else picture(r.item,r.tint,r.q,r.v);choices.forEach((b,i)=>{b.lastElementChild.textContent=r.answers?r.answers[i]:sentence(i===r.side?r.target:r.foil,r.item);b.className='choice';b.disabled=true});$('art').className='art';$('bar').style.transform='scaleX(1)';$('clock').textContent=untimed?'Untimed':'◷　'+roundDurationMs/1000+' s'}
+ if(r.icon)everydayPicture(r.icon,r.semantic);else if(r.study)studyPicture(r);else picture(r.item,r.tint,r.q,r.v);choices.forEach((b,i)=>{b.lastElementChild.textContent=r.answers?r.answers[i]:sentence(i===r.side?r.target:r.foil,r.item);b.className='choice';b.disabled=true});$('art').className='art';$('bar').style.transform='scaleX(1)';$('clock').textContent=untimed?'Untimed':'◷　'+roundDurationMs/1000+' s'}
 function plan(){
  const previousLevel=displayedLevel();
  round=nextInput();save();progress();

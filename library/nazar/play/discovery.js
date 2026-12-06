@@ -96,7 +96,7 @@ function nextDiscovery(){
 }
 function objectVisual(id){
  if(objects.includes(id))return {item:id,tint:pick(colors),q:1,v:data.turn%3};
- return {icon:concept(id).icon};
+ return {icon:concept(id).icon,semantic:id};
 }
 function nounCaption(id){return id==='angoor'?'Yeh angoor hain.':'Yeh '+concept(id).label+' hai.'}
 function discoveryRound(key){

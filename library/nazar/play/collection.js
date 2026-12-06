@@ -17,7 +17,7 @@ function drawCard(canvas,n){
    }else if(objects.includes(n.id))picture(n.id,'green',1,1);
    else if(colors.includes(n.id))picture('cup',n.id,1,1);
    else if(numbers.includes(n.id))picture('cup','blue',numbers.indexOf(n.id)+1,1);
-   else everydayPicture(n.icon);
+   else everydayPicture(n.icon,n.id);
  }finally{ctx=previous}
 }
 function renderCollection(){
