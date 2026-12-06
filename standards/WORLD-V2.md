@@ -8,9 +8,6 @@ Design places, not decorated web pages. A visitor is a guest at a miniature work
 - Home: workshop threshold, a welcoming note, an unmistakable route to games, signs of living and mischief.
 - /games.html: the forbidden game cabinet, with physical game boxes and the four canonical shelf names. Use the existing games.json as the source of truth; preserve game detail and play routes, status and accessibility.
 - /about.html: maker's evidence board, actual bio on readable paper scraps, approved maker art and monster annotations.
-- /films/: tiny handmade cinema, native video controls and stable film URLs.
-- /coaching.html: quiet journal and tea station; readable service information.
-- /speaking.html: handmade lectern, programme and useful booking information.
 - /shop.html: miniature market stall, official Ko-fi shop link; no embedded payments.
 - /support.html: shadow-puppet theatre, voluntary support, contact and practical help as appropriate.
 - Menagerie: proposed future habitat cutaway; preserve canonical character anatomy and references.
