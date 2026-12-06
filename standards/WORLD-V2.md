@@ -1,5 +1,5 @@
 # Studio Snug II — an inhabited craft world
-Status: proposed creative direction and isolated first prototype, 2026-12-06. Not approved or deployed to production. Existing visual bible, handmade-world rules, physical scale and voice remain authoritative.
+Status: proposed creative direction and five-room working preview, 2026-12-06. Not approved as the replacement production homepage. Existing visual bible, handmade-world rules, physical scale and voice remain authoritative.
 
 ## Premise
 Design places, not decorated web pages. A visitor is a guest at a miniature workshop inhabited by mischievous creatures. The pages are rooms in the same world. Real HTML carries meaning, routes and interactions; art carries the physical illusion. Preserve all canonical names, approved art, stable URLs, storage keys, free-play and Ko-fi policies. Preserve main until a new scene is explicitly approved.
@@ -20,7 +20,7 @@ Before composing: identify place, camera and horizon, scale, primary object, phy
 Keep original master images intact. Index derivatives by role (scene, material, prop, character), source path, dimensions, alpha, angle, scale, lighting, approval, bytes and content hash. Generate WebP/AVIF variants at actual rendered sizes when advantageous; preserve alpha, fur and thread edge quality. Batch static decorative details into single scene layers if they never move; separate only independently interactive/animated objects. Avoid huge image masters in the initial request, CSS filter stacks and eager loading off-screen art. Use existing static HTML/CSS/JS and Workers static assets until a proven build-time need warrants a framework. No client app runtime for informational pages.
 
 ## Prototype scope
-world-v2/index.html is deliberately isolated from the real homepage, noindex, dependency-free and uses only existing artwork. It tests stage blocking, ordinary links, live tagline, texture reuse and mobile reflow; it is not a final room illustration or a fully optimized production build. All other routes remain the existing site. The new art direction requires visual review; new coherent miniature room scenery is not yet commissioned.
+The five connected pages under /world-v2/ are an isolated, noindex preview. They use only existing art and native HTML/CSS; the library reuses catalog.js and games.json, including the existing favorites key and canonical game links. The current public routes and game runtimes are unchanged. The shadow stage repurposes existing puppet-shadow silhouettes and the handmade theatre frame. The preview is a scenic composition experiment with existing artwork, not a claim that new coherent miniature room scenery has been commissioned. Publishing the additive preview route does not replace the homepage.
 
 ## Release gates
 - Browser screenshots at 320, 390, 768, 1280 and 1600px; inspect typography, actual proportions and alpha shadows, overflow, zoom and touch.
