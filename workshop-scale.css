@@ -195,3 +195,18 @@ footer::before{height:calc(.55 * var(--snug-inch));background-size:auto 100%}
 @media(max-width:950px){.workbench-home header nav.home-priority-nav{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(max-width:480px){.workbench-home header nav.home-priority-nav{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:8px;row-gap:14px}}
 @media(forced-colors:active){.workbench-home header nav.home-priority-nav>a.primary-game-nav .monster-nav-art{display:none}.workbench-home header nav.home-priority-nav>a.primary-game-nav.monster-nav-link::before{display:none}.workbench-home header nav.home-priority-nav>a.primary-game-nav .monster-nav-label{color:LinkText;text-shadow:none}.workbench-home header nav.home-priority-nav>a.primary-game-nav{border:2px solid LinkText}}
+
+/* Owner-directed header composition: knife, wordmark, large living invitation, navigation. */
+.workbench-home header>.wrap>.horizontal-jam-knife{order:0}
+.workbench-home header>.wrap>.brand{order:1}
+.workbench-home header>.wrap>.header-library-invitation{order:2;position:relative;z-index:2;flex:0 0 100%;width:100%;min-width:0;display:flex;justify-content:center;align-items:center;margin:clamp(4px,1vw,12px) auto}
+.workbench-home header>.wrap>nav{order:3}
+.workbench-home header>.wrap>.header-glass-link{order:4}
+.workbench-home header .header-library-invitation .explore-library-cta{display:block;margin:0 auto;min-height:44px;max-width:100%;position:relative}
+.workbench-home header .header-library-invitation .explore-library-cta.has-explore-library-art{width:min(92%,calc(16 * var(--snug-inch)));padding:0;border:0;background:none;box-shadow:none;transform-origin:52% 48%;filter:drop-shadow(0 2px 1px #10050aee) drop-shadow(3px 6px 4px #14070ca0) drop-shadow(0 0 9px #eab05270);animation:snug-library-wiggle 4.8s ease-in-out 1}
+.workbench-home header .header-library-invitation .explore-library-art{display:block;width:100%;height:auto;object-fit:contain}
+.workbench-home header .header-library-invitation .explore-library-cta.has-explore-library-art:is(:hover,:focus-visible){animation:snug-library-wiggle-hover .65s ease-in-out 1;transform:rotate(-1deg);filter:brightness(1.07) drop-shadow(0 3px 2px #10050aee) drop-shadow(0 0 13px #f4b85e99)}
+@keyframes snug-library-wiggle{0%,66%,100%{transform:rotate(-1.5deg)}72%{transform:rotate(1.4deg)}79%{transform:rotate(-2.2deg)}86%{transform:rotate(.8deg)}93%{transform:rotate(-1.8deg)}}
+@keyframes snug-library-wiggle-hover{0%,100%{transform:rotate(-1deg)}25%{transform:rotate(1.7deg)}65%{transform:rotate(-2deg)}}
+@media(prefers-reduced-motion:reduce){.workbench-home header .header-library-invitation .explore-library-cta.has-explore-library-art,.workbench-home header .header-library-invitation .explore-library-cta.has-explore-library-art:is(:hover,:focus-visible){animation:none;transform:none;transition:none}}
+@media(forced-colors:active){.workbench-home header .header-library-invitation .explore-library-cta.has-explore-library-art{animation:none;transform:none;filter:none;width:auto;border:1px solid LinkText;padding:12px}.workbench-home header .header-library-invitation .explore-library-art{display:none}.workbench-home header .header-library-invitation .explore-library-label{position:static;width:auto;height:auto;clip:auto;clip-path:none;white-space:normal;color:LinkText}}
