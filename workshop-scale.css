@@ -129,3 +129,16 @@ footer::before{height:calc(.55 * var(--snug-inch));background-size:auto 100%}
 .service-slipper{width:min(100%,calc(6 * var(--snug-inch)));margin:auto;transform:rotate(-3deg)}
 .service-slipper img{display:block;width:100%;height:auto;filter:drop-shadow(1px 3px 2px #14070caa) drop-shadow(3px 7px 5px #14070c77)}
 @media(forced-colors:active){.service-slipper,.workbench-about .about-services img{display:none}.workbench-about .about-services,.workbench-home .home-page>.maker-teaser .maker-teaser-link{color:CanvasText;text-shadow:none}.workbench-home .home-page>.maker-teaser .maker-teaser-link{color:LinkText}}
+
+/* Footer cookie wreckage: a dedicated physical spill BELOW the slip, never behind it.
+   Paper/link coordinates remain local to the paper; the debris occupies reserved space. */
+.workbench-home footer .fortune-support.fortune-messy-tableau{--spill-depth:clamp(66px,calc(2.15 * var(--snug-inch)),106px);margin:22px auto calc(14px + var(--spill-depth));overflow:visible;isolation:isolate;filter:none}
+.workbench-home footer .fortune-messy-tableau>img{position:relative;z-index:1;filter:drop-shadow(0 2px 1px #170b0cbb) drop-shadow(2px 5px 3px #170b0c88)}
+.workbench-home footer .fortune-messy-tableau .fortune-link{z-index:2}
+.workbench-home footer .fortune-support.fortune-messy-tableau .fortune-cookie-scatter{position:absolute;inset:auto;left:0;right:0;top:calc(100% + 2px);height:var(--spill-depth);z-index:0;pointer-events:none}
+.workbench-home footer .fortune-support.fortune-messy-tableau .fortune-cookie-scatter img{width:min(var(--w),calc(1.4 * var(--snug-inch)));min-height:0;filter:drop-shadow(.5px 1px .6px #100508cf) drop-shadow(1px 3px 2px #10050899)}
+@media(max-width:680px){
+ .workbench-home footer .fortune-support.fortune-messy-tableau{--spill-depth:68px;margin-bottom:14px;padding-bottom:var(--spill-depth)}
+ .workbench-home footer .fortune-support.fortune-messy-tableau .fortune-cookie-scatter{top:auto;bottom:0}
+}
+@media(forced-colors:active){.workbench-home footer .fortune-support.fortune-messy-tableau{margin:14px auto;padding-bottom:0}.workbench-home footer .fortune-messy-tableau>img,.workbench-home footer .fortune-messy-tableau .fortune-cookie-scatter{display:none}}
