@@ -16,7 +16,6 @@
   const crops=[[183,6,96,65],[101,172,78,74],[239,107,80,54],[155,81,57,55],[42,291,49,42],[216,220,45,44],[281,54,34,32],[5,277,29,25],[120,47,25,20],[131,322,22,22],[233,81,22,21],[80,206,20,21],[117,133,17,20],[200,182,18,19],[172,169,16,16]];
   const props=[
     ['biscuit',391,332,biscuit,29],
-    ['coffee',463,371,null,9,'nearly-empty-coffee'],
     ['warning',419,326,null,23,'emergencies-only'],
     ['wrapper',381,337,null,19,'gold-wrapper'],
     ['truffle',349,335,null,-13,'bitten-truffle'],
@@ -36,7 +35,7 @@
   function rng(seed){return ()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296}}
   function bounds(el,root){const r=el.getBoundingClientRect();return {x:r.left-root.left,y:r.top-root.top,w:r.width,h:r.height,right:r.right-root.left,bottom:r.bottom-root.top}}
   function near(p,x,y,pad=0){return x>p.x-pad&&x<p.right+pad&&y>p.y-pad&&y<p.bottom+pad}
-  const propInches={biscuit:2.5,coffee:3.5,warning:3,wrapper:2.5,truffle:1.25,note:3.5};
+  const propInches={biscuit:2.5,warning:3,wrapper:2.5,truffle:1.25,note:3.5};
   function physicalWidth(id,w){const unit=Math.min(48,Math.max(12,innerWidth*.038));return Math.min(w,(propInches[id]||1)*unit)}
   function put(id,x,y,w,root){
     const p=props.find(p=>p.id===id);w=Math.max(12,physicalWidth(id,w));
@@ -112,7 +111,6 @@
       const upperNote=putFraming('warning',right-W*.035,brand.y*.57,Math.min(92,W*.21),root);
       const biscuitSpot=putFraming('biscuit',left+W*.57,brand.y*.24,Math.min(69,W*.15),root);
       placed.push(upperNote,biscuitSpot);
-      placed.push(put('coffee',left+W*.45,y+47,Math.min(106,W*.25),root));
       placed.push(put('wrapper',left+W*.84,y+35,Math.min(97,W*.23),root));
       placed.push(put('truffle',left+W*.69,y+(narrow?95:83),Math.min(55,W*.13),root));
       placed.push(put('note',left+W*.34,y+(narrow?110:91),Math.min(118,W*.29),root));
@@ -133,11 +131,10 @@
       const noteY=rightGutter>noteWidth*1.18?brand.y+brand.h*.06:brand.y*.59;
       const biscuitSpot=putFraming('biscuit',left+W*.59,brand.y*.19,Math.min(88*S,brand.y*.85),root);
       const warning=putFraming('warning',Math.max(right-W*.025,brand.right+rightGutter*.46),noteY,noteWidth,root);
-      const coffee=put('coffee',left+L*.43,g.y+g.h*.38,Math.min(L*.81,137*S),root);
       const wrapper=put('wrapper',g.right+R*.52,g.y+g.h*.32,Math.min(R*.78,124*S),root);
       const truffle=put('truffle',g.right+R*.68,g.y+g.h*.63,Math.min(R*.42,65*S),root);
       const note=put('note',g.right+R*.45,g.y+g.h*.88,Math.min(R*.84,145*S),root);
-      placed.push(biscuitSpot,warning,coffee,wrapper,truffle,note);
+      placed.push(biscuitSpot,warning,wrapper,truffle,note);
       const obstacles=[...blocked,...placed];
       const aroundBiscuit=[...blocked,...placed.filter(p=>p!==biscuitSpot)];
       const bx=biscuitSpot.cx,by=biscuitSpot.cy;
@@ -149,7 +146,6 @@
       messy(bx-61*S,by+25*S,17*S,13*S,7,aroundBiscuit,.71);
       messy(wrapper.cx-16,wrapper.cy+22,22*S,25*S,30,obstacles);
       messy(truffle.cx+12,truffle.cy+17,16*S,16*S,14,obstacles,.83);
-      messy(coffee.cx-15,coffee.cy+22,26*S,21*S,19,obstacles,.81);
       messy(bx-86*S,by+19*S,32*S,18*S,13,obstacles,.75);
       // Stray crumbs on the edges of the blanket; avoid mirror symmetry and navigation labels.
       messy(left+6,brand.y+brand.h*.32,24,55,14,obstacles,.8);

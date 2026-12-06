@@ -1,18 +1,18 @@
 # Physical scale and the virtual workshop inch
 Owner-approved December 5, 2026. Companion to the Puppet Gothic Visual Bible.
 
-Studio Snug is a continuous overhead still life, not a series of independently enlarged pictures. The sticky jelly knife is eight virtual inches long; the stuffed banner is eighteen inches wide. Keep crochet stitches, pasta, beads, buttons, crumbs and fibers consistent. Respect gravity, overhead camera angle, common lamplight, alpha-contour contact shadows, and deliberate asymmetry. Leave room for evidence of living. Reuse approved art rather than regenerate it.
+Studio Snug is a continuous overhead still life, not a series of independently enlarged pictures. The sticky jelly knife and stuffed banner are both eighteen virtual inches wide. The knife represents an eight-inch real-world utensil, so the doll head is scaled at 3.5/8 of its displayed width. Keep crochet stitches, pasta, beads, buttons, crumbs and fibers consistent. Respect gravity, overhead camera angle, common lamplight, alpha-contour contact shadows, and deliberate asymmetry. Leave room for evidence of living. Reuse approved art rather than regenerate it.
 
 ## Nominal prop widths (virtual inches)
 These are approved design estimates, not measured physical sizes. Calibrate transparent padding visually.
 | Prop | Inches |
 |---|---:|
 | Banner | 18 |
-| Jelly knife | 8 |
+| Jelly knife | 18 |
 | Stained glass | 22 |
 | Navigation plaques / pumpkin nest | 3.5 / 4.13 |
 | Meet Our Maker | 10 |
-| Wendy Barbie including hair | 3.5 |
+| Wendy Barbie including hair | 7.875 (3.5/8 of knife) |
 | Beaded name necklace | 14 |
 | Family portrait | 8 (approx. 10 high) |
 | Copper lettering | 14 |
