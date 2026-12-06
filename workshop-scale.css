@@ -246,7 +246,7 @@ footer::before{height:calc(.55 * var(--snug-inch));background-size:auto 100%}
 
 /* Preserve the old footprint exactly, while moving the sole interactive seam to the upper right. */
 .workbench-home .seam-position-spacer{visibility:hidden;pointer-events:none!important}
-.workbench-home header .restored-knife-tableau .upper-vertical-seam{position:absolute;z-index:3;top:var(--vertical-seam-top,0px);right:0;margin:0;width:var(--vertical-seam-thickness,44px);height:var(--vertical-seam-length,120px);min-width:0;min-height:0;transform:none;border-radius:8px;overflow:visible}
+.workbench-home header .restored-knife-tableau .upper-vertical-seam{position:absolute;z-index:3;top:var(--vertical-seam-top,0px);right:var(--vertical-seam-right,0px);margin:0;width:var(--vertical-seam-thickness,44px);height:var(--vertical-seam-length,120px);min-width:0;min-height:0;transform:rotate(7deg);border-radius:8px;overflow:visible}
 .workbench-home header .upper-vertical-seam img{position:absolute;top:50%;left:50%;width:var(--vertical-seam-length,120px);max-width:none;height:auto;transform:translate(-50%,-50%) rotate(90deg);transform-origin:center}
 .workbench-home header .upper-vertical-seam:is(:hover,:focus-visible) img{animation:none;transform:translate(-50%,-50%) rotate(90deg);filter:brightness(1.1) drop-shadow(1px 3px 2px #18070bd9)}
 .workbench-home header .upper-vertical-seam.seam-missing{width:auto;max-width:130px;height:auto}
@@ -255,7 +255,7 @@ footer::before{height:calc(.55 * var(--snug-inch));background-size:auto 100%}
 /* Move only the visible knife. Its original invisible footprint and geometry
    continue calibrating every other prop, including the vertical secret seam. */
 .workbench-home header .knife-layout-reference{visibility:hidden;pointer-events:none}
-.workbench-home header>.vertical-jelly-knife{position:absolute;display:block;z-index:2;pointer-events:none;width:var(--vertical-knife-length,min(96vw,calc(18 * var(--snug-inch))));max-width:none;height:auto;left:var(--vertical-knife-center-x,100px);top:var(--vertical-knife-center-y,400px);margin:0;transform:translate(-50%,-50%) rotate(-90deg);transform-origin:center;filter:drop-shadow(0 1px .6px #10050aee) drop-shadow(1px 2px 1.3px #14070cbb) drop-shadow(2px 3px 2.5px #14070c77)}
+.workbench-home header>.vertical-jelly-knife{position:absolute;display:block;z-index:2;pointer-events:none;width:var(--vertical-knife-length,min(96vw,calc(18 * var(--snug-inch))));max-width:none;height:auto;left:var(--vertical-knife-center-x,100px);top:var(--vertical-knife-center-y,400px);margin:0;transform:translate(-50%,-50%) rotate(-84deg);transform-origin:center;filter:drop-shadow(0 1px .6px #10050aee) drop-shadow(1px 2px 1.3px #14070cbb) drop-shadow(2px 3px 2.5px #14070c77)}
 .workbench-home header>.vertical-jelly-knife[hidden]{display:none}
 @media(forced-colors:active){.workbench-home header>.vertical-jelly-knife{display:none}}
 
@@ -271,3 +271,7 @@ footer::before{height:calc(.55 * var(--snug-inch));background-size:auto 100%}
 /* Owner-directed order: menu, library invitation, Studio Snug banner, remaining tableau. */
 .workbench-home header>.wrap>.brand{order:0}
 .workbench-home header>.wrap>.restored-knife-tableau{order:1}
+
+/* Keep navigation controls above the two crooked edge props. No layout changes. */
+.workbench-home header>.wrap>nav.home-priority-nav{z-index:4}
+@media(forced-colors:active){.workbench-home header .restored-knife-tableau .upper-vertical-seam{transform:none}}

@@ -174,7 +174,12 @@
    const length=Math.max(1,useSide?sideLength:aboveLength);
    seam.style.setProperty('--vertical-seam-length',length+'px');
    seam.style.setProperty('--vertical-seam-thickness',(length/aspect)+'px');
-   seam.style.setProperty('--vertical-seam-top',(useSide?Math.max(0,k.top-t.top-Math.max(0,length-k.height)/2):0)+'px');
+   const h=tableau.closest('header').getBoundingClientRect();
+   const a=7*Math.PI/180, thickness=length/aspect;
+   const halfW=(thickness*Math.cos(a)+length*Math.sin(a))/2;
+   const halfH=(length*Math.cos(a)+thickness*Math.sin(a))/2;
+   seam.style.setProperty('--vertical-seam-top',(h.top-t.top+8+halfH-length/2)+'px');
+   seam.style.setProperty('--vertical-seam-right',(t.right-h.right+8+halfW-thickness/2)+'px');
  }
  if(typeof ResizeObserver==='function'){const ro=new ResizeObserver(position);[tableau,knife,patch].forEach(e=>ro.observe(e))}
  knife.addEventListener('load',position);window.addEventListener('resize',position,{passive:true});window.addEventListener('load',position,{once:true});position();
@@ -189,10 +194,12 @@
   const h=header.getBoundingClientRect(), n=nav.getBoundingClientRect(), r=ref.getBoundingClientRect();
   if(!r.width)return;
   const length=r.width, thickness=length*693/2169;
-  const top=n.bottom-h.top+5;
+  const a=6*Math.PI/180;
+  const halfW=(thickness*Math.cos(a)+length*Math.sin(a))/2;
+  const halfH=(length*Math.cos(a)+thickness*Math.sin(a))/2;
   knife.style.setProperty('--vertical-knife-length',length+'px');
-  knife.style.setProperty('--vertical-knife-center-x',(thickness/2+8)+'px');
-  knife.style.setProperty('--vertical-knife-center-y',(top+length/2)+'px');
+  knife.style.setProperty('--vertical-knife-center-x',(halfW+8)+'px');
+  knife.style.setProperty('--vertical-knife-center-y',(halfH+5)+'px');
  }
  if(typeof ResizeObserver==='function'){const ro=new ResizeObserver(position);[header,nav,ref].forEach(e=>ro.observe(e))}
  ref.addEventListener('load',position);window.addEventListener('resize',position,{passive:true});window.addEventListener('load',position,{once:true});position();
