@@ -194,7 +194,7 @@
   const h=header.getBoundingClientRect(), n=nav.getBoundingClientRect(), r=ref.getBoundingClientRect();
   if(!r.width)return;
   const length=r.width, thickness=length*693/2169;
-  const a=18*Math.PI/180;
+  const a=4*Math.PI/180;
   const halfW=(thickness*Math.cos(a)+length*Math.sin(a))/2;
   const halfH=(length*Math.cos(a)+thickness*Math.sin(a))/2;
   knife.style.setProperty('--vertical-knife-length',length+'px');
