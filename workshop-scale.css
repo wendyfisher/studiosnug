@@ -297,3 +297,8 @@ footer::before{height:calc(.55 * var(--snug-inch));background-size:auto 100%}
 @media(forced-colors:active){.relocated-workshop-art{transform:none;color:CanvasText}.relocated-workshop-art img{filter:none}.relocated-workshop-art figcaption{text-shadow:none}}
 /* Remove departed editorial modules; keep all edible props and their original calibration. */
 .workbench-home .home-page{padding-top:0}
+
+/* Compact, collision-aware decoration: keep the original title footprint fixed. */
+.workbench-home header>.biscuit-theft{z-index:0;pointer-events:none}
+.workbench-home .caper-island[hidden]{display:none!important}
+.workbench-home .home-page .library-charm-divider{margin:clamp(14px,2vw,26px) auto 0}
