@@ -1,0 +1,70 @@
+name: Urdu game production QA
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify deployed game references independently
+        shell: bash
+        run: |
+          set -u
+          origin=https://studiosnug.wendywisemanfisher.workers.dev
+          temp=$(mktemp -d)
+          trap 'rm -rf "$temp"' EXIT
+          status=0
+          check() {
+            local route="$1" file="$2"
+            local body="$temp/body" code attempt
+            for attempt in 1 2 3 4 5; do
+              code=$(curl -sS -L --connect-timeout 8 --max-time 12 -H 'Cache-Control: no-cache' -o "$body" -w '%{http_code}' "$origin/$route?v=$GITHUB_SHA") || code=000
+              if [ "$code" = 200 ] && cmp -s "$file" "$body"; then
+                echo "PASS $route: HTTP 200, exact deployed source"
+                return 0
+              fi
+              if [ "$attempt" != 5 ]; then sleep 8; fi
+            done
+            echo "::error::FAIL $route: HTTP $code or source differs from commit"
+            status=1
+          }
+          check games.html games.html
+          check games.json games.json
+          check catalog.json catalog.json
+          check library/nazar/ library/nazar/index.html
+          check library/yeh-rabbits-vampires-hain/ library/yeh-rabbits-vampires-hain/index.html
+          check catalog.js catalog.js
+          play=https://nazar-urdu-picture-studio.mshathvri.chatgpt.site/
+          code=$(curl -sS -L --connect-timeout 8 --max-time 15 -o "$temp/play" -w '%{http_code}' "$play") || code=000
+          echo "External game HTTP status: $code"
+          if [ "$code" != 200 ]; then
+            echo "::error::External playable game is not reachable"
+            status=1
+          else
+            python3 - "$temp/play" <<'PY'
+          from html.parser import HTMLParser
+          from pathlib import Path
+          import sys
+          class Title(HTMLParser):
+              active=False
+              title=''
+              def handle_starttag(self,tag,attrs):
+                  if tag=='title': self.active=True
+              def handle_endtag(self,tag):
+                  if tag=='title': self.active=False
+              def handle_data(self,data):
+                  if self.active: self.title+=data
+          parser=Title()
+          parser.feed(Path(sys.argv[1]).read_text(errors='replace'))
+          title=' '.join(parser.title.split())
+          print('External document title:', repr(title))
+          if 'Urdu Picture Matching Game' not in title:
+              print('::warning::External HTML title does not establish the new name; check rendered game in its original editor.')
+          PY
+          fi
+          exit "$status"
