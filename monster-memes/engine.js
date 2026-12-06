@@ -259,7 +259,9 @@ $("copyText").onclick=()=>{const msg=message();const fallback=()=>{const f=$("co
 $("pose").value="crooked-eye-goblin";$("pose2").value="librarian";$("scenario").value=sceneA;
 if(document.querySelector("[data-meme-home]")){
  $("sourceMode").value="library";$("pose").value="cake-scandal";applyPair(STILL_JOKES["cake-scandal"][0]);update();
- $("random").onclick=()=>{$("sourceMode").value="procedural";randomize(true)};
+ let starterMode=true;
+ $("random").onclick=()=>{if(starterMode){$("sourceMode").value="procedural";starterMode=false}randomize(true)};
+ $("sourceMode").onchange=()=>{starterMode=false;randomize(true)};
 }else proceduralRandom(false);
 
 })();
