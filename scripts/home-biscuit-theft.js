@@ -194,13 +194,31 @@
   const h=header.getBoundingClientRect(), n=nav.getBoundingClientRect(), r=ref.getBoundingClientRect();
   if(!r.width)return;
   const length=r.width, thickness=length*693/2169;
-  const a=6*Math.PI/180;
+  const a=18*Math.PI/180;
   const halfW=(thickness*Math.cos(a)+length*Math.sin(a))/2;
   const halfH=(length*Math.cos(a)+thickness*Math.sin(a))/2;
   knife.style.setProperty('--vertical-knife-length',length+'px');
-  knife.style.setProperty('--vertical-knife-center-x',(halfW+8)+'px');
+  knife.style.setProperty('--vertical-knife-center-x',(halfW+3)+'px');
   knife.style.setProperty('--vertical-knife-center-y',(halfH+5)+'px');
  }
  if(typeof ResizeObserver==='function'){const ro=new ResizeObserver(position);[header,nav,ref].forEach(e=>ro.observe(e))}
  ref.addEventListener('load',position);window.addEventListener('resize',position,{passive:true});window.addEventListener('load',position,{once:true});position();
+})();
+
+/* Place the real educational heading using the actual banner rectangle. */
+(() => {
+ const h=document.querySelector('.workbench-home header'), title=h?.querySelector('.floating-educational-title'), banner=h?.querySelector('.stuffed-banner-letters'), spacer=h?.querySelector('.educational-position-spacer');
+ if(!h||!title||!banner||!spacer)return;
+ function position(){
+  const root=h.getBoundingClientRect(), b=banner.getBoundingClientRect(), s=spacer.getBoundingClientRect();
+  if(!b.width||!s.width)return;
+  const width=spacer.offsetWidth, angle=12*Math.PI/180, height=width*535/1440;
+  const halfW=(width*Math.cos(angle)+height*Math.sin(angle))/2, halfH=(height*Math.cos(angle)+width*Math.sin(angle))/2;
+  const x=Math.max(halfW+6,Math.min(root.width-halfW-8,b.right-root.left-width*.25));
+  title.style.setProperty('--floating-education-width',width+'px');
+  title.style.setProperty('--floating-education-left',(x-width/2)+'px');
+  title.style.setProperty('--floating-education-top',(Math.max(0,b.top-root.top-halfH-height/2-8))+'px');
+ }
+ if(typeof ResizeObserver==='function'){const ro=new ResizeObserver(position);[h,banner,spacer].forEach(e=>ro.observe(e))}
+ banner.addEventListener('load',position);window.addEventListener('resize',position,{passive:true});window.addEventListener('load',position,{once:true});position();
 })();

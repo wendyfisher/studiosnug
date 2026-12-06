@@ -255,7 +255,7 @@ footer::before{height:calc(.55 * var(--snug-inch));background-size:auto 100%}
 /* Move only the visible knife. Its original invisible footprint and geometry
    continue calibrating every other prop, including the vertical secret seam. */
 .workbench-home header .knife-layout-reference{visibility:hidden;pointer-events:none}
-.workbench-home header>.vertical-jelly-knife{position:absolute;display:block;z-index:2;pointer-events:none;width:var(--vertical-knife-length,min(96vw,calc(18 * var(--snug-inch))));max-width:none;height:auto;left:var(--vertical-knife-center-x,100px);top:var(--vertical-knife-center-y,400px);margin:0;transform:translate(-50%,-50%) rotate(-84deg);transform-origin:center;filter:drop-shadow(0 1px .6px #10050aee) drop-shadow(1px 2px 1.3px #14070cbb) drop-shadow(2px 3px 2.5px #14070c77)}
+.workbench-home header>.vertical-jelly-knife{position:absolute;display:block;z-index:2;pointer-events:none;width:var(--vertical-knife-length,min(96vw,calc(18 * var(--snug-inch))));max-width:none;height:auto;left:var(--vertical-knife-center-x,100px);top:var(--vertical-knife-center-y,400px);margin:0;transform:translate(-50%,-50%) rotate(-108deg);transform-origin:center;filter:drop-shadow(0 1px .6px #10050aee) drop-shadow(1px 2px 1.3px #14070cbb) drop-shadow(2px 3px 2.5px #14070c77)}
 .workbench-home header>.vertical-jelly-knife[hidden]{display:none}
 @media(forced-colors:active){.workbench-home header>.vertical-jelly-knife{display:none}}
 
@@ -275,3 +275,12 @@ footer::before{height:calc(.55 * var(--snug-inch));background-size:auto 100%}
 /* Keep navigation controls above the two crooked edge props. No layout changes. */
 .workbench-home header>.wrap>nav.home-priority-nav{z-index:4}
 @media(forced-colors:active){.workbench-home header .restored-knife-tableau .upper-vertical-seam{transform:none}}
+
+/* Independently place the headline above the right side of the stuffed banner.
+   Preserve the former footprint so neighboring props and their calibration stay fixed. */
+.workbench-home .educational-position-spacer{visibility:hidden;pointer-events:none}
+.workbench-home header>.floating-educational-title{position:absolute;z-index:2;top:var(--floating-education-top,240px);left:var(--floating-education-left,60%);width:var(--floating-education-width,25%);max-width:none;margin:0;padding:0;line-height:1.1;transform:rotate(-12deg);transform-origin:center;pointer-events:none}
+.workbench-home header>.floating-educational-title img{width:100%;height:auto;display:block;transform:none}
+.workbench-home header>.floating-educational-title img[hidden]{display:none}
+.workbench-home header>.floating-educational-title.title-art-missing .heading-text{position:static;width:auto;height:auto;clip:auto;clip-path:none;white-space:normal;color:#f8e8cf}
+@media(forced-colors:active){.workbench-home header>.floating-educational-title{transform:none}.workbench-home header>.floating-educational-title img{display:none}}
