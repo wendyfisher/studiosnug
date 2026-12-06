@@ -1,4 +1,4 @@
-# Snugcraft Engine & Workshop 0.1
+# Snugcraft Engine & Workshop 0.2
 
 **Status:** internal engineering prototype, December 6, 2026. Working offline illustration engine and development workshop. Not a released learning game or an approved photorealistic replacement for existing art. No Nazar or Chordle runtime changes. The art consists of textured 2D vector shapes and authored poses; graduate to photographed-looking layered cutouts as art is approved.
 
@@ -35,7 +35,7 @@ CHROMIUM_PATH=/usr/bin/chromium python3 browser_smoke.py
 
 ## Integration quick start
 
-Load `textures.js`, `engine.js`, `catalog.js`, `composer.js` in order in the game (or bundle their contents). The engine can run its registry, composer and validator in Node without a DOM; rendering needs a Canvas2D context, `Path2D` and modern browser features. `Renderer.ready` loads textures; a texture decode error falls back to vector fill. `prepare` returns a cloned, recursively frozen and structurally validated snapshot for repeated animation rendering.
+Load `textures.js`, `construction.js`, `engine.js`, `catalog.js`, `composer.js` in order in the game (or bundle their contents). The engine can run its registry, composer and validator in Node without a DOM; rendering needs a Canvas2D context, `Path2D` and modern browser features. `Renderer.ready` loads textures; a texture decode error falls back to vector fill. `prepare` returns a cloned, recursively frozen and structurally validated snapshot for repeated animation rendering.
 
 ```js
 const renderer = new Snugcraft.Renderer(canvas, SnugcraftTextures);
@@ -63,3 +63,9 @@ const composed = SnugcraftComposer.compose({
 
 ## Material drawer
 Click a swatch to render the same flexible noun with that surface treatment in the main preview. For a complex or fixed-material scene, use the apple comparison sampler. Material previews are custom noun requests, can be regenerated and exported, and are not reviewed learning concepts. Return to selected pattern restores the last library selection. The browser smoke test checks all nine material choices for distinct canvas output and stable framing.
+
+## Material construction (0.2)
+
+The nine craft recipes in `construction.js` build actual visible parts: sewn edges and fibers, contour-following yarn loops, padded rag, quilt patches, hooked loops, painted wood thickness and grain, layered card, packed whole buttons, and cork rounds with stick connectors. The same closed silhouette and semantic coordinates are retained; independently authored leaves, stems, handles, faces and trim can use other materials. The new builder is applied to the nine flexible noun bodies and selected fixed-material props. Other surfaces retain the legacy renderer. No game runtime has been changed.
+
+`construction.js` is loaded before `engine.js`. Authors opt in per closed shape using `surface(path, color, material, {construction:{key,bounds,seed}})`. `key` must identify the path geometry uniquely; bounds are local conservative coordinates no larger than 256 units per axis. The builder rasterizes once, computes a distance field, traces inset contours, and caches a 2x sprite. Each renderer owns at most 64 cached masks and a six-million-pixel sprite budget (about 24 MB of raw RGBA pixels, excluding browser overhead). Unsupported geometry falls back to the existing surface renderer. Keep shape keys stable and avoid changing seeds per animation frame. The algorithm is deterministic, local, 2D, approximate; it does not model true crochet topology, fabric physics, or full photorealism.
