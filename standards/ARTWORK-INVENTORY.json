@@ -1,7 +1,7 @@
 {
   "baseline_commit": "d6664e3e2873082cf28a808097fffe8a25f38f23",
-  "scope": "All tracked raster and SVG image paths in the audited Studio Snug repository, including unused originals, archived variants, reference boards, puppet photos, materials, UI art, and personal portrait. Includes the eight Menagerie's Larder mischief cutouts and both original source/reference images (2026-12-05). Includes the approved Unfinished Experiment transparent menagerie sign; older patch preserved. Includes two shadow-puppetry reference sheets (2026-12-05). Includes the December 5 coppercraft, oil-paint, bench typography and Jelly character archive (27 reference images). Includes the approved Conserves Trio group portrait, three individual portrait crops and two reassigned reference-sheet paths.",
-  "count": 289,
+  "scope": "All tracked raster and SVG image paths in the audited Studio Snug repository, including unused originals, archived variants, reference boards, puppet photos, materials, UI art, and personal portrait. Includes the eight Menagerie's Larder mischief cutouts and both original source/reference images (2026-12-05). Includes the approved Unfinished Experiment transparent menagerie sign; older patch preserved. Includes two shadow-puppetry reference sheets (2026-12-05). Includes the December 5 coppercraft, oil-paint, bench typography and Jelly character archive (27 reference images). Includes the approved Conserves Trio group portrait, three individual portrait crops and two reassigned reference-sheet paths. Includes the owner-approved Jelly copper bench lettering, optimized transparent production WebP and byte-exact original PNG.",
+  "count": 291,
   "images": [
     {
       "path": "assets/characters/archive/2026-12-05-family-portrait-approved.webp",
@@ -329,6 +329,11 @@
       "git_blob": "587af4ccdd80a6cc7008dad65b4630aa33a99754"
     },
     {
+      "path": "assets/materials/coppercraft/bench-jelly-approved-original.png",
+      "bytes": 1933245,
+      "git_blob": "8aef46a95fafbb09923179a6331a38c059a413aa"
+    },
+    {
       "path": "assets/materials/coppercraft/bench-overhead-01.webp",
       "bytes": 576930,
       "git_blob": "d2dec677e9027c8b61d72ba2fdebff6acf26a456"
@@ -597,6 +602,11 @@
       "path": "assets/materials/handmade-kit/wordmark-yarn.webp",
       "bytes": 85754,
       "git_blob": "d814947eab34c9fadfee7798a48f97ba9405a269"
+    },
+    {
+      "path": "assets/materials/hearth/bench-jelly-hammered-copper.webp",
+      "bytes": 506844,
+      "git_blob": "62b4af95e14df408aaf72f8b9c6d9920baff49b4"
     },
     {
       "path": "assets/materials/hearth/cardboard-surface.webp",
