@@ -302,3 +302,20 @@ footer::before{height:calc(.55 * var(--snug-inch));background-size:auto 100%}
 .workbench-home header>.biscuit-theft{z-index:0;pointer-events:none}
 .workbench-home .caper-island[hidden]{display:none!important}
 .workbench-home .home-page .library-charm-divider{margin:clamp(14px,2vw,26px) auto 0}
+
+/* One continuous still life: the approved menu, CTA and banner stay in place.
+   Keep the calibration geometry, but remove its unused space from document flow. */
+.workbench-home header>.wrap>.restored-knife-tableau{position:relative;padding:0;margin:0 auto;min-height:0}
+.workbench-home header .tableau-calibration{position:absolute;inset:0 0 auto;width:100%;visibility:hidden;pointer-events:none}
+.workbench-home header .garland-under-banner{position:relative;z-index:1;width:min(46%,calc(9 * var(--snug-inch)));margin:clamp(18px,2.5vw,32px) auto clamp(12px,2vw,22px);transform:rotate(-4deg);pointer-events:none}
+.workbench-home header .garland-under-banner img{display:block;width:100%;height:auto;filter:brightness(.94) saturate(.97) drop-shadow(0 1px 1px #10050a) drop-shadow(1px 3px 2px #18070bd9)}
+.workbench-home>header{min-height:var(--workbench-edge-depth,0px)}
+.workbench-home main.home-page{min-height:0;padding:0 0 clamp(6px,1vw,14px);display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(8px,1vw,16px)}
+.workbench-home .home-page .caper-island{margin:0}
+@media(min-width:1000px){.workbench-home main.home-page:has(.caper-chocolate:not([hidden])):has(.caper-lower:not([hidden])){grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);align-items:start}.workbench-home .home-page:has(.caper-chocolate:not([hidden])):has(.caper-lower:not([hidden])) .caper-lower{grid-column:1;grid-row:1}.workbench-home .home-page:has(.caper-chocolate:not([hidden])):has(.caper-lower:not([hidden])) .caper-chocolate{grid-column:2;grid-row:1}}
+.workbench-home .compact-workbench-footer{padding:clamp(6px,1vw,14px) 0 12px;background:transparent;border:0}
+.workbench-home .compact-workbench-footer .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr) minmax(0,.35fr);align-items:end;gap:clamp(16px,3vw,40px)}
+.workbench-home .compact-workbench-footer .footer-maker{grid-column:1;grid-row:1;width:min(80%,calc(5 * var(--snug-inch)));max-width:none;margin:0 auto 10px 4%;transform:rotate(3deg)}
+.workbench-home .compact-workbench-footer .fortune-support.fortune-messy-tableau{grid-column:2;grid-row:1;width:min(100%,calc(8 * var(--snug-inch)));max-width:none;justify-self:center;margin:0 auto calc(8px + var(--spill-depth));transform:rotate(-4deg)}
+@media(max-width:680px){.workbench-home header .garland-under-banner{width:60%;transform:rotate(-3deg)}.workbench-home .compact-workbench-footer .wrap{grid-template-columns:1fr;gap:12px}.workbench-home .compact-workbench-footer .fortune-support.fortune-messy-tableau{grid-column:1;grid-row:1;width:min(100%,calc(10 * var(--snug-inch)));margin:0 auto 6px;padding-bottom:var(--spill-depth);transform:rotate(-2deg)}.workbench-home .compact-workbench-footer .footer-maker{grid-column:1;grid-row:2;width:min(64%,calc(6 * var(--snug-inch)));margin:0 auto 4px 2%}}
+@media(forced-colors:active){.workbench-home header .garland-under-banner{display:none}.workbench-home>header{min-height:0}.workbench-home .compact-workbench-footer .fortune-support.fortune-messy-tableau,.workbench-home .compact-workbench-footer .footer-maker{transform:none;padding-bottom:0;margin-bottom:8px}.workbench-home .compact-workbench-footer .wrap{grid-template-columns:1fr}.workbench-home .compact-workbench-footer .footer-maker,.workbench-home .compact-workbench-footer .fortune-support.fortune-messy-tableau{grid-column:1;grid-row:auto}}

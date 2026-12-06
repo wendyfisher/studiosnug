@@ -91,7 +91,7 @@
     const objects=Object.fromEntries(props.map(p=>[p.id,footprint(p,K)]));
     const visualKnife=header.querySelector('.vertical-jelly-knife');
     const kr=visualKnife?bounds(visualKnife,root):{x:0,right:K*.32,y:0,bottom:K,w:K*.32,h:K};
-    const blocked=[...header.querySelectorAll('nav,.explore-library-cta,.stationary-banner-footprint,.stuffed-banner-letters,.floating-educational-title,.upper-vertical-seam,.vertical-jelly-knife')].filter(el=>el.getBoundingClientRect().width>0).map(el=>bounds(el,root));
+    const blocked=[...header.querySelectorAll('nav,.explore-library-cta,.stationary-banner-footprint,.stuffed-banner-letters,.floating-educational-title,.upper-vertical-seam,.vertical-jelly-knife,.garland-under-banner')].filter(el=>el.getBoundingClientRect().width>0).map(el=>bounds(el,root));
     const occupied=blocked.slice();
     const placed=[];
     const pending=[];
@@ -178,6 +178,8 @@
       });
       for(const b of spots)if(b.id!=='warning')cluster(layerInfo.trail,r,ir,b.cx+b.w*.45,b.cy+b.h*.4,K*.08,K*.05,b.id==='biscuit'?35:12,spots,crumbScale*.8);
     }
+    // Set both visibility states before measuring the shared grid columns.
+    chocolate.hidden=!pending.some(id=>id!=='note');lower.hidden=!pending.includes('note');
     fallback(pending.filter(id=>id!=='note'),chocolate,chocolateLayer,'right');
     fallback(pending.filter(id=>id==='note'),lower,lowerLayer,'left');
   }
@@ -200,7 +202,7 @@
  if(!seam||!knife||!patch)return;
  const aspect=1600/533;
  function position(){
-   const t=tableau.getBoundingClientRect(),k=knife.getBoundingClientRect(),p=patch.getBoundingClientRect();
+   const t=(tableau.querySelector('.tableau-calibration')||tableau).getBoundingClientRect(),k=knife.getBoundingClientRect(),p=patch.getBoundingClientRect();
    if(!t.width||!k.width)return;
    const gap=8, desired=k.width*4.5/8;
    const rightGutter=Math.max(0,t.right-k.right-gap);
@@ -238,6 +240,8 @@
   knife.style.setProperty('--vertical-knife-length',length+'px');
   knife.style.setProperty('--vertical-knife-center-x',(halfW+3)+'px');
   knife.style.setProperty('--vertical-knife-center-y',(halfH+5)+'px');
+  // Keep the visible edge knife entirely inside the header; this does not move its children.
+  header.style.setProperty('--workbench-edge-depth',Math.ceil(halfH*2+15)+'px');
  }
  if(typeof ResizeObserver==='function'){const ro=new ResizeObserver(position);[header,nav,ref].forEach(e=>ro.observe(e))}
  ref.addEventListener('load',position);window.addEventListener('resize',position,{passive:true});window.addEventListener('load',position,{once:true});position();
