@@ -76,6 +76,7 @@
     const K=knife?.getBoundingClientRect().width||0;
     if(!K)return;
     if(seam)seam.style.setProperty('--knife-seam-width',(K*4.5/8)+'px');
+    main.style.setProperty('--knife-portrait-width',(K*2/3)+'px');
     // Two asymmetrical bands of wreckage on the continuous crochet, between
     // the header and game introduction. Reserve space instead of shrinking props.
     const a=footprint(props.find(p=>p.id==='biscuit'),K),b=footprint(props.find(p=>p.id==='warning'),K);

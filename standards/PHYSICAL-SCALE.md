@@ -14,7 +14,7 @@ These are approved design estimates, not measured physical sizes. Calibrate tran
 | Meet Our Maker | 10 |
 | Wendy Barbie including hair | 7.875 (3.5/8 of knife) |
 | Beaded name necklace | 14 |
-| Family portrait | 8 (approx. 10 high) |
+| Family portrait | 12 (two-thirds of knife; approx. 15 high) |
 | Copper lettering | 14 |
 | Charcoal parchment | 10 |
 | Monster slippers | 6 |

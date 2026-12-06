@@ -148,3 +148,8 @@ footer::before{height:calc(.55 * var(--snug-inch));background-size:auto 100%}
 .workbench-home header>.biscuit-theft:not([hidden]){display:block!important}
 .workbench-home .closing-monster-seam.secret-boo-door{width:min(100%,var(--knife-seam-width,calc(10.125 * var(--snug-inch))));min-height:44px}
 @media(forced-colors:active){.workbench-home header>.wrap{padding-bottom:0}.workbench-home header>.biscuit-theft{display:none!important}}
+
+/* Enlarged family portrait: twelve virtual inches, two-thirds of the knife. */
+.workbench-home .home-page .hero-photo.duo-badge.family-portrait{width:min(100%,var(--knife-portrait-width,calc(12 * var(--snug-inch))));max-width:none}
+@media(min-width:1050px){.workbench-home .home-page .puppet-hero{grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr)}}
+@media(max-width:680px){.workbench-home .home-page .hero-photo.duo-badge.family-portrait{width:min(94%,var(--knife-portrait-width,calc(12 * var(--snug-inch))))}}
