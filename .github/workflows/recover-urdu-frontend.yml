@@ -1,0 +1,31 @@
+name: Recover Urdu game public frontend
+on:
+  push:
+    branches: [main]
+    paths:
+      - scripts/recover-urdu-frontend.py
+      - .github/workflows/recover-urdu-frontend.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Capture publicly served assets without executing them
+        run: python3 scripts/recover-urdu-frontend.py
+      - name: Keep a downloadable snapshot
+        uses: actions/upload-artifact@v4
+        with:
+          name: urdu-picture-matching-public-frontend
+          path: recovery/urdu-picture-matching/
+          retention-days: 30
+      - name: Preserve snapshot on an isolated recovery branch
+        run: |
+          git config user.name "Studio Snug recovery"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- recovery/urdu-picture-matching
+          git commit -m "Archive publicly served Urdu game frontend for review"
+          git push origin HEAD:refs/heads/recovery/urdu-picture-matching-source
