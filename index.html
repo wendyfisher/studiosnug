@@ -543,6 +543,9 @@ document.addEventListener('DOMContentLoaded',()=>{
    const k=reference.getBoundingClientRect().width;
    if(k>0&&Math.abs(k-lastWidth)>.5){lastWidth=k;wrap.style.setProperty('--knife-unit',(k/8)+'px')}
    if(forced.matches)return;
+   // Reset calculated spacing before recalculating, so repeated resizes do not accumulate it.
+   for(const bank of [left,right])for(const el of bank.children)el.style.removeProperty('margin-top');
+   left.querySelectorAll('[data-prop],.footer-maker').forEach(el=>el.style.removeProperty('translate'));
    // Reserve extra vertical space only if the angled prop boxes actually meet.
    // Keep each bank's reading order and left/right alignment; crumbs can lie near food.
    for(const bank of [left,right]){
@@ -553,26 +556,56 @@ document.addEventListener('DOMContentLoaded',()=>{
        if(a.bottom+8>b.top){const add=a.bottom+8-b.top;next.style.marginTop=(parseFloat(getComputedStyle(next).marginTop)||0)+add+'px'}
      }
    }
-   // On a narrow viewport the edge knife can intrude into the left-hand bank.
-   // Use its actual visible bounding rectangle rather than sending anything to a footer.
-   // The bank stays in its existing grid cell; a clear section underneath is reserved
-   // only where there is no side clearance.
+   // Use the actual alpha silhouette, not the knife's largely transparent rotated
+   // rectangle, when negotiating the narrow left gutter. If lateral space is
+   // exhausted, stagger a group lower in the same bank, preserving its order.
    const kr=knife.getBoundingClientRect();
-   if(kr.width>0&&kr.height>0){
-     const pad=8, bank=left.getBoundingClientRect();
-     const items=[...left.querySelectorAll('[data-prop],.footer-maker')].filter(el=>el.getBoundingClientRect().width>0);
-     for(const el of items){
-       const a=el.getBoundingClientRect();
-       if(!intersects(a,kr,pad))continue;
-       const space=bank.right-kr.right-pad;
-       const shift=kr.right+pad-a.left;
-       if(space>=a.width&&a.right+shift<=bank.right+1){el.style.translate=shift+'px 0'}
+   let points=null;
+   if(knife.complete&&knife.naturalWidth&&kr.width&&kr.height){
+     try{
+       const c=document.createElement('canvas');c.width=220;c.height=Math.max(1,Math.round(220*knife.naturalHeight/knife.naturalWidth));
+       const ctx=c.getContext('2d',{willReadFrequently:true});ctx.drawImage(knife,0,0,c.width,c.height);
+       const pixels=ctx.getImageData(0,0,c.width,c.height).data;
+       const m=new DOMMatrixReadOnly(getComputedStyle(knife).transform),cx=(kr.left+kr.right)/2,cy=(kr.top+kr.bottom)/2;
+       points=[];
+       for(let y=0;y<c.height;y++)for(let x=0;x<c.width;x++){
+         if(pixels[(y*c.width+x)*4+3]<48)continue;
+         const u=((x+.5)/c.width-.5)*knife.offsetWidth,v=((y+.5)/c.height-.5)*knife.offsetHeight;
+         points.push([cx+m.a*u+m.c*v,cy+m.b*u+m.d*v]);
+       }
+     }catch(e){points=null}
+   }
+   const hits=(r,pad=9)=>{
+     if(!kr.width||!kr.height||!intersects(r,kr,pad))return false;
+     if(!points||!points.length)return true;
+     return points.some(([x,y])=>x>=r.left-pad&&x<=r.right+pad&&y>=r.top-pad&&y<=r.bottom+pad);
+   };
+   const bank=left.getBoundingClientRect();
+   const groups=[...left.children].filter(el=>el.getBoundingClientRect().height>0);
+   for(const group of groups){
+     const prop=group.matches('[data-prop],.footer-maker')?group:group.querySelector('[data-prop]');
+     if(!prop)continue;
+     const a=prop.getBoundingClientRect();
+     if(!hits(a))continue;
+     const offsets=[0];
+     for(let d=5;d<bank.width;d+=5)offsets.push(d,-d);
+     const move=(r,x,y)=>({left:r.left+x,right:r.right+x,top:r.top+y,bottom:r.bottom+y,width:r.width,height:r.height});
+     let chosen=null;
+     for(let dy=0;dy<=Math.ceil(kr.height+24);dy+=5){
+       for(const dx of offsets){
+         if(a.left+dx<bank.left+5||a.right+dx>bank.right-5)continue;
+         if(!hits(move(a,dx,dy))){chosen={dx,dy};break}
+       }
+       if(chosen)break;
      }
+     if(!chosen)chosen={dx:0,dy:Math.max(0,kr.bottom+12-a.top)};
+     if(chosen.dy)group.style.marginTop=(parseFloat(getComputedStyle(group).marginTop)||0)+chosen.dy+'px';
+     if(chosen.dx)prop.style.translate=chosen.dx+'px 0';
    }
  }
  function queue(){if(!frame)frame=requestAnimationFrame(layout)}
- reference.addEventListener('load',queue);
- window.addEventListener('resize',()=>{left.querySelectorAll('[data-prop],.footer-maker').forEach(el=>el.style.removeProperty('translate'));queue()},{passive:true});
+ reference.addEventListener('load',queue);knife.addEventListener('load',queue);
+ window.addEventListener('resize',queue,{passive:true});
  window.addEventListener('load',queue,{once:true});
  if(typeof ResizeObserver==='function'){const ro=new ResizeObserver(queue);ro.observe(reference);ro.observe(wrap)}
  queue();
