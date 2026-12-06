@@ -39,7 +39,7 @@ These are approved design estimates, not measured physical sizes. Calibrate tran
 Use shared workshop-scale.css after page-local styles. One virtual inch is clamp(12px, 3.8vw, 48px). Multiply by prop inches, cap at available width, preserve aspect ratio, reflow rather than stretch. It is not a promise of monitor life-size. Group small objects around larger ones. Preserve meaningful text, real links, preferred 44px touch targets, contrast, keyboard focus, forced colors and reduced motion. Readable labels and the primary game action override decorative proportions. Embedded gameplay, learning diagrams, video and off-frame theatrical shadows have independent camera/functional scales.
 
 ## Physical spaces
-Home: communal workbench. Games: boxes and instruction cards. About: maker craft table. Coaching: journal and tea. Speaking: lectern and programmes. Cinema: miniature theatre. Support: shadow-puppet theatre. Shop: monster market stall. These are art-direction assignments, not authorization to delete existing material.
+Home: communal workbench. Games: boxes and instruction cards. About: maker craft table. Support: shadow-puppet theatre. Shop: monster market stall. These are art-direction assignments, not authorization to delete existing material.
 
 ## QA
 Compare actual visible widths against the knife on desktop and phone; check alpha padding, stitch density, clipping, focus, contrast, 320px reflow and playable links. Initial CSS sizes are nominal, with optical calibration and actual browser verification still required.
