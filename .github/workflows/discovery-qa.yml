@@ -17,3 +17,4 @@ jobs:
       - run: node --check catalog.js
       - run: node scripts/check-urdu-picture-matching.mjs
       - run: node scripts/discovery.mjs --check
+      - run: node scripts/check-discovery-v2.mjs
