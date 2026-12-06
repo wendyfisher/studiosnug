@@ -151,8 +151,9 @@ For a learning exercise, explicitly describe the distinguishing shape or propert
 
 ## 9. Existing reference library: inspect before generating
 
-These repository paths point to established assets; their own README files distinguish approved masters from proposed or superseded studies. The exact images from the December 6 conversation are not embedded in this text standard; archive them separately when their original files are available.
+These repository paths point to established assets; their own README files distinguish approved masters from proposed or superseded studies. The ten owner-approved December 6 material reference boards are now archived at [Handmade World materials](../assets/materials/handmade-world/README.md). Inspect these actual images when planning any new environment or physical object; the full-resolution WebP copies have verified Git blob hashes, and original PNGs are preserved separately.
 
+- [Handmade World materials — ten approved boards](../assets/materials/handmade-world/README.md) — primary whole-world materials inventory, including structures, textiles, lighting, nature, clay, food and assembly details.
 - [Puppet workbench studies](../assets/materials/puppet-workbench/README.md) — fibers, felt, physical fabrication and creature materials.
 - [Claymation workshop materials](../assets/materials/references/claymation-workshop-materials.webp) — relevant reference for hand-shaped sculptural materials.
 - [Crochet reference library](../assets/materials/crochet/README.md) — realistic single crochet and yarn scale.

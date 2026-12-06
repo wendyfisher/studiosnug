@@ -1,0 +1,96 @@
+{
+  "collection": "Handmade World materials",
+  "approved": "2026-12-06",
+  "provenance": "AI-generated photographic-style references; owner approved collection",
+  "originals": "ChatGPT Library /Studio Snug Handmade World Originals 2026-12-06",
+  "conversion": {
+    "format": "WebP",
+    "quality": 88,
+    "dimensions": [
+      1536,
+      1024
+    ]
+  },
+  "assets": [
+    {
+      "file": "01-cardboard-construction.webp",
+      "git_blob_sha": "1b0a6b16da403303535dcd7567213dd478a6f22f",
+      "bytes": 495914,
+      "sha256": "52d7c1ea6c8ae2827cc4f7e44d64d4e1d064498e222f8e3fd2a94edba3c0c0cf",
+      "original_png_sha256": "c1b76e44dd0c33106cdd3eea122393bf82fd44833d3a41000f4affc05224d528",
+      "description": "Corrugated card, paint, wood scraps, glue, tape, tissue, acetate; architecture and furniture."
+    },
+    {
+      "file": "02-textile-workshop.webp",
+      "git_blob_sha": "808130184325d759d5199814873ee52742d5d2c1",
+      "bytes": 579134,
+      "sha256": "c3a4a09f3fa1bc98ce25482f174bdd58a8d59ee3214b1fc9304301a952bf7263",
+      "original_png_sha256": "ed53028c283fefbf94495484c567ae24a4bc2dd15b5d3e3a3c6a295e55caf8d9",
+      "description": "Quilts, velvet, cloth, crochet, wool, buttons, embroidery and haberdashery; walls, soft furnishings and puppets."
+    },
+    {
+      "file": "03-lamps-and-translucent-materials.webp",
+      "git_blob_sha": "1afd3eb31b7019e28191cd7f2656e20af72f4363",
+      "bytes": 475992,
+      "sha256": "4beb797ada5b95f5c57ebda84bbc7cf0bb0269f4e60d608ec95152a19e557dc1",
+      "original_png_sha256": "7166bfc871da6d2e0fd7a8ee86815091fe8db449f422d9657b291d5ba0765ab6",
+      "description": "Paper and wire lanterns, wax, tissue, cellophane, clay, bottle caps and wire; illumination and windows."
+    },
+    {
+      "file": "04-natural-materials-workshop.webp",
+      "git_blob_sha": "308aee9cd2db9b8f585bfca9d2179f196c83341e",
+      "bytes": 580380,
+      "sha256": "b8fd8fb840f1d896556506f700dce556e8fd16e73691b65d4a2be1646f34f7f2",
+      "original_png_sha256": "212d62a39fab11111ae866c22893870fac14ac7a566b8144b36723aa9ad15aba",
+      "description": "Moss, twigs, bark, feathers, shells, seed pods, pressed flowers, wool and stone; landscape assembly."
+    },
+    {
+      "file": "05-mixed-media-workbench.webp",
+      "git_blob_sha": "8c2ac9c64e434d67695572a2fac35a9199ba256f",
+      "bytes": 596192,
+      "sha256": "9357f07de3d878ec8a1e4c30d4ca0c2bcb07b58417000ede21336508a699ca2e",
+      "original_png_sha256": "7a7692b5af8d434d08adb6885c3edbd213865cee8d630afa58459bc862b362cb",
+      "description": "Patchwork sky motifs, paper, foam, putty, fasteners, glue strings, fingerprints, paint, jam and chocolate; fabrication and lived-in details."
+    },
+    {
+      "file": "06-clay-and-miniature-food.webp",
+      "git_blob_sha": "2e5bf28216c54e16077156e7d1b5bd17413d332c",
+      "bytes": 552894,
+      "sha256": "8378d942092616f0007fa94924b4aac539164ba6cb87e63297db3e63c1ad361a",
+      "original_png_sha256": "efa6b37aa571d3049a1ab3795542cce8d3e61a77898c1bae2a782eada74b2329",
+      "description": "Sculpting clay, papier-mâché, paints, puppet eyes, pastries, fruit, tiny dishes and crumbs; sculptural objects and recognizable food."
+    },
+    {
+      "file": "07-structural-materials.webp",
+      "git_blob_sha": "f773e55d9bf14f121d9a043fcc4d72a2bb8220e7",
+      "bytes": 480076,
+      "sha256": "fca041c2ef9f56b1cf6dbbb6c94abd5ee8ee33db702f96cb5928a381732b54d9",
+      "original_png_sha256": "c4fa0efc5079ca930f4f899f5be7af2df37656e3171c77cc16ce0e72b2d12c20",
+      "description": "Cork, plaster, colored putty, papier-mâché, cardboard, craft sticks, painted wood, wire and adhesives; construction samples."
+    },
+    {
+      "file": "08-landscape-and-water-materials.webp",
+      "git_blob_sha": "40f47fbc83181495f62feda575cae10538d457cc",
+      "bytes": 631162,
+      "sha256": "c85a021b70e17ab111406346c649280b5f4906ffd8c968c4deba2eda8226f9fd",
+      "original_png_sha256": "244e34f17288f32e6a5d16b5911b5a17c05bca1834671bad3a302144d514c9cb",
+      "description": "Yarn, wire trees, wool, moss, bark, stones, shells, pressed flowers, reflective film and embroidered waves; handmade nature and oceans."
+    },
+    {
+      "file": "09-overhead-materials-inventory.webp",
+      "git_blob_sha": "9ab4c9be7ab1649e3ed35fabb7d4fce972b46d12",
+      "bytes": 629012,
+      "sha256": "1055581145294901168f8edc159ae57aa1e7e2a040dcdc761325f247e2676b61",
+      "original_png_sha256": "b193fc154fc89eca5cc77918dcbf1791f12b5140df0f1a644ca71f76e8474808",
+      "description": "Overhead comprehensive inventory of fabric, thread, hardware, clay, tape, wood, foam, paper and glue; material selection and scale."
+    },
+    {
+      "file": "10-textile-swatches-and-notions.webp",
+      "git_blob_sha": "08f1b44e862e721859a99b44a04be3262f68b751",
+      "bytes": 706652,
+      "sha256": "3aa23e85eea324730863d691b83299ed4f541ae2b2c814f06bf80f2b4adf5b1d",
+      "original_png_sha256": "0bfc6467e5922d03c2619588a70560c83343f2004bc6be8c32f46cb18e2537d8",
+      "description": "Close-up textile swatches, appliqué, velvet, lace, embroidery, ribbons, beads and buttons; texture, stitching and fiber detail."
+    }
+  ]
+}
