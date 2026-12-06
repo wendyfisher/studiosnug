@@ -186,7 +186,7 @@ footer::before{height:calc(.55 * var(--snug-inch));background-size:auto 100%}
 @media(forced-colors:active){.workbench-home .nazar-direct-cta{transform:none;border:1px solid LinkText}.workbench-home .nazar-direct-cta img{display:none}.workbench-home .nazar-cta-text{position:static;width:auto;height:auto;clip-path:none;white-space:normal;display:block;padding:12px;color:LinkText}.workbench-home .nazar-cta-description{color:CanvasText;text-shadow:none}}
 
 /* Home-only navigation hierarchy. All original plaques, native links and current-page nest remain. */
-.workbench-home header nav.home-priority-nav{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));align-items:center;justify-items:center;width:100%;max-width:1120px;margin-inline:auto;column-gap:clamp(6px,1vw,14px);row-gap:clamp(10px,1.5vw,20px)}
+.workbench-home header nav.home-priority-nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-items:center;justify-items:center;width:100%;max-width:1120px;margin-inline:auto;column-gap:clamp(6px,1vw,14px);row-gap:clamp(10px,1.5vw,20px)}
 .workbench-home header nav.home-priority-nav>a.primary-game-nav{grid-column:1/-1;justify-self:center;width:min(100%,calc(5 * var(--snug-inch)));min-height:44px;position:relative;isolation:isolate;--nav-tilt:-3deg;--nav-shift:0px;--nav-drift:0px}
 .workbench-home header nav.home-priority-nav>a.primary-game-nav .monster-nav-art{width:min(100%,calc(3.5 * var(--snug-inch)));filter:brightness(1.12) saturate(1.04) drop-shadow(0 2px 1px #14070cee) drop-shadow(2px 5px 4px #14070ca0)}
 .workbench-home header nav.home-priority-nav>a.primary-game-nav.monster-nav-link::before{content:"";position:absolute;z-index:-1;inset:-12% -10%;background:radial-gradient(ellipse closest-side,#edb46c30,transparent);pointer-events:none}
@@ -220,7 +220,7 @@ footer::before{height:calc(.55 * var(--snug-inch));background-size:auto 100%}
 
 
 /* Owner-directed single wonky menu row and diagonal headline beside the knife. */
-.workbench-home header nav.home-priority-nav{grid-template-columns:repeat(8,minmax(0,1fr));column-gap:clamp(3px,.8vw,12px);row-gap:0;padding:8px 5px 15px;max-width:1120px;min-width:0}
+.workbench-home header nav.home-priority-nav{grid-template-columns:repeat(5,minmax(0,1fr));column-gap:clamp(3px,.8vw,12px);row-gap:0;padding:8px 5px 15px;max-width:1120px;min-width:0}
 .workbench-home header nav.home-priority-nav>a.primary-game-nav{grid-column:auto;width:100%;min-width:0;--nav-tilt:-9deg;--nav-shift:9px;--nav-drift:1px}
 .workbench-home header nav.home-priority-nav>a.primary-game-nav .monster-nav-art{width:min(100%,calc(3.5 * var(--snug-inch)))}
 .workbench-home header nav.home-priority-nav>a.primary-game-nav.monster-nav-link::before{display:none}
@@ -232,7 +232,7 @@ footer::before{height:calc(.55 * var(--snug-inch));background-size:auto 100%}
 .workbench-home header .header-knife-tableau .horizontal-jam-knife img{position:relative;width:100%;height:auto;margin:0}
 .workbench-home header .header-knife-tableau .educational-title img[hidden]{display:none}
 .workbench-home header .header-knife-tableau .title-art-missing .heading-text{position:static;width:auto;height:auto;clip:auto;clip-path:none;white-space:normal;color:#f8e8cf}
-@media(max-width:680px){.workbench-home header nav.home-priority-nav{grid-template-columns:repeat(8,minmax(58px,1fr));overflow-x:auto;overflow-y:hidden;justify-content:start;justify-items:stretch;padding:8px 4px 18px;scrollbar-width:thin;--nav-wonk:.38}.workbench-home header nav.home-priority-nav>a{min-width:58px;min-height:44px}.workbench-home header>.wrap>.header-knife-tableau{gap:12px;padding:16px 3%;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}.workbench-home header .header-knife-tableau .educational-title{transform:rotate(-9deg)}}
+@media(max-width:680px){.workbench-home header nav.home-priority-nav{grid-template-columns:repeat(5,minmax(58px,1fr));overflow-x:auto;overflow-y:hidden;justify-content:start;justify-items:stretch;padding:8px 4px 18px;scrollbar-width:thin;--nav-wonk:.38}.workbench-home header nav.home-priority-nav>a{min-width:58px;min-height:44px}.workbench-home header>.wrap>.header-knife-tableau{gap:12px;padding:16px 3%;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}.workbench-home header .header-knife-tableau .educational-title{transform:rotate(-9deg)}}
 @media(forced-colors:active){.workbench-home header .header-knife-tableau .educational-title{transform:none}.workbench-home header .header-knife-tableau .educational-title img{display:none}.workbench-home header .header-knife-tableau{grid-template-columns:1fr}.workbench-home header nav.home-priority-nav>a.primary-game-nav.monster-nav-link .monster-nav-label{position:static;width:auto;height:auto;clip-path:none;white-space:normal;color:LinkText;text-shadow:none}}
 
 /* Restore original centered knife scale; tuck headline into the upper-left of its tableau. */
