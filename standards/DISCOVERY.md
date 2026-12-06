@@ -9,3 +9,6 @@ Production origin currently uses the existing Workers address. Update site.confi
 Release gate: verify HTTP success for homepage, library, sitemap, robots, images and game pages; test play links, buttons, mobile and keyboard controls, audio, JS errors, and crawler access. Target LCP <=2.5s, INP <=200ms, CLS <=0.1 at the 75th percentile; measure rather than claim compliance. Protect or noindex preview deployments. No private user input or secrets in analytics or public files.
 
 Remaining: CI browser tests, performance and accessibility testing, live deploy verification, Google/Bing property ownership and sitemap submission, IndexNow, analytics, domain migration, individual share images, collection pages. No thin keyword pages or paid services required.
+
+## Mandatory companion
+Read the [complete owner-supplied engineering manual](AUTONOMOUS-DISCOVERABILITY-AND-SHAREABILITY.txt) and [Studio Snug sharing standard](SHARING.md) for every website and game release. Apply the latter's baseline and verification checklist alongside the existing generator workflow. Platform claims in the source manual require verification before implementation.
