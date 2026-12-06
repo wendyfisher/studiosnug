@@ -62,3 +62,15 @@ footer::before{height:calc(.55 * var(--snug-inch));background-size:auto 100%}
 /* Separate theatrical scene: a puppet can approach a different camera. */
 .boo-stage .boo-heading{width:min(100%,calc(12 * var(--snug-inch)))}
 .boo-stage .home-door{width:max(76px,calc(3 * var(--snug-inch)))}
+
+/* Final calibration: maintain separate header rows and natural photo proportions. */
+.workbench-home header>.wrap>.brand{flex:0 0 100%;width:100%;max-width:none}
+.workbench-home header .brand.has-hearth-banner .stationary-banner-footprint{width:min(100%,calc(18 * var(--snug-inch) / .96));margin-inline:auto}
+.workbench-home header>.wrap>.horizontal-jam-knife{flex:0 0 100%;width:100%;aspect-ratio:auto}
+.workbench-home header .horizontal-jam-knife img{position:relative;width:min(100%,calc(8 * var(--snug-inch)));margin-inline:auto}
+.workbench-home .home-page .hero-photo.duo-badge.family-portrait img{aspect-ratio:auto;object-fit:contain}
+.workbench-home .creator-felt .maker-doll{aspect-ratio:auto}
+.workbench-home .creator-felt .maker-name-garland{aspect-ratio:auto}
+.workbench-home .creator-felt .crochet-bio-text{color:#38251c;text-shadow:none}
+@media(max-width:680px){.workbench-home .creator-felt .crochet-bio-text{position:static;width:auto;height:auto;clip:auto;clip-path:none;white-space:normal;display:block;line-height:1.4}.workbench-home .monster-slipper-link{flex-direction:column}.workbench-home .slipper-label{color:#38251c}.workbench-home .hero-copy .explore-library-cta.has-explore-library-art .explore-library-label{position:static;width:auto;height:auto;clip-path:none;white-space:normal;display:block;color:#f8e8cf;text-shadow:0 1px 3px #14070c}.workbench-home .hero-copy .explore-library-cta.has-explore-library-art{flex-direction:column}}
+@media(forced-colors:active){.workbench-home .creator-felt .crochet-bio-text,.workbench-home .slipper-label{color:CanvasText}.workbench-home header .brand.has-hearth-banner .stationary-banner-footprint{width:auto}}

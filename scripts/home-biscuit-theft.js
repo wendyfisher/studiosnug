@@ -36,8 +36,10 @@
   function rng(seed){return ()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296}}
   function bounds(el,root){const r=el.getBoundingClientRect();return {x:r.left-root.left,y:r.top-root.top,w:r.width,h:r.height,right:r.right-root.left,bottom:r.bottom-root.top}}
   function near(p,x,y,pad=0){return x>p.x-pad&&x<p.right+pad&&y>p.y-pad&&y<p.bottom+pad}
+  const propInches={biscuit:2.5,coffee:3.5,warning:3,wrapper:2.5,truffle:1.25,note:3.5};
+  function physicalWidth(id,w){const unit=Math.min(48,Math.max(12,innerWidth*.038));return Math.min(w,(propInches[id]||1)*unit)}
   function put(id,x,y,w,root){
-    const p=props.find(p=>p.id===id);w=Math.max(24,w);
+    const p=props.find(p=>p.id===id);w=Math.max(12,physicalWidth(id,w));
     const h=w*p.h/p.w;
     x=clamp(x,w*.58,root.width-w*.58);y=clamp(y,h*.60,root.height-h*.60);
     p.node.style.width=w+'px';p.node.style.left=x+'px';p.node.style.top=y+'px';
@@ -47,7 +49,7 @@
   // Their rotated footprints are used for crumb avoidance, rather than forcing them into a row.
   function putFraming(id,x,y,w,root){
     const p=props.find(p=>p.id===id), angle=p.angle*Math.PI/180;
-    w=Math.max(24,w);
+    w=Math.max(12,physicalWidth(id,w));
     const h=w*p.h/p.w;
     const halfX=(Math.abs(Math.cos(angle))*w+Math.abs(Math.sin(angle))*h)/2;
     const halfY=(Math.abs(Math.sin(angle))*w+Math.abs(Math.cos(angle))*h)/2;
