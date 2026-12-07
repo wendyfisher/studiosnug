@@ -198,11 +198,11 @@ main > :not(.practice-mosaic):not(.tablet-binding){position:relative;z-index:1}
  width:var(--tablet-side);background-color:#edb49b;background-size:cover;background-repeat:no-repeat;
  box-shadow:inset -1px 0 3px #6b354b55,2px 0 3px #532a3e65;
 }
-.tablet-left{left:0;background-image:url('/assets/materials/sherbert/tablet-binding/tablet-left.webp');background-position:48% center}
-.tablet-right{right:0;background-image:url('/assets/materials/sherbert/tablet-binding/tablet-right.webp');background-position:52% center}
+.tablet-left{left:0;background-image:url('/assets/materials/sherbert/glass-tablet/tablet-left.webp');background-position:48% center}
+.tablet-right{right:0;background-image:url('/assets/materials/sherbert/glass-tablet/tablet-right.webp');background-position:52% center}
 .tablet-band{
  position:absolute;left:0;right:0;display:flex;justify-content:center;align-items:center;
- background:#f1c6a4 url('/assets/materials/sherbert/tablet-binding/tablet-trim.webp') center/auto 100% repeat-x;
+ background:#f1c6a4 url('/assets/materials/sherbert/glass-tablet/tablet-trim.webp') center/auto 100% repeat-x;
  overflow:hidden;
 }
 .tablet-top{top:0;height:var(--tablet-top);box-shadow:0 3px 4px #58394a55}
@@ -218,4 +218,89 @@ main > :not(.practice-mosaic):not(.tablet-binding){position:relative;z-index:1}
 @media(forced-colors:active){
  .tablet-binding{display:none}
  main{border:1px solid CanvasText;padding:24px 16px}
+}
+
+/* Glass tablet — first approved photographic concept.
+   Physical stack: mosaic, clear beveled glass, bound felt lip, live cards.
+   All decorative artwork is static, pointer-transparent and separate from text. */
+main{
+ margin:26px auto 42px;
+ width:calc(100% - 44px);
+ --tablet-side:clamp(30px,5vw,65px);
+ --tablet-top:clamp(82px,12vw,138px);
+ --tablet-bottom:clamp(52px,8vw,94px);
+ overflow:visible;
+ border-color:#ce9e9b;
+}
+.practice-mosaic{
+ z-index:-3;
+ inset:calc(var(--tablet-top) - 9px) calc(var(--tablet-side) - 7px) calc(var(--tablet-bottom) - 9px);
+ border-radius:17px 15px 19px 16px;
+}
+/* The bevel and reflections never wash out the learning art or buttons. */
+.practice-glass{
+ position:absolute;
+ z-index:-2;
+ inset:calc(var(--tablet-top) - 9px) calc(var(--tablet-side) - 7px) calc(var(--tablet-bottom) - 9px);
+ border:5px solid #adcec9b5;
+ border-top-color:#f9fff1e6;
+ border-left-color:#d7f7e7d9;
+ border-bottom-color:#73a9a1d9;
+ border-right-color:#648e8bd9;
+ border-radius:17px 15px 19px 16px;
+ background:
+  linear-gradient(132deg,#ffffff50 0%,#ffffff16 5%,transparent 10%,transparent 82%,#d9f7ee25 90%,transparent 98%),
+  linear-gradient(177deg,#f8fff218 0%,transparent 12%,transparent 87%,#d8f9f027 98%);
+ box-shadow:0 1px 0 1px #39534baf, inset 0 0 0 1px #e9fff1c7, inset 0 2px 2px #fff9df80, inset 0 -3px 2px #4b7f7880,0 3px 5px #291a2560;
+ pointer-events:none;
+}
+.practice-glass::before{
+ content:"";position:absolute;inset:3px;border-radius:inherit;pointer-events:none;
+ background:
+  linear-gradient(113deg,transparent 0%,transparent 7%,#fff9e73b 7.5%,#fff9e718 8.2%,transparent 9%,transparent 92%,#d8f9ff22 93%,transparent 94%),
+  radial-gradient(ellipse at 96% 3%,#fff8d947,transparent 13%),
+  radial-gradient(ellipse at 4% 96%,#d7f7fb30,transparent 11%);
+}
+/* Thin bound inner gasket: cloth piping with small irregular stitch impressions.
+   It overlaps the glass by a few pixels, just like the reference photograph. */
+.tablet-inner-binding{
+ position:absolute;pointer-events:none;z-index:0;
+ inset:calc(var(--tablet-top) - 5px) calc(var(--tablet-side) - 4px) calc(var(--tablet-bottom) - 5px);
+ border:5px solid #86b1bb;
+ border-top-color:#b4d4d9;
+ border-left-color:#a5c9cf;
+ border-radius:18px 16px 20px 17px;
+ box-shadow:0 0 0 1px #5b6e68,0 0 0 3px #a8787d, inset 0 2px 2px #304c506e,0 2px 3px #48303888;
+}
+.tablet-inner-binding::after{
+ content:"";position:absolute;inset:-4px;border:1px dashed #f7d3c6;border-radius:inherit;
+}
+main > :not(.practice-mosaic):not(.practice-glass):not(.tablet-binding):not(.tablet-inner-binding){position:relative;z-index:1}
+main > .practice-glass{position:absolute;z-index:-2}
+main > .tablet-inner-binding{position:absolute;z-index:0}
+/* Frizz is intentionally outside the support rectangle. Keep a safe page gutter. */
+.tablet-binding{overflow:visible;border-radius:inherit}
+.tablet-band{overflow:visible;border-radius:inherit}
+.tablet-top .tablet-feature{height:112%;max-width:76%;transform:translateY(-6%);mask-image:linear-gradient(to right,transparent,#000 7%,#000 93%,transparent)}
+.tablet-top .tablet-corner{height:110%;max-width:26%;top:-8%}
+.tablet-top .tablet-corner-left{left:-8px;mask-image:linear-gradient(to right,transparent,#000 8%,#000 86%,transparent)}
+.tablet-top .tablet-corner-right{right:-8px;mask-image:linear-gradient(to left,transparent,#000 8%,#000 86%,transparent)}
+.tablet-bottom .tablet-corner{height:113%;max-width:26%;top:0}
+.tablet-bottom .tablet-corner-left{left:-8px;mask-image:linear-gradient(to right,transparent,#000 8%,#000 87%,transparent)}
+.tablet-bottom .tablet-corner-right{right:-8px;mask-image:linear-gradient(to left,transparent,#000 8%,#000 87%,transparent)}
+.tablet-side{border-radius:8px}
+.tablet-left{box-shadow:inset -2px 0 3px #6b354b55,2px 1px 4px #532a3e65}
+.tablet-right{box-shadow:inset 2px 0 3px #6b354b55,-2px 1px 4px #532a3e65}
+/* The real learning card rests above the glass, with small contact shadows. */
+main .art:not(.good):not(.bad){box-shadow:0 3px 0 #d5ad87,0 7px 0 #795239,0 11px 12px #452f3f80,2px 3px 5px #2a222966}
+@media(max-width:600px){
+ main{width:calc(100% - 24px);margin:18px auto 30px;--tablet-side:clamp(19px,5vw,30px);--tablet-top:clamp(62px,16vw,90px);--tablet-bottom:clamp(40px,10vw,60px)}
+ .practice-glass{border-width:3px;border-radius:11px}
+ .tablet-inner-binding{border-width:3px;border-radius:12px}
+ .tablet-top .tablet-corner-left,.tablet-bottom .tablet-corner-left{left:-4px}
+ .tablet-top .tablet-corner-right,.tablet-bottom .tablet-corner-right{right:-4px}
+}
+@media(forced-colors:active){
+ .practice-glass,.tablet-inner-binding,.tablet-binding{display:none}
+ main{width:calc(100% - 16px);border:1px solid CanvasText;padding:24px 16px}
 }

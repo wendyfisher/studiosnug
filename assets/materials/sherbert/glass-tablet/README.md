@@ -1,0 +1,4 @@
+# Cannot Bite Because Tablet — glass edition
+Nine WebP crops from the owner-selected first glass tablet concept. Original first concept at 1536 x 1024; no illustrative coffee-card text or game controls baked into UI. The photographs retain the wicked face, rainbow frizz, curled horn, bat-wing detail, claws, and chunky felt binding.
+The existing bespoke full-bleed mosaic remains the backing. A static CSS glass plane (bevel, fine highlights and tinted edge) lies above it and under an overlapping cloth inner binding, the photo frame, and all live learning controls. Decoration is aria-hidden, pointer-transparent, and disabled in forced colours. Frame overflow is visible with responsive outer gutters; photo features retain aspect ratio. The glass effect is illustrative CSS, not real optical ray tracing. Existing audio and gameplay scripts unchanged.
+The nine cropped files total 432968 bytes. Older frame assets are retained.
