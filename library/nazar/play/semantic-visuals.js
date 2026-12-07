@@ -39,19 +39,19 @@ class ConceptVisualMapper{
  }
 }
 class CardCompositor{
- constructor(canvas,{cacheSize=12}={}){this.canvas=canvas;this.c=canvas.getContext('2d');this.cache=new Map();this.limit=Math.max(0,Math.min(24,cacheSize|0));this.metrics={ms:0,cached:false};this.style='woodland-chibi-v1';}
+ constructor(canvas,{cacheSize=12}={}){this.canvas=canvas;this.c=canvas.getContext('2d');this.cache=new Map();this.limit=Math.max(0,Math.min(24,cacheSize|0));this.metrics={ms:0,cached:false};this.style=WOODLAND_VERSION;}
  render(blueprint,{cache=true,grayscale=false}={}){
   if(!blueprint?.tier)return false;
   const start=performance.now(),c=this.c,w=this.canvas.width,h=this.canvas.height,key=JSON.stringify([w,h,blueprint,grayscale]);
   const stamp=typeof WOODLAND_VERSION!=='undefined'?WOODLAND_VERSION:(typeof workshopTile==='function'?workshopTile('paper'):null);if(stamp!==this.stamp){this.cache.clear();this.stamp=stamp;}
   const hit=cache&&this.cache.get(key);
-  if(hit){c.clearRect(0,0,w,h);c.drawImage(hit,0,0);this.cache.delete(key);this.cache.set(key,hit);this.metrics={ms:performance.now()-start,cached:true};return true;}
+  if(hit){c.clearRect(0,0,w,h);c.drawImage(hit,0,0);this.cache.delete(key);this.cache.set(key,hit);this.metrics={ms:performance.now()-start,cached:true};this.canvas.dataset.artStyle=this.style;return true;}
   const tile=cache&&this.limit?document.createElement('canvas'):null;if(tile){tile.width=w;tile.height=h;}
   const target=tile?tile.getContext('2d'):c,previous=ctx,previousMode=typeof woodlandMode!=='undefined'?woodlandMode:false;ctx=target;target.save();
   try{if(typeof woodlandMode!=='undefined')woodlandMode=true;target.setTransform(w/1200,0,0,h/510,0,0);this.paint(blueprint);}finally{target.restore();ctx=previous;if(typeof woodlandMode!=='undefined')woodlandMode=previousMode;}
   if(grayscale){const im=target.getImageData(0,0,w,h),a=im.data;for(let i=0;i<a.length;i+=4){const v=Math.round(.2126*a[i]+.7152*a[i+1]+.0722*a[i+2]);a[i]=a[i+1]=a[i+2]=v;}target.putImageData(im,0,0);}
   if(tile){c.clearRect(0,0,w,h);c.drawImage(tile,0,0);this.cache.set(key,tile);while(this.cache.size>this.limit)this.cache.delete(this.cache.keys().next().value);}
-  this.metrics={ms:performance.now()-start,cached:false};return true;
+  this.metrics={ms:performance.now()-start,cached:false};this.canvas.dataset.artStyle=this.style;return true;
  }
  paint(b){
   const c=ctx,p=moods[b.lighting]||moods.study,ink=p[2],accent='#be343f';
@@ -64,8 +64,8 @@ class CardCompositor{
   const line=(d,col=ink,w=8)=>path(d,null,col,w),arm=d=>line(d,ink,16);
   const eye=(x,y,dir)=>{oval(x,y,12,10,'#f9e9d1');oval(x+dir*5,y,5,6,ink);};
   if(b.action==='object'){
-   const n=b.quantity||1,s=n===1?(['apple','cup','bowl','book','ball','swatch'].includes(b.prop)?2.35:1.85):n===2?1.55:n===3?1.24:1.05,step=n===2?310:245;
-   for(let i=0;i<n;i++){const x=600+(i-(n-1)/2)*step;shadow(x,407,110*s);prop(b.prop,x,255,s,0,b.tint||craftTints[b.color]||wwDefault[b.prop]||'#a85c43');}
+   const n=b.quantity||1,s=n===1?(['apple','cup','bowl','book','ball','swatch','milk','key'].includes(b.prop)?2.05:1.85):n===2?1.55:n===3?1.24:1.05,step=n===2?310:245;
+   for(let i=0;i<n;i++){const x=600+(i-(n-1)/2)*step;shadow(x,434,110*s);prop(b.prop,x,260,s,0,b.tint||craftTints[b.color]||wwDefault[b.prop]||'#a85c43');}
   }else if(b.action==='jump-over'){
    shadow(600,434,300);prop('cup',600,370,1.10,0,accent);actorAt(b.actor,600,180,1.19,-.23);line('M345 320Q430 75 550 75 M650 75Q780 78 855 305','#996c55');line('M827 278L855 305L863 264');
   }else if(b.action==='share'){

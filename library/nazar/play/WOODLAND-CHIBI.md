@@ -22,3 +22,6 @@ Approved direction: smooth, rich, vivid cartoon vector art. The handmade photore
 
 ## Acceptance gates
 All current curriculum IDs render without throwing. Exact quantities and requested colors retain their meaning; same blueprint deterministic; cache bounded; no extra per-card requests. Browser tests assert that practice actually uses the renderer, gallery draws 37 cards, representative pixels differ across contrast cards, grayscale preserves opaque silhouettes, and live sources match GitHub. Manual recognition with real learners at 1–2 seconds is separate from engineering QA. Do not claim perceptual accuracy, arbitrary grammar support, or photo-identical reproduction from automated smoke tests.
+
+## V2 correction
+V1's biggest weakness was that the opening bowl/cup/milk designs were too close to the old silhouettes. V2 explicitly redraws them with larger porcelain silhouettes, smooth enamel highlights, a botanical crest, stronger outlines, a saturated milk carton and a clear illustrated vine frame; upgrades eye highlights and version-pins all rendering assets in the HTML. Explicit instructional colors remain authoritative. The frame is consistent across cards and contains no text. Actual visual recognition and art fidelity still require human review.

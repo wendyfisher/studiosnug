@@ -23,8 +23,15 @@ with sync_playwright() as p:
     expect(page.locator("#action")).to_have_text("Begin practice")
     page.locator("#action").click()
     expect(page.locator(".choice").first).to_be_enabled()
-    assert page.evaluate("semanticCardRenderer instanceof CardCompositor && semanticCardRenderer.style === 'woodland-chibi-v1' && semanticCardRenderer.metrics.ms >= 0"),"Live practice must actually invoke the new compositor"
+    assert page.evaluate("semanticCardRenderer instanceof CardCompositor && semanticCardRenderer.style === 'woodland-chibi-v2' && semanticCardRenderer.metrics.ms >= 0"),"Live practice must actually invoke the new compositor"
+    assert page.evaluate("document.querySelector('#canvas').dataset.artStyle==='woodland-chibi-v2'")
     assert page.evaluate("semanticCardRenderer.cache.size > 0"),"Live practice must cache the new rendered card"
+    assert page.evaluate("""() => {
+      const canvas=document.querySelector('#canvas'),c=canvas.getContext('2d');
+      // A real v2 frame is drawn at y=14, not merely a version string.
+      const pixels=c.getImageData(300,10,1,10).data;
+      return Array.from({length:10},(_,i)=>pixels[4*i]<115 && pixels[4*i+1]<100 && pixels[4*i+2]<90).some(Boolean);
+    }"""),"V2 ink frame must actually be visible on the live card"
     side=page.evaluate("round.side")
     assert page.evaluate("Array.from(document.querySelectorAll('.sibling-puppet')).every(i=>i.complete && i.naturalWidth>0)"),"Both selected photographic sprites must load"
     expect(page.locator(".sibling-yarn")).to_be_visible()
