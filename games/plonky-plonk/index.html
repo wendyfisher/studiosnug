@@ -1169,7 +1169,39 @@ const staplerScore=(()=>{
  const score={name,title:name,bpm,key:'D minor',genre:'Industrial dance',bars,mix,pauses,parts,index,chart:chart.sort((a,b)=>a.bar-b.bar||a.step-b.step||a.expectedKey.localeCompare(b.expectedKey))};score.kickSteps=bars.map((_,i)=>score.chart.filter(n=>n.bar===i+1&&n.voice===kick).map(n=>n.step));score.steps=bars.map(events=>Array.from({length:16},(_,step)=>events.filter(e=>Math.floor(e.beat*4)===step)));return score;
 })();
 
-const newDanceScores=[pumpkinAcidScore,cardiganScore,evidenceScore,staplerScore];
+
+/* Song 20 — All the Soft Things Are Fugitive. Original liquid drum and bass, 174 BPM. */
+const fugitiveScore=(()=>{
+ const name='All the Soft Things Are Fugitive',bpm=174,index=19,bars=[],mix=[],chart=[],pauses=[],parts=[];
+ const form=[['A Very Small Escape',16],['Running With the Blanket',24],['Breakdown: Beneath the Floorboards',8],['Drop I: Soft Things in Motion',24],['The Moonlit Pursuit',16],['Breakdown: Nobody Is Looking',16],['The Last Unlocked Door',8],['CLIMAX: All the Soft Things Are Free',32],['A Place to Curl Up',8]];
+ const harmony=[[42,[57,61,64,68]],[38,[54,57,61,64]],[45,[56,59,61,64]],[40,[56,59,61,66]],[47,[57,62,66,69]],[49,[56,59,62,65]]];
+ const bass=[[[0,0,.72],[4,12,.28],[7,7,.42],[10,0,.67],[14,12,.36]],[[0,0,.65],[3,7,.24],[6,12,.44],[10,0,.70],[14,7,.35]],[[0,0,.8],[5,7,.32],[8,12,.65],[12,0,.43],[15,7,.18]],[[0,0,.66],[4,12,.42],[7,7,.32],[10,0,.65],[14,11,.32]]];
+ const hook=[[[0,73,.9],[5,76,.55],[8,78,.82],[13,76,.58]],[[0,73,.70],[4,69,.65],[8,71,.80],[13,69,.60]],[[0,73,.65],[4,76,.63],[8,81,1.08],[14,78,.32]],[[0,76,.77],[5,73,.48],[8,71,.65],[12,68,.82]]];
+ const answer=[[[2,81,.32],[7,80,.3],[11,76,.55]],[[2,78,.32],[7,76,.3],[12,73,.55]],[[2,81,.32],[7,83,.3],[11,85,.55]],[[2,80,.32],[7,76,.3],[11,73,.55]]];
+ let start=0;for(const [section,len] of form){parts.push({section,start:start+1,bars:len});start+=len;}
+ for(let b=0;b<152;b++){
+ const intro=b<16,brk=b>=40&&b<48||b>=88&&b<104,build=b>=104&&b<112,peak=b>=112&&b<144,out=b>=144,full=b>=16&&b<40||b>=48&&b<88||peak,p=b%4;
+ const pause=[47,103,111].includes(b),limit=pause?12:16,events=[];if(pause)pauses.push(b);
+ const add=(st,n,d,v,voice,extra={})=>{if(st<0||st>=limit||d<=0||v<=0)return;events.push({beat:st/4,note:n,dur:Math.min(d,(limit-st)/4),velocity:v,voice,...extra});};
+ const put=(st,voice,expectedKey,isAccent=false,isGhost=false)=>{if(st<limit)chart.push({bar:b+1,step:st,voice,expectedKey,isAccent,isGhost});};
+ const h=(peak?[2,3,0,1]:b>=88&&b<104?[1,2,4,0]:build?[4,1,3,5]:[0,1,2,3])[p],[root,tones]=harmony[h];
+ const ks=full?(p===3?[0,6,10,15]:p===1?[0,7,10]:[0,10]):intro?(b<8?[]:b<12?[0]:[0,10]):build?(b<108?[0]:[0,10]):out?(b<148?[0,10]:[]):[];
+ for(const st of ks)add(st,0,.32,peak?.96:full?.88:.64,'crimeKick');
+ if(ks.length){for(const st of [4,12])add(st,0,.32,full?.95:.67,'crimeLiquidSnare');for(const st of [2,6,10,14])add(st,0,.19,full?.45:.29,'crimeHat',{open:true,pan:.24});if(full||build&&b>=108){for(const st of [1,3,5,7,9,11,13,15])add(st,0,.10,st%4===3?.32:.17,'crimeHat',{pan:st%4===3?-.44:.32,swing:.08});for(const st of p===3?[3,7,11,15]:[3,9,15])add(st,0,.14,st===15?.30:.20,'crimeLiquidSnare',{pan:-.12,swing:.09});}}
+ if(full||intro&&b>=12||build&&b>=108||out&&b<148)for(const [i,[st,n,d]] of bass[p].entries()){add(st,root+n-12,d,i===0?.88:.74,'crimeLiquidBass',{cutoff:peak?1.3:1,pan:0});if(full&&i%2===0)add(st,root+n,d,.22,'crimeBass',{house:true,cutoff:.47+.12*Math.sin(b*.53),duck:ks.includes(st)});}
+ if(!out||b<151)for(const [i,n] of tones.entries()){add(0,n,3.68,peak?.46:brk?.52:.34,'crimeHouseChoir',{pan:(i-1.5)*.28});if(peak||brk&&b>=96)add(0,n+12,3.6,peak?.23:.18,'crimeHouseChoir',{pan:(1.5-i)*.24});}
+ if(!out||b<150)for(const [i,st] of (brk?[0,8]:[1,6,11,14]).entries()){if(intro&&b<8&&i%2)continue;for(const [j,n] of tones.entries())add(st,n+(j===3?12:0),brk?.85:i%2?.24:.44,(peak?.51:full?.44:.34)*(j===0?1:.75),'crimeTruffleKeys',{cutoff:peak?1.18:brk?.7:.92,pan:(j-1.5)*.22,swing:st%2?.08:0});}
+ if(b>=8&&b<40||b>=48&&b<88||b>=96&&b<144||out&&b<150)for(const [i,[st,n,d]] of hook[p].entries()){if((b<16||brk||build&&b<108)&&i%2)continue;add(st,n,d,peak?.85:full?.69:.48,'crimeHouseLead',{cutoff:peak?1.22:full?.92:.7,wide:peak?1:.56,scoop:i===0?.32:0});if(peak&&b>=128)add(st,n-12,d,.34,'crimeHouseLead',{cutoff:.86,wide:.8,pan:-.26});}
+ if(b>=56&&b<88||peak)for(const [i,[st,n,d]] of answer[p].entries())add(st,n,d,peak?.39:.26,'crimeHousePluck',{cutoff:peak?1.2:.85,pan:i%2?.6:-.58});
+ if(build||[15,39,46,47,71,87,102,103,143].includes(b)){add(0,root,3.65,.26+(b%8)*.04,'crimeSweep',{cutoff:.55+(b%8)*.13});if(build&&b>=108||b===47||b===103)for(let st=8;st<limit;st+=b===111?1:2)add(st,0,.11,.24+(b%4)*.08,'crimeLiquidSnare');}
+ if(!pause){if(ks.length){for(const st of ks)put(st,kick,K,st===0);for(const st of [4,12])put(st,snare,F,true);if(full||build&&b>=108)for(const st of (p%2?[2,6,14]:[2,6,10,14]))put(st,hat,J,false,st===14);}else if(brk&&b%4===2)put(0,kick,K,true);}
+ const intensity=peak?1.03:full?.86:brk?.36:build?.43+(b-104)*.075:out?Math.max(.12,.73-(b-144)*.085):.28+b*.032;
+ bars.push(events.sort((a,b)=>a.beat-b.beat));mix.push({section:parts.find(x=>b+1>=x.start&&b+1<x.start+x.bars).section,chord:['F#m9','Dmaj9','Amaj9','E6/9','Bm7','C#7b9'][h],intensity,phrase:[intensity*.94,pause?.08:intensity],wide:peak?1:brk?.88:.67,delay:brk?.34:peak?.16:.12});
+ }
+ const score={name,title:name,bpm,key:'F-sharp minor → A major',genre:'Liquid drum and bass',bars,mix,pauses,parts,index,chart:chart.sort((a,b)=>a.bar-b.bar||a.step-b.step||a.expectedKey.localeCompare(b.expectedKey))};score.kickSteps=bars.map((_,i)=>score.chart.filter(n=>n.bar===i+1&&n.voice===kick).map(n=>n.step));score.steps=bars.map(events=>Array.from({length:16},(_,step)=>events.filter(e=>Math.floor(e.beat*4)===step)));return score;
+})();
+
+const newDanceScores=[pumpkinAcidScore,cardiganScore,evidenceScore,staplerScore,fugitiveScore];
 SONGBOOK.push(...newDanceScores.map(score=>({name:score.name,bpm:score.bpm})));
 
 const levels=SONGBOOK.map((song,i)=>{
@@ -2356,6 +2388,11 @@ function buildCrimeAudio(ctx,score){
    layer='lead';const f=hz(e.note),lp=filter('lowpass',1600,2.1),bp=filter('bandpass',Math.min(2400,f*3.5),2.4),drive=ctx.createGain(),shape=ctx.createWaveShaper(),trim=ctx.createGain();all.push(drive,shape,trim);drive.gain.value=2.1;shape.curve=sat;trim.gain.value=.62;
    const cut=bound((e.cutoff||1)*2200,500,4200);lp.frequency.setValueAtTime(cut*.44,t);lp.frequency.exponentialRampToValueAtTime(cut,t+Math.min(.025,d*.4));lp.frequency.exponentialRampToValueAtTime(cut*.48,t+d);
    const width=e.wide||.5;blend(osc('sawtooth',f,-10*width),.40,lp);blend(osc('square',f,9*width),.22,lp);blend(osc('triangle',f*2.013),.30,bp);bp.connect(lp);lp.connect(drive).connect(shape).connect(trim).connect(amp);peak=.23*v;attack=.008;decay=.08;sustain=.56;release=.075;
+
+  }else if(kind==='crimeLiquidBass'){
+   layer='sub';const f=hz(e.note),lp=filter('lowpass',Math.min(950,f*7),.75),o=osc('sine',f);o.connect(lp);blend(osc('triangle',f),.19,lp);blend(osc('sine',f*2),.10,lp);lp.connect(amp);peak=.31*v;attack=.009;decay=.07;sustain=.82;release=.045;
+  }else if(kind==='crimeLiquidSnare'){
+   layer='percussion';const body=osc('triangle',192),click=filter('bandpass',2600,1.1),air=filter('highpass',5800,.7);body.frequency.exponentialRampToValueAtTime(135,t+.045);blend(body,.29,amp);blend(noise(),.72,click);blend(noise(),.18,air);click.connect(amp);air.connect(amp);peak=.25*v;attack=.002;decay=.035;sustain=.055;release=.04;
   }else if(kind==='crimeAcid'){
    layer='bass';const f=hz(e.note),lp=filter('lowpass',650,e.accent?7.0:5.2),drive=ctx.createGain(),shape=ctx.createWaveShaper(),trim=ctx.createGain();all.push(drive,shape,trim);drive.gain.value=2.7;shape.curve=sat;trim.gain.value=.57;
    const cut=bound((e.cutoff||1)*(e.accent?2800:1650),320,4500);
