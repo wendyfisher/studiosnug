@@ -348,21 +348,61 @@ main > section.panel .feedback #beat{color:#decce9;text-shadow:0 1px 1px #21182b
 @media(forced-colors:active){main > section.panel .feedback #judge{color:CanvasText!important;-webkit-text-stroke:0;text-shadow:none}main > section.panel .feedback #judge::before{display:none}main > section.panel .feedback #beat{color:CanvasText;text-shadow:none}}
 
 /* Approved module 11 — Wicked Monster Mouth, no fangs.
-   A little headroom for eyes; keep the complete canvas and timing zone unobstructed. */
-main > section.panel .wicked-mouth-apparatus{position:relative;padding-top:58px;isolation:isolate}
-main > section.panel .wicked-mouth-face{display:block;position:absolute;top:0;left:50%;transform:translateX(-50%);width:min(300px,92%);height:64px;pointer-events:none;z-index:0;overflow:visible}
+   Owner correction: continuous sculpted body around the entire music scroll.
+   Reserve a visible clay rim OUTSIDE the unchanged canvas drawing surface. */
+main > section.panel .wicked-mouth-apparatus{
+  position:relative;isolation:isolate;overflow:visible;
+  padding:78px clamp(14px,2.1vw,27px) 24px;
+  margin:5px 0 0;
+  border-radius:48% 42% 7% 9% / 15% 17% 8% 7%;
+  background:
+    radial-gradient(ellipse 13% 16% at 7% 24%,#d8add344,transparent 90%),
+    radial-gradient(ellipse 10% 15% at 94% 77%,#e0b7d73b,transparent 95%),
+    radial-gradient(ellipse 45% 27% at 48% 2%,#c6a0c8,transparent 100%),
+    radial-gradient(ellipse 65% 22% at 50% 100%,#b58bbb,transparent 100%),
+    linear-gradient(165deg,#a37aa9,#94699c 49%,#79577f 100%);
+  box-shadow:0 0 0 3px #302331,0 5px 0 3px #302331,
+    inset 0 4px 5px #e4c1de7a,inset 0 -7px 9px #52395788;
+}
+main > section.panel .wicked-mouth-apparatus::before{
+  content:"";position:absolute;inset:67px 5px 8px;z-index:0;pointer-events:none;
+  border-radius:23px 31px 29px 22px / 25px 22px 30px 25px;
+  background:linear-gradient(164deg,#67466c,#4b314f 58%,#614267);
+  box-shadow:0 0 0 2px #36263b,inset 0 3px 4px #c59bc35e,inset 0 -5px 8px #2e2035a0;
+}
+main > section.panel .wicked-mouth-apparatus::after{
+  content:"";position:absolute;inset:0;z-index:1;pointer-events:none;border-radius:inherit;
+  background:
+    radial-gradient(ellipse 8px 3px at 4% 42%,#eed0e258 0 60%,transparent 95%),
+    radial-gradient(ellipse 5px 3px at 3% 45%,#633e685c 0 60%,transparent 95%),
+    radial-gradient(ellipse 8px 3px at 96% 65%,#edd0e24b 0 60%,transparent 95%),
+    radial-gradient(ellipse 5px 3px at 97% 68%,#633e685c 0 60%,transparent 95%),
+    radial-gradient(ellipse 14px 3px at 37% 98%,#f1cce13c 0 60%,transparent 95%);
+}
+main > section.panel .wicked-mouth-face{
+  display:block;position:absolute;top:-5px;left:50%;transform:translateX(-50%);
+  width:min(360px,94%);height:80px;pointer-events:none;z-index:2;overflow:visible;
+}
 main > section.panel .wicked-mouth-apparatus > .track{
-  z-index:1;
-  border-color:#4a314d;
-  border-radius:13px 10px 15px 12px / 11px 14px 12px 15px;
-  box-shadow:0 0 0 2px #382a3d,0 0 0 5px #9d74a4,0 0 0 7px #5e4164,0 0 0 8px #302331,0 5px 0 8px #302331,0 8px 12px #211a2a70;
+  position:relative;z-index:3;margin:0;
+  border-color:#2b1d31;
+  border-radius:16px 20px 18px 21px / 17px 15px 20px 18px;
+  box-shadow:0 0 0 2px #2e2033,0 0 0 5px #76547c;
 }
 main > section.panel .wicked-mouth-apparatus > .track::after{border-color:#a5e0a5;box-shadow:inset 0 0 8px #a5e0a530}
 main > section.panel .wicked-mouth-pupils{transition:transform 180ms ease-out;transform:translate(0,0)}
 main > section.panel .wicked-mouth-apparatus:has(> .track.pulse) .wicked-mouth-pupils{transform:translate(0,-2px)}
-@media(max-width:480px){main > section.panel .wicked-mouth-apparatus{padding-top:49px}main > section.panel .wicked-mouth-face{height:55px;width:min(260px,90%)}}
+@media(max-width:480px){
+  main > section.panel .wicked-mouth-apparatus{padding:65px 13px 17px;border-radius:44% 40% 8% 9% / 12% 15% 7% 7%}
+  main > section.panel .wicked-mouth-apparatus::before{inset:56px 4px 5px}
+  main > section.panel .wicked-mouth-face{height:68px;width:min(300px,94%)}
+}
 @media(prefers-reduced-motion:reduce){main > section.panel .wicked-mouth-pupils{transition:none}main > section.panel .wicked-mouth-apparatus:has(> .track.pulse) .wicked-mouth-pupils{transform:none}}
-@media(forced-colors:active){main > section.panel .wicked-mouth-apparatus{padding-top:0}main > section.panel .wicked-mouth-face{display:none}main > section.panel .wicked-mouth-apparatus > .track{border-color:CanvasText;box-shadow:none}}
+@media(forced-colors:active){
+  main > section.panel .wicked-mouth-apparatus{padding:0;margin:0;background:Canvas;box-shadow:none}
+  main > section.panel .wicked-mouth-apparatus::before,main > section.panel .wicked-mouth-apparatus::after,main > section.panel .wicked-mouth-face{display:none}
+  main > section.panel .wicked-mouth-apparatus > .track{border-color:CanvasText;box-shadow:none}
+}
 
 /* Approved module 12 — Goblin Boiler Pistons.
    Preserve native buttons, text, original pad sizing and input handlers.
