@@ -135,19 +135,26 @@ kbd{background:#ba8852 var(--scrap-button) center/100% 100% no-repeat;color:#271
 }
 @media(forced-colors:active){.choice,.choice.good,.choice.bad,.brand,.action,.music-controls button,.sound,#timerMode,#pages button{background-image:none!important;box-shadow:none!important;color:ButtonText}.music-controls input[type=range]{appearance:auto;-webkit-appearance:auto}.choice.good{border:4px solid Highlight}.choice.bad{border:4px dashed CanvasText}body::before,main::after,#collection::after{display:none}}
 
-/* Snorfle the Sherbert — bespoke, nonrepeating picture-practice panel.
-   Keep the unique composition and static vignette beneath existing controls. */
+/* Snorfle the Sherbert — unshaded, full-bleed mosaic.
+   The overscan is clipped independently of the interactive foreground. */
 main{
- background-color:#80616b;
- background-image:
-   radial-gradient(ellipse at 50% 46%,transparent 16%,rgba(49,30,45,.12) 43%,rgba(41,25,39,.47) 72%,rgba(32,19,33,.82) 100%),
-   linear-gradient(to right,rgba(39,24,39,.48),transparent 18%,transparent 82%,rgba(39,24,39,.48)),
-   linear-gradient(to bottom,rgba(39,24,39,.48),transparent 19%,transparent 81%,rgba(39,24,39,.48)),
-   url('/assets/materials/sherbert/snorfle-sherbert-unique-panel.webp');
- background-size:100% 100%,100% 100%,100% 100%,cover;
- background-position:center,center,center,center;
- background-repeat:no-repeat,no-repeat,no-repeat,no-repeat;
- background-blend-mode:normal,normal,normal,normal;
+ isolation:isolate;
+ background-color:#e5c9bd;
+ background-image:none;
+}
+.practice-mosaic{
+ position:absolute;
+ inset:0;
+ z-index:-1;
+ overflow:hidden;
+ border-radius:inherit;
+ pointer-events:none;
+}
+.practice-mosaic::before{
+ content:"";
+ position:absolute;
+ inset:-16%;
+ background:url('/assets/materials/sherbert/snorfle-sherbert-unique-panel.webp') center/cover no-repeat;
 }
 /* Quiet, opaque fabric behind live text only: no text on busy ceramic.
    No changes to control positions, font sizes, or semantic artwork. */
@@ -162,12 +169,9 @@ main .prompt,main #ingredients{width:fit-content;max-width:100%}
 main #intro strong{color:#fff2d8}
 main #easier:disabled{opacity:1;color:#d6c4b9}
 main #saveWarning{color:#ffd7b9}
-/* Preserve aspect ratio on narrow or tall layouts; crop, never tile or stretch. */
-@media(max-width:600px){
- main{background-position:center,center,center,48% center}
-}
 @media(forced-colors:active){
  main{background-image:none;background-color:Canvas}
+ .practice-mosaic{display:none}
  main h1,main .prompt,main #ingredients,main #intro,main #intro strong,main .status,
  main #saveWarning,main #easier,main #restart{background-color:Canvas;color:CanvasText;box-shadow:none}
 }

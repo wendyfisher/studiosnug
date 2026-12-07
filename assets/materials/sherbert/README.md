@@ -8,3 +8,6 @@ The practice-panel mosaic is constant across levels; the outer room returns to i
 
 ## Bespoke panel revision
 The active practice background is now `snorfle-sherbert-unique-panel.webp` (1536 × 1024, 743042 bytes, WebP quality 90; Git blob e30efcaf695bef404be1ff2e63638a7364a01131; SHA-256 33f772f7e71f077bdb5831312482c1be6db2821ae2d63b717203adc54d7827a8). This is one authored composition, not a repeat or recolour of the original tile. CSS uses cover and no-repeat at every viewport size, preserving proportions; tall mobile layouts can crop peripheral artwork. Three existing vignette layers remain independently adjustable. No game, text, layout or audio logic changes. Earlier seamless material remains archived for future use and is no longer the practice background.
+
+## Full-bleed revision
+Remove all three vignette gradients from the active practice artwork. Render the unchanged WebP once on a clipped, noninteractive background layer with 16% overscan on every side and aspect-ratio-preserving cover sizing. This crops the image's original decorative perimeter even when the panel and image share the same aspect ratio. The room, card layout, existing text contrast patches, learning logic and music remain unchanged. Forced-colour mode hides the decorative layer.
