@@ -1,0 +1,2219 @@
+{
+  "version": "starter-0.1",
+  "status": "candidate assets; pending owner art review and anatomical calibration",
+  "coordinateConvention": "normalized top-left origin, x right, y down, including transparent padding",
+  "familyNotes": {
+    "lanky": "gray-plum long-pile furry and patched torso variants; elongated silhouettes",
+    "squat": "gray-plum compact and triangular-eared variations; share palette, not yet an independent rust palette"
+  },
+  "assets": [
+    {
+      "id": "lanky-head-round-001",
+      "category": "head",
+      "variant": "head-round",
+      "family": [
+        "lanky"
+      ],
+      "palette": "gray-plum",
+      "view": "front",
+      "lighting": "upper-left-soft (target; visually estimated)",
+      "file": "runtime/lanky-head-round-001.webp",
+      "master": "masters/lanky-head-round-001.png",
+      "width": 273,
+      "height": 265,
+      "bytes": 34388,
+      "pivot": [
+        0.5,
+        0.86
+      ],
+      "anchors": {
+        "leftEye": [
+          0.33,
+          0.4
+        ],
+        "rightEye": [
+          0.68,
+          0.4
+        ],
+        "nose": [
+          0.51,
+          0.55
+        ],
+        "mouth": [
+          0.52,
+          0.7
+        ],
+        "leftEar": [
+          0.13,
+          0.27
+        ],
+        "rightEar": [
+          0.86,
+          0.26
+        ],
+        "neck": [
+          0.5,
+          0.86
+        ],
+        "hair": [
+          0.5,
+          0.14
+        ]
+      },
+      "anchorStatus": "provisional; requires assembly calibration",
+      "approved": false,
+      "sourceAtlas": "source-atlases/lanky.png",
+      "sourceCell": [
+        0,
+        0
+      ],
+      "sourceBounds": [
+        0,
+        2,
+        261,
+        255
+      ],
+      "sourceTouchesBoundary": true,
+      "sha256": "f9793f9725b82aad92855b7bcbf5b236f0dd649d28881e8b9c9281cde37004d7",
+      "provenance": "Original AI-generated photographic-style component, extracted from transparent atlas",
+      "pack": "packs/lanky-body.json"
+    },
+    {
+      "id": "lanky-head-tapered-001",
+      "category": "head",
+      "variant": "head-tapered",
+      "family": [
+        "lanky"
+      ],
+      "palette": "gray-plum",
+      "view": "front",
+      "lighting": "upper-left-soft (target; visually estimated)",
+      "file": "runtime/lanky-head-tapered-001.webp",
+      "master": "masters/lanky-head-tapered-001.png",
+      "width": 291,
+      "height": 280,
+      "bytes": 35882,
+      "pivot": [
+        0.5,
+        0.86
+      ],
+      "anchors": {
+        "leftEye": [
+          0.33,
+          0.4
+        ],
+        "rightEye": [
+          0.68,
+          0.4
+        ],
+        "nose": [
+          0.51,
+          0.55
+        ],
+        "mouth": [
+          0.52,
+          0.7
+        ],
+        "leftEar": [
+          0.13,
+          0.27
+        ],
+        "rightEar": [
+          0.86,
+          0.26
+        ],
+        "neck": [
+          0.5,
+          0.86
+        ],
+        "hair": [
+          0.5,
+          0.14
+        ]
+      },
+      "anchorStatus": "provisional; requires assembly calibration",
+      "approved": false,
+      "sourceAtlas": "source-atlases/lanky.png",
+      "sourceCell": [
+        0,
+        1
+      ],
+      "sourceBounds": [
+        245,
+        0,
+        524,
+        268
+      ],
+      "sourceTouchesBoundary": true,
+      "sha256": "934338edab466c61006b031bd866b5ddbe6e4778b35d85ac7c1d2cc89f91ae51",
+      "provenance": "Original AI-generated photographic-style component, extracted from transparent atlas",
+      "pack": "packs/lanky-body.json"
+    },
+    {
+      "id": "lanky-torso-patched-001",
+      "category": "body",
+      "variant": "torso-patched",
+      "family": [
+        "lanky"
+      ],
+      "palette": "gray-plum",
+      "view": "front",
+      "lighting": "upper-left-soft (target; visually estimated)",
+      "file": "runtime/lanky-torso-patched-001.webp",
+      "master": "masters/lanky-torso-patched-001.png",
+      "width": 277,
+      "height": 272,
+      "bytes": 28848,
+      "pivot": [
+        0.5,
+        0.92
+      ],
+      "anchors": {
+        "neck": [
+          0.5,
+          0.12
+        ],
+        "leftShoulder": [
+          0.19,
+          0.29
+        ],
+        "rightShoulder": [
+          0.81,
+          0.29
+        ],
+        "leftHip": [
+          0.29,
+          0.82
+        ],
+        "rightHip": [
+          0.71,
+          0.82
+        ],
+        "repair": [
+          0.58,
+          0.63
+        ]
+      },
+      "anchorStatus": "provisional; requires assembly calibration",
+      "approved": false,
+      "sourceAtlas": "source-atlases/lanky.png",
+      "sourceCell": [
+        0,
+        2
+      ],
+      "sourceBounds": [
+        496,
+        8,
+        761,
+        268
+      ],
+      "sourceTouchesBoundary": false,
+      "sha256": "b0dd80f8b2986e5962de51af3c740a10e55a869d65ddc14c57218b4dd0794bb6",
+      "provenance": "Original AI-generated photographic-style component, extracted from transparent atlas",
+      "pack": "packs/lanky-body.json"
+    },
+    {
+      "id": "lanky-torso-furry-001",
+      "category": "body",
+      "variant": "torso-furry",
+      "family": [
+        "lanky"
+      ],
+      "palette": "gray-plum",
+      "view": "front",
+      "lighting": "upper-left-soft (target; visually estimated)",
+      "file": "runtime/lanky-torso-furry-001.webp",
+      "master": "masters/lanky-torso-furry-001.png",
+      "width": 283,
+      "height": 288,
+      "bytes": 34540,
+      "pivot": [
+        0.5,
+        0.92
+      ],
+      "anchors": {
+        "neck": [
+          0.5,
+          0.12
+        ],
+        "leftShoulder": [
+          0.19,
+          0.29
+        ],
+        "rightShoulder": [
+          0.81,
+          0.29
+        ],
+        "leftHip": [
+          0.29,
+          0.82
+        ],
+        "rightHip": [
+          0.71,
+          0.82
+        ],
+        "repair": [
+          0.58,
+          0.63
+        ]
+      },
+      "anchorStatus": "provisional; requires assembly calibration",
+      "approved": false,
+      "sourceAtlas": "source-atlases/lanky.png",
+      "sourceCell": [
+        0,
+        3
+      ],
+      "sourceBounds": [
+        748,
+        4,
+        1019,
+        280
+      ],
+      "sourceTouchesBoundary": false,
+      "sha256": "f3d1def622ed435e25d0409d7f74c95475fd9081ca5f3da99dd34d18c8cb5c60",
+      "provenance": "Original AI-generated photographic-style component, extracted from transparent atlas",
+      "pack": "packs/lanky-body.json"
+    },
+    {
+      "id": "lanky-ear-right-001",
+      "category": "ear",
+      "variant": "ear-right",
+      "family": [
+        "lanky"
+      ],
+      "palette": "gray-plum",
+      "view": "front",
+      "lighting": "upper-left-soft (target; visually estimated)",
+      "file": "runtime/lanky-ear-right-001.webp",
+      "master": "masters/lanky-ear-right-001.png",
+      "width": 258,
+      "height": 262,
+      "bytes": 24000,
+      "pivot": [
+        0.22,
+        0.81
+      ],
+      "anchors": {},
+      "anchorStatus": "provisional; requires assembly calibration",
+      "approved": false,
+      "sourceAtlas": "source-atlases/lanky.png",
+      "sourceCell": [
+        0,
+        4
+      ],
+      "sourceBounds": [
+        1002,
+        10,
+        1248,
+        260
+      ],
+      "sourceTouchesBoundary": false,
+      "sha256": "9947143e6b54ce5b4fb5fafff98b010b1940eea139555d2870ac3083aa5a867c",
+      "provenance": "Original AI-generated photographic-style component, extracted from transparent atlas",
+      "pack": "packs/lanky-body.json"
+    },
+    {
+      "id": "lanky-ear-left-001",
+      "category": "ear",
+      "variant": "ear-left",
+      "family": [
+        "lanky"
+      ],
+      "palette": "gray-plum",
+      "view": "front",
+      "lighting": "upper-left-soft (target; visually estimated)",
+      "file": "runtime/lanky-ear-left-001.webp",
+      "master": "masters/lanky-ear-left-001.png",
+      "width": 268,
+      "height": 267,
+      "bytes": 28064,
+      "pivot": [
+        0.74,
+        0.81
+      ],
+      "anchors": {},
+      "anchorStatus": "provisional; requires assembly calibration",
+      "approved": false,
+      "sourceAtlas": "source-atlases/lanky.png",
+      "sourceCell": [
+        1,
+        0
+      ],
+      "sourceBounds": [
+        0,
+        255,
+        256,
+        510
+      ],
+      "sourceTouchesBoundary": true,
+      "sha256": "6281a2e2e527a8f7f6ee9cbd08a4bd9c037ea26073a7cba5b6b751baf50cf2de",
+      "provenance": "Original AI-generated photographic-style component, extracted from transparent atlas",
+      "pack": "packs/lanky-body.json"
+    },
+    {
+      "id": "lanky-hair-tuft-001",
+      "category": "fur",
+      "variant": "hair-tuft",
+      "family": [
+        "lanky"
+      ],
+      "palette": "gray-plum",
+      "view": "front",
+      "lighting": "upper-left-soft (target; visually estimated)",
+      "file": "runtime/lanky-hair-tuft-001.webp",
+      "master": "masters/lanky-hair-tuft-001.png",
+      "width": 295,
+      "height": 284,
+      "bytes": 46538,
+      "pivot": [
+        0.5,
+        0.2
+      ],
+      "anchors": {},
+      "anchorStatus": "provisional; requires assembly calibration",
+      "approved": false,
+      "sourceAtlas": "source-atlases/lanky.png",
+      "sourceCell": [
+        1,
+        1
+      ],
+      "sourceBounds": [
+        232,
+        258,
+        515,
+        530
+      ],
+      "sourceTouchesBoundary": false,
+      "sha256": "3a229da67a6491a6152118b34e36c671f7e03cb4ea398704e5904915159b50d9",
+      "provenance": "Original AI-generated photographic-style component, extracted from transparent atlas",
+      "pack": "packs/lanky-body.json"
+    },
+    {
+      "id": "lanky-glass-eye-001",
+      "category": "eye",
+      "variant": "glass-eye",
+      "family": [
+        "lanky"
+      ],
+      "palette": "gray-plum",
+      "view": "front",
+      "lighting": "upper-left-soft (target; visually estimated)",
+      "file": "runtime/lanky-glass-eye-001.webp",
+      "master": "masters/lanky-glass-eye-001.png",
+      "width": 238,
+      "height": 239,
+      "bytes": 16602,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "anchors": {},
+      "anchorStatus": "provisional; requires assembly calibration",
+      "approved": false,
+      "sourceAtlas": "source-atlases/lanky.png",
+      "sourceCell": [
+        1,
+        2
+      ],
+      "sourceBounds": [
+        509,
+        276,
+        735,
+        503
+      ],
+      "sourceTouchesBoundary": false,
+      "sha256": "e2091c9af6c71d69394c7eeb3f90c132de393770fbb14a7fa4a2ff76431dc0f9",
+      "provenance": "Original AI-generated photographic-style component, extracted from transparent atlas",
+      "pack": "packs/lanky-face.json"
+    },
+    {
+      "id": "lanky-button-eye-001",
+      "category": "eye",
+      "variant": "button-eye",
+      "family": [
+        "lanky"
+      ],
+      "palette": "gray-plum",
+      "view": "front",
+      "lighting": "upper-left-soft (target; visually estimated)",
+      "file": "runtime/lanky-button-eye-001.webp",
+      "master": "masters/lanky-button-eye-001.png",
+      "width": 262,
+      "height": 262,
+      "bytes": 21204,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "anchors": {},
+      "anchorStatus": "provisional; requires assembly calibration",
+      "approved": false,
+      "sourceAtlas": "source-atlases/lanky.png",
+      "sourceCell": [
+        1,
+        3
+      ],
+      "sourceBounds": [
+        751,
+        264,
+        1001,
+        514
+      ],
+      "sourceTouchesBoundary": false,
+      "sha256": "90eb0f02f36c20674a536d3cec313d80b59a6f8ff90e8d6ed72d458384ad2fd3",
+      "provenance": "Original AI-generated photographic-style component, extracted from transparent atlas",
+      "pack": "packs/lanky-face.json"
+    },
+    {
+      "id": "lanky-drooping-eye-001",
+      "category": "eye",
+      "variant": "drooping-eye",
+      "family": [
+        "lanky"
+      ],
+      "palette": "gray-plum",
+      "view": "front",
+      "lighting": "upper-left-soft (target; visually estimated)",
+      "file": "runtime/lanky-drooping-eye-001.webp",
+      "master": "masters/lanky-drooping-eye-001.png",
+      "width": 272,
+      "height": 206,
+      "bytes": 17998,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "anchors": {},
+      "anchorStatus": "provisional; requires assembly calibration",
+      "approved": false,
+      "sourceAtlas": "source-atlases/lanky.png",
+      "sourceCell": [
+        1,
+        4
+      ],
+      "sourceBounds": [
+        994,
+        277,
+        1254,
+        471
+      ],
+      "sourceTouchesBoundary": true,
+      "sha256": "b875939809d3996c9b4acc0f81a232f79958f605817697f00e7e2ec17091c44a",
+      "provenance": "Original AI-generated photographic-style component, extracted from transparent atlas",
+      "pack": "packs/lanky-face.json"
+    },
+    {
+      "id": "lanky-eye-socket-001",
+      "category": "eyelid",
+      "variant": "eye-socket",
+      "family": [
+        "lanky"
+      ],
+      "palette": "gray-plum",
+      "view": "front",
+      "lighting": "upper-left-soft (target; visually estimated)",
+      "file": "runtime/lanky-eye-socket-001.webp",
+      "master": "masters/lanky-eye-socket-001.png",
+      "width": 267,
+      "height": 257,
+      "bytes": 24850,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "anchors": {},
+      "anchorStatus": "provisional; requires assembly calibration",
+      "approved": false,
+      "sourceAtlas": "source-atlases/lanky.png",
+      "sourceCell": [
+        2,
+        0
+      ],
+      "sourceBounds": [
+        3,
+        502,
+        258,
+        747
+      ],
+      "sourceTouchesBoundary": false,
+      "sha256": "19da7e18ee4156439ba5257406a2d205e5cf3b43410bc3039849791f07d5c909",
+      "provenance": "Original AI-generated photographic-style component, extracted from transparent atlas",
+      "pack": "packs/lanky-face.json"
+    },
+    {
+      "id": "lanky-brow-001",
+      "category": "brow",
+      "variant": "brow",
+      "family": [
+        "lanky"
+      ],
+      "palette": "gray-plum",
+      "view": "front",
+      "lighting": "upper-left-soft (target; visually estimated)",
+      "file": "runtime/lanky-brow-001.webp",
+      "master": "masters/lanky-brow-001.png",
+      "width": 295,
+      "height": 237,
+      "bytes": 27822,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "anchors": {},
+      "anchorStatus": "provisional; requires assembly calibration",
+      "approved": false,
+      "sourceAtlas": "source-atlases/lanky.png",
+      "sourceCell": [
+        2,
+        1
+      ],
+      "sourceBounds": [
+        238,
+        521,
+        521,
+        746
+      ],
+      "sourceTouchesBoundary": false,
+      "sha256": "cf1a2a49e19ba9876ae529c1ef09dc5702c9630fb1ff5e1b7301550994b3ff8f",
+      "provenance": "Original AI-generated photographic-style component, extracted from transparent atlas",
+      "pack": "packs/lanky-face.json"
+    },
+    {
+      "id": "lanky-nose-001",
+      "category": "nose",
+      "variant": "nose",
+      "family": [
+        "lanky"
+      ],
+      "palette": "gray-plum",
+      "view": "front",
+      "lighting": "upper-left-soft (target; visually estimated)",
+      "file": "runtime/lanky-nose-001.webp",
+      "master": "masters/lanky-nose-001.png",
+      "width": 236,
+      "height": 254,
+      "bytes": 21388,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "anchors": {},
+      "anchorStatus": "provisional; requires assembly calibration",
+      "approved": false,
+      "sourceAtlas": "source-atlases/lanky.png",
+      "sourceCell": [
+        2,
+        2
+      ],
+      "sourceBounds": [
+        512,
+        505,
+        736,
+        747
+      ],
+      "sourceTouchesBoundary": false,
+      "sha256": "09f4cf8522f2b67bfd64b1979107a3ab9be353f5a6cf74967e55d52bd8b3eb61",
+      "provenance": "Original AI-generated photographic-style component, extracted from transparent atlas",
+      "pack": "packs/lanky-face.json"
+    },
+    {
+      "id": "lanky-mouth-open-001",
+      "category": "mouth",
+      "variant": "mouth-open",
+      "family": [
+        "lanky"
+      ],
+      "palette": "gray-plum",
+      "view": "front",
+      "lighting": "upper-left-soft (target; visually estimated)",
+      "file": "runtime/lanky-mouth-open-001.webp",
+      "master": "masters/lanky-mouth-open-001.png",
+      "width": 276,
+      "height": 243,
+      "bytes": 21778,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "anchors": {
+        "leftFang": [
+          0.29,
+          0.24
+        ],
+        "rightFang": [
+          0.71,
+          0.24
+        ],
+        "tongue": [
+          0.49,
+          0.56
+        ]
+      },
+      "anchorStatus": "provisional; requires assembly calibration",
+      "approved": false,
+      "sourceAtlas": "source-atlases/lanky.png",
+      "sourceCell": [
+        2,
+        3
+      ],
+      "sourceBounds": [
+        746,
+        506,
+        1010,
+        737
+      ],
+      "sourceTouchesBoundary": false,
+      "sha256": "05a14a3e69697fd275503fe1ca120967440fa4cf747e95ebccb0b85af7861495",
+      "provenance": "Original AI-generated photographic-style component, extracted from transparent atlas",
+      "pack": "packs/lanky-face.json"
+    },
+    {
+      "id": "lanky-mouth-closed-001",
+      "category": "mouth",
+      "variant": "mouth-closed",
+      "family": [
+        "lanky"
+      ],
+      "palette": "gray-plum",
+      "view": "front",
+      "lighting": "upper-left-soft (target; visually estimated)",
+      "file": "runtime/lanky-mouth-closed-001.webp",
+      "master": "masters/lanky-mouth-closed-001.png",
+      "width": 268,
+      "height": 170,
+      "bytes": 16310,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "anchors": {
+        "leftFang": [
+          0.29,
+          0.24
+        ],
+        "rightFang": [
+          0.71,
+          0.24
+        ],
+        "tongue": [
+          0.49,
+          0.56
+        ]
+      },
+      "anchorStatus": "provisional; requires assembly calibration",
+      "approved": false,
+      "sourceAtlas": "source-atlases/lanky.png",
+      "sourceCell": [
+        2,
+        4
+      ],
+      "sourceBounds": [
+        998,
+        548,
+        1254,
+        706
+      ],
+      "sourceTouchesBoundary": true,
+      "sha256": "37eca56ded4572ac4097fc0d1f07ced6ed8813dbef9fb02919bfc51cddf2e852",
+      "provenance": "Original AI-generated photographic-style component, extracted from transparent atlas",
+      "pack": "packs/lanky-face.json"
+    },
+    {
+      "id": "lanky-fang-001",
+      "category": "tooth",
+      "variant": "fang",
+      "family": [
+        "lanky"
+      ],
+      "palette": "gray-plum",
+      "view": "front",
+      "lighting": "upper-left-soft (target; visually estimated)",
+      "file": "runtime/lanky-fang-001.webp",
+      "master": "masters/lanky-fang-001.png",
+      "width": 153,
+      "height": 246,
+      "bytes": 13272,
+      "pivot": [
+        0.5,
+        0.17
+      ],
+      "anchors": {},
+      "anchorStatus": "provisional; requires assembly calibration",
+      "approved": false,
+      "sourceAtlas": "source-atlases/lanky.png",
+      "sourceCell": [
+        3,
+        0
+      ],
+      "sourceBounds": [
+        59,
+        749,
+        200,
+        983
+      ],
+      "sourceTouchesBoundary": false,
+      "sha256": "8e6041ac095a3e0f4fd4ca4ca4f5ba2f576ea202c09f9f36b4e199f698383452",
+      "provenance": "Original AI-generated photographic-style component, extracted from transparent atlas",
+      "pack": "packs/lanky-face.json"
+    },
+    {
+      "id": "lanky-buckteeth-001",
+      "category": "tooth",
+      "variant": "buckteeth",
+      "family": [
+        "lanky"
+      ],
+      "palette": "gray-plum",
+      "view": "front",
+      "lighting": "upper-left-soft (target; visually estimated)",
+      "file": "runtime/lanky-buckteeth-001.webp",
+      "master": "masters/lanky-buckteeth-001.png",
+      "width": 248,
+      "height": 180,
+      "bytes": 18730,
+      "pivot": [
+        0.5,
+        0.17
+      ],
+      "anchors": {},
+      "anchorStatus": "provisional; requires assembly calibration",
+      "approved": false,
+      "sourceAtlas": "source-atlases/lanky.png",
+      "sourceCell": [
+        3,
+        1
+      ],
+      "sourceBounds": [
+        254,
+        777,
+        490,
+        945
+      ],
+      "sourceTouchesBoundary": false,
+      "sha256": "66a96705761e92bd8851b046311c6ebb0ba9c43b9fdf4b322bea2c3286560e96",
+      "provenance": "Original AI-generated photographic-style component, extracted from transparent atlas",
+      "pack": "packs/lanky-face.json"
+    },
+    {
+      "id": "lanky-tongue-001",
+      "category": "tongue",
+      "variant": "tongue",
+      "family": [
+        "lanky"
+      ],
+      "palette": "gray-plum",
+      "view": "front",
+      "lighting": "upper-left-soft (target; visually estimated)",
+      "file": "runtime/lanky-tongue-001.webp",
+      "master": "masters/lanky-tongue-001.png",
+      "width": 246,
+      "height": 264,
+      "bytes": 23068,
+      "pivot": [
+        0.5,
+        0.12
+      ],
+      "anchors": {},
+      "anchorStatus": "provisional; requires assembly calibration",
+      "approved": false,
+      "sourceAtlas": "source-atlases/lanky.png",
+      "sourceCell": [
+        3,
+        2
+      ],
+      "sourceBounds": [
+        510,
+        736,
+        744,
+        988
+      ],
+      "sourceTouchesBoundary": false,
+      "sha256": "083a342be963ec929a0b845bfdd12e318bef88d0d366aea0e5fc3820a39d89f8",
+      "provenance": "Original AI-generated photographic-style component, extracted from transparent atlas",
+      "pack": "packs/lanky-face.json"
+    },
+    {
+      "id": "lanky-arm-straight-001",
+      "category": "limb",
+      "variant": "arm-straight",
+      "family": [
+        "lanky"
+      ],
+      "palette": "gray-plum",
+      "view": "front",
+      "lighting": "upper-left-soft (target; visually estimated)",
+      "file": "runtime/lanky-arm-straight-001.webp",
+      "master": "masters/lanky-arm-straight-001.png",
+      "width": 264,
+      "height": 284,
+      "bytes": 24696,
+      "pivot": [
+        0.72,
+        0.17
+      ],
+      "anchors": {
+        "wrist": [
+          0.22,
+          0.84
+        ]
+      },
+      "anchorStatus": "provisional; requires assembly calibration",
+      "approved": false,
+      "sourceAtlas": "source-atlases/lanky.png",
+      "sourceCell": [
+        3,
+        3
+      ],
+      "sourceBounds": [
+        741,
+        728,
+        993,
+        1000
+      ],
+      "sourceTouchesBoundary": false,
+      "sha256": "f2f550e6019d51bd544f62bde8ef6a53b1aca18ad6876e835164ad1aafb5a4ff",
+      "provenance": "Original AI-generated photographic-style component, extracted from transparent atlas",
+      "pack": "packs/lanky-limbs.json"
+    },
+    {
+      "id": "lanky-arm-bent-001",
+      "category": "limb",
+      "variant": "arm-bent",
+      "family": [
+        "lanky"
+      ],
+      "palette": "gray-plum",
+      "view": "front",
+      "lighting": "upper-left-soft (target; visually estimated)",
+      "file": "runtime/lanky-arm-bent-001.webp",
+      "master": "masters/lanky-arm-bent-001.png",
+      "width": 273,
+      "height": 249,
+      "bytes": 23724,
+      "pivot": [
+        0.29,
+        0.18
+      ],
+      "anchors": {
+        "wrist": [
+          0.84,
+          0.76
+        ]
+      },
+      "anchorStatus": "provisional; requires assembly calibration",
+      "approved": false,
+      "sourceAtlas": "source-atlases/lanky.png",
+      "sourceCell": [
+        3,
+        4
+      ],
+      "sourceBounds": [
+        993,
+        739,
+        1254,
+        976
+      ],
+      "sourceTouchesBoundary": true,
+      "sha256": "a52ccc4e6ecb13ec7c573b6563dbfc6e6e3ee24dd61fc97712e96b5611fcb0f1",
+      "provenance": "Original AI-generated photographic-style component, extracted from transparent atlas",
+      "pack": "packs/lanky-limbs.json"
+    },
+    {
+      "id": "lanky-paw-splayed-001",
+      "category": "paw",
+      "variant": "paw-splayed",
+      "family": [
+        "lanky"
+      ],
+      "palette": "gray-plum",
+      "view": "front",
+      "lighting": "upper-left-soft (target; visually estimated)",
+      "file": "runtime/lanky-paw-splayed-001.webp",
+      "master": "masters/lanky-paw-splayed-001.png",
+      "width": 268,
+      "height": 288,
+      "bytes": 26000,
+      "pivot": [
+        0.5,
+        0.86
+      ],
+      "anchors": {},
+      "anchorStatus": "provisional; requires assembly calibration",
+      "approved": false,
+      "sourceAtlas": "source-atlases/lanky.png",
+      "sourceCell": [
+        4,
+        0
+      ],
+      "sourceBounds": [
+        0,
+        978,
+        256,
+        1254
+      ],
+      "sourceTouchesBoundary": true,
+      "sha256": "dfa83d2512a1570090e4c7f8f8e2b1c7aa9f1ce6a0a390ff1aa638c1d0400d89",
+      "provenance": "Original AI-generated photographic-style component, extracted from transparent atlas",
+      "pack": "packs/lanky-limbs.json"
+    },
+    {
+      "id": "lanky-paw-curled-001",
+      "category": "paw",
+      "variant": "paw-curled",
+      "family": [
+        "lanky"
+      ],
+      "palette": "gray-plum",
+      "view": "front",
+      "lighting": "upper-left-soft (target; visually estimated)",
+      "file": "runtime/lanky-paw-curled-001.webp",
+      "master": "masters/lanky-paw-curled-001.png",
+      "width": 236,
+      "height": 260,
+      "bytes": 23932,
+      "pivot": [
+        0.5,
+        0.86
+      ],
+      "anchors": {},
+      "anchorStatus": "provisional; requires assembly calibration",
+      "approved": false,
+      "sourceAtlas": "source-atlases/lanky.png",
+      "sourceCell": [
+        4,
+        1
+      ],
+      "sourceBounds": [
+        260,
+        992,
+        484,
+        1240
+      ],
+      "sourceTouchesBoundary": false,
+      "sha256": "fa5aac5f06100101bfc9fc81fda1e3b2e7c5bf84fbcca7ae960691c836ef508f",
+      "provenance": "Original AI-generated photographic-style component, extracted from transparent atlas",
+      "pack": "packs/lanky-limbs.json"
+    },
+    {
+      "id": "lanky-foot-001",
+      "category": "foot",
+      "variant": "foot",
+      "family": [
+        "lanky"
+      ],
+      "palette": "gray-plum",
+      "view": "front",
+      "lighting": "upper-left-soft (target; visually estimated)",
+      "file": "runtime/lanky-foot-001.webp",
+      "master": "masters/lanky-foot-001.png",
+      "width": 279,
+      "height": 286,
+      "bytes": 37686,
+      "pivot": [
+        0.5,
+        0.18
+      ],
+      "anchors": {},
+      "anchorStatus": "provisional; requires assembly calibration",
+      "approved": false,
+      "sourceAtlas": "source-atlases/lanky.png",
+      "sourceCell": [
+        4,
+        2
+      ],
+      "sourceBounds": [
+        489,
+        973,
+        756,
+        1247
+      ],
+      "sourceTouchesBoundary": false,
+      "sha256": "88e44c829dfafb45f8f8718429e2cfcc390d4f1bb8f75f2a5c6fbf80c4e0fc2a",
+      "provenance": "Original AI-generated photographic-style component, extracted from transparent atlas",
+      "pack": "packs/lanky-limbs.json"
+    },
+    {
+      "id": "lanky-fur-fringe-001",
+      "category": "fur",
+      "variant": "fur-fringe",
+      "family": [
+        "lanky"
+      ],
+      "palette": "gray-plum",
+      "view": "front",
+      "lighting": "upper-left-soft (target; visually estimated)",
+      "file": "runtime/lanky-fur-fringe-001.webp",
+      "master": "masters/lanky-fur-fringe-001.png",
+      "width": 292,
+      "height": 255,
+      "bytes": 47296,
+      "pivot": [
+        0.5,
+        0.2
+      ],
+      "anchors": {},
+      "anchorStatus": "provisional; requires assembly calibration",
+      "approved": false,
+      "sourceAtlas": "source-atlases/lanky.png",
+      "sourceCell": [
+        4,
+        3
+      ],
+      "sourceBounds": [
+        739,
+        999,
+        1019,
+        1242
+      ],
+      "sourceTouchesBoundary": false,
+      "sha256": "9bc0429f365500cfb68cf720bd6f151faef7c21deefd7120968e3b2352d173b7",
+      "provenance": "Original AI-generated photographic-style component, extracted from transparent atlas",
+      "pack": "packs/lanky-body.json"
+    },
+    {
+      "id": "lanky-repair-patch-001",
+      "category": "imperfection",
+      "variant": "repair-patch",
+      "family": [
+        "lanky"
+      ],
+      "palette": "gray-plum",
+      "view": "front",
+      "lighting": "upper-left-soft (target; visually estimated)",
+      "file": "runtime/lanky-repair-patch-001.webp",
+      "master": "masters/lanky-repair-patch-001.png",
+      "width": 267,
+      "height": 262,
+      "bytes": 41254,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "anchors": {},
+      "anchorStatus": "provisional; requires assembly calibration",
+      "approved": false,
+      "sourceAtlas": "source-atlases/lanky.png",
+      "sourceCell": [
+        4,
+        4
+      ],
+      "sourceBounds": [
+        999,
+        989,
+        1254,
+        1239
+      ],
+      "sourceTouchesBoundary": true,
+      "sha256": "89142960f9b156c1e6a266c7db78f522f9f18f732f6c9ec3c07f8f984876f925",
+      "provenance": "Original AI-generated photographic-style component, extracted from transparent atlas",
+      "pack": "packs/lanky-body.json"
+    },
+    {
+      "id": "squat-head-round-001",
+      "category": "head",
+      "variant": "head-round",
+      "family": [
+        "squat"
+      ],
+      "palette": "gray-plum",
+      "view": "front",
+      "lighting": "upper-left-soft (target; visually estimated)",
+      "file": "runtime/squat-head-round-001.webp",
+      "master": "masters/squat-head-round-001.png",
+      "width": 281,
+      "height": 274,
+      "bytes": 45608,
+      "pivot": [
+        0.5,
+        0.86
+      ],
+      "anchors": {
+        "leftEye": [
+          0.33,
+          0.4
+        ],
+        "rightEye": [
+          0.68,
+          0.4
+        ],
+        "nose": [
+          0.51,
+          0.55
+        ],
+        "mouth": [
+          0.52,
+          0.7
+        ],
+        "leftEar": [
+          0.13,
+          0.27
+        ],
+        "rightEar": [
+          0.86,
+          0.26
+        ],
+        "neck": [
+          0.5,
+          0.86
+        ],
+        "hair": [
+          0.5,
+          0.14
+        ]
+      },
+      "anchorStatus": "provisional; requires assembly calibration",
+      "approved": false,
+      "sourceAtlas": "source-atlases/squat.png",
+      "sourceCell": [
+        0,
+        0
+      ],
+      "sourceBounds": [
+        0,
+        0,
+        269,
+        262
+      ],
+      "sourceTouchesBoundary": true,
+      "sha256": "b3d476fcb75f6becb8f07dcde20d31409baeb6d6a94e5509b16b29839b2bb4e8",
+      "provenance": "Original AI-generated photographic-style component, extracted from transparent atlas",
+      "pack": "packs/squat-body.json"
+    },
+    {
+      "id": "squat-head-tapered-001",
+      "category": "head",
+      "variant": "head-tapered",
+      "family": [
+        "squat"
+      ],
+      "palette": "gray-plum",
+      "view": "front",
+      "lighting": "upper-left-soft (target; visually estimated)",
+      "file": "runtime/squat-head-tapered-001.webp",
+      "master": "masters/squat-head-tapered-001.png",
+      "width": 264,
+      "height": 276,
+      "bytes": 45554,
+      "pivot": [
+        0.5,
+        0.86
+      ],
+      "anchors": {
+        "leftEye": [
+          0.33,
+          0.4
+        ],
+        "rightEye": [
+          0.68,
+          0.4
+        ],
+        "nose": [
+          0.51,
+          0.55
+        ],
+        "mouth": [
+          0.52,
+          0.7
+        ],
+        "leftEar": [
+          0.13,
+          0.27
+        ],
+        "rightEar": [
+          0.86,
+          0.26
+        ],
+        "neck": [
+          0.5,
+          0.86
+        ],
+        "hair": [
+          0.5,
+          0.14
+        ]
+      },
+      "anchorStatus": "provisional; requires assembly calibration",
+      "approved": false,
+      "sourceAtlas": "source-atlases/squat.png",
+      "sourceCell": [
+        0,
+        1
+      ],
+      "sourceBounds": [
+        257,
+        0,
+        509,
+        264
+      ],
+      "sourceTouchesBoundary": true,
+      "sha256": "82cf2ca67ab1c4277b6a662fb2848171dea1157f396ef05f537d177e9255a7ea",
+      "provenance": "Original AI-generated photographic-style component, extracted from transparent atlas",
+      "pack": "packs/squat-body.json"
+    },
+    {
+      "id": "squat-torso-patched-001",
+      "category": "body",
+      "variant": "torso-patched",
+      "family": [
+        "squat"
+      ],
+      "palette": "gray-plum",
+      "view": "front",
+      "lighting": "upper-left-soft (target; visually estimated)",
+      "file": "runtime/squat-torso-patched-001.webp",
+      "master": "masters/squat-torso-patched-001.png",
+      "width": 264,
+      "height": 276,
+      "bytes": 42976,
+      "pivot": [
+        0.5,
+        0.92
+      ],
+      "anchors": {
+        "neck": [
+          0.5,
+          0.12
+        ],
+        "leftShoulder": [
+          0.19,
+          0.29
+        ],
+        "rightShoulder": [
+          0.81,
+          0.29
+        ],
+        "leftHip": [
+          0.29,
+          0.82
+        ],
+        "rightHip": [
+          0.71,
+          0.82
+        ],
+        "repair": [
+          0.58,
+          0.63
+        ]
+      },
+      "anchorStatus": "provisional; requires assembly calibration",
+      "approved": false,
+      "sourceAtlas": "source-atlases/squat.png",
+      "sourceCell": [
+        0,
+        2
+      ],
+      "sourceBounds": [
+        503,
+        0,
+        755,
+        264
+      ],
+      "sourceTouchesBoundary": true,
+      "sha256": "238c5e1682cbff201b1b007bc3a94ee02c93e5d5dec3ca6bf7a7192ece155c73",
+      "provenance": "Original AI-generated photographic-style component, extracted from transparent atlas",
+      "pack": "packs/squat-body.json"
+    },
+    {
+      "id": "squat-torso-furry-001",
+      "category": "body",
+      "variant": "torso-furry",
+      "family": [
+        "squat"
+      ],
+      "palette": "gray-plum",
+      "view": "front",
+      "lighting": "upper-left-soft (target; visually estimated)",
+      "file": "runtime/squat-torso-furry-001.webp",
+      "master": "masters/squat-torso-furry-001.png",
+      "width": 270,
+      "height": 275,
+      "bytes": 39266,
+      "pivot": [
+        0.5,
+        0.92
+      ],
+      "anchors": {
+        "neck": [
+          0.5,
+          0.12
+        ],
+        "leftShoulder": [
+          0.19,
+          0.29
+        ],
+        "rightShoulder": [
+          0.81,
+          0.29
+        ],
+        "leftHip": [
+          0.29,
+          0.82
+        ],
+        "rightHip": [
+          0.71,
+          0.82
+        ],
+        "repair": [
+          0.58,
+          0.63
+        ]
+      },
+      "anchorStatus": "provisional; requires assembly calibration",
+      "approved": false,
+      "sourceAtlas": "source-atlases/squat.png",
+      "sourceCell": [
+        0,
+        3
+      ],
+      "sourceBounds": [
+        744,
+        0,
+        1002,
+        263
+      ],
+      "sourceTouchesBoundary": true,
+      "sha256": "c6ab1c3e61e750b0d33d69933872ddec9d610795e7395378378b9e5e29b0a186",
+      "provenance": "Original AI-generated photographic-style component, extracted from transparent atlas",
+      "pack": "packs/squat-body.json"
+    },
+    {
+      "id": "squat-ear-right-001",
+      "category": "ear",
+      "variant": "ear-right",
+      "family": [
+        "squat"
+      ],
+      "palette": "gray-plum",
+      "view": "front",
+      "lighting": "upper-left-soft (target; visually estimated)",
+      "file": "runtime/squat-ear-right-001.webp",
+      "master": "masters/squat-ear-right-001.png",
+      "width": 274,
+      "height": 272,
+      "bytes": 44660,
+      "pivot": [
+        0.22,
+        0.81
+      ],
+      "anchors": {},
+      "anchorStatus": "provisional; requires assembly calibration",
+      "approved": false,
+      "sourceAtlas": "source-atlases/squat.png",
+      "sourceCell": [
+        0,
+        4
+      ],
+      "sourceBounds": [
+        990,
+        0,
+        1252,
+        260
+      ],
+      "sourceTouchesBoundary": true,
+      "sha256": "c9fb328244759d1966add21f3541edc416820f1996e4ad7b47e6e93b29a49d3a",
+      "provenance": "Original AI-generated photographic-style component, extracted from transparent atlas",
+      "pack": "packs/squat-body.json"
+    },
+    {
+      "id": "squat-ear-left-001",
+      "category": "ear",
+      "variant": "ear-left",
+      "family": [
+        "squat"
+      ],
+      "palette": "gray-plum",
+      "view": "front",
+      "lighting": "upper-left-soft (target; visually estimated)",
+      "file": "runtime/squat-ear-left-001.webp",
+      "master": "masters/squat-ear-left-001.png",
+      "width": 265,
+      "height": 277,
+      "bytes": 42532,
+      "pivot": [
+        0.74,
+        0.81
+      ],
+      "anchors": {},
+      "anchorStatus": "provisional; requires assembly calibration",
+      "approved": false,
+      "sourceAtlas": "source-atlases/squat.png",
+      "sourceCell": [
+        1,
+        0
+      ],
+      "sourceBounds": [
+        0,
+        244,
+        253,
+        509
+      ],
+      "sourceTouchesBoundary": true,
+      "sha256": "2c701df5a870f54386ad43186dfb678296f17a06aa229d7d5c952cdb1952e1c6",
+      "provenance": "Original AI-generated photographic-style component, extracted from transparent atlas",
+      "pack": "packs/squat-body.json"
+    },
+    {
+      "id": "squat-hair-tuft-001",
+      "category": "fur",
+      "variant": "hair-tuft",
+      "family": [
+        "squat"
+      ],
+      "palette": "gray-plum",
+      "view": "front",
+      "lighting": "upper-left-soft (target; visually estimated)",
+      "file": "runtime/squat-hair-tuft-001.webp",
+      "master": "masters/squat-hair-tuft-001.png",
+      "width": 292,
+      "height": 288,
+      "bytes": 55904,
+      "pivot": [
+        0.5,
+        0.2
+      ],
+      "anchors": {},
+      "anchorStatus": "provisional; requires assembly calibration",
+      "approved": false,
+      "sourceAtlas": "source-atlases/squat.png",
+      "sourceCell": [
+        1,
+        1
+      ],
+      "sourceBounds": [
+        238,
+        242,
+        518,
+        518
+      ],
+      "sourceTouchesBoundary": false,
+      "sha256": "8bb2165432a93f5a99cc5132a8bb60c03658e27ce9d0ce5871261b1f3d22de2e",
+      "provenance": "Original AI-generated photographic-style component, extracted from transparent atlas",
+      "pack": "packs/squat-body.json"
+    },
+    {
+      "id": "squat-glass-eye-001",
+      "category": "eye",
+      "variant": "glass-eye",
+      "family": [
+        "squat"
+      ],
+      "palette": "gray-plum",
+      "view": "front",
+      "lighting": "upper-left-soft (target; visually estimated)",
+      "file": "runtime/squat-glass-eye-001.webp",
+      "master": "masters/squat-glass-eye-001.png",
+      "width": 247,
+      "height": 249,
+      "bytes": 21706,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "anchors": {},
+      "anchorStatus": "provisional; requires assembly calibration",
+      "approved": false,
+      "sourceAtlas": "source-atlases/squat.png",
+      "sourceCell": [
+        1,
+        2
+      ],
+      "sourceBounds": [
+        509,
+        263,
+        744,
+        500
+      ],
+      "sourceTouchesBoundary": false,
+      "sha256": "931868fe2e906d24dccf5fcd0db256e4d8ac958d78db20a79c0527c2dba83cee",
+      "provenance": "Original AI-generated photographic-style component, extracted from transparent atlas",
+      "pack": "packs/squat-face.json"
+    },
+    {
+      "id": "squat-button-eye-001",
+      "category": "eye",
+      "variant": "button-eye",
+      "family": [
+        "squat"
+      ],
+      "palette": "gray-plum",
+      "view": "front",
+      "lighting": "upper-left-soft (target; visually estimated)",
+      "file": "runtime/squat-button-eye-001.webp",
+      "master": "masters/squat-button-eye-001.png",
+      "width": 238,
+      "height": 240,
+      "bytes": 21450,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "anchors": {},
+      "anchorStatus": "provisional; requires assembly calibration",
+      "approved": false,
+      "sourceAtlas": "source-atlases/squat.png",
+      "sourceCell": [
+        1,
+        3
+      ],
+      "sourceBounds": [
+        763,
+        268,
+        989,
+        496
+      ],
+      "sourceTouchesBoundary": false,
+      "sha256": "2974fadfb7f853e5713bb5a15172c7940d5764097649dc6034f055519e36ce21",
+      "provenance": "Original AI-generated photographic-style component, extracted from transparent atlas",
+      "pack": "packs/squat-face.json"
+    },
+    {
+      "id": "squat-drooping-eye-001",
+      "category": "eye",
+      "variant": "drooping-eye",
+      "family": [
+        "squat"
+      ],
+      "palette": "gray-plum",
+      "view": "front",
+      "lighting": "upper-left-soft (target; visually estimated)",
+      "file": "runtime/squat-drooping-eye-001.webp",
+      "master": "masters/squat-drooping-eye-001.png",
+      "width": 279,
+      "height": 203,
+      "bytes": 24088,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "anchors": {},
+      "anchorStatus": "provisional; requires assembly calibration",
+      "approved": false,
+      "sourceAtlas": "source-atlases/squat.png",
+      "sourceCell": [
+        1,
+        4
+      ],
+      "sourceBounds": [
+        987,
+        283,
+        1254,
+        474
+      ],
+      "sourceTouchesBoundary": true,
+      "sha256": "088a9e4ed89c0343b865eb6023d7aba248869935e0419ae2e2f84f2a9c2a41fe",
+      "provenance": "Original AI-generated photographic-style component, extracted from transparent atlas",
+      "pack": "packs/squat-face.json"
+    },
+    {
+      "id": "squat-eye-socket-001",
+      "category": "eyelid",
+      "variant": "eye-socket",
+      "family": [
+        "squat"
+      ],
+      "palette": "gray-plum",
+      "view": "front",
+      "lighting": "upper-left-soft (target; visually estimated)",
+      "file": "runtime/squat-eye-socket-001.webp",
+      "master": "masters/squat-eye-socket-001.png",
+      "width": 266,
+      "height": 262,
+      "bytes": 33312,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "anchors": {},
+      "anchorStatus": "provisional; requires assembly calibration",
+      "approved": false,
+      "sourceAtlas": "source-atlases/squat.png",
+      "sourceCell": [
+        2,
+        0
+      ],
+      "sourceBounds": [
+        0,
+        501,
+        254,
+        751
+      ],
+      "sourceTouchesBoundary": true,
+      "sha256": "3da5daf8363bc601f4b5cc6c6a085ca13c2930b2a05780af96f7c437576b81af",
+      "provenance": "Original AI-generated photographic-style component, extracted from transparent atlas",
+      "pack": "packs/squat-face.json"
+    },
+    {
+      "id": "squat-brow-001",
+      "category": "brow",
+      "variant": "brow",
+      "family": [
+        "squat"
+      ],
+      "palette": "gray-plum",
+      "view": "front",
+      "lighting": "upper-left-soft (target; visually estimated)",
+      "file": "runtime/squat-brow-001.webp",
+      "master": "masters/squat-brow-001.png",
+      "width": 301,
+      "height": 229,
+      "bytes": 36288,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "anchors": {},
+      "anchorStatus": "provisional; requires assembly calibration",
+      "approved": false,
+      "sourceAtlas": "source-atlases/squat.png",
+      "sourceCell": [
+        2,
+        1
+      ],
+      "sourceBounds": [
+        233,
+        527,
+        522,
+        744
+      ],
+      "sourceTouchesBoundary": false,
+      "sha256": "cec4705a23bdafd9320adb3409a606e63867b1392f728eceff480ab1ecb8526a",
+      "provenance": "Original AI-generated photographic-style component, extracted from transparent atlas",
+      "pack": "packs/squat-face.json"
+    },
+    {
+      "id": "squat-nose-001",
+      "category": "nose",
+      "variant": "nose",
+      "family": [
+        "squat"
+      ],
+      "palette": "gray-plum",
+      "view": "front",
+      "lighting": "upper-left-soft (target; visually estimated)",
+      "file": "runtime/squat-nose-001.webp",
+      "master": "masters/squat-nose-001.png",
+      "width": 227,
+      "height": 254,
+      "bytes": 27342,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "anchors": {},
+      "anchorStatus": "provisional; requires assembly calibration",
+      "approved": false,
+      "sourceAtlas": "source-atlases/squat.png",
+      "sourceCell": [
+        2,
+        2
+      ],
+      "sourceBounds": [
+        516,
+        502,
+        731,
+        744
+      ],
+      "sourceTouchesBoundary": false,
+      "sha256": "3b3079dd51ffdc1ec8107afc871027b129933f61c04d2a352ff4487798ee8ffe",
+      "provenance": "Original AI-generated photographic-style component, extracted from transparent atlas",
+      "pack": "packs/squat-face.json"
+    },
+    {
+      "id": "squat-mouth-open-001",
+      "category": "mouth",
+      "variant": "mouth-open",
+      "family": [
+        "squat"
+      ],
+      "palette": "gray-plum",
+      "view": "front",
+      "lighting": "upper-left-soft (target; visually estimated)",
+      "file": "runtime/squat-mouth-open-001.webp",
+      "master": "masters/squat-mouth-open-001.png",
+      "width": 287,
+      "height": 241,
+      "bytes": 31148,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "anchors": {
+        "leftFang": [
+          0.29,
+          0.24
+        ],
+        "rightFang": [
+          0.71,
+          0.24
+        ],
+        "tongue": [
+          0.49,
+          0.56
+        ]
+      },
+      "anchorStatus": "provisional; requires assembly calibration",
+      "approved": false,
+      "sourceAtlas": "source-atlases/squat.png",
+      "sourceCell": [
+        2,
+        3
+      ],
+      "sourceBounds": [
+        732,
+        507,
+        1007,
+        736
+      ],
+      "sourceTouchesBoundary": false,
+      "sha256": "140d821d1a2fee1b77489768f0d69c59baf666e6832b61a6747130b7c7f2be47",
+      "provenance": "Original AI-generated photographic-style component, extracted from transparent atlas",
+      "pack": "packs/squat-face.json"
+    },
+    {
+      "id": "squat-mouth-closed-001",
+      "category": "mouth",
+      "variant": "mouth-closed",
+      "family": [
+        "squat"
+      ],
+      "palette": "gray-plum",
+      "view": "front",
+      "lighting": "upper-left-soft (target; visually estimated)",
+      "file": "runtime/squat-mouth-closed-001.webp",
+      "master": "masters/squat-mouth-closed-001.png",
+      "width": 275,
+      "height": 172,
+      "bytes": 22334,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "anchors": {
+        "leftFang": [
+          0.29,
+          0.24
+        ],
+        "rightFang": [
+          0.71,
+          0.24
+        ],
+        "tongue": [
+          0.49,
+          0.56
+        ]
+      },
+      "anchorStatus": "provisional; requires assembly calibration",
+      "approved": false,
+      "sourceAtlas": "source-atlases/squat.png",
+      "sourceCell": [
+        2,
+        4
+      ],
+      "sourceBounds": [
+        991,
+        549,
+        1254,
+        709
+      ],
+      "sourceTouchesBoundary": true,
+      "sha256": "68c97a414700ce758e2c36cec4ab2be08b6418d16687996c822b93c848143306",
+      "provenance": "Original AI-generated photographic-style component, extracted from transparent atlas",
+      "pack": "packs/squat-face.json"
+    },
+    {
+      "id": "squat-fang-001",
+      "category": "tooth",
+      "variant": "fang",
+      "family": [
+        "squat"
+      ],
+      "palette": "gray-plum",
+      "view": "front",
+      "lighting": "upper-left-soft (target; visually estimated)",
+      "file": "runtime/squat-fang-001.webp",
+      "master": "masters/squat-fang-001.png",
+      "width": 144,
+      "height": 239,
+      "bytes": 17362,
+      "pivot": [
+        0.5,
+        0.17
+      ],
+      "anchors": {},
+      "anchorStatus": "provisional; requires assembly calibration",
+      "approved": false,
+      "sourceAtlas": "source-atlases/squat.png",
+      "sourceCell": [
+        3,
+        0
+      ],
+      "sourceBounds": [
+        51,
+        757,
+        183,
+        984
+      ],
+      "sourceTouchesBoundary": false,
+      "sha256": "da9b31a9fdee17f7c09e47373ec9b827a5fef938683232d1301bc1ea7216a2bd",
+      "provenance": "Original AI-generated photographic-style component, extracted from transparent atlas",
+      "pack": "packs/squat-face.json"
+    },
+    {
+      "id": "squat-buckteeth-001",
+      "category": "tooth",
+      "variant": "buckteeth",
+      "family": [
+        "squat"
+      ],
+      "palette": "gray-plum",
+      "view": "front",
+      "lighting": "upper-left-soft (target; visually estimated)",
+      "file": "runtime/squat-buckteeth-001.webp",
+      "master": "masters/squat-buckteeth-001.png",
+      "width": 257,
+      "height": 207,
+      "bytes": 27846,
+      "pivot": [
+        0.5,
+        0.17
+      ],
+      "anchors": {},
+      "anchorStatus": "provisional; requires assembly calibration",
+      "approved": false,
+      "sourceAtlas": "source-atlases/squat.png",
+      "sourceCell": [
+        3,
+        1
+      ],
+      "sourceBounds": [
+        250,
+        769,
+        495,
+        964
+      ],
+      "sourceTouchesBoundary": false,
+      "sha256": "eeb83e4e5bc307a772117b0488139d32cdbac1a65ed1ff50317d2db44ee137ee",
+      "provenance": "Original AI-generated photographic-style component, extracted from transparent atlas",
+      "pack": "packs/squat-face.json"
+    },
+    {
+      "id": "squat-tongue-001",
+      "category": "tongue",
+      "variant": "tongue",
+      "family": [
+        "squat"
+      ],
+      "palette": "gray-plum",
+      "view": "front",
+      "lighting": "upper-left-soft (target; visually estimated)",
+      "file": "runtime/squat-tongue-001.webp",
+      "master": "masters/squat-tongue-001.png",
+      "width": 247,
+      "height": 269,
+      "bytes": 29460,
+      "pivot": [
+        0.5,
+        0.12
+      ],
+      "anchors": {},
+      "anchorStatus": "provisional; requires assembly calibration",
+      "approved": false,
+      "sourceAtlas": "source-atlases/squat.png",
+      "sourceCell": [
+        3,
+        2
+      ],
+      "sourceBounds": [
+        499,
+        749,
+        734,
+        1006
+      ],
+      "sourceTouchesBoundary": false,
+      "sha256": "831ccd4fd68b1e6ebc505ea7fbc4f036be7ec868b42ddb74fce350468df8ef19",
+      "provenance": "Original AI-generated photographic-style component, extracted from transparent atlas",
+      "pack": "packs/squat-face.json"
+    },
+    {
+      "id": "squat-arm-straight-001",
+      "category": "limb",
+      "variant": "arm-straight",
+      "family": [
+        "squat"
+      ],
+      "palette": "gray-plum",
+      "view": "front",
+      "lighting": "upper-left-soft (target; visually estimated)",
+      "file": "runtime/squat-arm-straight-001.webp",
+      "master": "masters/squat-arm-straight-001.png",
+      "width": 284,
+      "height": 279,
+      "bytes": 33222,
+      "pivot": [
+        0.72,
+        0.17
+      ],
+      "anchors": {
+        "wrist": [
+          0.22,
+          0.84
+        ]
+      },
+      "anchorStatus": "provisional; requires assembly calibration",
+      "approved": false,
+      "sourceAtlas": "source-atlases/squat.png",
+      "sourceCell": [
+        3,
+        3
+      ],
+      "sourceBounds": [
+        731,
+        742,
+        1003,
+        1009
+      ],
+      "sourceTouchesBoundary": false,
+      "sha256": "1eb1cfa8b38ad93444c0e21fb26ff2374a685a8875d7304d549b46ecd96efdbd",
+      "provenance": "Original AI-generated photographic-style component, extracted from transparent atlas",
+      "pack": "packs/squat-limbs.json"
+    },
+    {
+      "id": "squat-arm-bent-001",
+      "category": "limb",
+      "variant": "arm-bent",
+      "family": [
+        "squat"
+      ],
+      "palette": "gray-plum",
+      "view": "front",
+      "lighting": "upper-left-soft (target; visually estimated)",
+      "file": "runtime/squat-arm-bent-001.webp",
+      "master": "masters/squat-arm-bent-001.png",
+      "width": 280,
+      "height": 250,
+      "bytes": 35138,
+      "pivot": [
+        0.29,
+        0.18
+      ],
+      "anchors": {
+        "wrist": [
+          0.84,
+          0.76
+        ]
+      },
+      "anchorStatus": "provisional; requires assembly calibration",
+      "approved": false,
+      "sourceAtlas": "source-atlases/squat.png",
+      "sourceCell": [
+        3,
+        4
+      ],
+      "sourceBounds": [
+        986,
+        752,
+        1254,
+        990
+      ],
+      "sourceTouchesBoundary": true,
+      "sha256": "e217a40b62f299bcd61a018d87644464c728b4d21eb2d2104060064f6f887511",
+      "provenance": "Original AI-generated photographic-style component, extracted from transparent atlas",
+      "pack": "packs/squat-limbs.json"
+    },
+    {
+      "id": "squat-paw-splayed-001",
+      "category": "paw",
+      "variant": "paw-splayed",
+      "family": [
+        "squat"
+      ],
+      "palette": "gray-plum",
+      "view": "front",
+      "lighting": "upper-left-soft (target; visually estimated)",
+      "file": "runtime/squat-paw-splayed-001.webp",
+      "master": "masters/squat-paw-splayed-001.png",
+      "width": 279,
+      "height": 276,
+      "bytes": 40420,
+      "pivot": [
+        0.5,
+        0.86
+      ],
+      "anchors": {},
+      "anchorStatus": "provisional; requires assembly calibration",
+      "approved": false,
+      "sourceAtlas": "source-atlases/squat.png",
+      "sourceCell": [
+        4,
+        0
+      ],
+      "sourceBounds": [
+        0,
+        990,
+        267,
+        1254
+      ],
+      "sourceTouchesBoundary": true,
+      "sha256": "0e47b5e23f1930799d740bf5bf6ab615d63ea91ad7f6e98d49bb90e37a92be6b",
+      "provenance": "Original AI-generated photographic-style component, extracted from transparent atlas",
+      "pack": "packs/squat-limbs.json"
+    },
+    {
+      "id": "squat-paw-curled-001",
+      "category": "paw",
+      "variant": "paw-curled",
+      "family": [
+        "squat"
+      ],
+      "palette": "gray-plum",
+      "view": "front",
+      "lighting": "upper-left-soft (target; visually estimated)",
+      "file": "runtime/squat-paw-curled-001.webp",
+      "master": "masters/squat-paw-curled-001.png",
+      "width": 270,
+      "height": 284,
+      "bytes": 47794,
+      "pivot": [
+        0.5,
+        0.86
+      ],
+      "anchors": {},
+      "anchorStatus": "provisional; requires assembly calibration",
+      "approved": false,
+      "sourceAtlas": "source-atlases/squat.png",
+      "sourceCell": [
+        4,
+        1
+      ],
+      "sourceBounds": [
+        251,
+        982,
+        509,
+        1254
+      ],
+      "sourceTouchesBoundary": true,
+      "sha256": "ee1784c649b662af6a81f4076b9d326df1233ffb35014203b764ea478b3eb811",
+      "provenance": "Original AI-generated photographic-style component, extracted from transparent atlas",
+      "pack": "packs/squat-limbs.json"
+    },
+    {
+      "id": "squat-foot-001",
+      "category": "foot",
+      "variant": "foot",
+      "family": [
+        "squat"
+      ],
+      "palette": "gray-plum",
+      "view": "front",
+      "lighting": "upper-left-soft (target; visually estimated)",
+      "file": "runtime/squat-foot-001.webp",
+      "master": "masters/squat-foot-001.png",
+      "width": 280,
+      "height": 273,
+      "bytes": 39308,
+      "pivot": [
+        0.5,
+        0.18
+      ],
+      "anchors": {},
+      "anchorStatus": "provisional; requires assembly calibration",
+      "approved": false,
+      "sourceAtlas": "source-atlases/squat.png",
+      "sourceCell": [
+        4,
+        2
+      ],
+      "sourceBounds": [
+        492,
+        985,
+        760,
+        1246
+      ],
+      "sourceTouchesBoundary": false,
+      "sha256": "fdc02138e8a16eaf834202f67b5e7c3900ab795f80584fc101115a62dea7a4b1",
+      "provenance": "Original AI-generated photographic-style component, extracted from transparent atlas",
+      "pack": "packs/squat-limbs.json"
+    },
+    {
+      "id": "squat-fur-fringe-001",
+      "category": "fur",
+      "variant": "fur-fringe",
+      "family": [
+        "squat"
+      ],
+      "palette": "gray-plum",
+      "view": "front",
+      "lighting": "upper-left-soft (target; visually estimated)",
+      "file": "runtime/squat-fur-fringe-001.webp",
+      "master": "masters/squat-fur-fringe-001.png",
+      "width": 287,
+      "height": 274,
+      "bytes": 51814,
+      "pivot": [
+        0.5,
+        0.2
+      ],
+      "anchors": {},
+      "anchorStatus": "provisional; requires assembly calibration",
+      "approved": false,
+      "sourceAtlas": "source-atlases/squat.png",
+      "sourceCell": [
+        4,
+        3
+      ],
+      "sourceBounds": [
+        735,
+        992,
+        1010,
+        1254
+      ],
+      "sourceTouchesBoundary": true,
+      "sha256": "00f8e17448d94c48b2988347cb614d5af0aa2476ba7dd36df2ca02598911f267",
+      "provenance": "Original AI-generated photographic-style component, extracted from transparent atlas",
+      "pack": "packs/squat-body.json"
+    },
+    {
+      "id": "squat-repair-patch-001",
+      "category": "imperfection",
+      "variant": "repair-patch",
+      "family": [
+        "squat"
+      ],
+      "palette": "gray-plum",
+      "view": "front",
+      "lighting": "upper-left-soft (target; visually estimated)",
+      "file": "runtime/squat-repair-patch-001.webp",
+      "master": "masters/squat-repair-patch-001.png",
+      "width": 266,
+      "height": 269,
+      "bytes": 44026,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "anchors": {},
+      "anchorStatus": "provisional; requires assembly calibration",
+      "approved": false,
+      "sourceAtlas": "source-atlases/squat.png",
+      "sourceCell": [
+        4,
+        4
+      ],
+      "sourceBounds": [
+        995,
+        991,
+        1249,
+        1248
+      ],
+      "sourceTouchesBoundary": false,
+      "sha256": "78d7fc326de4a204b16daeaac6ccd10c67834a2d5717893ec24c6269183b3b14",
+      "provenance": "Original AI-generated photographic-style component, extracted from transparent atlas",
+      "pack": "packs/squat-body.json"
+    }
+  ],
+  "compatibility": "Front-facing unnamed beasts only. Do not use for named character canon without character-specific adapters. Pivots and anchors are approximate and need calibration. Glass eye and drooping eye have baked pupils: dynamic pupil assemblies are future work.",
+  "masterCount": 50,
+  "runtimeCount": 50,
+  "runtimeBytes": 1580428
+}
