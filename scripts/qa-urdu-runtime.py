@@ -23,7 +23,7 @@ with sync_playwright() as p:
     expect(page.locator("#action")).to_have_text("Begin practice")
     page.locator("#action").click()
     expect(page.locator(".choice").first).to_be_enabled()
-    assert page.evaluate("semanticCardRenderer instanceof CardCompositor && semanticCardRenderer.metrics.ms >= 0"),"Live practice must actually invoke the new compositor"
+    assert page.evaluate("semanticCardRenderer instanceof CardCompositor && semanticCardRenderer.style === 'woodland-chibi-v1' && semanticCardRenderer.metrics.ms >= 0"),"Live practice must actually invoke the new compositor"
     assert page.evaluate("semanticCardRenderer.cache.size > 0"),"Live practice must cache the new rendered card"
     side=page.evaluate("round.side")
     assert page.evaluate("Array.from(document.querySelectorAll('.sibling-puppet')).every(i=>i.complete && i.naturalWidth>0)"),"Both selected photographic sprites must load"
@@ -82,6 +82,18 @@ with sync_playwright() as p:
     expect(lab.locator("#benchmark")).to_contain_text("Cold p95")
     print(lab.locator("#benchmark").inner_text())
     lab.close()
+    gallery=browser.new_page(viewport={"width":1100,"height":850})
+    gallery.on("pageerror",lambda e:errors.append(str(e)))
+    gallery.goto(URL.rstrip("/")+"/woodland-gallery.html",wait_until="networkidle")
+    expect(gallery.locator("#cards figure")).to_have_count(37)
+    assert gallery.evaluate("""() => {
+      const cards=[...document.querySelectorAll('#cards canvas')];
+      const pix=cards.map(c=>c.getContext('2d').getImageData(300,130,1,1).data);
+      return pix.every(p=>p[3]===255) && pix[0][0]>pix[0][1] && pix[1][1]>pix[1][0] && wwPaths.size<=320 && !woodlandMode;
+    }"""),"Gallery must draw opaque contrasting red/green apples and bounded paths"
+    gallery.locator("#gray").check()
+    assert gallery.evaluate("""() => {const p=document.querySelector('#cards canvas').getContext('2d').getImageData(300,130,1,1).data;return p[0]===p[1]&&p[1]===p[2]&&p[3]===255}""")
+    gallery.close()
     for width in [360,768]:
         mobile=browser.new_page(viewport={"width":width,"height":800})
         mobile.on("pageerror",lambda e:errors.append(str(e)))

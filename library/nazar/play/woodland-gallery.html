@@ -1,0 +1,34 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Woodland Witch Chibi · Studio Snug Card Gallery</title><style>*{box-sizing:border-box}body{margin:0;background:#342d31;color:#fff2d4;font:16px/1.5 Georgia,serif}main{max-width:1240px;margin:auto;padding:24px}a{color:#ffdc91}h1{font-size:clamp(28px,5vw,45px);margin:12px 0 5px}p{max-width:75ch}#cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px}figure{margin:0;border:1px solid #93734c;border-radius:10px;padding:8px;background:#493637}canvas{width:100%;height:auto;display:block;border-radius:6px}figcaption{padding:6px 4px}small{display:block;color:#e6c9a2}button{background:#f0dfbd;border:1px solid #a37a46;border-radius:7px;font:inherit;padding:7px 12px;color:#34201c}nav{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:20px}</style><main><a href="./">Return to game</a> · <a href="semantic-demo.html">Four-tier laboratory</a><h1>Woodland Witch Chibi</h1><p>Procedural sample cards, rendered from the same vector library as the game. No generated images or API calls per card. Labels are for this development gallery only.</p><nav><label><input id="gray" type="checkbox"> Grayscale review</label><button id="refresh">Redraw cards</button><span id="report" role="status"></span></nav><div id="cards"></div><canvas id="canvas" width="1200" height="510" hidden></canvas></main><script src="craft.js"></script><script src="woodland-chibi.js"></script><script src="art.js"></script><script src="semantic-visuals.js"></script><script>
+const map=new ConceptVisualMapper(),samples=[
+ ['Red apple','Laal seb.',map.map('the red apple')],
+ ['Green apple','Hara seb.',map.map('the green apple')],
+ ['Blue cup','Neela cup.',map.map('the blue cup')],
+ ['White cup','Safed cup.',map.map('the white cup')],
+ ['Black cup','Kaala cup.',map.map('the black cup')],
+ ['Yellow bowl','Peela pyaala.',map.map('the yellow bowl')],
+ ['Milk','Doodh.',map.map('milk')],
+ ['Book','Kitaab.',map.map('book')],
+ ['Key','Chaabi.',map.map('key')],
+ ['Ball','Gend.',map.map('ball')],
+ ['Bottle','Botal.',map.map('bottle')],
+ ['Rabbit','Khargosh.',map.map('rabbit')],
+ ['Cat','Billi.',map.map('cat')],
+ ['Dog','Kutta.',map.map('dog')],
+ ['Flower','Phool.',map.map('flower')],
+ ['Tree','Darakht.',map.map('tree')],
+ ['Water','Paani.',map.map('water')],
+ ['Spoon','Chammach.',map.map('spoon')],
+ ['Egg','Anda.',map.map('egg')],
+ ['Two cups','Do cup.',map.map('two cups'.replace('cups','cup'))],
+ ['Three bowls','Teen pyaale.',map.map('three bowl')],
+ ['Four red cups','Chaar laal cup.',map.map('four red cup')],
+ ...[['stir','Stirring milk'],['pour','Pouring'],['read','Reading'],['peel','Peeling'],['cut','Cutting'],['unlock','Unlocking'],['walk','Walking']].map(([id,label])=>[label,'', {tier:2,concept:id,prop:id,quantity:1,lighting:'study',action:'object'}]),
+ ['Rabbit jumps over cup','',map.map(STUDIO_VISUAL_EXAMPLES[1])],
+ ['Two monsters sharing chai','',map.map('two monsters sharing chai')],
+ ['Working late during a storm','',map.map(STUDIO_VISUAL_EXAMPLES[2])],
+ ...Object.keys(STUDIO_METAPHORS).map(id=>[id,'',map.map(id==='eggshells'?'walking on eggshells':id)])
+];
+const grid=document.getElementById('cards'),gray=document.getElementById('gray'),report=document.getElementById('report');
+function drawGallery(){grid.replaceChildren();const times=[];for(const [label,urdu,bp] of samples){if(!bp.tier)throw Error('Missing sample mapping: '+label);const card=document.createElement('figure'),canvas=document.createElement('canvas'),cap=document.createElement('figcaption'),sub=document.createElement('small');canvas.width=600;canvas.height=255;canvas.setAttribute('role','img');canvas.setAttribute('aria-label',label);cap.textContent=label;sub.textContent='Tier '+bp.tier+(urdu?' · '+urdu:' · experimental preview');cap.append(sub);card.append(canvas,cap);grid.append(card);const renderer=new CardCompositor(canvas,{cacheSize:0});renderer.render(bp,{cache:false,grayscale:gray.checked});times.push(renderer.metrics.ms);}times.sort((a,b)=>a-b);report.textContent=samples.length+' cards · p95 '+times[Math.ceil(times.length*.95)-1].toFixed(2)+' ms synchronous rendering';}
+gray.onchange=drawGallery;document.getElementById('refresh').onclick=drawGallery;drawGallery();
+</script></html>
