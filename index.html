@@ -162,21 +162,142 @@ body.workbench-home{margin:0;min-height:100vh;background-color:#48182a;backgroun
 @media(forced-colors:active){.workbench-home .scene-invitation .hero-copy .explore-library-cta.has-explore-library-art{filter:none;border:1px solid LinkText;padding:10px}}
 </style><style id="homepage-meme-machine">
 .meme-home-main{width:100%;max-width:none;margin:0;padding:0}.meme-machine{max-width:1100px;margin:0 auto;padding:clamp(12px,2.5vw,28px);color:#f8e8cf}.meme-machine-heading{text-align:center;margin:0 auto 14px}.meme-studio-mark{display:block;width:min(320px,65%);margin:0 auto 8px}.meme-studio-mark img{display:block;width:100%;height:auto;filter:drop-shadow(1px 3px 2px #190910a0)}.meme-machine-heading h1{font:normal clamp(1.8rem,4.5vw,3.4rem)/1.08 Georgia,serif;margin:0 0 .35rem}.meme-machine-heading p{margin:.3rem 0}.meme-eyebrow{font:700 .75rem/1.4 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#f6d49c}.meme-machine-body{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(245px,.8fr);align-items:start;gap:clamp(12px,3vw,28px)}.meme-machine-frame{min-width:0;min-height:220px;display:grid;place-items:center;padding:clamp(10px,2vw,20px);background:#b48b64 url('/assets/materials/hearth/cardboard-surface.webp') center/320px;border:2px dashed #63432d;box-shadow:0 7px 15px #17090da0;transform:rotate(-.65deg)}.meme-machine-frame canvas{display:block;width:auto;height:auto;max-width:100%;max-height:62vh;background:#fff;box-shadow:0 3px 8px #17090d80}.meme-machine-frame [hidden]{display:none!important}.meme-starter{max-width:100%;width:min(100%,550px);margin:0;background:#fff;color:#161616;font:700 clamp(1rem,2.1vw,1.45rem)/1.3 Arial,sans-serif}.meme-starter figcaption{padding:12px 14px}.meme-starter img{display:block;width:100%;height:auto}.meme-starter small{display:block;padding:4px 8px;font:10px Arial,sans-serif;text-align:right;overflow-wrap:anywhere;color:#555}.meme-machine-controls{display:grid;gap:9px;align-content:start;min-width:0}.meme-note-prop{display:block;width:min(42%,135px);height:auto;margin:auto;transform:rotate(5deg);filter:drop-shadow(1px 3px 2px #190910a0)}.meme-machine-controls button{font:700 1rem/1.2 system-ui,sans-serif;min-height:44px;padding:10px 12px;color:#fff0d7;background:#6e293d;border:2px dashed #dcad76;border-radius:4px 8px 5px 3px;box-shadow:0 3px 6px #19091080;cursor:pointer}.meme-machine-controls button:disabled{opacity:.6;cursor:not-allowed}.meme-machine-controls .meme-primary{font-size:1.15rem;min-height:56px;background:#783e50}.meme-small-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px}.meme-editor-link,.meme-more summary{display:flex;align-items:center;min-height:44px;color:#ffe0a9;text-decoration:underline;font-weight:bold;cursor:pointer}.meme-more summary{display:list-item;padding:10px 0}.meme-options{background:#edcf9e url('/assets/materials/hearth/cardboard-surface.webp') center/320px;color:#2d1918;padding:12px}.meme-options label{display:block;font-weight:bold;margin-top:8px}.meme-options select,.meme-options textarea{display:block;width:100%;max-width:100%;min-height:44px;font:inherit;padding:6px;color:#2d1918;background:#fff2dc;border:1px solid #87694b}.meme-options [hidden]{display:none!important}.meme-options button{margin-top:8px}.meme-options h2{font-size:1.25rem}.meme-machine-controls #status{font-size:.9rem;margin:0;min-height:1.4em}.meme-machine a:focus-visible,.meme-machine button:focus-visible,.meme-machine select:focus-visible,.meme-machine textarea:focus-visible,.meme-machine summary:focus-visible{outline:3px solid #ffda94;outline-offset:3px}.meme-options :focus-visible{outline-color:#6e293d!important}.meme-game-door{text-align:center;margin:20px auto 0;max-width:620px}.meme-game-door .explore-library-cta{display:inline-flex;align-items:center;min-height:44px;max-width:min(100%,380px);justify-content:center}.meme-game-door p{font:1rem/1.5 Georgia,serif;max-width:60ch;margin:12px auto}.meme-home-main .snug-composition{margin-top:12px}.meme-home-main .workbench-scene{margin-bottom:20px}@media(max-width:720px){.meme-machine-body{grid-template-columns:1fr}.meme-machine-frame{transform:none}.meme-machine-frame canvas{max-height:58vh}.meme-note-prop{display:none}.meme-machine-heading{margin-bottom:10px}.meme-machine-controls{gap:8px}.meme-machine{padding:10px}.meme-game-door{margin-top:15px}}@media(forced-colors:active){.meme-machine-frame,.meme-machine-controls button,.meme-options{background:Canvas;color:CanvasText;border:1px solid CanvasText}.meme-machine-heading,.meme-editor-link,.meme-more summary,.meme-game-door{color:CanvasText}}
+</style><style id="iggy-meme-machine-v1">
+/* Iggy's Monster Meme Machine — functional controls dressed in studio materials.
+   All existing engine IDs and native controls are preserved. */
+.meme-machine{
+ --machine-paper:url('/assets/materials/hearth/cardboard-surface.webp');
+ --machine-felt:url('/assets/materials/puppet-workbench/burgundy-felt.webp');
+ --machine-brass:url('/assets/materials/photo/brass.webp');
+ --machine-clay:url('/assets/materials/functional-controls/button-burgundy.webp');
+ --machine-cream:url('/assets/materials/functional-controls/button-cream.webp');
+ max-width:1100px;padding:clamp(12px,2.5vw,30px);
+}
+.meme-machine-heading{margin-bottom:clamp(12px,2vw,23px)}
+.meme-machine-heading h1{font-weight:bold;text-shadow:1px 2px 1px #200e14}
+.meme-machine-heading .machine-inventor{font:italic .95rem/1.4 Georgia,serif;color:#f3d4aa}
+.meme-machine-body{
+ position:relative;isolation:isolate;align-items:start;gap:clamp(16px,3vw,34px);
+ padding:clamp(15px,3vw,32px);background:#946a49 var(--machine-paper) center/360px;
+ border:6px solid #5d3c2a;border-radius:3% 2% 4% 2% / 2% 4% 2% 3%;
+ box-shadow:inset 0 0 0 2px #d9ac7c80,inset 0 -8px 11px #4a291c66,4px 10px 0 #3d241f,7px 17px 19px #170a13a8;
+}
+.meme-machine-body::before,.meme-machine-body::after{
+ content:"";position:absolute;z-index:3;width:clamp(35px,6vw,78px);height:19px;
+ background:linear-gradient(#e6d2a28c,#c5ac739c),var(--machine-paper) center/180px;
+ box-shadow:1px 2px 2px #432b2866;pointer-events:none;
+ clip-path:polygon(0 8%,96% 0,100% 80%,91% 100%,3% 90%);
+}
+.meme-machine-body::before{top:-7px;left:10%;transform:rotate(-8deg)}
+.meme-machine-body::after{bottom:-12px;right:8%;transform:rotate(9deg)}
+.meme-output{min-width:0;position:relative}
+.meme-machine .machine-tag{
+ width:max-content;max-width:100%;margin:0 auto 9px;padding:5px 13px;
+ color:#38261e;background:#e9cfa1 var(--machine-paper) center/180px;
+ box-shadow:1px 3px 4px #38231e9e;transform:rotate(-1.7deg);
+ font:bold .82rem/1.3 Georgia,serif;letter-spacing:.04em;text-align:center;
+ clip-path:polygon(1% 5%,98% 0,100% 94%,2% 100%);
+}
+.meme-machine-frame{
+ background:#4d3438 var(--machine-felt) center/260px;
+ border:0;border-radius:2% 4% 3% 2% / 3% 2% 4% 2%;
+ padding:clamp(12px,2vw,21px);transform:rotate(-.6deg);
+ box-shadow:0 0 0 3px #41252d,0 0 0 6px #c9a378,2px 8px 12px #321c1db5,inset 0 0 14px #210d1b99;
+}
+.meme-machine-frame canvas,.meme-machine-frame .meme-starter{box-shadow:2px 4px 8px #17090dbb}
+.meme-machine-frame .meme-starter figcaption{color:#161616;margin-top:0;font:inherit}
+.meme-machine-controls{
+ position:relative;padding:clamp(12px,2vw,21px);gap:12px;color:#f8e8cf;
+ background:#582637 var(--machine-felt) center/300px;border:2px solid #3b2127;
+ border-radius:4% 2% 3% 5% / 2% 4% 3% 2%;
+ box-shadow:inset 0 0 0 2px #e5b68c40,2px 6px 0 #3d2429,3px 9px 11px #321c1c80;
+}
+.meme-machine-controls::before,.meme-machine-controls::after{
+ content:"";position:absolute;top:5px;width:9px;height:9px;border-radius:50%;pointer-events:none;
+ background:#b79558 var(--machine-brass) center/55px;box-shadow:1px 2px 2px #180a0e, inset 1px 1px 1px #fff4c6;
+}
+.meme-machine-controls::before{left:5px}.meme-machine-controls::after{right:5px}
+.meme-machine .machine-panel-title{font:bold .88rem/1.3 Georgia,serif;margin:0;color:#f8dfb7;text-align:center;letter-spacing:.025em}
+.meme-machine-controls .meme-note-prop{width:min(38%,100px);margin:-1px auto 1px;transform:rotate(6deg)}
+.meme-machine-controls button{
+ position:relative;isolation:isolate;min-height:48px;padding:11px 12px;
+ font:bold 1rem/1.2 Georgia,serif;letter-spacing:.005em;
+ color:#39231d;background:#e6c696 var(--machine-paper) center/240px;
+ border:2px solid #755039;border-radius:9% 5% 8% 4% / 11% 8% 9% 7%;
+ box-shadow:0 3px 0 #513326,2px 5px 6px #1909109c,inset 0 1px 1px #fff2cc88;
+ transform:rotate(var(--button-angle,0deg));transition:transform .13s ease,filter .13s ease,box-shadow .13s ease;
+}
+.meme-machine-controls button:not(:disabled):hover{transform:translateY(-2px) rotate(0deg);filter:brightness(1.07)}
+.meme-machine-controls button:not(:disabled):active{transform:translateY(3px) scaleY(.97);box-shadow:0 1px 0 #513326}
+.meme-machine-controls button:disabled{opacity:.65;cursor:not-allowed}
+.meme-machine-controls #random{
+ min-height:76px;padding:15px 12px;--button-angle:-1.4deg;
+ background:#783649 var(--machine-clay) center/100% 100%;color:#fff4df;
+ border:2px solid #502231;border-radius:44% 46% 39% 43% / 25% 29% 25% 32%;
+ font-size:clamp(1.05rem,2vw,1.32rem);text-shadow:0 1px 2px #351b24,0 0 5px #351b24;
+ box-shadow:0 5px 0 #48232b,2px 9px 8px #190910bd,inset 0 3px 3px #ffdfc150;
+}
+.meme-machine-controls #reroll{
+ --button-angle:1.2deg;padding-left:44px;text-align:left;
+ background:#d1a56c var(--machine-brass) center/180px;border-color:#6c4b2e;
+}
+.meme-machine-controls #reroll::before{
+ content:"";position:absolute;left:13px;top:9px;width:14px;height:24px;
+ transform:rotate(24deg);border-radius:6px;background:linear-gradient(90deg,#533326,#dbb16e 50%,#765139);
+ box-shadow:1px 2px 2px #3a261a;
+}
+.meme-machine-controls #reroll::after{
+ content:"";position:absolute;left:19px;top:5px;width:14px;height:14px;
+ border-radius:45%;background:#6f364a var(--machine-clay) center/100% 100%;box-shadow:1px 1px 3px #3a261a;
+}
+.meme-machine-controls #share{--button-angle:-.8deg;background:#f3d9ae var(--machine-paper) center/240px;border-radius:3px 9px 4px 5px;padding-left:43px;text-align:left}
+.meme-machine-controls #share::before{content:"";position:absolute;left:12px;top:50%;width:22px;height:15px;transform:translateY(-50%);background:#fff0cf;border:1px solid #89633e;box-shadow:1px 2px 1px #74553760}
+.meme-machine-controls #share::after{content:"";position:absolute;left:17px;top:calc(50% - 8px);width:12px;height:12px;border-right:1px solid #89633e;border-bottom:1px solid #89633e;transform:rotate(45deg)}
+.meme-small-actions{gap:10px}
+.meme-machine-controls #copyImage{--button-angle:-2deg;background:#eddbb7 var(--machine-cream) center/100% 100%;border-radius:2px 5px 3px 7px;box-shadow:-3px 3px 0 #bf9e78,1px 5px 5px #19091099}
+.meme-machine-controls #save{--button-angle:2deg;border-radius:4px 7px 3px 4px;background:#cfa777 var(--machine-paper) center/200px;box-shadow:inset 0 -5px 0 #ac8058,0 3px 0 #6d492e,2px 5px 5px #19091099}
+.meme-machine .meme-editor-link{justify-content:center;text-align:center;font-size:.92rem;line-height:1.3;min-height:48px}
+.meme-machine .meme-more{padding:0;background:#d0aa7b var(--machine-paper) center/260px;color:#38251d;border:2px solid #765238;border-radius:4px 7px 5px 4px;box-shadow:inset 0 2px 0 #f1d9ad88,1px 4px 4px #19091088}
+.meme-machine .meme-more summary{min-height:48px;padding:12px;color:#39231d;text-decoration:none;font:bold 1rem/1.3 Georgia,serif;border-top:4px double #7f583e}
+.meme-machine .meme-options{padding:12px;background:#ead2ad var(--machine-paper) center/320px}
+.meme-machine .meme-options select,.meme-machine .meme-options textarea{font:inherit;background:#fff1d8;color:#2d1918;border:1px solid #806244;border-radius:3px;min-height:48px}
+.meme-machine .meme-options select{color-scheme:light}
+.meme-machine #status{font:italic .93rem/1.4 Georgia,serif;color:#ffebc8;margin:0;min-height:1.4em}
+.meme-machine .meme-game-door{margin-top:34px}
+@media(max-width:720px){
+ .meme-machine-body{padding:14px;gap:23px;border-width:4px;border-radius:8px 5px 9px 6px}
+ .meme-machine-frame{transform:none;padding:12px;min-height:150px}
+ .meme-machine-controls{padding:14px;gap:11px}
+ .meme-machine-controls .meme-note-prop{display:none}
+ .meme-machine-controls #random{min-height:64px}
+ .meme-machine .machine-tag{transform:none}
+}
+@media(prefers-reduced-motion:reduce){
+ .meme-machine-controls button{transition:none;transform:none}
+ .meme-machine-controls button:not(:disabled):is(:hover,:active){transform:none}
+}
+@media(forced-colors:active){
+ .meme-machine-body,.meme-machine-frame,.meme-machine-controls,.meme-machine .machine-tag,.meme-machine-controls button,.meme-machine .meme-more,.meme-machine .meme-more summary,.meme-machine .meme-options{
+ background:Canvas!important;color:CanvasText!important;border:1px solid CanvasText!important;box-shadow:none!important;transform:none!important;text-shadow:none!important;
+ }
+ .meme-machine .machine-panel-title,.meme-machine #status,.meme-machine-heading .machine-inventor{color:CanvasText}
+ .meme-machine-body::before,.meme-machine-body::after,.meme-machine-controls::before,.meme-machine-controls::after,.meme-machine-controls #reroll::before,.meme-machine-controls #reroll::after,.meme-machine-controls #share::before,.meme-machine-controls #share::after{display:none}
+}
 </style></head><body class="workbench-home"><a class="skip" href="#main">Skip to content</a><header class="snug-composition"><div class="scene-wrap"><nav aria-label="Main navigation" class="home-priority-nav"><a class="primary-game-nav" href="/games.html">Play games</a><a href="/" aria-current="page">Home</a><a href="/about.html">About</a><a href="/shop.html">Shop</a><a href="/support.html">Support</a></nav></div></header><main id="main" class="meme-home-main" data-meme-home>
 <section class="meme-machine" aria-labelledby="meme-machine-title">
-<div class="meme-machine-heading"><a class="meme-studio-mark" href="/about.html"><img src="/assets/materials/handmade-kit/wordmark-monster-wide.webp" width="1600" height="412" alt="Studio Snug" decoding="async"></a><p class="meme-eyebrow">An invention of dubious provenance</p><h1 id="meme-machine-title">Monster Meme Generator</h1><p>Make mischief. Send a beast to the group chat.</p></div>
+<div class="meme-machine-heading"><a class="meme-studio-mark" href="/about.html"><img src="/assets/materials/handmade-kit/wordmark-monster-wide.webp" width="1600" height="412" alt="Studio Snug" decoding="async"></a><p class="meme-eyebrow">An invention of dubious provenance</p><h1 id="meme-machine-title">Monster Meme Generator</h1><p>Make mischief. Send a beast to the group chat.</p><p class="machine-inventor">Assembled by Iggy. Inspected by absolutely nobody.</p></div>
 <div class="meme-machine-body">
-<div class="meme-machine-frame">
+<div class="meme-output"><p class="machine-tag">Exhibit A: The Beast</p><div class="meme-machine-frame">
 <figure id="meme-starter" class="meme-starter"><figcaption>When I remember the cake was for someone else:<br>There is no cake. There are witnesses.</figcaption><img src="/assets/materials/memes/reaction-library/monster-puppets/cake-scandal.webp" width="720" height="480" alt="A horrified orange handmade puppet caught beside a partially eaten cake" fetchpriority="high" decoding="async"><small>studiosnug.wendywisemanfisher.workers.dev/monster-memes/</small></figure>
 <canvas id="preview" width="960" height="960" role="img" aria-label="Monster meme preview" hidden></canvas>
-</div>
-<div class="meme-machine-controls"><img class="meme-note-prop" src="/assets/materials/mischief/hes-doing-it-again.webp" width="514" height="352" alt="" loading="lazy" decoding="async">
-<button class="meme-primary" id="random" disabled>🎲 Make another meme</button>
+</div></div>
+<div class="meme-machine-controls"><p class="machine-panel-title">Department of Questionable Inventions</p><img class="meme-note-prop" src="/assets/materials/mischief/hes-doing-it-again.webp" width="514" height="352" alt="" loading="lazy" decoding="async">
+<button class="meme-primary" id="random" disabled>Make another meme</button>
 <button id="reroll" disabled>Randomize caption</button>
 <button id="share" disabled>Share meme</button>
 <div class="meme-small-actions"><button id="copyImage" disabled>Copy image</button><button id="save" disabled>Save PNG</button></div>
 <a class="meme-editor-link" href="/monster-memes/">Customize in the full meme editor</a>
-<details class="meme-more"><summary>More options</summary><div class="meme-options"><h2>Make mischief</h2><label for="mood">Mood</label><select id="mood"><option value="all">Any mood</option><option value="dorky">Derpy / dorky</option><option value="unhinged">Unhinged</option><option value="sinister">Sinister (but adorable)</option><option value="embarrassed">Embarrassing</option><option value="cozy">Cozy / tender</option></select><label for="format">Meme layout</label><select id="format"><option value="social">Modern social card</option><option value="macro">Classic image macro</option><option value="comparison">Two-panel reaction</option></select><div id="themeRow"><label for="theme">Social card style</label><select id="theme"><option value="light">White</option><option value="dark">Dark mode</option></select></div><label for="sourceMode">Image source</label><select id="sourceMode"><option value="procedural">New photographic-component puppet</option><option value="library">Existing photographic reactions</option></select><div id="scenarioRow"><label for="scenario">Comic situation</label><select id="scenario"></select></div><div id="poseRow" hidden><label for="pose">Puppet / reaction</label><select id="pose"></select></div><div id="secondRow" hidden><label for="pose2">Second puppet / reaction</label><select id="pose2"></select></div><label for="top" id="topLabel">Caption</label><textarea id="top" maxlength="220" rows="3"></textarea><label for="bottom" id="bottomLabel">Second line (optional)</label><textarea id="bottom" maxlength="180" rows="2"></textarea><p class="small">Randomize Caption keeps the image and situation; Generate Random Meme makes a new creature and scene in the current layout. Custom captions are yours to edit. The export matches the preview. A small Studio Snug address is included beneath the image.</p><button id="copyText">Copy caption &amp; link</button><textarea id="copyFallback" hidden readonly aria-label="Caption and link to copy manually"></textarea></div></details>
+<details class="meme-more"><summary>Open the maintenance hatch <span class="machine-hatch-hint">(More options)</span></summary><div class="meme-options"><h2>Make mischief</h2><label for="mood">Mood</label><select id="mood"><option value="all">Any mood</option><option value="dorky">Derpy / dorky</option><option value="unhinged">Unhinged</option><option value="sinister">Sinister (but adorable)</option><option value="embarrassed">Embarrassing</option><option value="cozy">Cozy / tender</option></select><label for="format">Meme layout</label><select id="format"><option value="social">Modern social card</option><option value="macro">Classic image macro</option><option value="comparison">Two-panel reaction</option></select><div id="themeRow"><label for="theme">Social card style</label><select id="theme"><option value="light">White</option><option value="dark">Dark mode</option></select></div><label for="sourceMode">Image source</label><select id="sourceMode"><option value="procedural">New photographic-component puppet</option><option value="library">Existing photographic reactions</option></select><div id="scenarioRow"><label for="scenario">Comic situation</label><select id="scenario"></select></div><div id="poseRow" hidden><label for="pose">Puppet / reaction</label><select id="pose"></select></div><div id="secondRow" hidden><label for="pose2">Second puppet / reaction</label><select id="pose2"></select></div><label for="top" id="topLabel">Caption</label><textarea id="top" maxlength="220" rows="3"></textarea><label for="bottom" id="bottomLabel">Second line (optional)</label><textarea id="bottom" maxlength="180" rows="2"></textarea><p class="small">Randomize Caption keeps the image and situation; Generate Random Meme makes a new creature and scene in the current layout. Custom captions are yours to edit. The export matches the preview. A small Studio Snug address is included beneath the image.</p><button id="copyText">Copy caption &amp; link</button><textarea id="copyFallback" hidden readonly aria-label="Caption and link to copy manually"></textarea></div></details>
 <p id="status" role="status" aria-live="polite">Preparing the beasts…</p>
 <noscript><p>Enable JavaScript to make and export memes, or <a href="/monster-memes/">visit the editor</a>.</p></noscript>
 </div></div>
