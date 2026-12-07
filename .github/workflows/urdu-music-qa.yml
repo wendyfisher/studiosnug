@@ -1,0 +1,23 @@
+name: Urdu Living Themes QA
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'library/nazar/play/**'
+      - 'scripts/qa-urdu-music.cjs'
+      - '.github/workflows/urdu-music-qa.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  score:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify exact approved music source
+        run: |
+          echo '7caeee18ee2f186edfc30e4b5a1d81bd3f14e0af3bb5ea5bb8b50e985486f01d  library/nazar/play/cozy-stream-evolving.js' | sha256sum -c -
+      - run: node scripts/qa-urdu-music.cjs

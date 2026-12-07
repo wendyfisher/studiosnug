@@ -36,3 +36,11 @@ button:focus-visible,a:focus-visible{outline:3px solid #ffd47b!important;outline
  .art canvas,.art canvas.diagram{height:auto;aspect-ratio:1200/510}
 }
 .heading:after{content:"";width:34px;height:13px;background:linear-gradient(110deg,#d7b98766,#f2ddb278,#bda16b55);border:1px solid #d9bb8944;transform:rotate(-8deg);clip-path:polygon(0 7%,97% 0,91% 22%,100% 40%,93% 64%,100% 97%,3% 89%,8% 72%,0 50%,6% 28%);pointer-events:none;flex-shrink:0}
+
+/* Soundtrack controls live outside both practice and the collection, so browsing
+   words never resets the musical memory. Keep the play area uncluttered. */
+.music-strip{max-width:1080px;margin:0 auto 8px;padding:8px 14px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;color:#f7e8cc;background:#493333e8;border:1px dashed #b59065;border-radius:10px 14px 8px 12px;box-shadow:2px 3px 0 #21171c}
+.music-name{display:flex;align-items:baseline;flex-wrap:wrap;gap:7px;font-family:Georgia,serif}.music-name>span{color:#efc982}.music-name small{font:12px system-ui;color:#e6cda6}
+.music-controls{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:13px}.music-controls button{min-height:44px;background:#704b3e;color:#fff0d4;border:1px solid #b38c60;border-radius:9px 6px 10px 8px;padding:7px 12px;font-weight:600}.music-controls button[aria-pressed=false]{background:#3c3031}.music-controls input{width:110px;max-width:100%;accent-color:#e2b66d;min-height:32px}.music-controls input:focus-visible{outline:3px solid #ffd47b;outline-offset:3px}
+@media(max-width:1120px){.music-strip{margin-left:12px;margin-right:12px}}
+@media(max-width:600px){.music-strip{margin:0 8px 8px;padding:7px 10px;gap:3px}.music-name{font-size:15px}.music-controls{width:100%;gap:8px}.music-controls input{flex:1;min-width:50px}.music-controls label{white-space:nowrap}}

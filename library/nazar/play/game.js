@@ -69,7 +69,7 @@ function levelChime(){
    bell.connect(gain);gain.connect(audio.destination);bell.start(when);bell.stop(when+.67);
  });
 }
-function soundLabel(){$('sound').querySelector('span').textContent=data.mute?'Sound off':'Sound on';$('sound').setAttribute('aria-pressed',String(!data.mute))}
+function soundLabel(){$('sound').querySelector('span').textContent=data.mute?'Effects off':'Effects on';$('sound').setAttribute('aria-pressed',String(!data.mute))}
 $('sound').onclick=()=>{data.mute=!data.mute;audioReady();soundLabel();save()};
 function sentence(x,item){if(objects.includes(x))return 'Yeh '+nouns[x]+' hai.';let name=nouns[item];if(numbers.includes(x))return countWords[numbers.indexOf(x)]+' cup '+(x==='one'?'hai.':'hain.');return name[0].toUpperCase()+name.slice(1)+' '+colorWords[x]+' hai.'}
 function design(target,foil){let family=group(target),item=family===objects?target:family===numbers?'cup':pick(['cup','bowl']);let tint=family===colors?target:pick(colors),q=family===numbers?numbers.indexOf(target)+1:1,v=Math.floor(Math.random()*3);return {target,foil,item,tint,q,v,side:Math.random()<.5?0:1,context:family===colors?item+v:family===numbers?tint+v:tint+v}}
