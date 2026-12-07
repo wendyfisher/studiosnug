@@ -357,6 +357,18 @@ body.workbench-home{margin:0;min-height:100vh;background-color:#48182a;backgroun
 @media(max-width:620px){.snug-featured-grid{grid-template-columns:minmax(0,1fr)}.snug-featured-art{aspect-ratio:2.3/1}.snug-featured-card{padding:10px}}
 @media(prefers-reduced-motion:reduce){.snug-featured-play{transition:none}.snug-featured-play:is(:hover,:active){transform:none}}
 @media(forced-colors:active){.snug-featured-card{background:Canvas;color:CanvasText;border:1px solid CanvasText;border-image:none;filter:none}.snug-featured-art{display:none}.snug-featured h2,.snug-featured-copy h3,.snug-featured-copy p{color:CanvasText;text-shadow:none}.snug-featured-play{background:ButtonFace!important;color:ButtonText!important;border:1px solid ButtonText;box-shadow:none}}
+
+/* Approved animated amber library patch replaces featured-games heading. */
+.workbench-home .snug-featured .featured-library-heading{margin:0 auto clamp(12px,2.6vw,25px);text-align:center;width:min(100%,560px);line-height:1.2}
+.workbench-home .featured-library-patch{display:flex;position:relative;align-items:center;justify-content:center;min-height:48px;width:100%;color:#eddbb9;text-decoration:underline}
+.workbench-home .featured-library-patch img{display:none;width:100%;height:auto;object-fit:contain;pointer-events:none}
+.workbench-home .featured-library-patch.patch-loaded img{display:block;animation:snug-cta-breathe 7.8s ease-in-out infinite;transform-origin:50% 56%}
+.workbench-home .featured-library-patch.patch-loaded{filter:drop-shadow(0 1px 1px #1a0810a0) drop-shadow(0 0 6px #f6aa4666) drop-shadow(0 0 14px #ffc36b44);animation:snug-cta-glow 5.8s ease-in-out infinite}
+.workbench-home .featured-library-patch.patch-loaded span{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.workbench-home .featured-library-patch.patch-loaded:is(:hover,:focus-visible){filter:brightness(1.1) drop-shadow(0 0 9px #ffc15f99);animation:none}
+.workbench-home .featured-library-patch:focus-visible{outline:3px solid #ffe3a7;outline-offset:4px}
+@media(prefers-reduced-motion:reduce){.workbench-home .featured-library-patch.patch-loaded,.workbench-home .featured-library-patch.patch-loaded img{animation:none!important;transform:none;translate:none;scale:none}}
+@media(forced-colors:active){.workbench-home .featured-library-patch.patch-loaded{animation:none!important;filter:none!important;color:LinkText;border:1px solid LinkText}.workbench-home .featured-library-patch.patch-loaded img{display:none!important}.workbench-home .featured-library-patch.patch-loaded span{position:static;width:auto;height:auto;clip-path:none;margin:0;overflow:visible;white-space:normal}}
 </style></head><body class="workbench-home"><a class="skip" href="#main">Skip to content</a><header class="snug-composition"><div class="scene-wrap"><nav aria-label="Main navigation" class="home-priority-nav"><a class="primary-game-nav" href="/games.html">Play games</a><a href="/" aria-current="page">Home</a><a href="/about.html">About</a><a href="/shop.html">Shop</a><a href="/support.html">Support</a></nav></div></header><main id="main" class="meme-home-main" data-meme-home>
 <section class="meme-machine" aria-labelledby="meme-machine-title">
 <div class="meme-machine-heading"><a class="meme-studio-mark" href="/about.html"><img src="/assets/materials/handmade-kit/wordmark-monster-wide.webp" width="1600" height="412" alt="Studio Snug" decoding="async"></a><p class="meme-eyebrow">An invention of dubious provenance</p><h1 id="meme-machine-title">Monster Meme Generator</h1><p>Make mischief. Send a beast to the group chat.</p><p class="machine-inventor">Assembled by Iggy. Inspected by absolutely nobody.</p></div>
@@ -378,7 +390,7 @@ body.workbench-home{margin:0;min-height:100vh;background-color:#48182a;backgroun
 <noscript><p>Enable JavaScript to make and export memes, or <a href="/monster-memes/">visit the editor</a>.</p></noscript>
 </div></div>
 <section class="snug-featured" id="featured-games" aria-labelledby="featured-games-title">
-<h2 id="featured-games-title">What shall we play?</h2>
+<h2 id="featured-games-title" class="featured-library-heading"><a class="featured-library-patch" href="/games.html"><img src="/assets/materials/handmade-buttons/explore-library-teacup.webp?v=78279043" width="1958" height="803" alt="" decoding="async" onload="this.parentElement.classList.add('patch-loaded')" onerror="this.hidden=true;this.parentElement.classList.remove('patch-loaded')"><span>Explore our game library</span></a></h2>
 <div class="snug-featured-grid">
 <article class="snug-featured-card">
 <div class="snug-featured-art snug-urdu-art" aria-hidden="true"><img src="/assets/materials/sherbert/amigurumi-siblings/strawberry-f.webp" alt="" loading="lazy" decoding="async"><img src="/assets/materials/sherbert/amigurumi-siblings/pistachio-j.webp" alt="" loading="lazy" decoding="async"></div>
