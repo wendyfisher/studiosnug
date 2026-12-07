@@ -181,7 +181,7 @@ async function drawProcedural(scene,identity,variation){
  // Render the photographic kit on an independent transparent buffer so a
  // failed load cannot leave partial anatomy in the fallback picture.
  try{const renderer=await ensureAnatomy();const layer=document.createElement("canvas");layer.width=960;layer.height=800;
- if(await renderer.draw(layer.getContext("2d"),scene,identity,variation)){c.drawImage(layer,0,0);prop(c,scene.prop,v);canvas.dataset.anatomy="photographic";return canvas}}catch(err){console.warn("Photographic anatomy unavailable; using the earlier illustrated renderer.",err)}
+ if(await renderer.draw(layer.getContext("2d"),scene,identity,variation)){c.drawImage(layer,0,0);prop(c,scene.prop,v);const framed=document.createElement("canvas");framed.width=960;framed.height=800;framed.getContext("2d").drawImage(canvas,85,145,786,655,0,0,960,800);framed.dataset.anatomy="photographic";return framed}}catch(err){console.warn("Photographic anatomy unavailable; using the earlier illustrated renderer.",err)}
  canvas.dataset.anatomy="illustrated";
  c.fillStyle="#170d16aa";ellipse(c,400,740,250,39);c.fill();
  const tilt=scene.pose==="wobble"?(v()<.5?-.22:.22):scene.pose==="scheme"?-.1:scene.pose==="sleep"?.14:(v()-.5)*.18;
