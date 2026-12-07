@@ -103,8 +103,8 @@ with sync_playwright() as p:
         mobile.locator("#action").click()
         assert mobile.evaluate("semanticCardRenderer instanceof CardCompositor && semanticCardRenderer.cache.size > 0"),"Mobile must use the semantic renderer"
         assert mobile.evaluate("""() => [...document.querySelectorAll('.amigurumi-options .choice')].every(b=>{
-          const a=b.querySelector('.sibling-puppet').getBoundingClientRect(),s=b.querySelector('span[lang]').getBoundingClientRect();
-          return a.height>=100 && (a.right<=s.left || s.right<=a.left || a.bottom<=s.top);
+          const window=b.querySelector('.sibling-art-window'),a=window.getBoundingClientRect(),s=b.querySelector('span[lang]').getBoundingClientRect();
+          return a.height>=100 && getComputedStyle(window).overflow==='hidden' && (a.right<=s.left+1 || s.right<=a.left+1 || a.bottom<=s.top+1);
         })"""),"Mobile puppet and sentence must not overlap"
         side=mobile.evaluate("round.side")
         mobile.locator(".choice").nth(side).click()
@@ -217,6 +217,20 @@ with sync_playwright() as p:
     }""")
     assert material["tiles"]<=8 and material["restored"] and material["backdrop"] and material["paths"]<=256,material
     assert "oatmeal-felt.webp" in material["choice"],material
+    coverage=art.evaluate("""() => {
+      const mapper=new ConceptVisualMapper(),canvas=document.querySelector('#canvas'),renderer=new CardCompositor(canvas),times=[],bad=[];
+      for(const n of concepts.values()){
+        if(n.studyIndex!=null)continue;
+        try{const r=objectVisual(n.id),bp=mapper.fromRound(r);
+          if(bp){if(!renderer.render(bp))throw Error('no rendered card');times.push(renderer.metrics.ms);}
+          else {const prior=woodlandMode;woodlandMode=true;try{craftIcon(r.icon,r.semantic);}finally{woodlandMode=prior;}}
+        }catch(e){bad.push([n.id,String(e)]);}
+      }
+      times.sort((a,b)=>a-b);return {bad,count:times.length,p95:times[Math.floor(times.length*.95)],cache:renderer.cache.size,paths:wwPaths.size,restored:!woodlandMode};
+    }""")
+    assert not coverage["bad"] and coverage["count"]>=70 and coverage["cache"]<=12 and coverage["paths"]<=320 and coverage["restored"],coverage
+    print("Woodland full curriculum coverage:",coverage)
+
     assert art.evaluate("""() => {const s=getComputedStyle(document.body,'::after');return s.backgroundImage.includes('/assets/materials/raspberry-dust-truffle/dusty-raspberry-suede.webp') && s.backgroundSize==='cover' && s.backgroundRepeat==='no-repeat' && s.position==='fixed' && s.pointerEvents==='none' && s.zIndex==='-1' && !getComputedStyle(document.querySelector('main')).backgroundImage.includes('dusty-raspberry-suede') && !getComputedStyle(document.querySelector('.rabbit-apparatus')).backgroundImage.includes('dusty-raspberry-suede')}"""),"Selected suede must remain exclusively on the outermost viewport layer"
     assert art.evaluate("""async () => {const i=new Image();i.src='/assets/materials/raspberry-dust-truffle/dusty-raspberry-suede.webp';await i.decode();return i.naturalWidth===1448 && i.naturalHeight===1086}"""),"Approved suede must decode at native resolution"
     assert art.evaluate("""() => {const i=document.querySelector('.tablet-unified'),s=document.querySelector('.tablet-screen');return i && i.complete && i.naturalWidth===1536 && i.naturalHeight===1024 && getComputedStyle(i).objectFit==='contain' && getComputedStyle(i).pointerEvents==='none' && s.contains(document.querySelector('.picture-row')) && s.contains(document.querySelector('.options')) && !document.querySelector('.tablet-binding,.practice-mosaic,.practice-glass,.tablet-inner-binding')}"""),"Single transparent tablet must replace segmented layers and retain live controls"

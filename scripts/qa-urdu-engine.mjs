@@ -3,7 +3,7 @@ import vm from 'node:vm';
 import {readFileSync} from 'node:fs';
 const nodes=new Map(), store=new Map();
 const make=()=>({style:{setProperty(){}},classList:{toggle(){},add(){}},dataset:{},setAttribute(){},removeAttribute(){},textContent:'',hidden:false,disabled:false,lastElementChild:{},parentNode:{setAttribute(){}},querySelector(){return {textContent:''}},getContext(){return canvasCtx}});
-const canvasCtx=new Proxy({canvas:{width:1200,height:510}},{get(o,k){return k in o?o[k]:()=>{}},set(o,k,v){o[k]=v;return true}});
+const canvasCtx=new Proxy({canvas:{width:1200,height:510},createLinearGradient:()=>({addColorStop(){}}),createRadialGradient:()=>({addColorStop(){}})},{get(o,k){return k in o?o[k]:()=>{}},set(o,k,v){o[k]=v;return true}});
 const get=id=>{if(!nodes.has(id))nodes.set(id,make());return nodes.get(id)};
 const document={getElementById:get,querySelector:selector=>get(selector===' .amigurumi-options'.trim()?'amigurumi-options':'canvas'),querySelectorAll:()=>[make(),make()],documentElement:{style:{setProperty(){}}},addEventListener(){}};
 const localStorage={getItem:k=>store.get(k)??null,setItem:(k,v)=>store.set(k,v)};
