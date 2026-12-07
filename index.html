@@ -331,6 +331,32 @@ body.workbench-home{margin:0;min-height:100vh;background-color:#48182a;backgroun
 @media(max-width:300px){.meme-machine .clay-tablet{min-height:174px}}
 @media(prefers-reduced-motion:reduce){.meme-machine .charcoal-console .clay-action,.meme-machine .charcoal-console .clay-action::after{animation:none!important;transition:none!important;transform:none!important}}
 @media(forced-colors:active){.meme-machine .meme-machine-body,.meme-machine .meme-machine-controls.charcoal-console{background:transparent!important;border:0!important}.meme-machine .meme-machine-frame{border-image:none!important;filter:none}.meme-machine .clay-tablet{background:Canvas!important;border:1px solid CanvasText;filter:none}.meme-machine .charcoal-console .clay-action:is(#random,#share,#save,#addCaption){background:ButtonFace!important;color:ButtonText!important;border:1px solid ButtonText!important}.meme-machine .charcoal-console .clay-action img{display:none}.meme-machine .charcoal-console .clay-action.art-ready span{position:static;width:auto;height:auto;overflow:visible;clip-path:none;white-space:normal}.meme-machine .charcoal-console .clay-action::after{display:none!important}}
+
+/* Approved homepage journey: integrated meme first, two playable invitations, full library. */
+.snug-featured{max-width:1020px;margin:clamp(28px,5vw,56px) auto 0;padding:0 clamp(8px,2vw,18px);color:#eddbb9}
+.snug-featured h2{text-align:center;font:700 clamp(1.5rem,4vw,2.25rem)/1.2 Georgia,serif;margin:0 0 20px;text-shadow:1px 2px 3px #211a20}
+.snug-featured-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,3vw,30px);align-items:stretch}
+.snug-featured-card{box-sizing:border-box;min-width:0;display:flex;flex-direction:column;gap:12px;padding:12px;border:clamp(10px,2vw,18px) solid #b39469;border-image:url('/assets/materials/hearth/cardboard-yarn-edge.webp') 75 75 75 75 stretch;background:#d5b88d url('/assets/materials/hearth/cardboard-surface.webp') center/300px;background-clip:padding-box;color:#211a20;filter:drop-shadow(2px 4px 3px #211a2080)}
+.snug-featured-art{min-width:0;aspect-ratio:2/1;display:flex;align-items:center;justify-content:center;gap:6px;padding:8px;overflow:hidden;border-radius:4% 2% 3% 2%;background:#655270;box-shadow:inset 0 2px 5px #211a2050}
+.snug-urdu-art{background:#655270 url('/assets/materials/puppet-workbench/plum-felt.webp') center/250px}
+.snug-urdu-art img{width:46%;height:100%;object-fit:contain;filter:drop-shadow(1px 3px 2px #211a2070)}
+.snug-urdu-art img:first-child{transform:rotate(-3deg)}.snug-urdu-art img:last-child{transform:rotate(3deg)}
+.snug-drum-art{background:#493b43;gap:10px}
+.snug-music-material{flex:0 0 40%;height:100%;background:url('/assets/materials/shelves/game-stash-v2-arts.webp') left center/auto 100% no-repeat;border-radius:4px}
+.snug-rhythm-strip{min-width:0;flex:1;display:grid;grid-template-columns:minmax(32px,1.4fr) repeat(4,minmax(8px,1fr));align-items:center;gap:5px;color:#eddbb9;font:bold clamp(.55rem,1.6vw,.8rem)/1 Georgia,serif}
+.snug-beat{display:block;aspect-ratio:1;border-radius:39% 48% 40% 50%;background:#d9ae60;box-shadow:1px 2px 1px #211a20;max-width:24px}
+.snug-beat.rest{background:#6e293d;box-shadow:inset 0 1px 3px #211a20}
+.snug-featured-copy{display:flex;flex:1;flex-direction:column;gap:8px;text-align:left;min-width:0}
+.snug-featured-copy .snug-featured-kicker{font:700 .75rem/1.35 Georgia,serif;text-transform:uppercase;letter-spacing:.035em;color:#54342b;margin:0}
+.snug-featured-copy h3{font:700 clamp(1.05rem,2.5vw,1.4rem)/1.2 Georgia,serif;color:#211a20;margin:0;overflow-wrap:anywhere;text-shadow:none}
+.snug-featured-copy p{font:1rem/1.45 system-ui,sans-serif;margin:0 0 5px;color:#32271e}
+.snug-featured-play{display:flex;align-items:center;justify-content:center;margin-top:auto;min-height:48px;padding:8px 12px;box-sizing:border-box;background:#52604a;color:#fff3d5!important;font:bold 1rem/1.2 Georgia,serif;text-align:center;text-decoration:underline;border:2px dashed #d9ae60;border-radius:7px 4px 9px 5px;box-shadow:1px 3px 3px #211a2060;transition:transform .16s ease}
+.snug-featured-card:nth-child(2) .snug-featured-play{background:#655270}
+.snug-featured-play:hover{transform:translateY(-2px)}.snug-featured-play:active{transform:translateY(2px)}.snug-featured-play:focus-visible{outline:3px solid #211a20;outline-offset:3px}
+.snug-featured-sr{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+@media(max-width:620px){.snug-featured-grid{grid-template-columns:minmax(0,1fr)}.snug-featured-art{aspect-ratio:2.3/1}.snug-featured-card{padding:10px}}
+@media(prefers-reduced-motion:reduce){.snug-featured-play{transition:none}.snug-featured-play:is(:hover,:active){transform:none}}
+@media(forced-colors:active){.snug-featured-card{background:Canvas;color:CanvasText;border:1px solid CanvasText;border-image:none;filter:none}.snug-featured-art{display:none}.snug-featured h2,.snug-featured-copy h3,.snug-featured-copy p{color:CanvasText;text-shadow:none}.snug-featured-play{background:ButtonFace!important;color:ButtonText!important;border:1px solid ButtonText;box-shadow:none}}
 </style></head><body class="workbench-home"><a class="skip" href="#main">Skip to content</a><header class="snug-composition"><div class="scene-wrap"><nav aria-label="Main navigation" class="home-priority-nav"><a class="primary-game-nav" href="/games.html">Play games</a><a href="/" aria-current="page">Home</a><a href="/about.html">About</a><a href="/shop.html">Shop</a><a href="/support.html">Support</a></nav></div></header><main id="main" class="meme-home-main" data-meme-home>
 <section class="meme-machine" aria-labelledby="meme-machine-title">
 <div class="meme-machine-heading"><a class="meme-studio-mark" href="/about.html"><img src="/assets/materials/handmade-kit/wordmark-monster-wide.webp" width="1600" height="412" alt="Studio Snug" decoding="async"></a><p class="meme-eyebrow">An invention of dubious provenance</p><h1 id="meme-machine-title">Monster Meme Generator</h1><p>Make mischief. Send a beast to the group chat.</p><p class="machine-inventor">Assembled by Iggy. Inspected by absolutely nobody.</p></div>
@@ -351,6 +377,18 @@ body.workbench-home{margin:0;min-height:100vh;background-color:#48182a;backgroun
 <p id="status" role="status" aria-live="polite">Preparing the beasts…</p>
 <noscript><p>Enable JavaScript to make and export memes, or <a href="/monster-memes/">visit the editor</a>.</p></noscript>
 </div></div>
+<section class="snug-featured" id="featured-games" aria-labelledby="featured-games-title">
+<h2 id="featured-games-title">What shall we play?</h2>
+<div class="snug-featured-grid">
+<article class="snug-featured-card">
+<div class="snug-featured-art snug-urdu-art" aria-hidden="true"><img src="/assets/materials/sherbert/amigurumi-siblings/strawberry-f.webp" alt="" loading="lazy" decoding="async"><img src="/assets/materials/sherbert/amigurumi-siblings/pistachio-j.webp" alt="" loading="lazy" decoding="async"></div>
+<div class="snug-featured-copy"><p class="snug-featured-kicker">Languages · Free to play</p><h3>Urdu Picture Matching Game</h3><p>Discover Urdu through pictures, listening and quick matching rounds. No prior Urdu required.</p><a class="snug-featured-play" href="/library/nazar/play/">Start learning<span class="snug-featured-sr"> Urdu</span></a></div>
+</article>
+<article class="snug-featured-card">
+<div class="snug-featured-art snug-drum-art" aria-hidden="true"><div class="snug-music-material"></div><div class="snug-rhythm-strip"><span>Kick</span><span class="snug-beat"></span><span class="snug-beat rest"></span><span class="snug-beat"></span><span class="snug-beat rest"></span><span>Snare</span><span class="snug-beat rest"></span><span class="snug-beat"></span><span class="snug-beat rest"></span><span class="snug-beat"></span><span>Hi-hat</span><span class="snug-beat"></span><span class="snug-beat"></span><span class="snug-beat"></span><span class="snug-beat"></span></div></div>
+<div class="snug-featured-copy"><p class="snug-featured-kicker">Music · Free to play</p><h3>Plonky-Plonk: Cannot Snooze Because Drums</h3><p>Read rhythms, find the groove and play kick, snare and hi-hat along with original music.</p><a class="snug-featured-play" href="/games/plonky-plonk/">Play the drums<span class="snug-featured-sr"> in Plonky-Plonk</span></a></div>
+</article>
+</div></section>
 <div class="meme-game-door"><a href="/games.html" class="button explore-library-cta">Explore the free game library</a><p>Studio Snug makes free, cozy educational games for adults: learn skills, explore languages and music, nurture friendships, and make everyday life playful.</p></div>
 </section><section class="snug-composition" aria-label="The original monster workbench"><div class="scene-wrap"><div class="workbench-scene" data-layout="composed-r1"><div class="scene-piece scene-knife" style="--x:7%;--y:46.85185185185185%;--w:40.833333333333336%;--a:-90.5deg"><img class="vertical-jelly-knife" src="/assets/materials/mischief/jam-knife-horizontal.webp?v=72b1ef23" alt="" aria-hidden="true" width="2169" height="693" decoding="async" onerror="this.hidden=true"></div>
 <div class="scene-piece scene-biscuit" style="--x:22.416666666666668%;--y:18.88888888888889%;--w:13.75%;--a:12deg"><img class="caper-prop" data-prop="biscuit" src="/assets/materials/mischief/bitten-biscuit.webp?v=bf6a2558" width="391" height="332" alt="" aria-hidden="true" decoding="async" style="--caper-angle:29deg" onerror="this.hidden=true"></div>
