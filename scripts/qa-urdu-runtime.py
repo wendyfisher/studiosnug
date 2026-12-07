@@ -25,6 +25,10 @@ with sync_playwright() as p:
     side=page.evaluate("round.side")
     assert page.evaluate("Array.from(document.querySelectorAll('.sibling-puppet')).every(i=>i.complete && i.naturalWidth>0)"),"Both selected photographic sprites must load"
     expect(page.locator(".sibling-yarn")).to_be_visible()
+    assert page.evaluate("""() => [...document.querySelectorAll('.amigurumi-options .choice')].every(b=>{
+        const i=b.querySelector('.sibling-puppet'),t=b.querySelector('span[lang]'),a=i.getBoundingClientRect(),s=t.getBoundingClientRect(),p=b.getBoundingClientRect();
+        return i.src.includes('dark-') && a.height>=100 && a.left>=p.left && a.right<=p.right && s.left>=p.left && s.right<=p.right && (a.right<=s.left || s.right<=a.left || a.bottom<=s.top) && getComputedStyle(b).backgroundImage.includes('oatmeal-felt.webp');
+    })"""),"Large dark puppets and legible text must share paper without overlap"
     page.keyboard.press("f" if side==0 else "j")
     expect(page.locator(".choice").nth(side)).to_have_class("choice good sibling-pressed")
     expect(page.locator(".amigurumi-options")).to_have_attribute("data-pressed","f" if side==0 else "j")
@@ -57,6 +61,10 @@ with sync_playwright() as p:
         expect(mobile.locator("#action")).to_be_visible()
         assert mobile.evaluate("document.documentElement.scrollWidth <= innerWidth"),f"Horizontal overflow at {width}"
         mobile.locator("#action").click()
+        assert mobile.evaluate("""() => [...document.querySelectorAll('.amigurumi-options .choice')].every(b=>{
+          const a=b.querySelector('.sibling-puppet').getBoundingClientRect(),s=b.querySelector('span[lang]').getBoundingClientRect();
+          return a.height>=100 && (a.right<=s.left || s.right<=a.left || a.bottom<=s.top);
+        })"""),"Mobile puppet and sentence must not overlap"
         side=mobile.evaluate("round.side")
         mobile.locator(".choice").nth(side).click()
         expect(mobile.locator("#status")).to_contain_text("Correct")
@@ -163,7 +171,7 @@ with sync_playwright() as p:
       for(const id of ['cup','bowl','chair','key','book','sock','rabbit','glass']){
         ctx.save();ctx.translate(600,250);craftObject(id);ctx.restore();
       }
-      return {tiles:workshopTiles.size,restored:workshopSurface==='felt',backdrop:!!workshopBackdrop,paths:craftPaths.size,background:getComputedStyle(document.body).backgroundImage,choice:getComputedStyle(document.querySelector('.choice > span[lang]')).backgroundImage};
+      return {tiles:workshopTiles.size,restored:workshopSurface==='felt',backdrop:!!workshopBackdrop,paths:craftPaths.size,background:getComputedStyle(document.body).backgroundImage,choice:getComputedStyle(document.querySelector('.choice')).backgroundImage};
     }""")
     assert material["tiles"]<=8 and material["restored"] and material["backdrop"] and material["paths"]<=256,material
     assert "oatmeal-felt.webp" in material["choice"],material

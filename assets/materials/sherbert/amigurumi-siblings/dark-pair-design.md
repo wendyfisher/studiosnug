@@ -1,0 +1,3 @@
+# Dark amigurumi pair — owner selected mockup 5
+
+Source mockup archived; separate transparent letter artwork traced from that exact design, keeping dark raspberry F and forest-green J. Each letter and live sentence occupy a single paper plaque with distinct grid cells. On narrow devices, stack within the same plaque. Yarn stays above the text on desktop, between upper portions of the letters on mobile. Retain keyboard/tap squish/recoil and yarn wiggle, no new audio. Desktop and mobile geometry checks assert large puppets and non-overlap.
