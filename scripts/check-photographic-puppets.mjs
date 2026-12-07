@@ -1,0 +1,34 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+import vm from 'node:vm';
+const root='assets/procedural-puppets/';
+const m=JSON.parse(readFileSync(root+'manifest.json','utf8'));
+assert.equal(m.version,'starter-0.1');assert.equal(m.assets.length,50);
+const packs=new Map(),ids=new Set();
+for(const a of m.assets){
+ assert.ok(!ids.has(a.id));ids.add(a.id);assert.ok(['lanky','squat'].includes(a.family[0]));
+ assert.match(a.pack,/^packs\/(lanky|squat)-(body|face|limbs)\.json$/);
+ if(!packs.has(a.pack))packs.set(a.pack,JSON.parse(readFileSync(root+a.pack,'utf8')));
+ const uri=packs.get(a.pack)[a.id];assert.ok(uri?.startsWith('data:image/webp;base64,'));
+ const b=Buffer.from(uri.split(',')[1],'base64');
+ assert.equal(b.length,a.bytes,a.id);assert.equal(createHash('sha256').update(b).digest('hex'),a.sha256,a.id);
+ assert.equal(b.toString('ascii',0,4),'RIFF');assert.equal(b.toString('ascii',8,12),'WEBP');
+ for(const coord of [a.pivot,...Object.values(a.anchors||{})])assert.ok(coord.length===2&&coord.every(x=>Number.isFinite(x)&&x>=0&&x<=1));
+}
+assert.equal(packs.size,6);assert.equal([...packs.values()].reduce((n,p)=>n+Object.keys(p).length,0),50);
+const source=readFileSync('monster-memes/anatomy-renderer.js','utf8');
+const ctx={window:{}};vm.createContext(ctx);vm.runInContext(source,ctx);
+const api=ctx.window.SnugAnatomy;
+assert.ok(api);for(let i=0;i<100;i++)assert.equal(JSON.stringify(api.genome(i)),JSON.stringify(api.genome(i)));
+assert.ok(new Set(Array.from({length:100},(_,i)=>JSON.stringify(api.genome(i)))).size>90);
+assert.equal(api.pose({pose:'ecstatic'}),'THE_PANIC_CLAW');
+assert.equal(api.pose({pose:'guilt'}),'THE_GUILT_BURRITO');
+assert.equal(api.pose({pose:'scheme'}),'THE_CREEPER');
+assert.equal(api.pose({pose:'panic'}),'THE_MELTDOWN');
+assert.equal(api.pose({pose:'wobble'}),'THE_VOID_STARE');
+const engine=readFileSync('monster-memes/engine.js','utf8');new vm.Script(engine);
+assert.match(engine,/anatomy-renderer\.js/);assert.match(engine,/cachedScene\(/);
+assert.match(readFileSync('index.html','utf8'),/home-loader\.js\?v=photo-r1/);
+assert.match(readFileSync('monster-memes/index.html','utf8'),/engine\.js\?v=photo-r1/);
+console.log('Verified 50 original WebP checksums, six packs, normalized anchors, deterministic genomes, five pose mappings and shared engine wiring.');
