@@ -33,8 +33,16 @@ with sync_playwright() as p:
         const s=document.querySelector('.tablet-screen'),r=s.getBoundingClientRect(),p=document.querySelector('.amigurumi-options').getBoundingClientRect(),a=document.querySelector('.picture-row').getBoundingClientRect();
         return p.top>=r.top && p.bottom<=r.bottom-2 && a.bottom<=p.top && s.scrollHeight<=s.clientHeight+2
     }"""),"Entire large F/J assembly must fit above the lower case edge without scrolling"
+    for i in [0,1]:
+        target=page.locator(".choice").nth(i)
+        target.hover()
+        assert target.evaluate("""b=>getComputedStyle(b.querySelector('.sibling-puppet')).animationName==='sibling-greeting' && getComputedStyle(b.querySelector('.sibling-art-window'),'::before').animationName==='sibling-amber-fade'"""),"Each letter must greet pointer with a finite amber fade"
+        assert page.evaluate("data.turn")==0,"Hover must never answer the question"
+        page.mouse.move(0,0)
+    assert page.evaluate("""() => {const s=getComputedStyle(document.querySelector('.rabbit-apparatus'),'::before');return s.backgroundImage.includes('46% 43%') && s.backgroundImage.includes('28% 23%') && s.transitionProperty==='opacity'}"""),"Rabbit light must taper within its own bounds"
     page.keyboard.press("f" if side==0 else "j")
     expect(page.locator(".choice").nth(side)).to_have_class("choice good sibling-pressed")
+    assert page.locator(".choice").nth(side).evaluate("b=>getComputedStyle(b.querySelector('.sibling-art-window'),'::before').animationName==='sibling-amber-press'"),"Keyboard press must light the amber afterglow"
     expect(page.locator(".amigurumi-options")).to_have_attribute("data-pressed","f" if side==0 else "j")
     assert page.evaluate("getComputedStyle(document.querySelector('.sibling-pressed .sibling-puppet')).animationName==='sibling-squish' && getComputedStyle(document.querySelector('.sibling-thread')).animationName==='sibling-yarn-wiggle'"),"Keyboard press must animate both puppet and yarn"
     expect(page.locator("#status")).to_contain_text("Correct")
@@ -73,6 +81,7 @@ with sync_playwright() as p:
         mobile.locator(".choice").nth(side).click()
         expect(mobile.locator("#status")).to_contain_text("Correct")
         expect(mobile.locator(".choice").nth(side)).to_have_class("choice good sibling-pressed")
+        assert mobile.locator(".choice").nth(side).evaluate("b=>getComputedStyle(b.querySelector('.sibling-art-window'),'::before').animationName==='sibling-amber-press'"),"Tap/click must light the amber afterglow"
         expect(mobile.locator(".amigurumi-options")).to_have_attribute("data-pressed","f" if side==0 else "j")
         mobile.close()
     # Fresh contexts isolate all test-only state from real learner data.

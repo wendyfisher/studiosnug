@@ -219,8 +219,12 @@ main::before,main::after{display:none}
  overflow:visible;color:#fff1d4;
 }
 .rabbit-apparatus::before{
- content:"";position:absolute;inset:10% -1% -3%;z-index:-1;pointer-events:none;
- background:radial-gradient(ellipse at 50% 72%,#e8a4433a 0%,#e8a44312 46%,transparent 72%);
+ content:"";position:absolute;inset:-24% -8% -38%;z-index:-1;pointer-events:none;
+ /* Explicit radii end inside the light layer on every edge, rather than
+    a farthest-corner ellipse truncated by its rectangular box. */
+ background:radial-gradient(ellipse 46% 43% at 50% 54%,#ffc16b39 0%,#e8a44324 30%,#e8a44312 55%,#e8a44305 78%,#e8a44300 100%),
+ radial-gradient(ellipse 28% 23% at 50% 35%,#ffb95c16 0%,#ffb95c07 48%,#ffb95c00 100%);
+ opacity:1;transition:opacity 650ms ease-out;
 }
 .rabbit-apparatus[data-music=off]::before{opacity:0}
 .rabbit-art{display:block;width:100%;height:auto;aspect-ratio:2/1;pointer-events:none;user-select:none}
@@ -538,4 +542,73 @@ body::after{
  .tablet-screen #ingredients:not([hidden]){flex:0 0 auto;line-height:1.15;padding:2px 4px;margin:0}
  .tablet-screen .amigurumi-options{margin-top:0;flex:0 0 auto}
  .tablet-screen .amigurumi-options .sibling-yarn{top:0}
+}
+
+/* A little conspiratorial twitch, then a soft amber afterglow. These
+   effects stay within the image cell and never move the text or layout. */
+.tablet-screen .amigurumi-options .sibling-art-window{
+ position:relative;isolation:isolate;
+}
+.tablet-screen .amigurumi-options .sibling-art-window::before{
+ content:"";position:absolute;inset:0;z-index:0;pointer-events:none;
+ background:radial-gradient(ellipse 49% 48% at 50% 51%,#ffc46c66 0%,#f7b34f33 44%,#f7b34f0c 75%,#f7b34f00 100%);
+ opacity:0;transform:scale(.92);
+}
+.tablet-screen .amigurumi-options .sibling-puppet{position:relative;z-index:1}
+@keyframes sibling-greeting{
+ 0%,100%{transform:none}
+ 24%{transform:translateY(-1px) scale(.98,1.01) rotate(var(--lean,-5deg))}
+ 53%{transform:scale(1.025,.98) rotate(calc(var(--lean,-5deg)*-.55))}
+ 78%{transform:scale(.99,1.005) rotate(calc(var(--lean,-5deg)*.25))}
+}
+@keyframes sibling-amber-fade{
+ 0%{opacity:0;transform:scale(.83)}
+ 18%{opacity:.83;transform:scale(.94)}
+ 40%{opacity:.52;transform:scale(1)}
+ 100%{opacity:0;transform:scale(1.08)}
+}
+@keyframes sibling-amber-press{
+ 0%{opacity:.15;transform:scale(.82)}
+ 16%{opacity:1;transform:scale(.96)}
+ 38%{opacity:.65;transform:scale(1)}
+ 100%{opacity:0;transform:scale(1.08)}
+}
+@media(hover:hover) and (pointer:fine){
+ .amigurumi-options .choice:enabled:hover:not(.sibling-pressed) .sibling-puppet{
+  animation:sibling-greeting 560ms ease-in-out both;
+ }
+ .amigurumi-options .choice:enabled:hover:not(.sibling-pressed) .sibling-art-window::before{
+  animation:sibling-amber-fade 760ms ease-out both;
+ }
+ .amigurumi-options .choice:enabled:active:not(.sibling-pressed) .sibling-puppet{
+  animation:none;transform:translateY(2px) scale(1.04,.88);
+ }
+}
+.amigurumi-options .choice:enabled:focus-visible:not(.sibling-pressed) .sibling-puppet{
+ animation:sibling-greeting 560ms ease-in-out both;
+}
+.amigurumi-options .choice:enabled:focus-visible:not(.sibling-pressed) .sibling-art-window::before{
+ animation:sibling-amber-fade 760ms ease-out both;
+}
+.amigurumi-options .sibling-pressed .sibling-art-window::before{
+ animation:sibling-amber-press 900ms ease-out both;
+}
+/* Existing correct/incorrect tag colours remain the feedback signal.
+   The letter itself has one consistent warm amber light rather than
+   a second competing colour halo. */
+.amigurumi-options .choice.good .sibling-puppet,
+.amigurumi-options .choice.bad .sibling-puppet{
+ filter:drop-shadow(0 3px 2px #31202988);
+}
+@media(prefers-reduced-motion:reduce){
+ .amigurumi-options .choice:enabled:hover .sibling-puppet,
+ .amigurumi-options .choice:enabled:focus-visible .sibling-puppet,
+ .amigurumi-options .choice:enabled:active .sibling-puppet{animation:none!important;transform:none!important}
+ .amigurumi-options .choice .sibling-art-window::before{animation:none!important;opacity:0}
+ .amigurumi-options .choice:enabled:hover .sibling-art-window::before,
+ .amigurumi-options .choice.sibling-pressed .sibling-art-window::before{opacity:.35}
+ .rabbit-apparatus::before{transition:none}
+}
+@media(forced-colors:active){
+ .amigurumi-options .sibling-art-window::before{display:none}
 }
