@@ -365,7 +365,29 @@ const MEME_DICTIONARY = Object.freeze([
   "What a predicament.",
   "A bold assumption.",
   "How unfortunate.",
-  "Don't you dare."
+  "Don't you dare.",
+  "Remove the evidence.",
+  "Look away.",
+  "Fetch the authorities.",
+  "Mind your business.",
+  "Put that down.",
+  "Assume nothing.",
+  "Control yourself.",
+  "Distract the witnesses.",
+  "Protect your reputation.",
+  "Choose your next words carefully.",
+  "Stop making noises.",
+  "Forget my name.",
+  "Ask no questions.",
+  "Take me seriously.",
+  "Make it disappear.",
+  "Abandon the plan.",
+  "Retrieve my belongings.",
+  "Save yourself.",
+  "Allow me to finish.",
+  "Notify my solicitor.",
+  "Contain the situation.",
+  "Cancel my appointments."
 ]);
 function createCaptionRotation(dictionary=MEME_DICTIONARY,random=Math.random){
   let remaining=[],last;
