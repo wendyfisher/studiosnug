@@ -138,3 +138,6 @@ Owner approved a vertical Pumpkin-over-Share stack, centered in the horizontal g
 
 ### Module 13 refinement — brick-scale party station (2026-12-07)
 Owner requested Pumpkin and Share to be approximately one background brick in size, just slightly larger. Compact fallback emblem 68×46px, smaller 68px minimum transmitter width and 11px label. Wide-view dimensions derive from the wall's nominal 78×47-unit brick on a 1440×900 stretched SVG, with a modest visual allowance and bounded responsive scaling. Maintain at least a 44px Share target, approved vertical arrangement, center position, glow and share handler. CSS-only source commit f4f2d79a204e790d1be9012af373210a69cbffe6. Live visual verification pending.
+
+### Module 13 refinement — radiant amber and ectoplasmic green (2026-12-07)
+Owner requested Share match the PLAY button's green and both party objects glow radiantly. Reuse exact PLAY palette (#d8f9c9, #a0d5a6, #619a80, #203d30) on Share's existing mechanical transmitter shape, replacing copper coloration. Add layered mint-green and warm amber halos with gently breathing opacity, retaining legibility and reduced-motion/forced-colors accommodations. No changes to dimensions, positioning, character silhouette, audio, sharing or gameplay. Source commit ad0dff61ca82bd40e927b30c7e0acd4caaf484da. Live visual verification pending.
