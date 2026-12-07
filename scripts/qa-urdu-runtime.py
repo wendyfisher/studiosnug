@@ -152,6 +152,8 @@ with sync_playwright() as p:
     }""")
     assert material["tiles"]<=8 and material["restored"] and material["backdrop"] and material["paths"]<=256,material
     assert "plum-felt.webp" in material["background"] and "oatmeal-felt.webp" in material["choice"],material
+    assert art.evaluate("""() => {const main=getComputedStyle(document.querySelector('main'));return main.backgroundImage.includes('snorfle-sherbert-mosaic.webp') && main.backgroundImage.includes('radial-gradient') && !getComputedStyle(document.body).backgroundImage.includes('snorfle-sherbert-mosaic.webp') && !getComputedStyle(document.body,'::after').backgroundImage.includes('snorfle-sherbert-mosaic.webp') && !getComputedStyle(document.querySelector('#collection')).backgroundImage.includes('snorfle-sherbert-mosaic.webp')}"""),"Mosaic must belong only to the practice panel"
+
     print("PASS: bounded material atlas, cached card substrate, archive swatches, material state restoration.")
     art.close()
 

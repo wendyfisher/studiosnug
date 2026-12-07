@@ -135,21 +135,10 @@ kbd{background:#ba8852 var(--scrap-button) center/100% 100% no-repeat;color:#271
 }
 @media(forced-colors:active){.choice,.choice.good,.choice.bad,.brand,.action,.music-controls button,.sound,#timerMode,#pages button{background-image:none!important;box-shadow:none!important;color:ButtonText}.music-controls input[type=range]{appearance:auto;-webkit-appearance:auto}.choice.good{border:4px solid Highlight}.choice.bad{border:4px dashed CanvasText}body::before,main::after,#collection::after{display:none}}
 
-/* Snorfle the Sherbert — full-resolution mosaic on the backmost layer.
-   Keep the existing game, collection, lantern and controls above it.
-   Static CSS lighting only: no blur, filter animation, canvas or input interception. */
-body{
- isolation:isolate;
- background-color:#6d545c;
- background-image:none;
-}
-body::after{
- content:"";
- position:fixed;
- inset:0;
- z-index:-1;
- pointer-events:none;
- background-color:#e5c9bd;
+/* Snorfle the Sherbert — the picture-practice support panel, not the room.
+   Keep the mosaic and static vignette beneath the existing controls. */
+main{
+ background-color:#80616b;
  background-image:
    radial-gradient(ellipse at 50% 46%,transparent 16%,rgba(49,30,45,.12) 43%,rgba(41,25,39,.47) 72%,rgba(32,19,33,.82) 100%),
    linear-gradient(to right,rgba(39,24,39,.48),transparent 18%,transparent 82%,rgba(39,24,39,.48)),
@@ -160,10 +149,24 @@ body::after{
  background-repeat:no-repeat,no-repeat,no-repeat,repeat;
  background-blend-mode:normal,normal,normal,normal;
 }
+/* Quiet, opaque fabric behind live text only: no text on busy ceramic.
+   No changes to control positions, font sizes, or semantic artwork. */
+main h1,main .prompt,main #ingredients,main #intro,main .status,
+main #saveWarning,main #easier,main #restart{
+ background-color:#38252e;
+ color:#fff2d8;
+ border-radius:5px 8px 5px 7px;
+ box-shadow:0 0 0 3px #38252e;
+}
+main .prompt,main #ingredients{width:fit-content;max-width:100%}
+main #intro strong{color:#fff2d8}
+main #easier:disabled{opacity:1;color:#d6c4b9}
+main #saveWarning{color:#ffd7b9}
 @media(max-width:600px){
- body::after{background-size:100% 100%,100% 100%,100% 100%,597px 324.5px}
+ main{background-size:100% 100%,100% 100%,100% 100%,597px 324.5px}
 }
 @media(forced-colors:active){
- body::after{display:none}
- body{background-color:Canvas}
+ main{background-image:none;background-color:Canvas}
+ main h1,main .prompt,main #ingredients,main #intro,main #intro strong,main .status,
+ main #saveWarning,main #easier,main #restart{background-color:Canvas;color:CanvasText;box-shadow:none}
 }
