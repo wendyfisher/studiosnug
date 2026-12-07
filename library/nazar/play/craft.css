@@ -301,3 +301,25 @@ main::before,main::after{display:none}
  .rabbit-apparatus #musicVolume::-webkit-slider-thumb{appearance:auto;-webkit-appearance:auto;background:none;box-shadow:none}
  .rabbit-apparatus #musicVolume::-moz-range-thumb{background:ButtonText;box-shadow:none}
 }
+
+/* Raspberry Dust Truffle — approved fourth suede photograph. The backmost
+   room material remains constant while learning cards, hosts and controls
+   retain their own colours. Fixed viewport layer prevents stretched page-length
+   textures on tall mobile layouts. No repeating seams or runtime processing. */
+body{
+ isolation:isolate;
+ background-color:#73515c;
+ background-image:none;
+}
+body::after{
+ content:"";
+ position:fixed;
+ inset:0;
+ z-index:-1;
+ pointer-events:none;
+ background:#73515c url('/assets/materials/raspberry-dust-truffle/dusty-raspberry-suede.webp') center center/cover no-repeat;
+}
+@media(forced-colors:active){
+ body{background:Canvas}
+ body::after{display:none}
+}

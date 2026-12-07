@@ -155,7 +155,9 @@ with sync_playwright() as p:
       return {tiles:workshopTiles.size,restored:workshopSurface==='felt',backdrop:!!workshopBackdrop,paths:craftPaths.size,background:getComputedStyle(document.body).backgroundImage,choice:getComputedStyle(document.querySelector('.choice')).backgroundImage};
     }""")
     assert material["tiles"]<=8 and material["restored"] and material["backdrop"] and material["paths"]<=256,material
-    assert "plum-felt.webp" in material["background"] and "oatmeal-felt.webp" in material["choice"],material
+    assert "oatmeal-felt.webp" in material["choice"],material
+    assert art.evaluate("""() => {const s=getComputedStyle(document.body,'::after');return s.backgroundImage.includes('/assets/materials/raspberry-dust-truffle/dusty-raspberry-suede.webp') && s.backgroundSize==='cover' && s.backgroundRepeat==='no-repeat' && s.position==='fixed' && s.pointerEvents==='none' && s.zIndex==='-1' && !getComputedStyle(document.querySelector('main')).backgroundImage.includes('dusty-raspberry-suede') && !getComputedStyle(document.querySelector('.rabbit-apparatus')).backgroundImage.includes('dusty-raspberry-suede')}"""),"Selected suede must remain exclusively on the outermost viewport layer"
+    assert art.evaluate("""async () => {const i=new Image();i.src='/assets/materials/raspberry-dust-truffle/dusty-raspberry-suede.webp';await i.decode();return i.naturalWidth===1448 && i.naturalHeight===1086}"""),"Approved suede must decode at native resolution"
     assert art.evaluate("""() => {const i=document.querySelector('.tablet-unified'),s=document.querySelector('.tablet-screen');return i && i.complete && i.naturalWidth===1536 && i.naturalHeight===1024 && getComputedStyle(i).objectFit==='contain' && getComputedStyle(i).pointerEvents==='none' && s.contains(document.querySelector('.picture-row')) && s.contains(document.querySelector('.options')) && !document.querySelector('.tablet-binding,.practice-mosaic,.practice-glass,.tablet-inner-binding')}"""),"Single transparent tablet must replace segmented layers and retain live controls"
 
 
