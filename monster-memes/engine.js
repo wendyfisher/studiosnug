@@ -158,7 +158,7 @@ function shape(c,fill,stroke,points){c.beginPath();c.moveTo(...points[0]);for(co
  */
 function setRig(scene,seed){
  const moon=scene.prop==="books"||scene.prop==="blanket";
- return {moon,x:moon?210:770,y:moon?135:170,dx:moon?1:-1,
+ return {moon,x:scene.prop==="lamp"?690:moon?210:770,y:scene.prop==="lamp"?355:moon?135:170,dx:moon?1:-1,
    key:moon?"#bfd5ee":"#ffcf8d",fill:moon?"#c0b6ad":"#cf9f79",
    dark:"#24191d",seed};
 }
@@ -208,7 +208,7 @@ function solid(c,rig,r,x,y,w,h,col,rad=10,type="clay",depth=6){
  rounded(c,x,y+depth,w,h,rad);c.fillStyle=tint(col,rig.dark,.62);c.fill();
  rounded(c,x,y,w,h,rad);c.fillStyle=material(c,rig,x,y,w,h,col,type);c.fill();
  c.save();c.clip();dust(c,r,x,y,w,h,Math.min(230,Math.ceil(w*h/150)),type);c.restore();
- c.strokeStyle=tint(col,rig.dark,.36);c.lineWidth=1.2;c.stroke();
+ rounded(c,x,y,w,h,rad);c.strokeStyle=tint(col,rig.dark,.36);c.lineWidth=1.2;c.stroke();
  c.strokeStyle=tint(col,rig.key,.58);c.lineWidth=1.65;c.beginPath();
  c.moveTo(x+rad,y+2);c.quadraticCurveTo(x+w*.48,y-1,x+w-rad,y+2);c.stroke();
  c.restore();
