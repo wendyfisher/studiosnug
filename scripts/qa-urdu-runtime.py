@@ -153,6 +153,7 @@ with sync_playwright() as p:
     assert material["tiles"]<=8 and material["restored"] and material["backdrop"] and material["paths"]<=256,material
     assert "plum-felt.webp" in material["background"] and "oatmeal-felt.webp" in material["choice"],material
     assert art.evaluate("""() => {const main=document.querySelector('main'),layer=main.querySelector('.practice-mosaic'),paint=getComputedStyle(layer,'::before'),style=getComputedStyle(layer);return paint.backgroundImage.includes('snorfle-sherbert-unique-panel.webp') && !paint.backgroundImage.includes('gradient') && paint.backgroundRepeat==='no-repeat' && paint.backgroundSize==='cover' && parseFloat(paint.top)<0 && parseFloat(paint.left)<0 && style.overflow==='hidden' && style.pointerEvents==='none' && !getComputedStyle(document.body).backgroundImage.includes('snorfle-sherbert') && !getComputedStyle(document.querySelector('#collection')).backgroundImage.includes('snorfle-sherbert')}"""),"Unshaded mosaic must overscan only the practice panel without repeating"
+    assert art.evaluate("""() => {const b=document.querySelector('.tablet-binding');return b && b.getAttribute('aria-hidden')==='true' && getComputedStyle(b).pointerEvents==='none' && b.querySelectorAll('img').length===6 && [...b.querySelectorAll('img')].every(i=>i.getAttribute('alt')==='' && getComputedStyle(i).objectFit==='contain')}"""),"Tablet binding must be decorative and keep photo proportions"
 
     print("PASS: bounded material atlas, cached card substrate, archive swatches, material state restoration.")
     art.close()
@@ -205,3 +206,4 @@ with sync_playwright() as p:
     browser.close()
 print("PASS: untimed practice, timeout, wrong choice, duplicate-input prevention, timer persistence, six collection pages, corrupted-save recovery, blocked storage, 320px and reduced motion.")
 print("PASS: renamed game, script initialization, canvas, keyboard, click, timer pause, collection, reload persistence, new-run restart, desktop and mobile.")
+

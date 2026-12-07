@@ -175,3 +175,47 @@ main #saveWarning{color:#ffd7b9}
  main h1,main .prompt,main #ingredients,main #intro,main #intro strong,main .status,
  main #saveWarning,main #easier,main #restart{background-color:Canvas;color:CanvasText;box-shadow:none}
 }
+
+/* Cannot Bite Because Tablet — owner-selected fourth design, no forehead jewel.
+   Separate photographic edge/face crops keep eyes, teeth and hair proportional. */
+main{
+ --tablet-side:clamp(25px,4.8vw,58px);
+ --tablet-top:clamp(76px,12vw,132px);
+ --tablet-bottom:clamp(49px,8vw,88px);
+ max-width:1180px;
+ border:1px solid #b47c80;
+ border-radius:25px 19px 26px 21px;
+ padding:calc(var(--tablet-top) + 15px) calc(var(--tablet-side) + 15px) calc(var(--tablet-bottom) + 18px);
+ box-shadow:0 5px 0 #724751,0 11px 18px #1d121b99,0 22px 40px #1b101b66;
+}
+main::before{display:none}
+main > :not(.practice-mosaic):not(.tablet-binding){position:relative;z-index:1}
+.tablet-binding{
+ position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;border-radius:inherit;
+}
+.tablet-side{
+ position:absolute;top:calc(var(--tablet-top) - 2px);bottom:calc(var(--tablet-bottom) - 2px);
+ width:var(--tablet-side);background-color:#edb49b;background-size:cover;background-repeat:no-repeat;
+ box-shadow:inset -1px 0 3px #6b354b55,2px 0 3px #532a3e65;
+}
+.tablet-left{left:0;background-image:url('/assets/materials/sherbert/tablet-binding/tablet-left.webp');background-position:48% center}
+.tablet-right{right:0;background-image:url('/assets/materials/sherbert/tablet-binding/tablet-right.webp');background-position:52% center}
+.tablet-band{
+ position:absolute;left:0;right:0;display:flex;justify-content:center;align-items:center;
+ background:#f1c6a4 url('/assets/materials/sherbert/tablet-binding/tablet-trim.webp') center/auto 100% repeat-x;
+ overflow:hidden;
+}
+.tablet-top{top:0;height:var(--tablet-top);box-shadow:0 3px 4px #58394a55}
+.tablet-bottom{bottom:0;height:var(--tablet-bottom);box-shadow:0 -3px 4px #58394a55}
+.tablet-band img{display:block;height:100%;width:auto;object-fit:contain;flex:none}
+.tablet-feature{max-width:76%;z-index:2;mask-image:linear-gradient(to right,transparent 0%,#000 5%,#000 95%,transparent 100%)}
+.tablet-corner{position:absolute;top:0;max-width:23%;z-index:1}
+.tablet-corner-left{left:0;object-position:left center;mask-image:linear-gradient(to right,#000 90%,transparent)}
+.tablet-corner-right{right:0;object-position:right center;mask-image:linear-gradient(to left,#000 90%,transparent)}
+@media(max-width:600px){
+ main{--tablet-side:clamp(17px,5vw,30px);--tablet-top:clamp(62px,16vw,90px);--tablet-bottom:clamp(40px,10vw,60px);padding:calc(var(--tablet-top) + 8px) calc(var(--tablet-side) + 7px) calc(var(--tablet-bottom) + 12px)}
+}
+@media(forced-colors:active){
+ .tablet-binding{display:none}
+ main{border:1px solid CanvasText;padding:24px 16px}
+}
