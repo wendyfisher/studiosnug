@@ -23,7 +23,12 @@ with sync_playwright() as p:
     page.locator("#action").click()
     expect(page.locator(".choice").first).to_be_enabled()
     side=page.evaluate("round.side")
+    assert page.evaluate("Array.from(document.querySelectorAll('.sibling-puppet')).every(i=>i.complete && i.naturalWidth>0)"),"Both selected photographic sprites must load"
+    expect(page.locator(".sibling-yarn")).to_be_visible()
     page.keyboard.press("f" if side==0 else "j")
+    expect(page.locator(".choice").nth(side)).to_have_class("choice good sibling-pressed")
+    expect(page.locator(".amigurumi-options")).to_have_attribute("data-pressed","f" if side==0 else "j")
+    assert page.evaluate("getComputedStyle(document.querySelector('.sibling-pressed .sibling-puppet')).animationName==='sibling-squish' && getComputedStyle(document.querySelector('.sibling-thread')).animationName==='sibling-yarn-wiggle'"),"Keyboard press must animate both puppet and yarn"
     expect(page.locator("#status")).to_contain_text("Correct")
     page.wait_for_function("mode === 'play'")
     page.locator("#action").click()
@@ -55,6 +60,8 @@ with sync_playwright() as p:
         side=mobile.evaluate("round.side")
         mobile.locator(".choice").nth(side).click()
         expect(mobile.locator("#status")).to_contain_text("Correct")
+        expect(mobile.locator(".choice").nth(side)).to_have_class("choice good sibling-pressed")
+        expect(mobile.locator(".amigurumi-options")).to_have_attribute("data-pressed","f" if side==0 else "j")
         mobile.close()
     # Fresh contexts isolate all test-only state from real learner data.
     timed=browser.new_page(viewport={"width":1024,"height":768})
@@ -156,7 +163,7 @@ with sync_playwright() as p:
       for(const id of ['cup','bowl','chair','key','book','sock','rabbit','glass']){
         ctx.save();ctx.translate(600,250);craftObject(id);ctx.restore();
       }
-      return {tiles:workshopTiles.size,restored:workshopSurface==='felt',backdrop:!!workshopBackdrop,paths:craftPaths.size,background:getComputedStyle(document.body).backgroundImage,choice:getComputedStyle(document.querySelector('.choice')).backgroundImage};
+      return {tiles:workshopTiles.size,restored:workshopSurface==='felt',backdrop:!!workshopBackdrop,paths:craftPaths.size,background:getComputedStyle(document.body).backgroundImage,choice:getComputedStyle(document.querySelector('.choice > span[lang]')).backgroundImage};
     }""")
     assert material["tiles"]<=8 and material["restored"] and material["backdrop"] and material["paths"]<=256,material
     assert "oatmeal-felt.webp" in material["choice"],material

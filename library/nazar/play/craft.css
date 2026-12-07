@@ -328,3 +328,90 @@ body::after{
 @media(forced-colors:none){
  .rabbit-apparatus .rabbit-toggle-text,.rabbit-apparatus .rabbit-volume-label{display:none}
 }
+
+/* Strawberry F & Pistachio J. Real crochet cutouts, live linen sentence tags,
+   shared burgundy yarn heart. The feedback class is set by the common answer()
+   path for keyboard and pointer; no loops or independent timers. */
+.tablet-screen .amigurumi-options{
+ position:relative;isolation:isolate;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+ gap:10px;flex:0 0 auto;align-items:stretch;--puppet-height:clamp(58px,8cqw,92px);
+}
+.tablet-screen .amigurumi-options .choice{
+ display:flex;flex-direction:column;align-items:center;justify-content:flex-start;
+ min-width:0;min-height:44px;padding:0;gap:2px;overflow:visible;
+ border:0;outline:0;background:none;box-shadow:none;color:#39252c;
+ position:relative;z-index:1;border-radius:8px;
+}
+.amigurumi-options .choice .sibling-key{
+ position:absolute;width:1px;height:1px;min-width:0;overflow:hidden;
+ clip-path:inset(50%);padding:0;border:0;white-space:nowrap;
+}
+.amigurumi-options .sibling-puppet{
+ height:var(--puppet-height);width:auto;max-width:90%;object-fit:contain;
+ display:block;user-select:none;pointer-events:none;transform-origin:50% 90%;
+ filter:drop-shadow(0 3px 2px #31202988);
+}
+.amigurumi-options .choice > span[lang]{
+ display:block;width:100%;min-height:44px;padding:6px 9px;
+ color:#39252c;background:#f0dfc2 var(--scrap-oat) center/130px auto;
+ border:1px solid #a57b68;outline:1px dashed #864356;outline-offset:-4px;
+ border-radius:8px 6px 9px 7px;box-shadow:0 2px 3px #2e1a2777;
+ font:600 clamp(14px,1.6cqw,19px)/1.2 Georgia,serif;text-align:center;
+ overflow-wrap:anywhere;flex:1;align-content:center;
+}
+.amigurumi-options .choice:nth-of-type(2)>span[lang]{border-radius:6px 9px 7px 8px}
+.amigurumi-options .choice:enabled:hover > span[lang]{background-color:#fff2d9;outline-color:#a66d43}
+.amigurumi-options .choice.good > span[lang]{background-color:#d8e7c2;background-image:linear-gradient(#e7f0cbd6,#c7dca5d6),var(--scrap-oat);border-color:#527b40;outline-color:#557640}
+.amigurumi-options .choice.bad > span[lang]{background-color:#f3c6b1;background-image:linear-gradient(#f9ddc9db,#edb8a2dc),var(--scrap-oat);border-color:#a54d3f;outline-color:#a54d3f}
+.amigurumi-options .choice.good::after,.amigurumi-options .choice.bad::after{
+ top:auto;bottom:3px;right:5px;z-index:3;font-size:14px;
+}
+.amigurumi-options .choice.good .sibling-puppet{filter:drop-shadow(0 2px 3px #29382799) drop-shadow(0 0 5px #b5e38a)}
+.amigurumi-options .choice.bad .sibling-puppet{filter:drop-shadow(0 2px 3px #38222999) drop-shadow(0 0 5px #ef947d)}
+.amigurumi-options .choice:focus-visible{outline:3px solid #ffe39b;outline-offset:3px}
+.sibling-yarn{position:absolute;z-index:0;pointer-events:none;left:24%;width:52%;height:var(--puppet-height);top:0;overflow:visible}
+.sibling-thread{transform-origin:center;transform-box:view-box}
+@keyframes sibling-squish{
+ 0%{transform:scale(1) rotate(0)}
+ 24%{transform:translateY(3px) scale(1.13,.79) rotate(var(--lean,-5deg))}
+ 48%{transform:translateY(-3px) scale(.94,1.08) rotate(calc(var(--lean,-5deg)*-.5))}
+ 72%{transform:scale(1.035,.96) rotate(var(--lean,-5deg))}
+ 100%{transform:scale(1) rotate(0)}
+}
+@keyframes sibling-recoil{
+ 0%{transform:none} 24%{transform:translateY(2px) scale(1.10,.84) rotate(var(--lean,-5deg))}
+ 46%{transform:translateX(var(--recoil,-5px)) rotate(calc(var(--lean,-5deg)*-1.8))}
+ 72%{transform:rotate(var(--lean,-5deg))} 100%{transform:none}
+}
+@keyframes sibling-yarn-wiggle{
+ 0%,100%{transform:none}
+ 22%{transform:scale(1.14,.78) skewY(var(--yarn-lean,-7deg))}
+ 43%{transform:scale(.91,1.14) skewY(calc(var(--yarn-lean,-7deg)*-1))}
+ 67%{transform:scale(1.05,.93) skewY(var(--yarn-lean,-7deg))}
+ 84%{transform:scale(.98,1.03)}
+}
+.amigurumi-options .choice:nth-of-type(2){--lean:5deg;--recoil:5px}
+.amigurumi-options .sibling-pressed .sibling-puppet{animation:sibling-squish 430ms ease-out both}
+.amigurumi-options .sibling-pressed.bad .sibling-puppet{animation:sibling-recoil 430ms ease-out both}
+.amigurumi-options[data-pressed=j]{--yarn-lean:7deg}
+.amigurumi-options[data-pressed] .sibling-thread{animation:sibling-yarn-wiggle 480ms ease-out both}
+@media(min-width:901px){
+ .tablet-screen .picture-row{flex:1 1 0;min-height:90px;align-items:stretch}
+ .tablet-screen .art{min-height:0;display:grid;align-items:center}
+ .tablet-screen .art canvas,.tablet-screen .art canvas.diagram{height:100%;max-height:100%;min-height:0;object-fit:contain}
+ .tablet-screen .level{align-self:center}
+}
+@media(max-width:900px){
+ .tablet-screen .amigurumi-options{--puppet-height:clamp(72px,15vw,110px)}
+ .amigurumi-options .choice > span[lang]{font-size:clamp(16px,3vw,22px)}
+}
+@media(prefers-reduced-motion:reduce){
+ .amigurumi-options .sibling-pressed .sibling-puppet,.amigurumi-options[data-pressed] .sibling-thread{animation:none}
+}
+@media(forced-colors:active){
+ .amigurumi-options .sibling-puppet,.sibling-yarn{display:none}
+ .amigurumi-options .choice .sibling-key{position:static;width:auto;height:auto;clip-path:none;overflow:visible;padding:2px;min-width:24px;border:1px solid ButtonText}
+ .amigurumi-options .choice > span[lang]{background:Canvas;color:CanvasText;border:1px solid ButtonText}
+ .amigurumi-options .choice.good{border:3px solid Highlight}
+ .amigurumi-options .choice.bad{border:3px dashed CanvasText}
+}

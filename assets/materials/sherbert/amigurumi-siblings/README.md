@@ -1,0 +1,3 @@
+# Strawberry F & Pistachio J
+
+Owner selected the second friendly-feral portrait. The reference is retained, and each letter is cropped separately for independent squash and recoil. No pins. Crochet, exposed stuffing, jam, chocolate, opposite-colour repair patches and googly eyes are preserved. Use real transparent WebP cutouts with the live linen sentence tag. The burgundy heart yarn is a lightweight SVG behind the buttons, with layered strokes and a finite stretch/wiggle animation; reduced-motion disables motion. Both keyboard and tap route through the existing answer handler. Existing tablet, rabbit, suede, scoring, and soundtrack remain intact. No new audio.
