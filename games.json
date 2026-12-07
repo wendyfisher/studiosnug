@@ -113,5 +113,26 @@
     "price": 0,
     "cover": "/assets/materials/memes/reaction-library/monster-puppets/two-cat-disaster.webp",
     "coverAlt": "Two disheveled cat puppets making faces together"
+  },
+  {
+    "id": "plonky-plonk",
+    "name": "Plonky-Plonk: Cannot Snooze Because Drums",
+    "categories": [
+      "Arts, Counterpoint & Lore"
+    ],
+    "tags": [
+      "Percussion",
+      "Rhythm",
+      "Music",
+      "Beginner"
+    ],
+    "description": "Learn to read and play percussion rhythms with eleven original synthesized songs, from blues-rock and funk to disco and trance.",
+    "art": "music",
+    "url": "/games/plonky-plonk/",
+    "subtitle": "Beginner rhythm and percussion game",
+    "details": "Practice kick, snare and hi-hat rhythms through progressive lessons, adjustable tempos, timing feedback and full-song playback. Play one song, a continuous album or a shuffle of familiar songs.",
+    "status": "published",
+    "language": "en",
+    "price": 0
   }
 ]
