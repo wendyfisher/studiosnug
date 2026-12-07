@@ -49,7 +49,7 @@ const MonsterCaptionEngine = (function captionFactory(){
  ()=>pick([()=>`${pick(p.chaos)} ${pick(p.personas)}`,()=>`${pick(p.personas)} ${pick(p.personaActions)}`])()];
  const format=raw=>{const t=raw.trim().replace(/\s+/g,' ').replace(/[.!?]+$/,'');return t.charAt(0).toUpperCase()+t.slice(1)+'.'};
  const keyFor=t=>t.toLowerCase().replace(/[^a-z0-9\s-]/g,'').replace(/\s+/g,' ').trim();
- const valid=t=>{const n=t.trim().split(/\s+/).length;return n>=2&&n<=6&&!/\b(?:me when|that feeling when|chronicles of|tale of|pov|think-lump)\b/i.test(t)&&(t.match(/\b(?:of|the)\b/gi)||[]).length<=1};
+ const valid=t=>{const n=t.trim().split(/\s+/).length;return n>=2&&n<=6&&!/\b(?:me when|that feeling when|chronicles of|tale of|pov|think\x2dlump)\b/i.test(t)&&(t.match(/\b(?:of|the)\b/gi)||[]).length<=1};
  const remember=t=>{recent.add(keyFor(t));while(recent.size>historySize)recent.delete(recent.values().next().value);return t};
  function generate(monsterArchetype,emotion){const face=profileFor(emotion),monster=profileFor(monsterArchetype);const w=face==='neutral'?profiles[monster]:monster==='neutral'?profiles[face]:profiles[face].map((n,i)=>.85*n+.15*profiles[monster][i]);const style=weighted(w);
  for(let i=0;i<80;i++){const t=format(generators[style]());if(valid(t)&&!recent.has(keyFor(t)))return remember(t)}
