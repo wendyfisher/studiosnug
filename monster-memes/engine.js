@@ -387,7 +387,19 @@ const MEME_DICTIONARY = Object.freeze([
   "Allow me to finish.",
   "Notify my solicitor.",
   "Contain the situation.",
-  "Cancel my appointments."
+  "Cancel my appointments.",
+  "I am a regrettable development.",
+  "I identify as a nuisance.",
+  "Unfortunate potato.",
+  "I am a consequence.",
+  "I am the exception.",
+  "My kingdom for a nap.",
+  "I am an acquired taste.",
+  "I am an administrative burden.",
+  "I have become jam.",
+  "I am not a vegetable.",
+  "I am a misunderstanding.",
+  "Unattended feelings."
 ]);
 function createCaptionRotation(dictionary=MEME_DICTIONARY,random=Math.random){
   let remaining=[],last;
