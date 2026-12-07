@@ -124,12 +124,13 @@ main > section.panel{
 .song-navigation .transport button{
   position:relative;isolation:isolate;
   color:var(--jelly-ink);
-  background:
+  --jelly-paint:
     radial-gradient(ellipse 19% 14% at 15% 17%,#ffffff66,transparent 95%),
     radial-gradient(ellipse 6% 8% at 89% 82%,#ffffff35,transparent 95%),
     radial-gradient(ellipse 4% 5% at 83% 87%,#ffffff30,transparent 95%),
     radial-gradient(ellipse at 40% 15%,var(--jelly-light),transparent 77%),
     linear-gradient(168deg,var(--jelly-light) 0%,var(--jelly-mid) 45%,var(--jelly-deep) 100%);
+  background:var(--jelly-paint);
   border-color:var(--jelly-edge);
   border-radius:22px 17px 24px 19px / 18px 25px 17px 24px;
   box-shadow:0 0 0 2px #302630,0 4px 0 #302630,0 0 14px var(--jelly-glow),inset 0 3px 3px #ffffff65,inset 0 -6px 9px #38253845;
@@ -145,7 +146,7 @@ main > section.panel{
 }
 .song-navigation .transport button::before{left:11%;transform:rotate(-32deg)}
 .song-navigation .transport button::after{right:11%;transform:scaleX(-1) rotate(-32deg)}
-.song-navigation .transport button:not(:disabled):hover{filter:brightness(1.09);background-color:var(--jelly-mid)}
+.song-navigation .transport button:not(:disabled):hover{filter:brightness(1.09);background:var(--jelly-paint)}
 .song-navigation .transport button:not(:disabled):active{
   transform:scale(1.025,.87);transition-duration:80ms;
   box-shadow:0 0 0 2px #302630,0 1px 0 #302630,0 0 10px var(--jelly-glow),inset 0 4px 9px #38253855;
