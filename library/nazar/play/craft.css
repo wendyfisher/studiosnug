@@ -630,3 +630,46 @@ body::after{
  .tablet-screen .picture-row{grid-template-columns:minmax(0,1fr) 71px;gap:5px}
  .tablet-screen .art{border-width:2px}
 }
+
+/* Photographic tag-holding puppets. No sentence papers or individual
+   plaque backgrounds: the language sits directly on the shared glass.
+   A soft, continuous dark wash helps the text read over the mosaic. */
+@media(forced-colors:none){
+ .tablet-screen .amigurumi-options{
+  gap:8px;background:radial-gradient(ellipse at center,#2c1b29bd 0%,#2c1b299e 48%,#2c1b295e 75%,#2c1b2900 100%);
+ }
+ .tablet-screen .amigurumi-options .choice,
+ .tablet-screen .amigurumi-options .choice:nth-of-type(2),
+ .tablet-screen .amigurumi-options .choice:enabled:hover,
+ .tablet-screen .amigurumi-options .choice.good,
+ .tablet-screen .amigurumi-options .choice.bad{
+  background:transparent;border:0;outline:0;box-shadow:none;border-radius:0;
+  padding:3px 2px;gap:5px;min-height:calc(var(--puppet-height) + 6px);
+ }
+ .tablet-screen .amigurumi-options .choice{
+  grid-template-columns:minmax(0,48%) minmax(0,1fr);
+ }
+ .tablet-screen .amigurumi-options .choice:nth-of-type(2){
+  grid-template-columns:minmax(0,1fr) minmax(0,48%);
+ }
+ .tablet-screen .amigurumi-options .choice > span[lang],
+ .tablet-screen .amigurumi-options .choice.good > span[lang],
+ .tablet-screen .amigurumi-options .choice.bad > span[lang],
+ .tablet-screen .amigurumi-options .choice:enabled:hover > span[lang]{
+  background:transparent;border:0;outline:0;box-shadow:none;
+  color:#fff8e7;text-shadow:0 1px 2px #21131d,0 0 4px #21131d,0 0 9px #21131d;
+  font-weight:700;padding:5px 2px;
+ }
+ .tablet-screen .amigurumi-options .choice.good > span[lang]{color:#e2ffb5;text-decoration:underline;text-decoration-color:#b5e38a;text-underline-offset:4px}
+ .tablet-screen .amigurumi-options .choice.bad > span[lang]{color:#ffd1be;text-decoration:underline wavy #f4a48f;text-underline-offset:4px}
+ .tablet-screen .amigurumi-options .choice:focus-visible{outline:2px solid #ffe39b;outline-offset:-2px;border-radius:8px}
+ .tablet-screen .amigurumi-options .sibling-art-window .sibling-puppet{
+  filter:drop-shadow(0 3px 2px #31202988);object-fit:contain;
+ }
+ .tablet-screen .amigurumi-options .sibling-art-window::before{background:radial-gradient(ellipse 49% 48% at 50% 51%,#ffc46c99 0%,#f7b34f55 44%,#f7b34f12 75%,#f7b34f00 100%)}
+ @media(max-width:600px){
+  .tablet-screen .amigurumi-options{background:none}
+  .tablet-screen .amigurumi-options .choice,.tablet-screen .amigurumi-options .choice:nth-of-type(2){grid-template-columns:minmax(0,1fr);grid-template-rows:var(--puppet-height) auto;grid-template-areas:"puppet" "sentence";gap:4px;align-content:start}
+  .tablet-screen .amigurumi-options .choice > span[lang]{min-height:44px}
+ }
+}

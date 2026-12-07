@@ -1,0 +1,2 @@
+# Owner-approved F/J tag puppets
+Green girl F and orange boy J are cropped transparent WebP cutouts of the selected photographic references. Their linen tags are part of the physical puppet artwork. The former sentence paper plaques are removed; live Urdu sentences are rendered on the glass in separate unobstructed grid cells. The entire native answer button, including puppet belly and sentence, remains clickable. Existing F/J keyboard shortcuts, yarn and glow animations, feedback and accessibility remain intact. The former crocheted letter assets remain archived.

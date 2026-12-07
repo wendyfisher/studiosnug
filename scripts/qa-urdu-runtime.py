@@ -37,8 +37,8 @@ with sync_playwright() as p:
     expect(page.locator(".sibling-yarn")).to_be_visible()
     assert page.evaluate("""() => [...document.querySelectorAll('.amigurumi-options .choice')].every(b=>{
         const i=b.querySelector('.sibling-puppet'),t=b.querySelector('span[lang]'),a=i.getBoundingClientRect(),s=t.getBoundingClientRect(),p=b.getBoundingClientRect();
-        return i.src.includes('dark-') && a.height>=100 && a.left>=p.left && a.right<=p.right && s.left>=p.left && s.right<=p.right && (a.right<=s.left || s.right<=a.left || a.bottom<=s.top) && getComputedStyle(b).backgroundImage.includes('oatmeal-felt.webp');
-    })"""),"Large dark puppets and legible text must share paper without overlap"
+        return i.src.includes(b.getAttribute('aria-keyshortcuts')==='F'?'green-girl-f.webp':'orange-boy-j.webp') && a.height>=100 && a.left>=p.left && a.right<=p.right && s.left>=p.left && s.right<=p.right && (a.right<=s.left || s.right<=a.left || a.bottom<=s.top) && getComputedStyle(b).backgroundImage==='none' && getComputedStyle(b).backgroundColor==='rgba(0, 0, 0, 0)' && getComputedStyle(t).backgroundImage==='none';
+    })"""),"Selected photographic tag puppets and unplated sentences must remain separate and legible"
     assert page.evaluate("""() => {
         const s=document.querySelector('.tablet-screen'),r=s.getBoundingClientRect(),p=document.querySelector('.amigurumi-options').getBoundingClientRect(),a=document.querySelector('.picture-row').getBoundingClientRect();
         return p.top>=r.top && p.bottom<=r.bottom-2 && a.bottom<=p.top && s.scrollHeight<=s.clientHeight+2
@@ -114,7 +114,8 @@ with sync_playwright() as p:
           return a.height>=100 && getComputedStyle(window).overflow==='hidden' && (a.right<=s.left+1 || s.right<=a.left+1 || a.bottom<=s.top+1);
         })"""),"Mobile puppet and sentence must not overlap"
         side=mobile.evaluate("round.side")
-        mobile.locator(".choice").nth(side).click()
+        hit=mobile.locator(".choice").nth(side).locator(".sibling-art-window").bounding_box()
+        mobile.mouse.click(hit["x"]+hit["width"]*.5,hit["y"]+hit["height"]*.72)
         expect(mobile.locator("#status")).to_contain_text("Correct")
         expect(mobile.locator(".choice").nth(side)).to_have_class("choice good sibling-pressed")
         assert mobile.locator(".choice").nth(side).evaluate("b=>getComputedStyle(b.querySelector('.sibling-art-window'),'::before').animationName==='sibling-amber-press'"),"Tap/click must light the amber afterglow"
@@ -223,7 +224,7 @@ with sync_playwright() as p:
       return {tiles:workshopTiles.size,restored:workshopSurface==='felt',backdrop:!!workshopBackdrop,paths:craftPaths.size,background:getComputedStyle(document.body).backgroundImage,choice:getComputedStyle(document.querySelector('.choice')).backgroundImage};
     }""")
     assert material["tiles"]<=8 and material["restored"] and material["backdrop"] and material["paths"]<=256,material
-    assert "oatmeal-felt.webp" in material["choice"],material
+    assert material["choice"]=="none",material
     coverage=art.evaluate("""() => {
       const mapper=new ConceptVisualMapper(),canvas=document.querySelector('#canvas'),renderer=new CardCompositor(canvas),times=[],bad=[];
       for(const n of concepts.values()){
