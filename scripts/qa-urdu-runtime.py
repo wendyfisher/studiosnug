@@ -142,6 +142,17 @@ with sync_playwright() as p:
     }""")
     assert result["count"]>=70 and result["cache"]<=256 and result["pixelAlpha"]>0,result
     print("Craft rendering measurements (Chromium CI, not a mobile benchmark):",result)
+    # Material atlas is bounded, card geometry and controls remain accessible.
+    material=art.evaluate("""() => {
+      const before=craftPaths.size;
+      for(const id of ['cup','bowl','chair','key','book','sock','rabbit','glass']){
+        ctx.save();ctx.translate(600,250);craftObject(id);ctx.restore();
+      }
+      return {tiles:workshopTiles.size,restored:workshopSurface==='felt',backdrop:!!workshopBackdrop,paths:craftPaths.size,background:getComputedStyle(document.body).backgroundImage,choice:getComputedStyle(document.querySelector('.choice')).backgroundImage};
+    }""")
+    assert material["tiles"]<=8 and material["restored"] and material["backdrop"] and material["paths"]<=256,material
+    assert "plum-felt.webp" in material["background"] and "oatmeal-felt.webp" in material["choice"],material
+    print("PASS: bounded material atlas, cached card substrate, archive swatches, material state restoration.")
     art.close()
 
     # Living Themes is optional, gesture-started and independent of gameplay.

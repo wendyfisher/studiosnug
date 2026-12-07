@@ -18,7 +18,7 @@ const graphSteps=[
 function graphPicture(r){
  const c=ctx,k=r.study.slice(5),yes=r.yes;
  if(k==='line'&&!yes){picture('cup','green',1,r.seed%3);return}
- c.save();c.fillStyle='#f6efdc';c.fillRect(0,0,1200,510);
+ c.save();workshopPaper(c);
  function label(s,x,y){c.fillStyle='#173e35';c.font='bold 44px system-ui';c.textAlign='center';c.fillText(s,x,y)}
  function line(x,y,u,v,color,width=8){
    c.strokeStyle=color;c.lineWidth=width;c.lineCap='round';c.beginPath();c.moveTo(x,y);c.lineTo(u,v);c.stroke();

@@ -48,7 +48,7 @@ function studyPicture(r){
  if(r.study.startsWith('step-')){graphPicture(r);return}
  if(r.study==='threshold'){
    const c=ctx;
-   c.fillStyle='#f6efdc';c.fillRect(0,0,1200,510);
+   workshopPaper(c);
    const mark=570+r.seed%100,width=180+r.seed%64;
    let left=mark-width*.55;
    if(r.form==='above'&&r.yes||r.form==='inside'&&!r.yes)left=mark+36;
@@ -61,7 +61,7 @@ function studyPicture(r){
    return;
  }
  if(r.paired){
-   ctx.fillStyle='#f6efdc';ctx.fillRect(0,0,1200,510);
+   workshopPaper(ctx);
    for(let i=0;i<2;i++){
      ctx.save();ctx.translate(i*600,100);ctx.scale(.5,.65);
      studyPicture({...r,paired:false,yes:i?!r.yes:r.yes,seed:r.seed+i*999});
@@ -78,7 +78,7 @@ function studyPicture(r){
  }
  function pickSeedColor(){return ['red','blue','green'][Math.floor(random()*3)]}
  const canvas=ctx.canvas;
- const c=ctx; c.save();c.fillStyle='#f6efdc';c.fillRect(0,0,canvas.width,canvas.height);
+ const c=ctx; c.save();workshopPaper(c);
  // Logical plotting area excludes the overlaid round and timer.
  c.translate(150,72);c.scale(.9,.82);
  const ink='#244f45',gold='#a74728',gray='#8d998c';

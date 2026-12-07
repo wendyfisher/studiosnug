@@ -11,7 +11,7 @@ function drawCard(canvas,n){
        const index=n.studyIndex;
        const study=index<alternateStart?lessons[index-studyStart][0]:paraphrases[(index-alternateStart)%paraphrases.length][0];
        // Diagram routines read the physical canvas dimensions to clear the backdrop.
-       ctx.fillStyle='#f6efdc';ctx.fillRect(0,0,1200,510);
+       workshopPaper(ctx);
        studyPicture({study,yes:true,seed:18,paired:index>=pairedStart});
      }
    }else if(objects.includes(n.id))picture(n.id,'green',1,1);

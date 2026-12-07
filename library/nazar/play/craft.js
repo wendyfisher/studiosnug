@@ -2,41 +2,121 @@
    Semantic geometry is authored; seeded fiber marks never alter identity.
    No frame loop, network requests or runtime generative services. */
 const craftPaths=new Map();
-let feltPattern;
-function feltGrain(){
- if(feltPattern!==undefined)return feltPattern;
+// Workshop material atlas: small reusable neutral relief tiles. Actual archived
+// material photos augment the fallback tiles, not the instructional colours.
+// No new image is requested per round, and no frame loop is used.
+const workshopTiles=new Map(),workshopPatterns=new WeakMap();
+let workshopSurface='felt',workshopBackdrop=null;
+const workshopSoft=new Set(['felt','cloth','fur']);
+const workshopKinds={
+ clay:new Set(['cup','bowl','porridge','potato','egg','plant','juice']),
+ wood:new Set(['chair','door','window','spoon','wood','guitar','violin','drum','path']),
+ metal:new Set(['key','fork','knife','lock','metal','glasses','mirror','clock']),
+ paper:new Set(['book','milk','kite','sky','moon','sun','seed']),
+ cloth:new Set(['sock','shoe','glove','hat','umbrella','pair','ball','swatch']),
+ fur:new Set(['cat','dog','rabbit','elephant','turtle','coconut']),
+ glass:new Set(['glass','bottle','water'])
+};
+function workshopKind(id){for(const k of Object.keys(workshopKinds))if(workshopKinds[k].has(id))return k;return 'felt'}
+function workshopTile(kind){
+ if(workshopTiles.has(kind))return workshopTiles.get(kind);
  if(typeof document.createElement!=='function')return null;
- const tile=document.createElement('canvas');tile.width=96;tile.height=96;
- const t=tile.getContext('2d');let seed=921;
- const rand=()=>((seed=(Math.imul(seed,1664525)+1013904223)>>>0)/4294967296);
- for(let i=0;i<1700;i++){
-   const x=rand()*96,y=rand()*96,len=1+rand()*3,angle=rand()*Math.PI*2;
-   t.strokeStyle=i%3?'#fff4d442':'#2c1c2240';t.lineWidth=.55+rand()*.55;t.beginPath();t.moveTo(x,y);t.lineTo(x+Math.cos(angle)*len,y+Math.sin(angle)*len);t.stroke();
+ const tile=document.createElement('canvas');tile.width=tile.height=96;
+ const t=tile.getContext('2d');if(!t)return null;
+ let seed=5317+kind.length*917;const rand=()=>((seed=(Math.imul(seed,1664525)+1013904223)>>>0)/4294967296);
+ const stroke=(x,y,x2,y2,a,w)=>{t.strokeStyle=a;t.lineWidth=w;t.beginPath();t.moveTo(x,y);t.lineTo(x2,y2);t.stroke()};
+ if(kind==='wood'||kind==='metal'){
+   for(let i=0;i<125;i++){const y=rand()*96,x=rand()*96,len=10+rand()*75;t.strokeStyle=i%3?'#fff5e44d':'#1c11164d';t.lineWidth=.35+rand()*1.2;t.beginPath();t.moveTo(x-len/2,y);t.quadraticCurveTo(x,y+(rand()-.5)*(kind==='wood'?8:1),x+len/2,y+(rand()-.5)*3);t.stroke()}
+ }else if(kind==='cloth'){
+   for(let x=0;x<96;x+=4){stroke(x,0,x,96,'#fff9e54a',1.3);stroke(x+1.6,0,x+1.6,96,'#281c2140',.8)}
+   for(let y=0;y<96;y+=4){stroke(0,y,96,y,'#fff9e54a',1.3);stroke(0,y+1.6,96,y+1.6,'#281c2140',.8)}
+ }else if(kind==='glass'){
+   for(let i=0;i<26;i++){let x=rand()*96,y=rand()*96;stroke(x,y,x-2,y+12+rand()*36,'#fff9e53b',.65)}
+ }else{
+   const soft=workshopSoft.has(kind),n=kind==='fur'?1250:soft?1100:650;
+   for(let i=0;i<n;i++){let x=rand()*96,y=rand()*96,l=soft?(kind==='fur'?3+rand()*8:1+rand()*4):.6+rand()*2.6,a=rand()*6.283;stroke(x,y,x+Math.cos(a)*l,y+Math.sin(a)*l,i%3?'#fff7e34d':'#22151d4a',.45+rand()*.8)}
  }
- feltPattern=ctx.createPattern(tile,'repeat')||null;return feltPattern;
+ workshopTiles.set(kind,tile);return tile;
+}
+function workshopPattern(c,kind){
+ const tile=workshopTile(kind);if(!tile||typeof c.createPattern!=='function')return null;
+ let cache=workshopPatterns.get(c);if(!cache){cache=new Map();workshopPatterns.set(c,cache)}
+ const old=cache.get(kind);if(old?.tile===tile)return old.pattern;
+ const pattern=c.createPattern(tile,'repeat');cache.set(kind,{tile,pattern});return pattern;
+}
+function workshopTexture(c,p,kind,alpha=.8){
+ const pattern=workshopPattern(c,kind);if(!pattern)return;
+ c.save();c.globalAlpha*=alpha;c.fillStyle=pattern;if(p)c.fill(p);else c.fill();c.restore();
+}
+function workshopRelief(c,p,kind,x=-110,y=-115,w=220,h=230){
+ const g=c.createLinearGradient?.(x,y,x+w*.8,y+h);if(!g?.addColorStop)return;
+ const glossy=kind==='metal'||kind==='glass'||kind==='clay';
+ g.addColorStop(0,glossy?'#fff4da68':'#fff1cf43');g.addColorStop(.36,'#fff5dd0d');g.addColorStop(.58,'#32201e00');g.addColorStop(1,glossy?'#2f1d245f':'#2b1a2144');
+ c.save();c.fillStyle=g;if(p)c.fill(p);else c.fill();c.restore();
+}
+function workshopPaper(c,w=1200,h=510){
+ c.save();c.fillStyle='#f6e9ce';c.fillRect(0,0,w,h);
+ const pattern=workshopPattern(c,'paper');if(pattern){c.globalAlpha=.36;c.fillStyle=pattern;c.fillRect(0,0,w,h)}
+ c.restore();
+}
+// Fetch three small, existing first-party references once. Convert luminance
+// to neutral relief, keeping red/blue/green lesson targets exactly coloured.
+// A failed fetch or unavailable canvas leaves the procedural tiles in place.
+if(typeof Image==='function'&&typeof document.createElement==='function'){
+ const refs=[['felt','/assets/materials/puppet-workbench/oatmeal-felt.webp'],['fur','/assets/materials/photo/puppet-fur.webp'],['paper','/assets/materials/hearth/cardboard-surface.webp']];
+ for(const [kind,url] of refs){
+  const im=new Image();im.decoding='async';im.onload=()=>{try{
+   const tile=document.createElement('canvas');tile.width=tile.height=96;const c=tile.getContext('2d',{willReadFrequently:true});
+   const pad=kind==='felt'?Math.floor(Math.min(im.width,im.height)*.18):0;
+   c.drawImage(im,pad,pad,im.width-pad*2,im.height-pad*2,0,0,96,96);
+   const data=c.getImageData(0,0,96,96),a=data.data;let mean=0;
+   for(let i=0;i<a.length;i+=4)mean+=.2126*a[i]+.7152*a[i+1]+.0722*a[i+2];mean/=a.length/4;
+   for(let i=0;i<a.length;i+=4){const d=.2126*a[i]+.7152*a[i+1]+.0722*a[i+2]-mean;const v=d>=0?255:0;a[i]=a[i+1]=a[i+2]=v;a[i+3]=Math.min(105,Math.abs(d)*2.1)}
+   c.putImageData(data,0,0);workshopTiles.set(kind,tile);if(kind==='paper')workshopBackdrop=null;
+  }catch{/* fall back to the original tile */}};im.src=url;
+ }
 }
 function cut(d,fill,edge='#463029',stitch='#e0b98b',w=3){
  let p=craftPaths.get(d);if(!p){p=new Path2D(d);if(craftPaths.size>=256)craftPaths.delete(craftPaths.keys().next().value);craftPaths.set(d,p)}
- ctx.save();ctx.lineJoin='round';ctx.lineCap='round';ctx.shadowColor='#35201855';ctx.shadowBlur=5;ctx.shadowOffsetY=5;ctx.fillStyle=fill;ctx.fill(p);ctx.shadowColor='transparent';
- if(stitch){const texture=feltGrain();if(texture){ctx.save();ctx.globalAlpha=.65;ctx.fillStyle=texture;ctx.fill(p);ctx.restore()}}
+ ctx.save();ctx.lineJoin='round';ctx.lineCap='round';ctx.shadowColor='#35201855';ctx.shadowBlur=3;ctx.shadowOffsetY=4;ctx.fillStyle=fill;ctx.fill(p);ctx.shadowColor='transparent';
+ if(stitch){workshopTexture(ctx,p,workshopSurface);workshopRelief(ctx,p,workshopSurface)}
  if(edge){ctx.strokeStyle=edge;ctx.lineWidth=w;ctx.stroke(p)}
- if(stitch){ctx.strokeStyle=stitch;ctx.lineWidth=1.4;ctx.setLineDash([4,7]);ctx.stroke(p);ctx.setLineDash([])}
+ if(stitch&&workshopSoft.has(workshopSurface)){ctx.strokeStyle='#35201f66';ctx.lineWidth=2.7;ctx.setLineDash([4,7]);ctx.stroke(p);ctx.strokeStyle=stitch;ctx.lineWidth=1.5;ctx.stroke(p);ctx.setLineDash([])}
  ctx.restore();
 }
 function disc(x,y,rx,ry,col,edge='#463029',stitch=null){
- ctx.save();ctx.beginPath();ctx.ellipse(x,y,rx,ry,0,0,Math.PI*2);ctx.fillStyle=col;ctx.fill();if(stitch&&rx>=15){const texture=feltGrain();if(texture){ctx.save();ctx.globalAlpha=.65;ctx.fillStyle=texture;ctx.fill();ctx.restore()}}if(edge){ctx.strokeStyle=edge;ctx.lineWidth=3;ctx.stroke()}if(stitch){ctx.setLineDash([4,6]);ctx.strokeStyle=stitch;ctx.lineWidth=1.4;ctx.stroke()}ctx.restore();
+ ctx.save();ctx.beginPath();ctx.ellipse(x,y,rx,ry,0,0,Math.PI*2);ctx.fillStyle=col;ctx.fill();if(rx>=15&&ry>=12){if(stitch||workshopSurface==='fur')workshopTexture(ctx,null,workshopSurface,.75);workshopRelief(ctx,null,workshopSurface,x-rx,y-ry,rx*2,ry*2)}if(edge){ctx.strokeStyle=edge;ctx.lineWidth=3;ctx.stroke()}if(stitch&&workshopSoft.has(workshopSurface)){ctx.setLineDash([4,6]);ctx.strokeStyle='#35201f66';ctx.lineWidth=2.6;ctx.stroke();ctx.strokeStyle=stitch;ctx.lineWidth=1.4;ctx.stroke()}ctx.restore();
 }
 function thread(d,color='#573b31',w=5,dash=[]){ctx.save();ctx.strokeStyle=color;ctx.lineWidth=w;ctx.lineCap='round';ctx.lineJoin='round';ctx.setLineDash(dash);ctx.stroke(new Path2D(d));ctx.restore()}
 function tack(x,y){disc(x,y,8,8,'#b98841','#6f492a');disc(x-2,y-3,3,2,'#ffe4a1',null)}
+function paintWorkshopBackdrop(c){
+ c.save();c.fillStyle='#c1996e';c.fillRect(0,0,1200,510);
+ const grain=workshopPattern(c,'paper');if(grain){c.fillStyle=grain;c.fillRect(0,0,1200,510)}
+ // Thick, hand-cut layers of card and cotton; imperfections stay in the margin.
+ c.fillStyle='#9b714a';c.fillRect(24,29,1155,466);
+ c.fillStyle='#e3c9a2';c.fillRect(31,24,1143,458);
+ c.fillStyle='#d3b78c';c.fillRect(35,34,1132,450);
+ c.save();c.beginPath();c.rect(41,38,1118,436);c.clip();c.translate(41,38);workshopPaper(c,1118,436);c.restore();
+ c.strokeStyle='#a17d59';c.lineWidth=2.1;c.setLineDash([7,9]);c.strokeRect(49,46,1102,420);c.setLineDash([]);
+ // Short tape repairs over the edges, never over a learning object or label.
+ for(const [x,y,a] of [[32,81,-.13],[1130,416,.13]]){
+  c.save();c.translate(x,y);c.rotate(a);c.fillStyle='#edd29b9a';c.fillRect(-13,-15,42,54);c.strokeStyle='#b68f6455';c.strokeRect(-13,-15,42,54);c.restore();
+ }
+ // Edge corrugation, staggered nail holes and dried glue marks.
+ for(let i=0;i<95;i++){let x=26+i*12.1;c.fillStyle=i%2?'#68492850':'#ffdfa050';c.fillRect(x,487+(i%3),5,5)}
+ for(const [x,y] of [[17,25],[1182,23],[19,486],[1181,484]]){c.fillStyle='#684726';c.beginPath();c.arc(x,y,3,0,Math.PI*2);c.fill();c.fillStyle='#f1d398';c.beginPath();c.arc(x-1,y-1,1,0,Math.PI*2);c.fill()}
+ c.restore();
+}
 function craftBackdrop(){
- ctx.save();ctx.fillStyle='#e6cfaa';ctx.fillRect(0,0,1200,510);
- // Stable quiet parchment field; framing never changes with the correct answer.
- ctx.fillStyle='#f9e9c9';ctx.fillRect(38,34,1124,442);
- ctx.strokeStyle='#b48f68';ctx.lineWidth=2;ctx.setLineDash([7,9]);ctx.strokeRect(48,44,1104,422);ctx.setLineDash([]);
- for(let i=0;i<120;i++){let x=(i*137.51)%1120+40,y=(i*79.31)%438+35;ctx.fillStyle=i%2?'#9d795913':'#fff9e445';ctx.fillRect(x,y,2+(i%3),1)}
- ctx.restore();
+ if(!workshopBackdrop&&typeof document.createElement==='function'){
+   const tile=document.createElement('canvas');tile.width=1200;tile.height=510;
+   const c=tile.getContext('2d');if(c){paintWorkshopBackdrop(c);workshopBackdrop=tile}
+ }
+ if(workshopBackdrop&&typeof ctx.drawImage==='function')ctx.drawImage(workshopBackdrop,0,0);
+ else paintWorkshopBackdrop(ctx);
 }
 function craftObject(id,tint='#ab4d40'){
+ const previousMaterial=workshopSurface;workshopSurface=workshopKind(id);try{
  const cream='#f3dfb3',dark='#49312b',green='#507447',leaf='#6f8c52',rust='#ab4e35',blue='#456f91',gold='#d6a34a',plum='#794e70';
  const P=(d,c,e=dark,s=cream,w=3)=>cut(d,c,e,s,w);
  const E=(x,y,rx,ry,c,e=dark,s=null)=>disc(x,y,rx,ry,c,e,s);
@@ -125,6 +205,7 @@ function craftObject(id,tint='#ab4d40'){
  if(type==='cat')L('M-44 41Q-97 14 -78 -20','#b88b59',13);
  }
  if(obj[id])obj[id]();else if(/^[1-4]$/.test(id)){ctx.font='bold 144px Georgia';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillStyle=dark;ctx.fillText(id,0,8)}else if(id==='swatch'){E(0,0,75,75,tint,dark,cream)}else throw Error('No authored craft geometry: '+id);
+ }finally{workshopSurface=previousMaterial}
 }
 const craftIcons={
  '🥄':'spoon','🍴':'fork','🔪':'knife','🥚':'egg','🍎':'apple','🍌':'banana','🍇':'grapes','🥭':'mango','🥕':'carrot','🥔':'potato','🧅':'onion','🧄':'garlic','🍅':'tomato','🥒':'cucumber','🌶️':'pepper','🌽':'corn','🍋':'lemon','🍉':'watermelon','🥥':'coconut','🍍':'pineapple','🪑':'chair','🚪':'door','🪟':'window','🪞':'mirror','⌚':'clock','☂️':'umbrella','👓':'glasses','🔒':'lock','👞':'shoe','🧦':'sock','🧤':'glove','🧢':'hat','🪁':'kite','🥁':'drum','🎸':'guitar','🎻':'violin','🐈':'cat','🐕':'dog','🐇':'rabbit','🐟':'fish','🦋':'butterfly','🐜':'ant','🐢':'turtle','🐘':'elephant','🌳':'tree','🌷':'flower','🌙':'moon','☀️':'sun',
@@ -145,6 +226,7 @@ function craftStillLife(item,color,quantity,variant,comparison){
 }
 // Canon-derived puppet silhouettes; stage host is independent of the current answer.
 function actor(id,x,y,s=1){
+ const previousMaterial=workshopSurface;workshopSurface='fur';
  ctx.save();ctx.translate(x,y);ctx.scale(s,s);
  const D=(x,y,a,b,col,e='#33232b',st=null)=>disc(x,y,a,b,col,e,st);
  const P=(d,col,e='#33232b',st='#c4a079')=>cut(d,col,e,st);
@@ -164,7 +246,7 @@ function actor(id,x,y,s=1){
  if(pres){D(-20,-13,17,17,'#e2c9a6');D(20,-9,16,16,purple);for(const x of [-20,20]){L('M'+(x-5)+' -17l10 10M'+(x+5)+' -17l-10 10','#33252d',3)}}
  else{eye(-20,-12,rabbit?15:jam?17:14,rabbit?'#ffbf39':'#eadbc2',rabbit?4:5);eye(22,-17,rabbit?13:jam?16:13,rabbit?'#ffbf39':'#eadbc2',4);if(jelly)L('M-41 -32L-7 -17M7 -20L40 -39','#42333c',7)}
  D(0,2,10,7,purple);if(jam||pres||rabbit){D(0,20,jam?30:22,jam?24:15,'#2b2029');if(jam)D(10,37,12,27,'#be8296');if(rabbit)D(5,28,9,9,'#aa4a4c')}fang(-17,12,rabbit?'#ffbf39':'#f5e7c8');fang(13,12,rabbit?'#ffbf39':'#f5e7c8');}
- ctx.restore();
+ ctx.restore();workshopSurface=previousMaterial;
 }
 const craftCast=['pumpkin','librarian','jelly','jam','preserves','zephyr','rabbit','iggy'];
 const craftCastNames=['Pumpkin Sprite','Librarian Monster','Jelly','Jam','Preserves','Zephyr','Vampire Rabbit','Iggy'];
