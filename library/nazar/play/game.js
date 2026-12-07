@@ -83,7 +83,7 @@ function plan(){
  const parents=key==='seeds'||key.startsWith('old:')?[]:concept(key).parents;
  $('ingredients').textContent=parents.map(id=>concept(id).label).join(' + ');
  $('ingredients').hidden=!parents.length;
- draw(round);mode='play';armed=true;$('scene').textContent='Round '+(data.turn+1);$('action').textContent='Pause';$('status').textContent='Choose with a tap or F (left) or J (right).';choices.forEach(b=>b.disabled=false);deadline=untimed?Infinity:performance.now()+roundDurationMs;tick()
+ draw(round);mode='play';armed=true;$('action').textContent='Pause';$('status').textContent='Choose with a tap or F (left) or J (right).';choices.forEach(b=>b.disabled=false);deadline=untimed?Infinity:performance.now()+roundDurationMs;tick()
 }
 function tick(){if(mode!=='play')return;if(untimed){$('clock').textContent='Untimed';$('bar').style.transform='scaleX(1)';return}let ms=deadline-performance.now();if(ms<=0){answer(-1);return}$('clock').textContent='◷　'+Math.ceil(ms/1000)+' s';$('bar').style.transform='scaleX('+ms/roundDurationMs+')';timer=setTimeout(tick,60)}
 function answer(i){if(mode!=='play'||!armed)return;armed=false;clearTimeout(timer);if(performance.now()>=deadline)i=-1;mode='result';let ok=i===round.side;data.turn++;
