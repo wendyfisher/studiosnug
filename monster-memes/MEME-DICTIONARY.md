@@ -1,6 +1,6 @@
 # Studio Snug Meme Dictionary
 
-The canonical approved list is the `MEME_DICTIONARY` array in [engine.js](engine.js). Both the homepage and the full editor use it. The first 34 entries were approved by Wendy on December 7, 2026.
+The canonical approved list is the `MEME_DICTIONARY` array in [engine.js](engine.js). Both the homepage and the full editor use it. The first 34 entries and nine second-round winners were approved by Wendy on December 7, 2026.
 
 ## Editorial policy
 
