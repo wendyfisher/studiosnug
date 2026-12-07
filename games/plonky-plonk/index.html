@@ -1033,7 +1033,52 @@ const truffleScore=(()=>{
 })();
 SONGBOOK.push({name:truffleScore.name,bpm:truffleScore.bpm});
 
+
+/* Song 16 — The Pumpkin Has Acid Clearance. Gameplay transcription of the original 136 BPM recording. */
+const pumpkinAcidScore=(()=>{
+ const name='The Pumpkin Has Acid Clearance',bpm=136, bars=[],mix=[],chart=[],pauses=[],parts=[];
+ const form=[['Unauthorized Entry',8],['Acid Clearance',16],['Breakdown I: Papers Please',8],['Drop I: Clearance Granted',16],['Suspicious Resonance',16],['Breakdown II: No Responsible Parties',8],['The Inspection',8],['CLIMAX: Pumpkin Ascendant',24],['Evidence Removal',8]];
+ const patterns=[[33,null,33,45,36,null,33,43,33,33,null,40,36,null,43,45],[33,33,null,45,36,33,null,43,33,null,48,40,36,33,43,null],[33,null,45,33,36,36,43,null,33,48,null,45,40,null,43,36],[33,45,33,null,36,43,33,33,null,48,45,null,36,40,43,45]];
+ const hook=[[0,69,2],[3,72,1],[6,76,2],[9,74,2],[12,72,1],[14,67,2],[16,69,3],[21,72,2],[24,79,2],[27,76,2],[30,74,1]];
+ const chords=[[45,52,57,60,64],[41,48,53,57,60],[48,55,60,64,67],[43,50,55,59,62]];
+ let start=0;for(const [section,len] of form){parts.push({section,start:start+1,bars:len});start+=len;}
+ for(let b=0;b<112;b++){
+ const peak=b>=80&&b<104,full=(b>=8&&b<24)||(b>=32&&b<64)||(b>=80&&b<108),brk=(b>=24&&b<32)||(b>=64&&b<72),build=b>=72&&b<80;
+ const pause=[31,79].includes(b),limit=pause?12:16,events=[];
+ if(pause)pauses.push(b);
+ const add=(st,n,d,v,voice,extra={})=>{if(st<0||st>=limit||d<=0||v<=0)return;events.push({beat:st/4,note:n,dur:Math.min(d,(limit-st)/4),velocity:v,voice,...extra});};
+ const put=(st,voice,expectedKey,isAccent=false,isGhost=false)=>{if(st<limit)chart.push({bar:b+1,step:st,voice,expectedKey,isAccent,isGhost});};
+ let base,active;
+ if(b<8){base=105+b*16;active=b>=4;}else if(b<24){base=210+140*(1+Math.sin(b*.49));active=true;}else if(b<32){base=125+((b-24)/8)**2*550;active=b>=28;}else if(b<48){base=350+240*(1+Math.sin(b*.39));active=true;}else if(b<64){base=260+230*(1+Math.sin(b*.51));active=true;}else if(b<72){base=110;active=false;}else if(b<80){base=180+((b-72)/8)**2*850;active=true;}else if(b<104){base=540+400*(1+Math.sin(b*.32));active=true;}else{base=Math.max(100,450-(b-104)*48);active=b<110;}
+ const pat=patterns[b>=40?Math.floor(b/2)%4:Math.floor(b/4)%2];
+ for(let st=0;st<16;st++){let n=pat[st];if(!active||n===null||([23,47,63,95].includes(b)&&st>=14))continue;let accent=[0,3,7,10,14].includes(st),slide=[3,7,11,15].includes(st);if(b>=96&&b<104&&[3,10,15].includes(st))n+=12;
+ add(st,n,slide?.24:.185,accent?.87:.65,'crimeAcid',{cutoff:Math.max(.18,base*(.82+.28*Math.sin((b*16+st)*.38))/700),accent,slide,pan:-.04});}
+ const kickon=b<24||(b>=32&&b<64)||(b>=76&&b<110);
+ for(let q=0;q<4;q++){let st=q*4;
+ if(kickon&&!([23,47,63,79,95].includes(b)&&q===3)&&!(b>=108&&q>1))add(st,0,.36,full?.89:.72,'crimeKick');
+ if(full||(b>=4&&b<8)||(b>=76&&b<80)){if(q%2)add(st,0,.20,.60,'crimeClap');add(st+2,0,.19,full?.44:.25,'crimeHat',{open:true,pan:.32});}
+ if(full&&b>=12)for(const j of [0,1,3])add(st+j,0,.065,j===1?.24:.16,'crimeHat',{pan:j===1?-.45:.37,swing:j%2?.07:0});
+ if(((b>=40&&b<64)||(b>=88&&b<104))&&q%2===0)add(st+3,69,.16,.37,'crimeMetal',{pan:-.5});
+ if(b>=88&&b<104)add(st,0,.24,.25,'crimeHat',{open:true,pan:.45});}
+ if([30,31,74,75,76,77,78,79].includes(b)){const gap=b<76?2:b<78?1:b<79?.5:.25;for(let st=0;st<limit;st+=gap)add(st,0,.075,.22+.22*st/16,'crimeClap',{pan:Math.round(st/gap)%2?.24:-.24});}
+ const hookOn=(b>=16&&b<24)||(b>=32&&b<48)||(b>=52&&b<64)||(b>=66&&b<72)||peak;
+ if(hookOn){const half=b%2;for(const [pos,n,len] of hook){if(Math.floor(pos/16)!==half||(b>=66&&b<72&&pos%3!==0)||([47,63,95,103].includes(b)&&pos>25))continue;const st=pos%16;add(st,n,len*.19,peak?.85:.61,'crimeHouseLead',{cutoff:peak?1.25:.83,wide:peak?.85:.45,pan:-.10});if(b>=88&&b<104)add(st,n+12,len*.17,.27,'crimeHouseLead',{cutoff:.92,wide:.8,pan:.36});}}
+ const padOn=b<8||(b>=24&&b<32)||(b>=64&&b<104)||b>=104;
+ if(padOn)chords[Math.floor(b/2)%4].forEach((n,i)=>add(0,n,3.65,peak?.30:.42,'crimeHouseChoir',{pan:(i-2)*.19}));
+ if([7,23,31,47,63,71,79,95,103].includes(b))add(0,33,3.65,.62,'crimeSweep',{cutoff:1.2});
+ if(!pause){if(kickon){[0,8].filter(st=>!(b>=108&&st>4)).forEach(st=>put(st,kick,K,st===0));if(full||b>=4&&b<8||b>=76&&b<80){[4,12].filter(st=>!([23,47,63,95].includes(b)&&st===12)&&b<108).forEach(st=>put(st,snare,F,true));if(full&&b>=12)[2,6,10,14].filter(st=>!([23,47,63,95].includes(b)&&st>=14)).forEach(st=>put(st,hat,J,false,st===14));}}else if(brk&&b%4===2)put(0,kick,K,true);}
+ const e=peak?1.02+.08*Math.sin(b*.25):full?.88:brk?.43:build?.45+.55*(b-72)/8:b>=104?Math.max(.12,.75-(b-104)*.08):.65;
+ const section=parts.find(p=>b+1>=p.start&&b+1<p.start+p.bars).section;
+ bars.push(events.sort((a,b)=>a.beat-b.beat));mix.push({section,chord:['Am','F','C','G'][Math.floor(b/2)%4],intensity:e,phrase:[e*.93,pause?.08:e],wide:peak?1:brk?.8:.56,delay:brk?.29:peak?.19:.13});
+ }
+ const score={name,title:name,bpm,key:'A minor',genre:'Psychedelic acid techno',bars,mix,pauses,parts,index:15,chart:chart.sort((a,b)=>a.bar-b.bar||a.step-b.step||a.expectedKey.localeCompare(b.expectedKey))};
+ score.kickSteps=bars.map((_,i)=>score.chart.filter(n=>n.bar===i+1&&n.voice===kick).map(n=>n.step));score.steps=bars.map(events=>Array.from({length:16},(_,step)=>events.filter(e=>Math.floor(e.beat*4)===step)));return score;
+})();
+const newDanceScores=[pumpkinAcidScore];
+SONGBOOK.push(...newDanceScores.map(score=>({name:score.name,bpm:score.bpm})));
+
 const levels=SONGBOOK.map((song,i)=>{
+ if(i>=15){const score=newDanceScores[i-15],fullEvents=score.chart;return {id:'snug-dance-series-v1-'+(i-14),title:score.name,bpm:LEARNING_BPM,originalBpm:score.bpm,timeSignature:[4,4],totalBars:8,progressionTier:i,desc:'Lock into the dance groove, respect the breakdowns and return on the drop.',skillName:'Dance rhythm and ensemble entrances',skill:i+1,stage:1,targets:[],fullEvents,events:fullEvents.filter(n=>n.bar<=8),arrangement:i};}
  if(i===14){const score=truffleScore,fullEvents=score.chart;return {id:'truffle-deep-house-v1',title:score.name,bpm:LEARNING_BPM,originalBpm:score.bpm,timeSignature:[4,4],totalBars:8,progressionTier:i,desc:'Find the deep-house pocket and honor the breakdown rests.',skillName:'Syncopation and ensemble entrances',skill:i+1,stage:1,targets:[],fullEvents,events:fullEvents.filter(n=>n.bar<=8),arrangement:i};}
  if(i>=11){const score=crimeScores[i-11],fullEvents=score.chart;return {id:'pumpkin-crime-trilogy-v1-'+(i-10),title:score.name,bpm:LEARNING_BPM,originalBpm:score.bpm,timeSignature:[4,4],totalBars:8,progressionTier:i,desc:'Play the electro-funk pocket, honor the breakdown rests and return with the drop.',skillName:'Syncopated funk and ensemble entrances',skill:i+1,stage:1,targets:[],fullEvents,events:fullEvents.filter(n=>n.bar<=8),arrangement:i};}
  const fullEvents=i===8?pantaloonsScore.chart:i===9?pumpkinHouseScore.chart:beginnerChart(i),lesson=CURRICULUM[i];
@@ -1049,7 +1094,7 @@ const levels=SONGBOOK.map((song,i)=>{
  const targets=[...new Set(lesson.edits.map(([bar,step])=>(bar-1)*4+Math.floor(step/4)))];
  return {id:'feral-beginner10-full-v2-'+(i+1),title:song.name,bpm:LEARNING_BPM,originalBpm:ALBUM_TEMPOS[i],timeSignature:[4,4],totalBars:8,progressionTier:i,desc:lesson.desc,skillName:lesson.name,skill:i+1,stage:1,targets,fullEvents,events:fullEvents.filter(n=>n.bar<=8),arrangement:i};
 });
-const songBars=l=>l.arrangement===14?truffleScore.bars.length:l.arrangement===9?pumpkinHouseScore.bars.length:l.arrangement===8?pantaloonsScore.bars.length:l.arrangement>=11?crimeScores[l.arrangement-11].bars.length:l.arrangement===0?100:l.arrangement===1?148:l.arrangement===2?108:l.arrangement===3?120:l.arrangement===4?100:l.arrangement===5?152:l.arrangement===6?144:l.arrangement===7?152:SONG_BARS;
+const songBars=l=>l.arrangement>=15?newDanceScores[l.arrangement-15].bars.length:l.arrangement===14?truffleScore.bars.length:l.arrangement===9?pumpkinHouseScore.bars.length:l.arrangement===8?pantaloonsScore.bars.length:l.arrangement>=11?crimeScores[l.arrangement-11].bars.length:l.arrangement===0?100:l.arrangement===1?148:l.arrangement===2?108:l.arrangement===3?120:l.arrangement===4?100:l.arrangement===5?152:l.arrangement===6?144:l.arrangement===7?152:SONG_BARS;
 function validate(l){const span=l.timeSignature[0]*16/l.timeSignature[1];const seen=new Set();for(const n of l.events){const id=`${n.bar}:${n.step}:${n.expectedKey}`;if(n.bar<1||n.bar>l.totalBars||n.step<0||n.step>=span||![K,F,J].includes(n.expectedKey)||seen.has(id))throw Error('Invalid chart '+l.id);seen.add(id)}}levels.forEach(l=>{validate(l);validate({...l,totalBars:songBars(l),events:l.fullEvents})});
 let audio,master,noise,run=null,calibration=null,offset=0,visualOffset=0,db=null,records={},legacyRecords={},previousReadingRecords={},previousLoopRecords={},persistOK=false,playingNodes=new Set(),history=[],lastFlash=0,lastMessage='',lastColor='#ffdd95',lastVoice={F:snare,J:hat,SPACE:kick};
 let ghostReplays={},drumBus,drumFilter,drumDry,drumWet;
@@ -1077,7 +1122,7 @@ function chooseAutoNext(r){if(r.mode!=='arc'||$('mode').value!=='arc'||$('albumM
 }
 
 const fullMode=m=>m==='lesson'||m==='arc';
-const phase=b=>level().arrangement===14?(truffleScore.mix[b-1]?.section||'Outro'):level().arrangement===9?(pumpkinHouseScore.mix[b-1]?.section||'Outro'):level().arrangement===8?(pantaloonsScore.mix[b-1]?.section||'Outro'):level().arrangement>=11?(crimeScores[level().arrangement-11].mix[b-1]?.section||'Outro'):level().arrangement===0?(song1.mix[b-1]?.section||'Outro'):level().arrangement===1?(song2.mix[b-1]?.section||'Outro'):level().arrangement===2?(song3.mix[b-1]?.section||'Shutdown Sequence'):level().arrangement===3?(song4.mix[b-1]?.section||'Coda'):level().arrangement===4?(song5.mix[b-1]?.section||'Outro'):level().arrangement===5?(song6.mix[b-1]?.section||'Outro'):level().arrangement===6?(song7.mix[b-1]?.section||'Outro'):level().arrangement===7?(song8.mix[b-1]?.section||'Outro'):level().arrangement===10?(song11.mix[b-1]?.section||'Outro'):sectionAt(b).name;
+const phase=b=>level().arrangement>=15?(newDanceScores[level().arrangement-15].mix[b-1]?.section||'Outro'):level().arrangement===14?(truffleScore.mix[b-1]?.section||'Outro'):level().arrangement===9?(pumpkinHouseScore.mix[b-1]?.section||'Outro'):level().arrangement===8?(pantaloonsScore.mix[b-1]?.section||'Outro'):level().arrangement>=11?(crimeScores[level().arrangement-11].mix[b-1]?.section||'Outro'):level().arrangement===0?(song1.mix[b-1]?.section||'Outro'):level().arrangement===1?(song2.mix[b-1]?.section||'Outro'):level().arrangement===2?(song3.mix[b-1]?.section||'Shutdown Sequence'):level().arrangement===3?(song4.mix[b-1]?.section||'Coda'):level().arrangement===4?(song5.mix[b-1]?.section||'Outro'):level().arrangement===5?(song6.mix[b-1]?.section||'Outro'):level().arrangement===6?(song7.mix[b-1]?.section||'Outro'):level().arrangement===7?(song8.mix[b-1]?.section||'Outro'):level().arrangement===10?(song11.mix[b-1]?.section||'Outro'):sectionAt(b).name;
 function setTiming(){const p=$('timing').value==='precision';WINDOW=p?.080:.250;PERFECT=p?.022:.085;GREAT=p?.045:.155;}
 const scoreWeight={GROOVE:1,GREAT:.8,GOOD:.5,MISS:0};const COLORS={KICK:'#ffc06b',SNARE:'#9ec7f0',HIHAT_CLOSED:'#a9da9f',HIHAT_OPEN:'#a9da9f'};
 function setStatus(s){$('saveStatus').textContent=s}function openDB(){try{const q=indexedDB.open('StudioSnugGrooveGoblin',1);q.onupgradeneeded=()=>q.result.createObjectStore('data');q.onsuccess=()=>{db=q.result;const r=db.transaction('data').objectStore('data').get('profile');r.onsuccess=()=>{if(r.result){offset=r.result.clockVersion===3?(Number(r.result.offset)||0):0;visualOffset=r.result.clockVersion===3?Math.max(-.2,Math.min(.2,Number(r.result.visualOffset)||0)):0;legacyRecords=r.result.records||{};previousLoopRecords=r.result.loopReadingRecords||{};records=r.result.microReadingRecords||{};previousReadingRecords=r.result.readingRecords||{};ghostReplays=r.result.ghostReplays||{};highScores=r.result.highScores||{}}persistOK=true;setStatus('Progress saved on this browser.');updateOffset();refreshBest()};r.onerror=()=>setStatus('Local progress could not be read.')};q.onerror=()=>setStatus('Browser storage unavailable; progress lasts for this session.')}catch{setStatus('Browser storage unavailable; progress lasts for this session.')}}
@@ -2143,6 +2188,7 @@ function build(ctx,destination=ctx.destination){
 g.buildSong8Audio=build;
 })(globalThis);
 const arrangements=levels.map((l,i)=>{
+ if(i>=15)return newDanceScores[i-15];
  if(i===14)return truffleScore;
  if(i===9)return pumpkinHouseScore;
  if(i===8)return pantaloonsScore;
