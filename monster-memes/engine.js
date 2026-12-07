@@ -8,74 +8,26 @@ const URL_CANON="https://studiosnug.wendywisemanfisher.workers.dev/monster-memes
 const pick=a=>a[Math.floor(Math.random()*a.length)];
 const $=id=>document.getElementById(id);
 const MOODS=["dorky","unhinged","sinister","embarrassed","cozy"];
-// Adapted from VOICE.md (kinetic verbs, concrete nouns, parataxis, fierce hospitality)
-// and the existing No Island Alone memeBank (relatable grievances, hyperfixation,
-// mundane crises, contrast). No separately named vernacular file was located.
-const bank={
- dorky:[
- ["me opening a new tab to remember why i opened the first tab","the brain has left the premises"],
- ["i was given one instruction","i have woven it into a mystery"],
- ["me attempting to be a competent little creature","the evidence suggests otherwise"],
- ["i put it somewhere sensible","it now belongs to the floorboards"],
- ["when i have to explain what i was doing","a long silence. a single button."],
- ["my thoughts have formed a committee","none of them brought minutes"],
- ["i have read the instructions","the instructions have read me back"]
- ],
- unhinged:[
- ["me discovering an entirely new subject at 11:47 pm","fetch the notebooks. all of them."],
- ["i require one small piece of information","the entire archive is now open"],
- ["when the hobby acquires a hobby","the shelves groan beneath my ambition"],
- ["i learned one new chord","summon the orchestra"],
- ["a perfectly reasonable amount of yarn","do not inspect the cupboards"],
- ["me with a new idea and unrestricted access to the internet","the kettle will have to wait"],
- ["i was going to bed","then the rabbit discovered a footnote"]
- ],
- sinister:[
- ["when someone says this will only take five minutes","i have sharpened a paperclip"],
- ["me quietly considering the consequences","of moving the biscuit tin"],
- ["i harbor no ill will","merely an extraordinary collection of grudges against drawers"],
- ["when my tea goes cold for the third time","the hearth demands an explanation"],
- ["the beast has made a decision","the committee was not consulted"],
- ["i have been summoned to a meeting","i shall arrive with teeth and a mug"],
- ["me politely accepting the situation","there will be a small reckoning"]
- ],
- embarrassed:[
- ["when i remember the cake was for someone else","there is no cake. there are witnesses."],
- ["me after confidently volunteering","i have misunderstood the nature of the task"],
- ["i meant to make a little mess","the kitchen has entered a new geological age"],
- ["when the email begins with quick question","i have retreated into the laundry"],
- ["me looking at the project i started yesterday","the glue has acquired constitutional rights"],
- ["i said i would be ready in five minutes","i am wearing one sock"],
- ["a minor inconvenience","has been promoted to a full opera"]
- ],
- cozy:[
- ["me after canceling plans i secretly wanted to cancel","tuck the beast beside the coals"],
- ["when a friend sends me a picture of their cat","there is still goodness in the world"],
- ["i require very little from existence","a mug of tea and no sudden tasks"],
- ["you need not become a more impressive beast","perhaps you need a biscuit"],
- ["my evening plans","sit very near the kettle and be unremarkable"],
- ["when someone remembers a tiny thing i told them","the marrow warms"],
- ["a modest proposal","let us sit on the hearthrug and make things"]
- ]};
-const subjects=["the biscuit tin","the last clean mug","a scrap of purple velvet","the missing button","the half-finished quilt","the single surviving sock","the suspicious drawer","a cup of smoky black tea"];
-const formulas={
- dorky:[s=>["i have misplaced "+s,"the floorboards refuse to elaborate"],s=>["me attempting to locate "+s,"with one functioning thought"]],
- unhinged:[s=>["i have become fascinated by "+s,"this may require a second bookshelf"],s=>["it began with "+s,"now i require a cabinet and six notebooks"]],
- sinister:[s=>["someone has touched "+s,"the beasts demand an inquiry"],s=>["i have observed "+s,"and made certain private arrangements"]],
- embarrassed:[s=>["i was entrusted with "+s,"there has been an incident"],s=>["me trying to explain what happened to "+s,"the evidence is mostly crumbs"]],
- cozy:[s=>["bring me "+s,"and let the rest of the evening unfold"],s=>["an adequate plan for today",s+" and a stool by the grate"]]
-};
-let previousCaption="";
-function generateVernacularCaption(moodTag){const m=MOODS.includes(moodTag)?moodTag:pick(MOODS);let pair;for(let i=0;i<8;i++){pair=Math.random()<.45?pick(formulas[m])(pick(subjects)):pick(bank[m]);if(pair.join("|")!==previousCaption)break}previousCaption=pair.join("|");return pair.slice()}
-const comparisons=[
- ["me at 9 pm: a sensible bedtime","me at 3 am: researching the entire history of yarn","cozy","unhinged"],
- ["expectation: a tidy little craft project","reality: the glue has acquired a parliament","cozy","embarrassed"],
- ["before the tea","after the tea","dorky","unhinged"],
- ["me before reading the instructions","me after reading the instructions","sinister","dorky"],
- ["when the biscuits arrive","when i discover they were not for me","unhinged","embarrassed"],
- ["me in public","me in my own little burrow","cozy","unhinged"],
- ["one tiny hobby","the entire house six hours later","dorky","unhinged"]
-];
+
+/* Relatable Menagerie caption dialect. One caption, familiar grammar, occasional
+   grabby-mitts and kerfluffle. The expression supplies the punchline. */
+const CAPTION_PACKS={"social":["I type “{msg}”, erase it, and type it {n} times.","I send “{msg}” and then reread it {n} times.","I spend {m} minutes deciding whether “{msg}” sounds too enthusiastic.","I wait {m} minutes to reply so nobody knows I had my phone in my grabby-mitts the whole time.","I check my sent email {n} times to see if “{msg}” sounds rude.","I spend {m} minutes writing an email that contains {small} words.","I wave at someone who meant to wave at the person behind me and consider moving to another town.","I rehearse my phone call {n} times and forget my own name.","I hear the doorbell and freeze with {snack} in my grabby-mitts.","I say goodbye to someone and then walk in the same direction for {m} minutes."],"domestic":["I open the refrigerator {n} times and expect different snacks.","I tap “Remind me tomorrow” for the {ord} time.","I eat {snack} over the sink at {time} so I don't have to wash a plate.","I write “{task}” on {small} to-do lists instead of doing it.","I spend {m} minutes looking for the phone in my grabby-mitts.","I enter the kitchen {n} times and forget why.","I spend {m} minutes organizing my to-do list and then need a nap.","I empty the dishwasher and reward myself with {m} minutes on the sofa."],"biscuit":["I open a packet of biscuits to eat one and discover {small} crumbs in my lap.","I buy biscuits for guests who won't arrive for {small} days.","I hide the biscuits from myself and find them {m} minutes later.","I count the biscuits before offering anyone one.","I eat {small} biscuits while deciding what to have for dinner."],"cake":["I cut a tiny slice of cake {n} times.","I eat cake over the sink at {time} so I don't have to wash a plate.","I trim the edge of the cake until I have eaten {small} slices.","I buy a cake for tomorrow and inspect it with my grabby-mitts at {time}.","I open the cake box {n} times just to check on it."],"yarn":["I spend {cash} on {craft} supplies for a project I will abandon by {day}.","I buy {n} skeins of yarn for a project that requires one.","I watch {n} tutorials on {craft} before I have finished my tea.","I buy another {craft} kit while the first {small} kits watch from the cupboard.","I start a {craft} project at {time} and convince myself I can finish before bed.","My grabby-mitts buy {cash} worth of {craft} supplies while my cupboard has no vacancies."],"tea":["I reheat the same cup of tea {n} times.","I brew a cup of tea and discover {small} forgotten mugs on my desk.","I carry {small} mugs to the kitchen in one trip instead of making two trips.","I forget the tea in my grabby-mitts for {m} minutes.","I drink {small} cups of tea while trying to remember what I sat down to do."],"paperclip":["I hear “{phrase}” and grip my mug with both grabby-mitts.","I survive {small} meetings about the meeting we need to schedule.","I click Submit and discover a kerfluffle involving {small} missing fields.","I receive a {n}-page form that asks me to attach the form I just submitted.","I spend {m} minutes looking for the document named “final” among {n} documents named “final”.","I open a spreadsheet, stare at it for {m} minutes, and close it."],"blanket":["I cancel plans and spend {m} minutes arranging my blankets.","I get out of bed to fetch a blanket for the sofa.","I wrap myself in a blanket at {time} and discover I left my phone across the room.","I spend {m} minutes finding the corner of the duvet.","I plan to sit down for five minutes and resurface {m} minutes later."],"books":["I open one article about {topic} at {time} and discover {n} browser tabs at sunrise.","I find a {small}-hour documentary about {topic} at {time}.","I learn one fact about {topic} and spend {cash} on books before breakfast.","I read the same paragraph {n} times and retain the page number.","I open {n} articles for my {doc} and write one sentence.","I spend {m} minutes choosing a font for my {doc} instead of writing it.","I stare at the cursor on line one of my {doc} for {m} minutes."],"toast":["I check the toast {n} times and burn it the moment I turn away.","I forget breakfast until {time} and burn the toast.","I scrape the burnt bits off {small} slices of toast instead of starting again.","I spend {m} minutes cleaning up after making one slice of toast."],"hat":["I try on {n} outfits and wear the first one.","I spend {m} minutes getting my hair right and then put on a hat.","I buy a hat online and discover it fits my mug.","I dress for a five-minute errand and spend {m} minutes finding matching socks."],"lamp":["I switch on the lamp to read for five minutes and emerge at {time}.","I dim the lights at {time} and remember {small} emails I forgot to answer.","I arrange my reading nook for {m} minutes and then fall asleep.","I sit down with a cup of tea and remember {small} things I left upstairs."],"jam":["I open a jar of jam and spend {m} minutes cleaning my grabby-mitts.","I use a clean spoon for the jam {small} times and somehow dirty every spoon in the drawer.","I attempt to spread jam without touching it and cause a kerfluffle involving {small} napkins.","I tighten the jam lid and then ask somebody else to open it {m} minutes later."],"sock":["I wash {n} socks and recover {small}.","I transfer the laundry from the chair to the bed and back for {small} days.","I fold {n} shirts and reward my grabby-mitts with a {m}-minute break.","I spend {m} minutes searching for the sock I am holding.","I buy {small} pairs of identical socks and still cannot find a matching pair."],"work":["I hear “{phrase}” and grip my mug with both grabby-mitts.","I spend {m} minutes reading an email that asks me to attend another meeting.","I stare at the cursor on line one of my {doc} for {m} minutes.","I click Submit and discover a kerfluffle involving {small} missing fields.","I spend {m} minutes finding the file named “final” among {n} files named “final”.","I press Reply All and count {n} recipients."]};
+const CAPTION_SLOTS={"msg":["Thanks!","Sounds good!","No worries!","See you soon!","Perfect!","Thank you!","Of course!","Absolutely!"],"n":[7,9,11,13,17,23,31,41,58,73,94],"m":[3,5,7,11,14,18,22,27,36,45,60,90],"small":[2,3,4,5,6,7],"ord":["7th","11th","17th","23rd","31st","41st","58th","73rd"],"snack":["shredded cheese","a cheese sandwich","crackers","a handful of cereal","a biscuit"],"time":["11:52 PM","12:47 AM","1:15 AM","2:06 AM","2:41 AM","3:18 AM"],"task":["call the dentist","wash the dishes","pay the bill","return the library book","answer the email","fold the laundry","water the plants"],"cash":["$24","$37","$48","$65","$80","$92","$110","$135"],"craft":["felting","crochet","embroidery","quilting","bookbinding","miniature painting","rug hooking","beadwork"],"day":["Tuesday","Wednesday","Thursday","Friday","the weekend"],"phrase":["let’s circle back","let’s take this offline","quick question","just a reminder","touch base","a brief meeting","one small change","per my last email"],"topic":["medieval brick kilns","Victorian mourning jewelry","the history of buttons","moss reproduction","bookbinding","medieval soup recipes","the tuning of bagpipes","the history of spoons","the evolution of moth wings","the construction of dollhouses","the origin of the alphabet","ancient bread ovens"],"doc":["thesis","essay","report","research paper","dissertation","presentation"]};
+const CAPTION_ASSET_MAP={"button-eye-cat":"social","horned-cat-gremlin":"yarn","two-cat-disaster":"social","box-cat-tragedy":"domestic","flour-catastrophe":"toast","crooked-eye-goblin":"books","toaster-incident":"toast","tea-tower":"tea","cake-scandal":"cake","tiny-hat-tragedy":"hat","pumpkin":"biscuit","librarian":"books","jelly":"work","jam":"social","preserves":"domestic","iggy":"tea","zephyr":"lamp","rabbit-carrot":"domestic","rabbit-scheme":"work","rabbit-tea":"tea"};
+const CAPTION_MOOD_PACKS={dorky:["social","domestic"],unhinged:["books","yarn"],sinister:["work","social"],embarrassed:["social","domestic"],cozy:["blanket","lamp","tea"]};
+const usedCaptions=new Set(),captionPools=new Map();
+function expandTemplate(t){const keys=[...new Set([...t.matchAll(/\{(\w+)\}/g)].map(m=>m[1]))];let out=[t];for(const key of keys){if(!CAPTION_SLOTS[key])throw Error("Missing caption slot "+key);out=out.flatMap(str=>CAPTION_SLOTS[key].map(v=>str.replaceAll("{"+key+"}",String(v))))}return out}
+function poolForCaption(key){if(!captionPools.has(key))captionPools.set(key,[...new Set((CAPTION_PACKS[key]||[]).flatMap(expandTemplate))]);return captionPools.get(key)}
+function relatableCaption(key,mood,comparison=false){
+ const primary=poolForCaption(key),extras=[...new Set((CAPTION_MOOD_PACKS[mood]||["social","domestic"]).flatMap(poolForCaption))];
+ let choices=(comparison?extras:primary).filter(t=>!usedCaptions.has(t));
+ // Keep props relevant; broaden to mood-compatible situations when a scene pool runs low.
+ if(!comparison&&choices.length&&Math.random()<.2){const alternative=extras.filter(t=>!usedCaptions.has(t));if(alternative.length)choices=alternative}
+ if(!choices.length)choices=extras.filter(t=>!usedCaptions.has(t));
+ if(!choices.length)choices=Object.keys(CAPTION_PACKS).flatMap(poolForCaption).filter(t=>!usedCaptions.has(t));
+ if(!choices.length){usedCaptions.clear();choices=primary.length?primary:extras}
+ const caption=pick(choices);usedCaptions.add(caption);return caption;
+}
 const pool=m=>ASSETS.filter(a=>m==="all"||a.mood===m);
 const find=id=>ASSETS.find(a=>a.id===id)||ASSETS[0];
 const opt=(sel,a)=>{let o=document.createElement("option");o.value=a.id;o.textContent=a.name;sel.append(o)};
@@ -87,50 +39,8 @@ function load(a){if(cache.has(a.src))return cache.get(a.src);const p=new Promise
 
 // Scenario-first comedy. The visible prop and the caption share a semantic anchor.
 // Randomness is confined to visual details and compatible joke variants.
-const SCENES=[
-{"id":"biscuit","name":"The biscuit theft","mood":"embarrassed","prop":"biscuit","pose":"guilt","jokes":[["When I remember the biscuit was for someone else:","There are crumbs. There are witnesses."],["Me denying any involvement in the biscuit incident:","The evidence is attached to my face."],["I was asked to guard the biscuits.","The investigation is ongoing."]]},
-{"id":"yarn","name":"Yarn acquisition incident","mood":"unhinged","prop":"yarn","pose":"ecstatic","jokes":[["Me buying one ball of yarn:","The yarn has acquired relatives."],["When the hobby acquires a hobby:","I shall need another cupboard."],["I have enough yarn.","A statement made under duress."]]},
-{"id":"tea","name":"The teacup tower","mood":"dorky","prop":"cups","pose":"wobble","jokes":[["Me making one cup of tea:","The committee has ordered seven."],["I can carry all of these in one trip.","Famous last words."],["When someone asks if I have enough mugs:","The tower speaks for itself."]]},
-{"id":"paperclip","name":"A very small grudge","mood":"sinister","prop":"clip","pose":"scheme","jokes":[["When they say this meeting could take another hour:","I have acquired a paperclip."],["My villain origin story:","Someone borrowed my last paperclip."],["Me guarding the stationery cupboard:","The tiny iron treasure is mine."]]},
-{"id":"blanket","name":"The blanket burrow","mood":"cozy","prop":"blanket","pose":"sleep","jokes":[["Me after canceling plans I secretly wanted to cancel:","The blanket has claimed me."],["My evening itinerary:","Become a small textile parcel."],["I am unavailable for further developments.","The burrito has sealed itself."]]},
-{"id":"books","name":"The midnight footnote","mood":"unhinged","prop":"books","pose":"ecstatic","jokes":[["Me looking up one little fact at midnight:","The bibliography has become a habitat."],["I was going to bed.","Then I discovered a footnote."],["One very casual new interest:","Bring forth the entire archive."]]},
-{"id":"toast","name":"Toast emergency","mood":"embarrassed","prop":"toast","pose":"panic","jokes":[["Me attempting a simple breakfast:","The toast has filed a complaint."],["Recipe said two minutes.","The bread has entered its charcoal era."],["I have made toast.","The smoke has made other arrangements."]]},
-{"id":"hat","name":"The hat catastrophe","mood":"dorky","prop":"hat","pose":"wobble","jokes":[["Me trying to look like a respectable adult:","The hat is doing its best."],["I ordered a hat online.","The dimensions were spiritual."],["When the outfit looked better in my head:","It is now a very small roof."]]},
-{"id":"cake","name":"Cake evidence","mood":"embarrassed","prop":"cake","pose":"guilt","jokes":[["When I remember the cake was for someone else:","There is no cake. There are witnesses."],["I have not touched the cake.","The frosting is a coincidence."],["Me standing near the crime scene:","With absolutely ordinary icing on my paws."]]},
-{"id":"lamp","name":"The lamplight vigil","mood":"cozy","prop":"lamp","pose":"sleep","jokes":[["My plans for the evening:","Sit beneath the lamp and be a little beast."],["When the last obligation leaves the building:","Just me and my tiny light."],["A perfectly adequate existence:","One warm lamp. No sudden tasks."]]},
-{"id":"jam","name":"The jam catastrophe","mood":"embarrassed","prop":"jam","pose":"guilt","jokes":[["Me opening the jam very carefully:","The jam has achieved freedom."],["I have not been in the preserves cupboard.","The purple evidence is circumstantial."],["When the lid says easy open:","The entire beast is now a condiment."]]},
-{"id":"sock","name":"The sock mystery","mood":"dorky","prop":"sock","pose":"wobble","jokes":[["Me after doing all the laundry:","One sock remains. The other has ascended."],["The washing machine has demanded tribute.","I offer one sock."],["I put both socks in the machine.","The machine has chosen to withhold information."]]}
-];
-const SCENE_PAIRS=[
-{"a":"blanket","b":"books","jokes":[["Me at 9 PM: a sensible bedtime.","Me at 3 AM: the entire bibliography."],["The plan: sleep.","The footnote: absolutely not."]]},
-{"a":"tea","b":"toast","jokes":[["Expectation: a civilized breakfast.","Reality: charcoal and accusations."],["Me making tea.","Me making toast."]]},
-{"a":"blanket","b":"yarn","jokes":[["Me planning a restful evening.","Me acquiring enough yarn to insulate the house."],["One quiet evening.","One new craft obsession."]]},
-{"a":"biscuit","b":"cake","jokes":[["When I say I won't have a snack.","When I discover the cake."],["The biscuit investigation.","The subsequent cake investigation."]]},
-{"a":"lamp","b":"paperclip","jokes":[["Me when nobody interrupts my evening.","Me when someone schedules a meeting."],["Before the email.","After the email."]]},
-{"a":"sock","b":"hat","jokes":[["Me attempting to find matching socks.","Me deciding to wear the hat instead."],["The outfit in my imagination.","The outfit that emerged."]]}
-];
-const STILL_JOKES={
-"button-eye-cat":[["When someone asks what I did all day:","My button eyes have seen things."],["Me receiving instructions:","The eyes are present. The brain is not."]],
-"horned-cat-gremlin":[["When the hobby shop has a sale:","Unhand me. I must investigate."],["Me arriving at the group chat:","With both paws and a terrible idea."]],
-"two-cat-disaster":[["Us after agreeing to be responsible adults:","A regrettable amount of confidence."],["When you and your friend have the same terrible idea:","The committee is unanimous."]],
-"box-cat-tragedy":[["Me when the delivery is not for me:","The box is all I have left."],["When I buy something online and only like the box:","My new home."]],
-"flour-catastrophe":[["Recipe said a light dusting of flour.","The kitchen has entered a new geological age."],["Me making one little biscuit:","The flour has achieved atmospheric dispersal."]],
-"crooked-eye-goblin":[["Me discovering a new hobby:","I have become a problem for the entire household."],["When somebody asks about my current obsession:","You have opened the wrong door."]],
-"toaster-incident":[["Me making a perfectly ordinary breakfast:","The toaster has other plans."],["The recipe said lightly toasted.","The toaster heard a challenge."]],
-"tea-tower":[["I can carry all these mugs in one trip.","The evidence suggests otherwise."],["When someone asks how much tea I drink:","The tower is not available for comment."]],
-"cake-scandal":[["When I remember the cake was for someone else:","There is no cake. There are witnesses."],["Me saying I haven't touched the cake:","While standing beside the evidence."]],
-"tiny-hat-tragedy":[["Me after purchasing the wrong size hat:","The hat is now my entire personality."],["The outfit in my head:","The tiny hat in reality."]],
-"pumpkin":[["Me guarding the last biscuit:","Approach at your own peril."],["When somebody suggests taking the decorations down:","The pumpkin has objections."]],
-"librarian":[["When somebody asks about the book I am reading:","Drag your stool closer. This may take a while."],["My plans for tonight:","A cup of tea and the entire library."]],
-"jelly":[["Me when somebody says just one more task:","The beast declines."],["When the human approaches my favourite spot:","I have teeth and a legal claim."]],
-"jam":[["When the group chat gets interesting:","I have arrived with my entire face."],["Me attempting to contain my enthusiasm:","The tongue has escaped."]],
-"preserves":[["Me listening very carefully:","Not a single coherent thought behind these buttons."],["When I pretend I know what is happening:","The buttons are doing their best."]],
-"iggy":[["Me observing the group chat without participating:","One eye. Infinite judgment."],["My morning routine:","Stare into the mug until the world makes sense."]],
-"zephyr":[["Me when the warm little lamp turns on:","I have abandoned all other plans."],["My evening itinerary:","Approach the light. Remain exquisite."]],
-"rabbit-carrot":[["When the snack is bigger than expected:","The feast has been secured."],["Me buying a carrot as a responsible adult:","I shall defend it with my life."]],
-"rabbit-scheme":[["When somebody says the meeting is optional:","I have already vanished."],["Me contemplating the last biscuit:","A perfectly harmless expression."]],
-"rabbit-tea":[["When the first sip of tea reaches the marrow:","The beast has returned."],["Me before my tea has cooled:","No patience. Only teeth."]]
-};
+const SCENES=[{"id":"biscuit","name":"The biscuit theft","mood":"embarrassed","prop":"biscuit","pose":"guilt"},{"id":"yarn","name":"Yarn acquisition incident","mood":"unhinged","prop":"yarn","pose":"ecstatic"},{"id":"tea","name":"The teacup tower","mood":"dorky","prop":"cups","pose":"wobble"},{"id":"paperclip","name":"A very small grudge","mood":"sinister","prop":"clip","pose":"scheme"},{"id":"blanket","name":"The blanket burrow","mood":"cozy","prop":"blanket","pose":"sleep"},{"id":"books","name":"The midnight footnote","mood":"unhinged","prop":"books","pose":"ecstatic"},{"id":"toast","name":"Toast emergency","mood":"embarrassed","prop":"toast","pose":"panic"},{"id":"hat","name":"The hat catastrophe","mood":"dorky","prop":"hat","pose":"wobble"},{"id":"cake","name":"Cake evidence","mood":"embarrassed","prop":"cake","pose":"guilt"},{"id":"lamp","name":"The lamplight vigil","mood":"cozy","prop":"lamp","pose":"sleep"},{"id":"jam","name":"The jam catastrophe","mood":"embarrassed","prop":"jam","pose":"guilt"},{"id":"sock","name":"The sock mystery","mood":"dorky","prop":"sock","pose":"wobble"}];
+const SCENE_PAIRS=[{"a":"blanket","b":"books"},{"a":"tea","b":"toast"},{"a":"blanket","b":"yarn"},{"a":"biscuit","b":"cake"},{"a":"lamp","b":"paperclip"},{"a":"sock","b":"hat"}];
 const sceneBy=id=>SCENES.find(s=>s.id===id)||SCENES[0];
 function seed32(){return (Math.random()*4294967296)>>>0}
 function rng(seed){return ()=>{seed=(seed+0x6D2B79F5)|0;let t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return ((t^t>>>14)>>>0)/4294967296}}
@@ -398,20 +308,16 @@ async function drawProcedural(scene,identity,variation){
  return canvas;
 }
 let sceneA="biscuit",sceneB="cake",identitySeed=seed32(),variationSeed=seed32(),variationB=seed32(),currentPair=null;
-const uniqueJoke=(scene,previous)=>{const candidates=scene.jokes.filter(j=>j.join("|")!==previous);return pick(candidates.length?candidates:scene.jokes).slice()};
 function currentSource(){return $("sourceMode").value==="procedural"}
 function pairCandidates(m){return SCENE_PAIRS.filter(p=>m==="all"||sceneBy(p.a).mood===m||sceneBy(p.b).mood===m)}
 function setSceneSelection(){ $("scenario").value=sceneA; }
 function proceduralRandom(all){const m=$("mood").value,fmt=$("format").value;if(all){identitySeed=seed32();variationSeed=seed32();variationB=seed32();
  if(fmt==="comparison"){const choices=pairCandidates(m);if(choices.length){currentPair=pick(choices);sceneA=currentPair.a;sceneB=currentPair.b}else{currentPair=null;const scenes=SCENES.filter(x=>m==="all"||x.mood===m);sceneA=pick(scenes).id;sceneB=pick(SCENES.filter(x=>x.id!==sceneA)).id}}
  else{const choices=SCENES.filter(x=>(m==="all"||x.mood===m)&&x.id!==sceneA);sceneA=pick(choices.length?choices:SCENES.filter(x=>m==="all"||x.mood===m)).id;currentPair=null}}
- setSceneSelection();const prev=[$("top").value,$("bottom").value].join("|");
- if(fmt==="comparison"){if(currentPair&&currentPair.a===sceneA&&currentPair.b===sceneB){const options=currentPair.jokes.filter(j=>j.join("|")!==prev);applyPair(pick(options.length?options:currentPair.jokes))}else applyPair([uniqueJoke(sceneBy(sceneA),"")[0],uniqueJoke(sceneBy(sceneB),"")[0]])}
- else applyPair(uniqueJoke(sceneBy(sceneA),prev));update()
+ setSceneSelection();applyCaption(relatableCaption(sceneA,sceneBy(sceneA).mood,fmt==="comparison"));update()
 }
 function stillRandom(all){const m=$("mood").value;if(all){$("pose").value=different(m,$("pose").value).id;if($("format").value==="comparison")$("pose2").value=different("all",$("pose").value).id}
- const a=find($("pose").value),b=find($("pose2").value),prev=[$("top").value,$("bottom").value].join("|");const j=uniqueJoke({jokes:STILL_JOKES[a.id]},prev);
- if($("format").value==="comparison")applyPair([j[0],pick(STILL_JOKES[b.id])[0]]);else applyPair(j);update()
+ const a=find($("pose").value);applyCaption(relatableCaption(CAPTION_ASSET_MAP[a.id]||"social",a.mood,$("format").value==="comparison"));update()
 }
 function proceduralAsset(id){const scene=sceneBy(id);return {id,name:scene.name,description:scene.name+"; a newly assembled wool puppet in the "+scene.pose+" pose",mood:scene.mood}}
 
@@ -419,23 +325,23 @@ function lines(ctx,t,w){const out=[];for(const para of String(t).trim().replace(
 function fit(ctx,t,w,h,max,font,weight){for(let sz=max;sz>=14;sz--){ctx.font=weight+" "+sz+"px "+font;const ls=lines(ctx,t,w),lh=sz*1.16;if(ls.length*lh<=h)return{sz,ls,lh}}ctx.font=weight+" 14px "+font;return{sz:14,ls:lines(ctx,t,w),lh:16.24}}
 function text(ctx,t,x,y,w,h,o={}){if(!t.trim())return;const font=o.font||"Arial, sans-serif",weight=o.weight||"700";const f=fit(ctx,t,w,h,o.max||54,font,weight);ctx.font=weight+" "+f.sz+"px "+font;ctx.textAlign=o.left?"left":"center";ctx.textBaseline="middle";ctx.fillStyle=o.color||"#111";ctx.strokeStyle="#000";ctx.lineJoin="round";ctx.lineWidth=Math.max(3,f.sz*.11);f.ls.forEach((l,i)=>{const yy=y+(i-(f.ls.length-1)/2)*f.lh;if(o.stroke)ctx.strokeText(l,x,yy,w);ctx.fillText(l,x,yy,w)})}
 function crop(ctx,img,a,x,y,w,h,contain=false){let [sx,sy,sw,sh]=a.crop||[0,0,(img.naturalWidth||img.width),(img.naturalHeight||img.height)];sw=Math.min(sw,(img.naturalWidth||img.width)-sx);sh=Math.min(sh,(img.naturalHeight||img.height)-sy);if(sw<1||sh<1)throw Error("Invalid art crop");if(contain){const sc=Math.min(w/sw,h/sh);ctx.fillStyle="#211a20";ctx.fillRect(x,y,w,h);ctx.drawImage(img,sx,sy,sw,sh,x+(w-sw*sc)/2,y+(h-sh*sc)/2,sw*sc,sh*sc);return}const sc=Math.max(w/sw,h/sh),cw=w/sc,ch=h/sc;ctx.drawImage(img,sx+(sw-cw)/2,sy+(sh-ch)/2,cw,ch,x,y,w,h)}
-function render(canvas,im,a,im2,b,top,bottom,fmt,theme){
+function render(canvas,im,a,im2,b,top,fmt,theme){
  const W=960,F=34;let H=960;let ctx=canvas.getContext("2d");
- const t=[top,bottom].map(x=>x.trim().replace(/\s+/g," ")).filter(Boolean).join("\n");
+ const t=top.trim().replace(/\s+/g," ");
  let bar=0;if(fmt==="social"){ctx.font="700 50px Arial";bar=Math.min(400,Math.max(120,lines(ctx,t,W-80).length*58+50));const [,,sw,sh]=a.crop||[0,0,(im.naturalWidth||im.width),(im.naturalHeight||im.height)];H=bar+Math.max(620,Math.min(1150,Math.round(W*sh/sw)))}
- if(fmt==="comparison")H=1080;
+ if(fmt==="comparison"){ctx.font="700 50px Arial";bar=Math.min(400,Math.max(120,lines(ctx,t,W-80).length*58+50));H=bar+640;}
  canvas.width=W;canvas.height=H+F;ctx=canvas.getContext("2d");ctx.imageSmoothingQuality="high";const dark=theme==="dark"&&fmt==="social";ctx.fillStyle=dark?"#151515":"#fff";ctx.fillRect(0,0,W,H+F);
  if(fmt==="social"){text(ctx,t,40,bar/2,W-80,bar-36,{left:true,max:50,color:dark?"#fff":"#111"});crop(ctx,im,a,0,bar,W,H-bar,true)}
- else if(fmt==="macro"){crop(ctx,im,a,0,0,W,H);const o={font:"Impact, Arial Black, Arial, sans-serif",weight:"900",stroke:true,color:"#fff",max:80};text(ctx,top,W/2,128,W-50,232,o);text(ctx,bottom,W/2,H-125,W-50,225,o)}
- else{for(const [i,photo,asset,caption] of [[0,im,a,top],[1,im2,b,bottom]]){const y=i*540;crop(ctx,photo,asset,0,y,500,538,true);text(ctx,caption,528,y+270,398,495,{left:true,max:52})}ctx.fillStyle="#111";ctx.fillRect(0,538,W,4)}
+ else if(fmt==="macro"){crop(ctx,im,a,0,0,W,H);const o={font:"Impact, Arial Black, Arial, sans-serif",weight:"900",stroke:true,color:"#fff",max:80};text(ctx,t,W/2,128,W-50,232,o)}
+ else{text(ctx,t,40,bar/2,W-80,bar-36,{left:true,max:50});crop(ctx,im,a,0,bar,478,640,true);crop(ctx,im2,b,482,bar,478,640,true);ctx.fillStyle="#111";ctx.fillRect(478,bar,4,640)}
  ctx.fillStyle=dark?"#151515":"#fff";ctx.fillRect(0,H,W,F);ctx.font="16px Arial, sans-serif";ctx.textAlign="right";ctx.textBaseline="middle";ctx.fillStyle=dark?"#ccc":"#555";ctx.fillText("studiosnug.wendywisemanfisher.workers.dev/monster-memes/",W-12,H+F/2,W-24);
 }
 function blobOf(canvas){return new Promise((resolve,reject)=>{try{canvas.toBlob(b=>b?resolve(b):reject(Error("PNG unavailable")),"image/png")}catch(e){reject(e)}})}
 let token=0,readyBlob=null,busy=false;
 const controls=()=>{for(const id of ["share","copyImage","save"])$(id).disabled=!readyBlob||busy};
-function syncUI(){const f=$("format").value,proc=currentSource();$("scenarioRow").hidden=!proc;$("poseRow").hidden=proc;$("secondRow").hidden=proc||f!=="comparison";$("themeRow").hidden=f!=="social";$("topLabel").textContent=f==="comparison"?"First panel":f==="macro"?"Top caption":"Caption";$("bottomLabel").textContent=f==="comparison"?"Second panel":f==="macro"?"Bottom caption":"Second line (optional)"}
-async function update(){const n=++token;readyBlob=null;controls();syncUI();$("copyFallback").hidden=true;const proc=currentSource(),a=proc?proceduralAsset(sceneA):find($("pose").value),b=proc?proceduralAsset(sceneB):find($("pose2").value),fmt=$("format").value,top=$("top").value,bottom=$("bottom").value,theme=$("theme").value;status("Preparing PNG…");try{const [im,im2]=proc?await Promise.all([cachedScene(sceneBy(sceneA),identitySeed,variationSeed),fmt==="comparison"?cachedScene(sceneBy(sceneB),identitySeed,variationB):Promise.resolve(null)]):await Promise.all([load(a),fmt==="comparison"?load(b):Promise.resolve(null)]);if(n!==token)return;const off=document.createElement("canvas");render(off,im,a,im2,b,top,bottom,fmt,theme);const preview=$("preview");preview.width=off.width;preview.height=off.height;preview.getContext("2d").drawImage(off,0,0);preview.setAttribute("aria-label",[a.description,top,fmt==="comparison"?b.description:"",bottom].filter(Boolean).join(". "));const blob=await blobOf(off);if(n!==token)return;readyBlob=blob;controls();const starter=document.getElementById("meme-starter");if(starter){starter.hidden=true;preview.hidden=false}status(proc&&(im.dataset.anatomy!=="photographic"||(im2&&im2.dataset.anatomy!=="photographic"))?"Photographic kit unavailable; illustrated fallback ready to share or save.":"Ready to share or save.")}catch(e){if(n!==token)return;readyBlob=null;controls();status(e.message+". Choose another puppet or reload.")}}
-function applyPair(pair){$("top").value=pair[0];$("bottom").value=pair[1]}
+function syncUI(){const f=$("format").value,proc=currentSource();$("scenarioRow").hidden=!proc;$("poseRow").hidden=proc;$("secondRow").hidden=proc||f!=="comparison";$("themeRow").hidden=f!=="social";$("topLabel").textContent="Caption"}
+async function update(){const n=++token;readyBlob=null;controls();syncUI();$("copyFallback").hidden=true;const proc=currentSource(),a=proc?proceduralAsset(sceneA):find($("pose").value),b=proc?proceduralAsset(sceneB):find($("pose2").value),fmt=$("format").value,top=$("top").value,theme=$("theme").value;status("Preparing PNG…");try{const [im,im2]=proc?await Promise.all([cachedScene(sceneBy(sceneA),identitySeed,variationSeed),fmt==="comparison"?cachedScene(sceneBy(sceneB),identitySeed,variationB):Promise.resolve(null)]):await Promise.all([load(a),fmt==="comparison"?load(b):Promise.resolve(null)]);if(n!==token)return;const off=document.createElement("canvas");render(off,im,a,im2,b,top,fmt,theme);const preview=$("preview");preview.width=off.width;preview.height=off.height;preview.getContext("2d").drawImage(off,0,0);preview.setAttribute("aria-label",[a.description,top,fmt==="comparison"?b.description:""].filter(Boolean).join(". "));const blob=await blobOf(off);if(n!==token)return;readyBlob=blob;controls();const starter=document.getElementById("meme-starter");if(starter){starter.hidden=true;preview.hidden=false}status(proc&&(im.dataset.anatomy!=="photographic"||(im2&&im2.dataset.anatomy!=="photographic"))?"Photographic kit unavailable; illustrated fallback ready to share or save.":"Ready to share or save.")}catch(e){if(n!==token)return;readyBlob=null;controls();status(e.message+". Choose another puppet or reload.")}}
+function applyCaption(caption){$("top").value=caption}
 for(const scene of SCENES){const o=document.createElement("option");o.value=scene.id;o.textContent=scene.name;$("scenario").append(o)}
 function randomize(all){if(currentSource())proceduralRandom(all);else stillRandom(all)}
 $("random").onclick=()=>randomize(true);$("reroll").onclick=()=>randomize(false);
@@ -445,8 +351,8 @@ $("scenario").onchange=()=>{sceneA=$("scenario").value;currentPair=null;if($("fo
 $("format").onchange=()=>{if(currentSource()&&$("format").value==="comparison"){const p=SCENE_PAIRS.find(p=>p.a===sceneA);currentPair=p||null;sceneB=p?p.b:pick(SCENES.filter(x=>x.id!==sceneA)).id;variationB=seed32();}randomize(false)};
 $("theme").onchange=update;
 for(const id of ["pose","pose2"])$(id).onchange=()=>stillRandom(false);
-for(const id of ["top","bottom"])$(id).oninput=update;
-function message(){return [$("top").value,$("bottom").value,URL_CANON].filter(x=>x.trim()).join("\n")}
+$("top").oninput=update;
+function message(){return [$("top").value,URL_CANON].filter(x=>x.trim()).join("\n")}
 function download(blob){const u=URL.createObjectURL(blob),a=document.createElement("a");a.href=u;a.download="studio-snug-monster-meme.png";document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),30000);status("PNG download requested.")}
 function imageCopy(blob){if(!navigator.clipboard?.write||typeof ClipboardItem==="undefined")return Promise.reject(Error("Image clipboard unavailable"));return navigator.clipboard.write([new ClipboardItem({"image/png":blob})])}
 $("save").onclick=()=>{if(readyBlob)download(readyBlob)};
@@ -457,7 +363,7 @@ $("share").onclick=()=>{const blob=readyBlob;if(!blob||busy)return;const file=ne
 $("copyText").onclick=()=>{const msg=message();const fallback=()=>{const f=$("copyFallback");f.hidden=false;f.value=msg;f.focus();f.select();status("Select and copy the caption and link manually.")};try{if(!navigator.clipboard?.writeText){fallback();return}navigator.clipboard.writeText(msg).then(()=>status("Caption and link copied.")).catch(fallback)}catch{fallback()}};
 $("pose").value="crooked-eye-goblin";$("pose2").value="librarian";$("scenario").value=sceneA;
 if(document.querySelector("[data-meme-home]")){
- $("sourceMode").value="library";$("pose").value="cake-scandal";applyPair(STILL_JOKES["cake-scandal"][0]);update();
+ $("sourceMode").value="library";$("pose").value="cake-scandal";applyCaption("I cut a tiny slice of cake 11 times.");usedCaptions.add($("top").value);update();
  let starterMode=true;
  $("random").onclick=()=>{if(starterMode){$("sourceMode").value="procedural";starterMode=false}randomize(true)};
  $("sourceMode").onchange=()=>{starterMode=false;randomize(true)};
