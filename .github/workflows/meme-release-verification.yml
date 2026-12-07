@@ -21,9 +21,9 @@ jobs:
           ! grep -Eiq 'think[- ]lump' monster-memes/engine.js
           ! grep -Fq '<textarea id="bottom"' index.html
           ! grep -Fq '<textarea id="bottom"' monster-memes/index.html
-          grep -Fq 'relatable-caption-r3' index.html
-          grep -Fq 'relatable-caption-r3' monster-memes/index.html
-          grep -Fq 'relatable-caption-r3' monster-memes/home-loader.js
+          grep -Fq 'approved-photo-batch-001' index.html
+          grep -Fq 'approved-photo-batch-001' monster-memes/index.html
+          grep -Fq 'approved-photo-batch-001' monster-memes/home-loader.js
       - name: Verify exact production files
         shell: bash
         run: |

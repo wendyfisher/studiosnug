@@ -1,0 +1,96 @@
+{
+  "version": "approved-photo-batch-001",
+  "selection": "Only these ten approved puppet photos are active; prior assets remain archived in the repository.",
+  "assets": [
+    {
+      "id": "puppet-001",
+      "name": "Puppet #001 · Microwave panic",
+      "mood": "unhinged",
+      "src": "/assets/materials/memes/approved-puppets/batch-001/001-microwave-panic.png",
+      "description": "A teal cyclops recoils beside the microwave at 3 AM",
+      "pack": "microwave",
+      "git_blob_sha": "c8b2628e729fc216cdfddce7bd3c78a809763e72"
+    },
+    {
+      "id": "puppet-002",
+      "name": "Puppet #002 · Blueberry heartbreak",
+      "mood": "embarrassed",
+      "src": "/assets/materials/memes/approved-puppets/batch-001/002-blueberry-heartbreak.png",
+      "description": "A drooping rust-orange cyclops mourns a fallen blueberry",
+      "pack": "blueberry",
+      "git_blob_sha": "0802d26db89ca0fb1d6416c3fd5bca03fffcad38"
+    },
+    {
+      "id": "puppet-003",
+      "name": "Puppet #003 · Blanket burrito",
+      "mood": "cozy",
+      "src": "/assets/materials/memes/approved-puppets/batch-001/003-blanket-burrito.png",
+      "description": "A lavender monster nestles inside a knitted blanket",
+      "pack": "blanket",
+      "git_blob_sha": "a113cc7ca075e3ad7c6429de4fc09d15401090e5"
+    },
+    {
+      "id": "puppet-004",
+      "name": "Puppet #004 · Paperclip gargoyle",
+      "mood": "sinister",
+      "src": "/assets/materials/memes/approved-puppets/batch-001/004-paperclip-gargoyle.png",
+      "description": "A horned burlap gargoyle guards a bent paperclip",
+      "pack": "paperclip",
+      "git_blob_sha": "8a7ac2ca61452d06bce95a22d47961f7990a7dbc"
+    },
+    {
+      "id": "puppet-005",
+      "name": "Puppet #005 · Cereal-box gremlin",
+      "mood": "dorky",
+      "src": "/assets/materials/memes/approved-puppets/batch-001/005-cereal-box-green.png",
+      "description": "A green button-eyed gremlin tumbles from a cereal box",
+      "pack": "cereal",
+      "git_blob_sha": "8c3e0b472f4586f5dc2493a235435100af4fa3c8"
+    },
+    {
+      "id": "puppet-006",
+      "name": "Puppet #006 · Ornament spider",
+      "mood": "unhinged",
+      "src": "/assets/materials/memes/approved-puppets/batch-001/006-ornament-spider.png",
+      "description": "A many-limbed charcoal spider tangles itself in tape and yarn",
+      "pack": "yarn",
+      "git_blob_sha": "094baee0596b444dfda913454cb3afccff93ee17"
+    },
+    {
+      "id": "puppet-007",
+      "name": "Puppet #007 · Long-neck ghoul",
+      "mood": "cozy",
+      "src": "/assets/materials/memes/approved-puppets/batch-001/007-long-neck-ghoul.png",
+      "description": "A long-necked felt cyclops peers out from a knitted wrap",
+      "pack": "blanket",
+      "git_blob_sha": "cc2408d3ede9f8c964e1e2a7d472b513a13167b7"
+    },
+    {
+      "id": "puppet-008",
+      "name": "Puppet #008 · Candy paperclip beast",
+      "mood": "sinister",
+      "src": "/assets/materials/memes/approved-puppets/batch-001/008-candy-paperclip-beast.png",
+      "description": "A horned burlap beast clutches a paperclip over its sweets",
+      "pack": "candy",
+      "git_blob_sha": "b957e54d007c207c396af42ad6c95f591b375857"
+    },
+    {
+      "id": "puppet-009",
+      "name": "Puppet #009 · Patchwork microwave panic",
+      "mood": "embarrassed",
+      "src": "/assets/materials/memes/approved-puppets/batch-001/009-microwave-panic-patchwork.png",
+      "description": "A patchwork cyclops raises both paws beside a glowing microwave",
+      "pack": "microwave",
+      "git_blob_sha": "5fc3b1e736dd49d02b220120523d4b30d2012a7c"
+    },
+    {
+      "id": "puppet-010",
+      "name": "Puppet #010 · Purple cereal-box derp",
+      "mood": "dorky",
+      "src": "/assets/materials/memes/approved-puppets/batch-001/010-cereal-box-purple.png",
+      "description": "A purple shaggy creature topples from a cereal box",
+      "pack": "cereal",
+      "git_blob_sha": "98b5fcde4c38f7cb500301a564238a2460815829"
+    }
+  ]
+}
