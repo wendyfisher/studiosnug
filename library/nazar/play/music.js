@@ -1,7 +1,7 @@
 /* Independent soundtrack controller. Never changes game progress or round timing. */
 (() => {
  'use strict';
- const toggle=document.getElementById('musicToggle'), slider=document.getElementById('musicVolume'), percent=document.getElementById('musicPercent'), status=document.getElementById('musicStatus');
+ const toggle=document.getElementById('musicToggle'), slider=document.getElementById('musicVolume'), percent=document.getElementById('musicPercent');
  const key='studio-snug:urdu-music:v1';
  const clamp=v=>Math.max(0,Math.min(1,v));
  let preferences={enabled:true,volume:.55};
@@ -13,7 +13,6 @@
    toggle.textContent=preferences.enabled?'Music on':'Music off';
    toggle.setAttribute('aria-pressed',String(preferences.enabled));
    slider.value=String(Math.round(preferences.volume*100));percent.textContent=slider.value+'%';
-   status.textContent=!preferences.enabled?'Soundtrack muted':fault?'Select Music on to retry':!engaged?'Starts with practice':!wanted()?'Resting':stream?.running?'Living Themes · evolving as you play':'Starting music…';
  }
  // A single asynchronous start at a time. If the desired state changes during
  // unlock, reconcile again on completion rather than leaking another context.

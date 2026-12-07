@@ -11,3 +11,6 @@ The active practice background is now `snorfle-sherbert-unique-panel.webp` (1536
 
 ## Full-bleed revision
 Remove all three vignette gradients from the active practice artwork. Render the unchanged WebP once on a clipped, noninteractive background layer with 16% overscan on every side and aspect-ratio-preserving cover sizing. This crops the image's original decorative perimeter even when the panel and image share the same aspect ratio. The room, card layout, existing text contrast patches, learning logic and music remain unchanged. Forced-colour mode hides the decorative layer.
+
+## Unified tablet artwork
+Owner-selected final variation: `cannot-bite-unified-tablet.webp` (1536 × 1024, 893004 bytes, Git blob cd55e5b748994585b0dcd6f181b4ec629c6daf94). The entire monster border, frizz, mosaic and beveled glass are one alpha-channel image, displayed without slicing, tiling or distortion. The glass opening holds the live picture and answer choices on screens over 900px; smaller screens use the full-width practice area immediately beneath the intact prop to preserve readability. General practice controls sit below the artwork. Music retains its toggle, volume and percentage, without the soundtrack title/status or separate effects switch. Existing saved effects-mute state is respected. Older assets remain archived. No learning or synthesis algorithm changes.

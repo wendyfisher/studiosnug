@@ -10,7 +10,10 @@ with sync_playwright() as p:
     page.goto(URL,wait_until="networkidle")
     expect(page).to_have_title("Urdu Picture Matching Game")
     expect(page.locator(".brand")).to_have_count(0)
-    expect(page.locator("#sound")).to_be_visible()
+    expect(page.locator("#sound")).to_have_count(0)
+    expect(page.locator("#musicStatus")).to_have_count(0)
+    expect(page.locator("#musicToggle")).to_be_visible()
+    expect(page.locator("#musicVolume")).to_be_visible()
     expect(page.locator("#lvl")).to_have_text("Level 1")
     expect(page.locator("#action")).to_have_text("Begin practice")
     page.locator("#action").click()
@@ -153,9 +156,7 @@ with sync_playwright() as p:
     }""")
     assert material["tiles"]<=8 and material["restored"] and material["backdrop"] and material["paths"]<=256,material
     assert "plum-felt.webp" in material["background"] and "oatmeal-felt.webp" in material["choice"],material
-    assert art.evaluate("""() => {const main=document.querySelector('main'),layer=main.querySelector('.practice-mosaic'),paint=getComputedStyle(layer,'::before'),style=getComputedStyle(layer);return paint.backgroundImage.includes('snorfle-sherbert-unique-panel.webp') && !paint.backgroundImage.includes('gradient') && paint.backgroundRepeat==='no-repeat' && paint.backgroundSize==='cover' && parseFloat(paint.top)<0 && parseFloat(paint.left)<0 && style.overflow==='hidden' && style.pointerEvents==='none' && !getComputedStyle(document.body).backgroundImage.includes('snorfle-sherbert') && !getComputedStyle(document.querySelector('#collection')).backgroundImage.includes('snorfle-sherbert')}"""),"Unshaded mosaic must overscan only the practice panel without repeating"
-    assert art.evaluate("""() => {const b=document.querySelector('.tablet-binding');return b && b.getAttribute('aria-hidden')==='true' && getComputedStyle(b).pointerEvents==='none' && b.querySelectorAll('img').length===6 && [...b.querySelectorAll('img')].every(i=>i.getAttribute('alt')==='' && getComputedStyle(i).objectFit==='contain')}"""),"Tablet binding must be decorative and keep photo proportions"
-    assert art.evaluate("""() => {const g=document.querySelector('.practice-glass'),m=document.querySelector('.practice-mosaic'),r=document.querySelector('.tablet-inner-binding'),b=document.querySelector('.tablet-binding');const z=e=>Number(getComputedStyle(e).zIndex);return g && m && r && b && g.getAttribute('aria-hidden')==='true' && getComputedStyle(g).pointerEvents==='none' && getComputedStyle(r).pointerEvents==='none' && z(m)<z(g) && z(g)<z(r) && z(r)<z(document.querySelector('.picture-row')) && getComputedStyle(b).overflow==='visible' && [...b.querySelectorAll('img')].every(i=>i.src.includes('/glass-tablet/'))}"""),"Glass must sit above mosaic and beneath live controls, with a bound lip and unclipped fur"
+    assert art.evaluate("""() => {const i=document.querySelector('.tablet-unified'),s=document.querySelector('.tablet-screen');return i && i.complete && i.naturalWidth===1536 && i.naturalHeight===1024 && getComputedStyle(i).objectFit==='contain' && getComputedStyle(i).pointerEvents==='none' && s.contains(document.querySelector('.picture-row')) && s.contains(document.querySelector('.options')) && !document.querySelector('.tablet-binding,.practice-mosaic,.practice-glass,.tablet-inner-binding')}"""),"Single transparent tablet must replace segmented layers and retain live controls"
 
 
     print("PASS: bounded material atlas, cached card substrate, archive swatches, material state restoration.")
