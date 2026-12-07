@@ -14,6 +14,9 @@
    toggle.closest('.rabbit-apparatus').dataset.music=preferences.enabled?'on':'off';
    toggle.setAttribute('aria-pressed',String(preferences.enabled));
    slider.value=String(Math.round(preferences.volume*100));percent.textContent=slider.value+'%';
+   toggle.setAttribute('aria-label',preferences.enabled?'Turn music off':'Turn music on');
+   toggle.title=preferences.enabled?'Turn music off':'Turn music on';
+   slider.setAttribute('aria-valuetext',slider.value+'%');
  }
  // A single asynchronous start at a time. If the desired state changes during
  // unlock, reconcile again on completion rather than leaking another context.

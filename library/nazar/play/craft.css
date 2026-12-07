@@ -323,3 +323,8 @@ body::after{
  body{background:Canvas}
  body::after{display:none}
 }
+
+/* Owner-approved clean patch: remove visible music and volume labels; keep tactile controls. */
+@media(forced-colors:none){
+ .rabbit-apparatus .rabbit-toggle-text,.rabbit-apparatus .rabbit-volume-label{display:none}
+}
