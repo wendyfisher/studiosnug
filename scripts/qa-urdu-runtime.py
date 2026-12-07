@@ -23,6 +23,8 @@ with sync_playwright() as p:
     expect(page.locator("#action")).to_have_text("Begin practice")
     page.locator("#action").click()
     expect(page.locator(".choice").first).to_be_enabled()
+    assert page.evaluate("semanticCardRenderer instanceof CardCompositor && semanticCardRenderer.metrics.ms >= 0"),"Live practice must actually invoke the new compositor"
+    assert page.evaluate("semanticCardRenderer.cache.size > 0"),"Live practice must cache the new rendered card"
     side=page.evaluate("round.side")
     assert page.evaluate("Array.from(document.querySelectorAll('.sibling-puppet')).every(i=>i.complete && i.naturalWidth>0)"),"Both selected photographic sprites must load"
     expect(page.locator(".sibling-yarn")).to_be_visible()
@@ -87,6 +89,7 @@ with sync_playwright() as p:
         expect(mobile.locator("#action")).to_be_visible()
         assert mobile.evaluate("document.documentElement.scrollWidth <= innerWidth"),f"Horizontal overflow at {width}"
         mobile.locator("#action").click()
+        assert mobile.evaluate("semanticCardRenderer instanceof CardCompositor && semanticCardRenderer.cache.size > 0"),"Mobile must use the semantic renderer"
         assert mobile.evaluate("""() => [...document.querySelectorAll('.amigurumi-options .choice')].every(b=>{
           const a=b.querySelector('.sibling-puppet').getBoundingClientRect(),s=b.querySelector('span[lang]').getBoundingClientRect();
           return a.height>=100 && (a.right<=s.left || s.right<=a.left || a.bottom<=s.top);

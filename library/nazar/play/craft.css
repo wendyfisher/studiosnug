@@ -612,3 +612,8 @@ body::after{
 @media(forced-colors:active){
  .amigurumi-options .sibling-art-window::before{display:none}
 }
+
+/* Keep the feathered light inside narrow viewports. */
+@media(max-width:780px) and (forced-colors:none){
+ .rabbit-apparatus::before{inset:-24% 0 -38%;background:radial-gradient(ellipse 49% 43% at 50% 54%,#ffc16b39 0%,#e8a44324 30%,#e8a44312 55%,#e8a44305 78%,#e8a44300 100%),radial-gradient(ellipse 28% 23% at 50% 35%,#ffb95c16 0%,#ffb95c07 48%,#ffb95c00 100%)}
+}
