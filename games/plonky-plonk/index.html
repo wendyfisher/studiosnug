@@ -1569,11 +1569,35 @@ function approvedMountainKingR2(){
 const mountainKingScore=approvedMountainKingR2();
 
 
-const newDanceScores=[pumpkinAcidScore,cardiganScore,evidenceScore,staplerScore,fugitiveScore,hatAccompliceScore,mushroomScore,rabbitDiscoScore,cardboardScore,ascendScore,trousersScore,mountainKingScore];
+
+// Approved Toccata and GROOVE R3. The exact audition mix is served in verified
+// byte chunks, and the original chart is losslessly encoded as three lane masks.
+const toccataScore=(()=>{
+ const name='Toccata and GROOVE',bpm=136,index=27;
+ const masks=[[257,256,1028],[257,256,17476],[4369,4112,17476],[18705,4112,17476],[4361,4112,17476],[4361,45584,17476],[1089,4112,17476],[16769,4112,17476],[2321,4112,17476],[16641,4112,17476],[16641,45584,17476],[265,528,1092],[4369,47632,17476],[4417,4112,17476],[4241,4112,17476],[20745,47632,17476],[4361,6672,1092]];
+ const pattern='00000000111111112324232523242325232423252324232500000000111111112324232523242325232423256789678A6789678A23242325232423252324232500000000111111116789678A6789678A2324232B2324232B232423252324232523242325232423252324232B222C8DEF222C8DEG0000000011111111';
+ const sections=[['Something Lurks in the Organ',16],['The Creature Awakens',16],['The First Chorus',16],['Into the Crypt',16],['Fugue of the Feral',24],['The Beast Speaks',16],['The Second Chorus',24],['The Lament',16],['The Guitar Has Opinions',16],['The False Apocalypse',16],['The Ascension',24],['The Cathedral Erupts — funk pocket',8],['The Cathedral Erupts — ascent',8],['Ultimate drop — The impact',4],['Ultimate drop — The funk',4],['Ultimate drop — The revelation',4],['Ultimate drop — The ecstasy',4],['The Last Word',16]];
+ const chart=[],mix=[],parts=[],kickSteps=[];let start=1;
+ for(const [section,bars] of sections){parts.push({section,start,bars});for(let i=0;i<bars;i++)mix.push({section});start+=bars}
+ for(let b=0;b<pattern.length;b++){
+  const m=masks[parseInt(pattern[b],36)];kickSteps.push([]);
+  for(let st=0;st<16;st++)for(const i of [1,2,0])if(m[i]&(1<<st)){
+   const expectedKey=[K,F,J][i],voice=[kick,snare,hat][i];
+   chart.push({bar:b+1,step:st,expectedKey,voice,isAccent:st===0||i===1});
+   if(i===0)kickSteps[b].push(st);
+  }
+ }
+ let hash=2166136261;
+ for(const n of chart)for(const c of (n.bar-1)+'|'+n.step+'|'+n.expectedKey+';')hash=Math.imul(hash^c.charCodeAt(0),16777619);
+ if(pattern.length!==248||mix.length!==248||chart.length!==2304||(hash>>>0)!==0x9fa66f26||chart.some(n=>n.bar===216&&n.step>=12))throw Error('Toccata R3 chart integrity failure');
+ return {name,title:name,bpm,index,revision:3,bars:Array.from({length:248},()=>[]),chart,mix,parts,kickSteps,pauses:[215],recorded:true,source:{composer:'traditionally attributed to J. S. Bach',title:'Toccata and Fugue in D minor, BWV 565',license:'Public Domain',material:'Opening gesture; original chorus and fugato'}};
+})();
+
+const newDanceScores=[pumpkinAcidScore,cardiganScore,evidenceScore,staplerScore,fugitiveScore,hatAccompliceScore,mushroomScore,rabbitDiscoScore,cardboardScore,ascendScore,trousersScore,mountainKingScore,toccataScore];
 SONGBOOK.push(...newDanceScores.map(score=>({name:score.name,bpm:score.bpm})));
 
 const levels=SONGBOOK.map((song,i)=>{
- if(i>=15){const score=newDanceScores[i-15],fullEvents=score.chart;return {id:score.source?'conservatory-grieg-mountain-king-v2':'snug-dance-series-v1-'+(i-14),title:score.name,bpm:LEARNING_BPM,originalBpm:score.bpm,timeSignature:[4,4],totalBars:8,progressionTier:i,desc:'Lock into the dance groove, respect the breakdowns and return on the drop.',skillName:'Dance rhythm and ensemble entrances',skill:i+1,stage:1,targets:[],fullEvents,events:fullEvents.filter(n=>n.bar<=8),arrangement:i};}
+ if(i>=15){const score=newDanceScores[i-15],fullEvents=score.chart;return {id:score.recorded?'conservatory-bach-toccata-groove-r3':score.source?'conservatory-grieg-mountain-king-v2':'snug-dance-series-v1-'+(i-14),title:score.name,bpm:LEARNING_BPM,originalBpm:score.bpm,timeSignature:[4,4],totalBars:8,progressionTier:i,desc:'Lock into the dance groove, respect the breakdowns and return on the drop.',skillName:'Dance rhythm and ensemble entrances',skill:i+1,stage:1,targets:[],fullEvents,events:fullEvents.filter(n=>n.bar<=8),arrangement:i};}
  if(i===14){const score=truffleScore,fullEvents=score.chart;return {id:'truffle-deep-house-v1',title:score.name,bpm:LEARNING_BPM,originalBpm:score.bpm,timeSignature:[4,4],totalBars:8,progressionTier:i,desc:'Find the deep-house pocket and honor the breakdown rests.',skillName:'Syncopation and ensemble entrances',skill:i+1,stage:1,targets:[],fullEvents,events:fullEvents.filter(n=>n.bar<=8),arrangement:i};}
  if(i>=11){const score=crimeScores[i-11],fullEvents=score.chart;return {id:'pumpkin-crime-trilogy-v1-'+(i-10),title:score.name,bpm:LEARNING_BPM,originalBpm:score.bpm,timeSignature:[4,4],totalBars:8,progressionTier:i,desc:'Play the electro-funk pocket, honor the breakdown rests and return with the drop.',skillName:'Syncopated funk and ensemble entrances',skill:i+1,stage:1,targets:[],fullEvents,events:fullEvents.filter(n=>n.bar<=8),arrangement:i};}
  const fullEvents=i===8?pantaloonsScore.chart:i===9?pumpkinHouseScore.chart:beginnerChart(i),lesson=CURRICULUM[i];
@@ -2865,7 +2889,44 @@ function setupMusic(){nightSynth=new CatchyGameTrack({audioCtx:audio,output:mast
 // Keep the approved synth engine byte-for-byte intact. Compensate its extra
 // DynamicsCompressorNode lookahead at the transport boundary, not in the song.
 function compressorDelay(){return audio?Math.floor(audio.sampleRate*.006)/audio.sampleRate:.006;}
+
+// Lazy loading: only this track downloads audio. SHA-256 covers the entire
+// reassembled original MP3. Keep the decoded buffer cached for immediate retries.
+let toccataBuffer=null,toccataLoading=null;
+async function loadToccata(){
+ if(toccataBuffer)return toccataBuffer;
+ if(toccataLoading)return toccataLoading;
+ toccataLoading=(async()=>{
+  const urls=Array.from({length:18},(_,i)=>new URL('audio/toccata-groove-r3/part-'+String(i).padStart(2,'0')+'.bin',location.href));
+  const chunks=await Promise.all(urls.map(async url=>{const res=await fetch(url);if(!res.ok)throw Error('Approved recording could not load ('+res.status+')');return new Uint8Array(await res.arrayBuffer())}));
+  const size=chunks.reduce((a,b)=>a+b.length,0);
+  if(size!==6156112||chunks.slice(0,-1).some(c=>c.length!==360000))throw Error('Incomplete Toccata recording');
+  const bytes=new Uint8Array(size);let offset=0;for(const c of chunks){bytes.set(c,offset);offset+=c.length}
+  if(globalThis.crypto?.subtle){const digest=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),v=>v.toString(16).padStart(2,'0')).join('');if(digest!=='17b5006111c6858ffbb4f3932e8aba72aabeb4769b743e82c2522ffd5c1de985')throw Error('Toccata recording checksum mismatch')}
+  const decoded=await audio.decodeAudioData(bytes.buffer);
+  if(decoded.duration<248*240/136)throw Error('Recording is shorter than its chart');
+  toccataBuffer=decoded;return decoded;
+ })();
+ try{return await toccataLoading}finally{toccataLoading=null}
+}
+// Each measure is a sample-accurate slice of the original recording. The
+// same scheduler handles full-song transport, looped practice, and tempo surges.
+function recordedBacking(t,bar,step,u,arr){
+ if(!toccataBuffer)return;
+ const at=Math.max(audio.currentTime+.001,t-compressorDelay());
+ if(step===0){
+  const source=audio.createBufferSource(),g=audio.createGain(),sourceBar=240/arr.bpm;
+  source.buffer=toccataBuffer;source.playbackRate.value=(60/arr.bpm/4)/u;
+  g.gain.value=.83;source.connect(g).connect(master);playingNodes.add(source);
+  source.onended=()=>{playingNodes.delete(source);try{source.disconnect();g.disconnect()}catch{}};
+  source.start(at,bar*sourceBar,sourceBar);
+ }
+ // Keep any live drum overlays from spoiling the dramatic complete rest.
+ if(bar===215&&step===12){const g=drumBus.gain;g.setValueAtTime(1,Math.max(audio.currentTime,at-.006));g.linearRampToValueAtTime(0,at);g.setValueAtTime(0,at+4*u);g.setValueAtTime(1,at+4*u+.002)}
+}
+
 function backing(t,bar,step,span,beatSteps,u,arr){
+ if(arr.recorded){recordedBacking(t,bar,step,u,arr);return;}
  if(arr.index===8||arr.index===9||arr.index>=11){if(!crimeAudio||crimeAudio.score!==arr){crimeAudio?.stop();crimeAudio=buildCrimeAudio(audio,arr)}crimeAudio.step(t-compressorDelay(),bar,step,u);return;}
  if(arr.index===7){if(!song8Audio)song8Audio=buildSong8Audio(audio,master);if(bar===119&&step===12){song8Audio.pauseWindow(t,t+4*u);const g=drumBus.gain;g.setValueAtTime(1,Math.max(audio.currentTime,t-.008));g.linearRampToValueAtTime(0,t);g.setValueAtTime(0,t+4*u);g.linearRampToValueAtTime(1,t+4*u+.004);}song8Audio.step(t-compressorDelay(),bar*16+step,u);return;}
  if(arr.index===6){if(!song7Audio)song7Audio=buildSong7Audio(audio,master);if(bar===111&&step===12){song7Audio.pauseWindow(t,t+4*u);const g=drumBus.gain;g.setValueAtTime(1,Math.max(audio.currentTime,t-.008));g.linearRampToValueAtTime(0,t);g.setValueAtTime(0,t+4*u);g.linearRampToValueAtTime(1,t+4*u+.004);}song7Audio.step(t-compressorDelay(),bar*16+step,u);return;}
@@ -2880,7 +2941,7 @@ function backing(t,bar,step,span,beatSteps,u,arr){
 }
 function setupDrumBus(){drumBus=audio.createGain();drumFilter=audio.createBiquadFilter();drumFilter.type='lowpass';drumFilter.frequency.value=16000;drumDry=audio.createGain();drumWet=audio.createGain();drumDry.gain.value=.94;drumWet.gain.value=.06;const sh=audio.createWaveShaper(),curve=new Float32Array(1024);for(let i=0;i<curve.length;i++)curve[i]=Math.tanh(1.8*(i/(curve.length-1)*2-1))/Math.tanh(1.8);sh.curve=curve;sh.oversample='2x';drumBus.connect(drumFilter);drumFilter.connect(drumDry).connect(master);drumFilter.connect(sh).connect(drumWet).connect(master)}
 function mixFill(t,on){if(!musicBus||!drumFilter)return;const ramp=(p,v,d)=>{p.cancelScheduledValues(t);p.setTargetAtTime(v,t,d)};ramp(musicBus.gain,on?.42:.83,.025);if(crimeAudio)ramp(crimeAudio.track.bus.gain,on?.42:.79,.025);if(song11Audio)ramp(song11Audio.track.bus.gain,on?.42:.82,.025);if(song1Audio)ramp(song1Audio.track.bus.gain,on?.42:.82,.025);if(song2Audio)ramp(song2Audio.track.bus.gain,on?.42:.82,.025);if(song3Audio)ramp(song3Audio.track.bus.gain,on?.42:.82,.025);if(song4Audio)ramp(song4Audio.track.bus.gain,on?.42:.82,.025);if(song5Audio)ramp(song5Audio.track.bus.gain,on?.42:.82,.025);if(song6Audio)ramp(song6Audio.track.bus.gain,on?.42:.82,.025);if(song7Audio)ramp(song7Audio.track.bus.gain,on?.42:.82,.025);if(song8Audio)ramp(song8Audio.track.bus.gain,on?.42:.82,.025);ramp(drumFilter.frequency,on?18000:16000,.02);ramp(drumWet.gain,on?.24:.06,.02);ramp(drumDry.gain,on?.76:.94,.02)}
-function clearAudio(){if(audio){if(crimeAudio){crimeAudio.stop();crimeAudio=null;}if(song8Audio){song8Audio.stop();song8Audio=null;drumBus.gain.cancelScheduledValues(audio.currentTime);drumBus.gain.setValueAtTime(1,audio.currentTime);}if(song7Audio){song7Audio.stop();song7Audio=null;drumBus.gain.cancelScheduledValues(audio.currentTime);drumBus.gain.setValueAtTime(1,audio.currentTime);}if(song6Audio){song6Audio.stop();song6Audio=null;drumBus.gain.cancelScheduledValues(audio.currentTime);drumBus.gain.setValueAtTime(1,audio.currentTime);}if(song5Audio){song5Audio.stop();song5Audio=null;drumBus.gain.cancelScheduledValues(audio.currentTime);drumBus.gain.setValueAtTime(1,audio.currentTime);}if(song4Audio){song4Audio.stop();song4Audio=null;drumBus.gain.cancelScheduledValues(audio.currentTime);drumBus.gain.setValueAtTime(1,audio.currentTime);}if(song3Audio){song3Audio.stop();song3Audio=null;drumBus.gain.cancelScheduledValues(audio.currentTime);drumBus.gain.setValueAtTime(1,audio.currentTime);}if(song2Audio){song2Audio.stop();song2Audio=null;drumBus.gain.cancelScheduledValues(audio.currentTime);drumBus.gain.setValueAtTime(1,audio.currentTime);}if(song1Audio){song1Audio.stop();song1Audio=null;drumBus.gain.cancelScheduledValues(audio.currentTime);drumBus.gain.setValueAtTime(1,audio.currentTime);}if(song11Audio){song11Audio.stop();song11Audio=null;drumBus.gain.cancelScheduledValues(audio.currentTime);drumBus.gain.setValueAtTime(1,audio.currentTime);}mixFill(audio.currentTime,false);nightSynth?.reset(audio.currentTime);}for(const n of playingNodes){try{n.stop()}catch{}}playingNodes.clear()}
+function clearAudio(){if(audio){if(drumBus){drumBus.gain.cancelScheduledValues(audio.currentTime);drumBus.gain.setValueAtTime(1,audio.currentTime);}if(crimeAudio){crimeAudio.stop();crimeAudio=null;}if(song8Audio){song8Audio.stop();song8Audio=null;drumBus.gain.cancelScheduledValues(audio.currentTime);drumBus.gain.setValueAtTime(1,audio.currentTime);}if(song7Audio){song7Audio.stop();song7Audio=null;drumBus.gain.cancelScheduledValues(audio.currentTime);drumBus.gain.setValueAtTime(1,audio.currentTime);}if(song6Audio){song6Audio.stop();song6Audio=null;drumBus.gain.cancelScheduledValues(audio.currentTime);drumBus.gain.setValueAtTime(1,audio.currentTime);}if(song5Audio){song5Audio.stop();song5Audio=null;drumBus.gain.cancelScheduledValues(audio.currentTime);drumBus.gain.setValueAtTime(1,audio.currentTime);}if(song4Audio){song4Audio.stop();song4Audio=null;drumBus.gain.cancelScheduledValues(audio.currentTime);drumBus.gain.setValueAtTime(1,audio.currentTime);}if(song3Audio){song3Audio.stop();song3Audio=null;drumBus.gain.cancelScheduledValues(audio.currentTime);drumBus.gain.setValueAtTime(1,audio.currentTime);}if(song2Audio){song2Audio.stop();song2Audio=null;drumBus.gain.cancelScheduledValues(audio.currentTime);drumBus.gain.setValueAtTime(1,audio.currentTime);}if(song1Audio){song1Audio.stop();song1Audio=null;drumBus.gain.cancelScheduledValues(audio.currentTime);drumBus.gain.setValueAtTime(1,audio.currentTime);}if(song11Audio){song11Audio.stop();song11Audio=null;drumBus.gain.cancelScheduledValues(audio.currentTime);drumBus.gain.setValueAtTime(1,audio.currentTime);}mixFill(audio.currentTime,false);nightSynth?.reset(audio.currentTime);}for(const n of playingNodes){try{n.stop()}catch{}}playingNodes.clear()}
 function controls(active){$('start').disabled=active;$('stop').disabled=!active;$('level').disabled=active;$('speed').disabled=active;$('originalTempo').disabled=active;$('mode').disabled=active;$('phrase').disabled=active;$('phraseLength').disabled=active;$('timing').disabled=active;$('calBtn').disabled=active;for(const id of ['freestyle','ghost','camera','surge','albumMode'])$(id).disabled=active;updateLevelNav()}
 function resetStats(){$('gradeCard').hidden=true;$('highScoreAlert').hidden=true;$('highScoreDetail').textContent='';history=[];$('pct').textContent='0%';$('acc').textContent='—';$('combo').textContent='0';$('fill').style.width='0%';$('fill').parentElement.setAttribute('aria-valuenow','0');$('result').textContent='Listen for the pulse.';lastMessage='';lastFlash=0}
 // Transport time is the scheduled musical onset heard at the output, not
@@ -2919,7 +2980,7 @@ if(demoNotes.length)notes=notes.filter(n=>n.bar!==21&&n.bar!==22);
 const queue=demoNotes.map(n=>({t:n.t,kind:'demo',note:n}));for(let s=0;s<span;s+=beatSteps)queue.push({t:epoch+s*stepSec,kind:'click',accent:s===0});
 if(mode==='dictation'){for(const n of notes)queue.push({t:base+n.rel,kind:'demo',note:n});for(let b=0;b<2;b++)for(let s=0;s<span;s+=beatSteps)queue.push({t:base+b*barSec+s*stepSec,kind:'click',accent:s===0})}
 for(let b=0;b<totalBars;b++){for(let s=0;s<span;s++)queue.push({t:base+delay+b*barSec+s*stepSec,kind:'back',bar:mode==='arc'?b:first+(b%phraseBars)-1,section:Math.floor(b/8),step:s,accent:s===0});}for(const n of notes)queue.push({t:n.t,kind:'guide',note:n});queue.sort((a,b)=>a.t-b.t);return setupAdvanced({l,mode,bpm,span,beatSteps,stepSec,barSec,first,bars:totalBars,phraseBars,repeats,epoch,base,playStart:base+delay,end:base+delay+totalBars*barSec,notes,demoNotes,queue,index:0,combo:0,extra:0,duckUntil:0,logs:[],loop:0})}
-let startToken=0,starting=false;async function start(automatic=false,retry=false){if(starting)return;cancelAutoNext();if(!automatic&&$('albumMode').value==='shuffle'&&$('mode').value==='arc'){const current=Number($('level').value);const next=retry&&masteredIndices().includes(current)?current:nextShuffled();if(next===null){playbackStatus('No mastered songs yet. Choose One song or Continuous album to learn a song first.');return;}if(next!==current)selectLesson(next);}const token=++startToken;stop(false,false);starting=true;controls(true);$('judge').textContent='Starting audio…';$('judge').style.color='#ffdd95';$('beat').textContent='Get ready';try{setTiming();await ensureAudio();if(token!==startToken)return;resetStats();lastVoice={F:snare,J:hat,SPACE:kick};run=buildRun();controls(true);$('judge').textContent='Count in…';$('judge').style.color='#ffdd95';$('beat').textContent='Get ready';$('keyboardStatus').textContent='Keyboard active · Space = bass drum, F / J = hands.';}catch(err){if(token===startToken){$('result').textContent='Audio could not start: '+err.message+'. Click Play or press SPACE again.';$('judge').textContent='Press SPACE to retry';controls(false)}}finally{if(token===startToken)starting=false}}
+let startToken=0,starting=false;async function start(automatic=false,retry=false){if(starting)return;cancelAutoNext();if(!automatic&&$('albumMode').value==='shuffle'&&$('mode').value==='arc'){const current=Number($('level').value);const next=retry&&masteredIndices().includes(current)?current:nextShuffled();if(next===null){playbackStatus('No mastered songs yet. Choose One song or Continuous album to learn a song first.');return;}if(next!==current)selectLesson(next);}const token=++startToken;stop(false,false);starting=true;controls(true);$('judge').textContent='Starting audio…';$('judge').style.color='#ffdd95';$('beat').textContent='Get ready';try{setTiming();await ensureAudio();if(token!==startToken)return;if(arrangements[level().arrangement]?.recorded){$('judge').textContent='Loading approved recording…';await loadToccata();if(token!==startToken)return;}resetStats();lastVoice={F:snare,J:hat,SPACE:kick};run=buildRun();controls(true);$('judge').textContent='Count in…';$('judge').style.color='#ffdd95';$('beat').textContent='Get ready';$('keyboardStatus').textContent='Keyboard active · Space = bass drum, F / J = hands.';}catch(err){if(token===startToken){$('result').textContent='Audio could not start: '+err.message+'. Click Play or press SPACE again.';$('judge').textContent='Press SPACE to retry';controls(false)}}finally{if(token===startToken)starting=false}}
 function stop(show=true,invalidate=true){cancelAutoNext();if(invalidate){startToken++;starting=false;}if(calibration)cancelCalibration();run=null;clearAudio();controls(false);$('advancedStatus').textContent='Optional performance challenges · normal lessons stay unchanged.';$('ghostStatus').textContent='';if(show){$('judge').textContent='Press SPACE to begin';$('judge').style.color='#ffdd95';$('beat').textContent='Ready for another round';$('keyboardStatus').textContent=document.hasFocus()?'Keyboard ready · press Space to start.':'Click the score once, then press Space.';}}
 function extendPractice(r){
  const base=r.end, oldBars=r.bars;for(let b=0;b<r.phraseBars;b++)for(let step=0;step<r.span;step++)r.queue.push({t:base+b*r.barSec+step*r.stepSec,kind:'back',bar:r.first+b-1,step,accent:step===0});
