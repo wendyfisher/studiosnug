@@ -1,6 +1,6 @@
 # Studio Snug Meme Dictionary
 
-The canonical approved list is the `MEME_DICTIONARY` array in [engine.js](engine.js). Both the homepage and the full editor use it. The first 34 entries, nine second-round winners, fourteen third-round winners, thirty fourth-round additions, twenty-nine fifth-round winners, twenty-nine sixth-round winners, twenty-seven seventh-round winners, twenty-three eighth-round winners, thirty-one ninth-round winners, twenty-six tenth-round winners, and forty-one eleventh-round additions were approved by Wendy on December 7, 2026.
+The canonical approved list is the `MEME_DICTIONARY` array in [engine.js](engine.js). Both the homepage and the full editor use it. The first 34 entries, nine second-round winners, fourteen third-round winners, thirty fourth-round additions, twenty-nine fifth-round winners, twenty-nine sixth-round winners, twenty-seven seventh-round winners, twenty-three eighth-round winners, thirty-one ninth-round winners, twenty-six tenth-round winners, forty-one eleventh-round additions, and twenty-eight twelfth-round winners were approved by Wendy on December 7, 2026.
 
 ## Editorial policy
 
