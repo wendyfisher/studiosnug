@@ -1,8 +1,8 @@
 let collectionPage=0;
 const pageSize=24;
 function drawCard(canvas,n){
- const previous=ctx;
- ctx=canvas.getContext('2d');
+ const previous=ctx,prior=woodlandMode;
+ ctx=canvas.getContext('2d');woodlandMode=n.studyIndex==null;
  try{
    ctx.scale(canvas.width/1200,canvas.height/510);
    if(n.studyIndex!=null){
@@ -18,7 +18,7 @@ function drawCard(canvas,n){
    else if(colors.includes(n.id))picture('cup',n.id,1,1);
    else if(numbers.includes(n.id))picture('cup','blue',numbers.indexOf(n.id)+1,1);
    else everydayPicture(n.icon,n.id);
- }finally{ctx=previous}
+ }finally{ctx=previous;woodlandMode=prior;}
 }
 function renderCollection(){
  const known=Object.keys(data.discovery.known),size=known.length;

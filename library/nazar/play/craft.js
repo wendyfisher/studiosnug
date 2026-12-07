@@ -77,6 +77,7 @@ if(typeof Image==='function'&&typeof document.createElement==='function'){
  }
 }
 function cut(d,fill,edge='#463029',stitch='#e0b98b',w=3){
+ if(typeof woodlandMode!=='undefined'&&woodlandMode){wwP(d,fill,edge?WW.ink:null,Math.max(3.4,w),true);return;}
  let p=craftPaths.get(d);if(!p){p=new Path2D(d);if(craftPaths.size>=256)craftPaths.delete(craftPaths.keys().next().value);craftPaths.set(d,p)}
  ctx.save();ctx.lineJoin='round';ctx.lineCap='round';ctx.shadowColor='#35201855';ctx.shadowBlur=3;ctx.shadowOffsetY=4;ctx.fillStyle=fill;ctx.fill(p);ctx.shadowColor='transparent';
  if(stitch){workshopTexture(ctx,p,workshopSurface);workshopRelief(ctx,p,workshopSurface)}
@@ -85,6 +86,7 @@ function cut(d,fill,edge='#463029',stitch='#e0b98b',w=3){
  ctx.restore();
 }
 function disc(x,y,rx,ry,col,edge='#463029',stitch=null){
+ if(typeof woodlandMode!=='undefined'&&woodlandMode){wwE(x,y,rx,ry,col,edge?WW.ink:null,3.4,rx>12&&ry>12);return;}
  ctx.save();ctx.beginPath();ctx.ellipse(x,y,rx,ry,0,0,Math.PI*2);ctx.fillStyle=col;ctx.fill();if(rx>=15&&ry>=12){if(stitch||workshopSurface==='fur')workshopTexture(ctx,null,workshopSurface,.75);workshopRelief(ctx,null,workshopSurface,x-rx,y-ry,rx*2,ry*2)}if(edge){ctx.strokeStyle=edge;ctx.lineWidth=3;ctx.stroke()}if(stitch&&workshopSoft.has(workshopSurface)){ctx.setLineDash([4,6]);ctx.strokeStyle='#35201f66';ctx.lineWidth=2.6;ctx.stroke();ctx.strokeStyle=stitch;ctx.lineWidth=1.4;ctx.stroke()}ctx.restore();
 }
 function thread(d,color='#573b31',w=5,dash=[]){ctx.save();ctx.strokeStyle=color;ctx.lineWidth=w;ctx.lineCap='round';ctx.lineJoin='round';ctx.setLineDash(dash);ctx.stroke(new Path2D(d));ctx.restore()}
@@ -108,6 +110,7 @@ function paintWorkshopBackdrop(c){
  c.restore();
 }
 function craftBackdrop(){
+ if(typeof woodlandMode!=='undefined'&&woodlandMode){wwBackdrop(ctx);return;}
  if(!workshopBackdrop&&typeof document.createElement==='function'){
    const tile=document.createElement('canvas');tile.width=1200;tile.height=510;
    const c=tile.getContext('2d');if(c){paintWorkshopBackdrop(c);workshopBackdrop=tile}
@@ -116,6 +119,7 @@ function craftBackdrop(){
  else paintWorkshopBackdrop(ctx);
 }
 function craftObject(id,tint='#ab4d40'){
+ if(typeof woodlandMode!=='undefined'&&woodlandMode&&wwProp(id,tint))return;
  const previousMaterial=workshopSurface;workshopSurface=workshopKind(id);try{
  const cream='#f3dfb3',dark='#49312b',green='#507447',leaf='#6f8c52',rust='#ab4e35',blue='#456f91',gold='#d6a34a',plum='#794e70';
  const P=(d,c,e=dark,s=cream,w=3)=>cut(d,c,e,s,w);
@@ -226,6 +230,7 @@ function craftStillLife(item,color,quantity,variant,comparison){
 }
 // Canon-derived puppet silhouettes; stage host is independent of the current answer.
 function actor(id,x,y,s=1){
+ if(typeof woodlandMode!=='undefined'&&woodlandMode){wwActor(id,x,y,s,{pose:id==='jam'?'walk':'still'});return;}
  const previousMaterial=workshopSurface;workshopSurface='fur';
  ctx.save();ctx.translate(x,y);ctx.scale(s,s);
  const D=(x,y,a,b,col,e='#33232b',st=null)=>disc(x,y,a,b,col,e,st);
