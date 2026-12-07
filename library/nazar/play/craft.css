@@ -673,3 +673,45 @@ body::after{
   .tablet-screen .amigurumi-options .choice > span[lang]{min-height:44px}
  }
 }
+
+/* Magic in the making: white woven scraps, black hand blanket stitching.
+   Fabric tile sampled from the owner-approved reference; letters stay live
+   for the curriculum, keyboard controls, screen readers and longer phrases. */
+@media(forced-colors:none){
+ .tablet-screen .amigurumi-options .choice > span[lang],
+ .tablet-screen .amigurumi-options .choice.good > span[lang],
+ .tablet-screen .amigurumi-options .choice.bad > span[lang],
+ .tablet-screen .amigurumi-options .choice:enabled:hover > span[lang]{
+  box-sizing:border-box;min-width:0;
+  background-color:#fbfaf6;
+  background-image:linear-gradient(112deg,#fff8 0%,transparent 45%,#aaa39412 74%,#fff5 100%),url("data:image/webp;base64,UklGRmQBAABXRUJQVlA4IFgBAADQCQCdASpAACAAPl0mj0SjoiEYBAA4BcS0gGhp1BWFGcJVM83YqhgbF7b/5TKkwHOQxqESQI5p9RZKXCZYttaXHUV8PXcJaXBJUUbkvrs13VWMlJhSIgAA/v02CGPfqC455LXJcBV9nSkMqADzievzbvgBKuKL8YxVsst3slmJWR8NWIJ/Sxg3Yk9/umkwBr9kHQNtIH6cj91/YbdXeOJTusq9f0ZRMRwh6pk9tcjNyqHJTnIM40R4s4gnnSUux2iL53f1xGZStoHmpYRdeIJ3PJC1Kzi5ss+4wM5cdMhQUln6uO9ibchRVTbiJUrS795YijYM3xKHPT/Vs2zTWFjSqaCUXDuS/sTZ6k94zv4Ezen2/vgTxcaUB6WJGA5W9perd7aENoQ7iqsm0mPWWRyWwPj9ZyE9XFUcNXKr+1Q5hZceVBpJbAFa0AcUG9eKL0C5Fj9p44gAAA==");
+  background-size:100% 100%,64px 32px;
+  color:#161310;border:1.5px solid #24201e;
+  border-radius:3px 5px 4px 2px / 5px 3px 5px 3px;
+  box-shadow:1px 2px 3px #170e1b80,inset 0 0 4px #8c817523;
+  padding:8px 7px; font-weight:700;
+  text-shadow:0 .45px .3px #1b1816a0,0 -.4px .2px #fff;
+  text-decoration:none;overflow-wrap:break-word;
+ }
+ .tablet-screen .amigurumi-options .choice > span[lang]::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  border-radius:inherit;
+  background:
+   repeating-linear-gradient(88deg,transparent 0 5px,#25211f 5px 6.3px,transparent 6.3px 8px) top left/100% 4px no-repeat,
+   repeating-linear-gradient(93deg,transparent 0 5px,#25211f 5px 6.3px,transparent 6.3px 8px) bottom left/100% 4px no-repeat,
+   repeating-linear-gradient(2deg,transparent 0 5px,#25211f 5px 6.3px,transparent 6.3px 8px) top left/4px 100% no-repeat,
+   repeating-linear-gradient(-3deg,transparent 0 5px,#25211f 5px 6.3px,transparent 6.3px 8px) top right/4px 100% no-repeat;
+ }
+ .tablet-screen .amigurumi-options .choice.good > span[lang]{
+  outline:2px solid #92c76d;outline-offset:2px;text-decoration:underline solid #456d28;text-underline-offset:3px;
+ }
+ .tablet-screen .amigurumi-options .choice.bad > span[lang]{
+  outline:2px solid #e68b76;outline-offset:2px;text-decoration:underline wavy #a23f32;text-underline-offset:3px;
+ }
+ .tablet-screen .amigurumi-options .choice:nth-of-type(2) > span[lang]{
+  border-radius:5px 3px 2px 4px / 3px 5px 3px 5px;
+ }
+ @media(max-width:600px){
+  .tablet-screen .amigurumi-options .choice > span[lang]{min-height:44px;padding:8px 7px}
+ }
+}

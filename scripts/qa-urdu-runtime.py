@@ -37,8 +37,8 @@ with sync_playwright() as p:
     expect(page.locator(".sibling-yarn")).to_be_visible()
     assert page.evaluate("""() => [...document.querySelectorAll('.amigurumi-options .choice')].every(b=>{
         const i=b.querySelector('.sibling-puppet'),t=b.querySelector('span[lang]'),a=i.getBoundingClientRect(),s=t.getBoundingClientRect(),p=b.getBoundingClientRect();
-        return i.src.includes(b.getAttribute('aria-keyshortcuts')==='F'?'green-girl-f.webp':'orange-boy-j.webp') && a.height>=100 && a.left>=p.left && a.right<=p.right && s.left>=p.left && s.right<=p.right && (a.right<=s.left || s.right<=a.left || a.bottom<=s.top) && getComputedStyle(b).backgroundImage==='none' && getComputedStyle(b).backgroundColor==='rgba(0, 0, 0, 0)' && getComputedStyle(t).backgroundImage==='none';
-    })"""),"Selected photographic tag puppets and unplated sentences must remain separate and legible"
+        return i.src.includes(b.getAttribute('aria-keyshortcuts')==='F'?'green-girl-f.webp':'orange-boy-j.webp') && a.height>=100 && a.left>=p.left && a.right<=p.right && s.left>=p.left && s.right<=p.right && (a.right<=s.left || s.right<=a.left || a.bottom<=s.top) && getComputedStyle(b).backgroundImage==='none' && getComputedStyle(b).backgroundColor==='rgba(0, 0, 0, 0)' && getComputedStyle(t).backgroundImage.includes('data:image/webp') && getComputedStyle(t).borderTopStyle==='solid' && getComputedStyle(t,'::before').backgroundImage.includes('repeating-linear-gradient') && getComputedStyle(t).color==='rgb(22, 19, 16)';
+    })"""),"Selected photographic tag puppets and embroidered sentence scraps must remain separate and legible"
     assert page.evaluate("""() => {
         const s=document.querySelector('.tablet-screen'),r=s.getBoundingClientRect(),p=document.querySelector('.amigurumi-options').getBoundingClientRect(),a=document.querySelector('.picture-row').getBoundingClientRect();
         return p.top>=r.top && p.bottom<=r.bottom-2 && a.bottom<=p.top && s.scrollHeight<=s.clientHeight+2
