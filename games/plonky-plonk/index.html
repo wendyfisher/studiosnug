@@ -1233,7 +1233,38 @@ const hatAccompliceScore=(()=>{
  const score={name,title:name,bpm,key:'C major / blues',genre:'Electro-swing',bars,mix,pauses,parts,index,chart:chart.sort((a,b)=>a.bar-b.bar||a.step-b.step||a.expectedKey.localeCompare(b.expectedKey))};score.kickSteps=bars.map((_,i)=>score.chart.filter(n=>n.bar===i+1&&n.voice===kick).map(n=>n.step));score.steps=bars.map(events=>Array.from({length:16},(_,step)=>events.filter(e=>Math.floor(e.beat*4)===step)));return score;
 })();
 
-const newDanceScores=[pumpkinAcidScore,cardiganScore,evidenceScore,staplerScore,fugitiveScore,hatAccompliceScore];
+
+/* Song 22 — The Mushroom Knows What You Did. Original psybient dub, 92 BPM. */
+const mushroomScore=(()=>{
+ const name='The Mushroom Knows What You Did',bpm=92,index=21,bars=[],mix=[],chart=[],pauses=[],parts=[];
+ const form=[['Spore Transmission',8],['The Moss Is Listening',12],['Breakdown: Beneath the Mycelium',8],['Drop I: Suspicious Fungi',12],['A Brief Conversation With a Fern',8],['Breakdown: The Secret Underground',8],['The Mushroom Opens Its Third Eye',8],['CLIMAX: The Entire Forest Knows',16],['Return to Moss',8]];
+ const harmony=[[38,[50,53,57,64]],[41,[53,57,60,67]],[43,[55,58,62,65]],[36,[52,55,60,62]],[34,[50,53,57,60]],[45,[52,55,60,64]]];
+ const bass=[[[0,0,.83],[5,0,.36],[8,7,.60],[13,12,.43]],[[0,0,.67],[4,7,.34],[7,0,.25],[10,12,.70],[15,7,.18]],[[0,0,.83],[6,12,.36],[9,7,.43],[12,0,.74]],[[0,0,.73],[5,7,.30],[8,0,.62],[12,10,.36],[15,12,.17]]];
+ const hook=[[[0,74,.75],[5,77,.45],[8,76,.72],[13,69,.45]],[[2,72,.55],[7,74,.33],[10,77,.90]],[[0,79,.65],[5,77,.38],[8,74,.92],[14,72,.30]],[[0,76,.70],[6,74,.38],[10,72,.55],[14,69,.30]]];
+ let start=0;for(const [section,len] of form){parts.push({section,start:start+1,bars:len});start+=len;}
+ for(let b=0;b<88;b++){
+ const intro=b<8,brk=b>=20&&b<28||b>=48&&b<56,build=b>=56&&b<64,peak=b>=64&&b<80,out=b>=80,full=b>=8&&b<20||b>=28&&b<48||peak,p=b%4;
+ const pause=[27,55,63].includes(b),limit=pause?12:16,events=[];if(pause)pauses.push(b);
+ const add=(st,n,d,v,voice,extra={})=>{if(st<0||st>=limit||d<=0||v<=0)return;events.push({beat:st/4,note:n,dur:Math.min(d,(limit-st)/4),velocity:v,voice,...extra});};
+ const put=(st,voice,expectedKey,isAccent=false,isGhost=false)=>{if(st<limit)chart.push({bar:b+1,step:st,voice,expectedKey,isAccent,isGhost});};
+ const h=(peak?[0,1,2,3]:b>=48&&b<56?[4,1,5,0]:build?[2,4,3,5]:[0,1,2,3])[p],[root,tones]=harmony[h];
+ const ks=full?(p%2?[0,7,12]:[0,10]):intro?(b<4?[]:[0]):build?(b<60?[0]:[0,10]):out?(b<84?[0,10]:[]):[];
+ for(const st of ks)add(st,0,.38,peak?.95:full?.84:.63,'crimeKick');
+ if(ks.length){add(8,0,.26,full?.78:.47,'crimeDubRim');for(const st of [2,6,10,14])add(st,0,.17,full?.34:.24,'crimeHat',{open:st===14,pan:.35,swing:.12});if(full)for(const st of [3,7,11,15])add(st,0,.07,.16,'crimeHat',{pan:-.40,swing:.18});}
+ if(full||intro&&b>=4||build&&b>=60||out&&b<84)for(const [i,[st,n,d]] of bass[p].entries())add(st,root+n,d,i===0?.9:.72,'crimeDubBass',{cutoff:peak?1.35:.8+.28*Math.sin(b*.53),wobble:1+(b%4)*.5});
+ if(!out||b<86)for(const [i,st] of (brk?[6,14]:[2,6,10,14]).entries()){if(intro&&b<4&&i%2)continue;for(const [j,n] of tones.entries())add(st,n,.15,peak?.45:full?.36:.24,'crimeDubSkank',{pan:(j-1.5)*.23,swing:.13,cutoff:peak?1.2:.8});}
+ if(!out||b<87)for(const [i,n] of tones.entries())add(0,n,3.6,peak?.37:brk?.45:.24,'crimeHouseChoir',{pan:(i-1.5)*.32});
+ if(b>=4&&b<20||b>=28&&b<48||b>=52&&b<80||out&&b<85)for(const [i,[st,n,d]] of hook[p].entries()){if((intro||brk||build&&b<60)&&i%2)continue;add(st,n,d,peak?.79:full?.60:.43,'crimeDubFlute',{cutoff:peak?1.25:.8,pan:-.18,swing:st%2?.1:0});if(peak&&b>=72)add(st,n+12,d,.25,'crimeDubFlute',{cutoff:.9,pan:.36});}
+ if(full&&b>=12||brk||build&&b>=60)for(const [i,st] of [1,7,13].entries())add(st,tones[(i+p)%4]+24,.12,peak?.42:.28,'crimeHousePluck',{cutoff:.8+.25*Math.sin(b*.3),pan:i%2?.62:-.57});
+ if(build||[7,19,26,27,39,47,54,55,79].includes(b)){add(0,root,3.55,.22+(b%8)*.035,'crimeSweep',{cutoff:.5+(b%8)*.12});if(build&&b>=60)for(let st=8;st<limit;st+=b===63?1:2)add(st,0,.09,.20+(b%4)*.05,'crimeDubRim');}
+ if(!pause){if(ks.length){for(const st of ks)put(st,kick,K,st===0);put(8,snare,F,true);if(full||build&&b>=60)for(const st of [2,6,10,14])put(st,hat,J,false,st===14);}else if(brk&&b%4===2)put(0,kick,K,true);}
+ const intensity=peak?1.02:full?.87:brk?.37:build?.44+(b-56)*.075:out?Math.max(.10,.72-(b-80)*.085):.30+b*.055;
+ bars.push(events.sort((a,b)=>a.beat-b.beat));mix.push({section:parts.find(x=>b+1>=x.start&&b+1<x.start+x.bars).section,chord:['Dm(add9)','Fadd9','Gm7','Cadd9','Bbmaj9','Am7'][h],intensity,phrase:[intensity*.94,pause?.08:intensity],wide:peak?1:brk?.89:.68,delay:brk?.45:peak?.34:.27});
+ }
+ const score={name,title:name,bpm,key:'D minor / D Dorian colors',genre:'Psybient dub',bars,mix,pauses,parts,index,chart:chart.sort((a,b)=>a.bar-b.bar||a.step-b.step||a.expectedKey.localeCompare(b.expectedKey))};score.kickSteps=bars.map((_,i)=>score.chart.filter(n=>n.bar===i+1&&n.voice===kick).map(n=>n.step));score.steps=bars.map(events=>Array.from({length:16},(_,step)=>events.filter(e=>Math.floor(e.beat*4)===step)));return score;
+})();
+
+const newDanceScores=[pumpkinAcidScore,cardiganScore,evidenceScore,staplerScore,fugitiveScore,hatAccompliceScore,mushroomScore];
 SONGBOOK.push(...newDanceScores.map(score=>({name:score.name,bpm:score.bpm})));
 
 const levels=SONGBOOK.map((song,i)=>{
@@ -2436,6 +2467,15 @@ function buildCrimeAudio(ctx,score){
    layer='lead';const f=hz(e.note),lp=filter('lowpass',1900,.95),cut=bound((e.cutoff||1)*2400,800,3800);lp.frequency.setValueAtTime(cut*.45,t);lp.frequency.exponentialRampToValueAtTime(cut,t+Math.min(d*.4,.045));lp.frequency.exponentialRampToValueAtTime(cut*.6,t+d);for(const det of [-6,5]){const o=osc('sawtooth',f,det);if(e.scoop){o.frequency.setValueAtTime(f*2**(-e.scoop/12),t);o.frequency.exponentialRampToValueAtTime(f,t+.025)}blend(o,.34,lp)}blend(osc('triangle',f),.36,lp);lp.connect(amp);peak=.21*v;attack=.012;decay=.07;sustain=.63;release=.07;
   }else if(kind==='crimeSwingBrush'){
    layer='percussion';noise().connect(filter('bandpass',3300,.9)).connect(amp);blend(osc('triangle',174),.09,amp);peak=.14*v;attack=.004;decay=.035;sustain=.10;release=.045;
+
+  }else if(kind==='crimeDubBass'){
+   layer='bass';const f=hz(e.note),lp=filter('lowpass',500,2.1),cut=bound((e.cutoff||1)*740,250,1400),lfo=osc('sine',Math.max(.3,(e.wobble||1)/beatSec)),depth=ctx.createGain();all.push(depth);depth.gain.value=cut*.32;lfo.connect(depth).connect(lp.frequency);lp.frequency.setValueAtTime(cut*.7,t);lp.frequency.exponentialRampToValueAtTime(cut,t+Math.min(d*.4,.08));lp.frequency.exponentialRampToValueAtTime(cut*.65,t+d);blend(osc('sine',f),.68,amp);blend(osc('sawtooth',f*2),.28,lp);blend(osc('triangle',f),.28,lp);lp.connect(amp);peak=.30*v;attack=.018;decay=.10;sustain=.75;release=.08;
+  }else if(kind==='crimeDubSkank'){
+   layer='response';const f=hz(e.note),lp=filter('lowpass',1700,1.1),cut=bound((e.cutoff||1)*2700,600,3500);lp.frequency.setValueAtTime(cut,t);lp.frequency.exponentialRampToValueAtTime(cut*.32,t+Math.min(.10,d));blend(osc('square',f),.26,lp);blend(osc('triangle',f*2),.47,lp);blend(osc('sine',f*3),.13,lp);lp.connect(amp);peak=.15*v;attack=.004;decay=.045;sustain=.18;release=.05;
+  }else if(kind==='crimeDubFlute'){
+   layer='lead';const f=hz(e.note),lp=filter('lowpass',2300,.7),lfo=osc('sine',4.6),depth=ctx.createGain();all.push(depth);depth.gain.value=4.5;lfo.connect(depth);const a=osc('sine',f),b=osc('triangle',f,-4);depth.connect(a.detune);depth.connect(b.detune);blend(a,.66,lp);blend(b,.34,lp);blend(osc('sine',f*2.002),.09,lp);lp.connect(amp);peak=.22*v;attack=.045;decay=.12;sustain=.74;release=.20;
+  }else if(kind==='crimeDubRim'){
+   layer='percussion';const bp=filter('bandpass',1900,2.0);blend(noise(),.49,bp);blend(osc('triangle',320),.23,bp);blend(osc('sine',710),.22,bp);bp.connect(amp);peak=.22*v;attack=.002;decay=.035;sustain=.06;release=.05;
   }else if(kind==='crimeAcid'){
    layer='bass';const f=hz(e.note),lp=filter('lowpass',650,e.accent?7.0:5.2),drive=ctx.createGain(),shape=ctx.createWaveShaper(),trim=ctx.createGain();all.push(drive,shape,trim);drive.gain.value=2.7;shape.curve=sat;trim.gain.value=.57;
    const cut=bound((e.cutoff||1)*(e.accent?2800:1650),320,4500);
