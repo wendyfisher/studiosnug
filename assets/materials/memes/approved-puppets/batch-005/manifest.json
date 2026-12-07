@@ -1,0 +1,54 @@
+{
+  "batch": "005",
+  "approved": "2026-12-07",
+  "assets": [
+    {
+      "id": "puppet-022",
+      "name": "Puppet #022 · Fitted sheet catastrophe",
+      "mood": "embarrassed",
+      "src": "/assets/materials/memes/approved-puppets/batch-005/022-fitted-sheet-monster.png",
+      "description": "A scraggly patched puppet tangled in a sage-green fitted sheet on a real bed",
+      "pack": "laundry",
+      "emotion": "anxious",
+      "width": 1122,
+      "height": 1402,
+      "git_blob_sha": "bc134f714bdb51470e879cbce8f367d07ffa7d1c"
+    },
+    {
+      "id": "puppet-023",
+      "name": "Puppet #023 · DMV purgatory",
+      "mood": "embarrassed",
+      "src": "/assets/materials/memes/approved-puppets/batch-005/023-dmv-monster.png",
+      "description": "A frazzled blond puppet clutches a queue ticket in a DMV waiting room",
+      "pack": "dmv",
+      "emotion": "exhausted",
+      "width": 1122,
+      "height": 1402,
+      "git_blob_sha": "12bb2ed5575486af3f3a81fbdb18f2df80f832ad"
+    },
+    {
+      "id": "puppet-024",
+      "name": "Puppet #024 · Fries guardian",
+      "mood": "sinister",
+      "src": "/assets/materials/memes/approved-puppets/batch-005/024-fries-guardian.png",
+      "description": "A shifty horned puppet guards a carton of fries in a parked car",
+      "pack": "fries",
+      "emotion": "suspicious",
+      "width": 1122,
+      "height": 1402,
+      "git_blob_sha": "7b055caa7de2f829382d661c12c5ea2c56899938"
+    },
+    {
+      "id": "puppet-025",
+      "name": "Puppet #025 · Cereal aisle indecision",
+      "mood": "dorky",
+      "src": "/assets/materials/memes/approved-puppets/batch-005/025-cereal-aisle-monster.png",
+      "description": "An orange horned bespectacled puppet clutches a cereal box in a supermarket aisle",
+      "pack": "cereal",
+      "emotion": "confused",
+      "width": 1122,
+      "height": 1402,
+      "git_blob_sha": "afed15f84c79f6446f61de4e6106f7e87515c479"
+    }
+  ]
+}
