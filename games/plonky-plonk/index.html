@@ -1357,7 +1357,39 @@ const ascendScore=(()=>{
  const score={name,title:name,bpm,key:'F-sharp minor → A major',genre:'Melodic progressive trance',bars,mix,pauses,parts,index,chart:chart.sort((a,b)=>a.bar-b.bar||a.step-b.step||a.expectedKey.localeCompare(b.expectedKey))};score.kickSteps=bars.map((_,i)=>score.chart.filter(n=>n.bar===i+1&&n.voice===kick).map(n=>n.step));score.steps=bars.map(events=>Array.from({length:16},(_,step)=>events.filter(e=>Math.floor(e.beat*4)===step)));return score;
 })();
 
-const newDanceScores=[pumpkinAcidScore,cardiganScore,evidenceScore,staplerScore,fugitiveScore,hatAccompliceScore,mushroomScore,rabbitDiscoScore,cardboardScore,ascendScore];
+
+/* Song 26 — These Trousers Are Not a Legal Defense. Original psychedelic funk, 112 BPM. */
+const trousersScore=(()=>{
+ const name='These Trousers Are Not a Legal Defense',bpm=112,index=25,bars=[],mix=[],chart=[],pauses=[],parts=[];
+ const form=[['A Questionable Pair of Trousers',8],['The Pocket Is Groovy',16],['Breakdown: Fabric of Reality',8],['Drop I: Unlicensed Funk',16],['The Cosmic Trouser Solo',16],['Breakdown: Where Did the Buttons Go?',8],['The Seam Begins to Glow',8],['CLIMAX: Maximum Trouser Velocity',16],['Back to the Laundry Basket',8]];
+ const roots=[40,45,43,47,36,42],tones=[[52,55,59,62],[55,59,61,64],[55,59,62,66],[51,54,57,63],[52,55,59,64],[52,57,60,64]];
+ const bass=[[[0,0,.43],[3,12,.20],[5,7,.29],[8,0,.34],[11,3,.23],[14,7,.32]],[[0,0,.38],[3,7,.22],[6,12,.28],[9,0,.39],[12,10,.26],[15,11,.18]],[[0,0,.38],[2,12,.18],[5,7,.35],[8,0,.43],[11,7,.21],[14,12,.27]],[[0,0,.4],[3,7,.19],[6,12,.28],[9,0,.39],[12,3,.22],[15,7,.18]]];
+ const hook=[[[0,67,.40],[3,69,.21],[6,71,.42],[9,74,.45],[12,71,.40],[15,67,.17]],[[0,69,.55],[5,67,.32],[8,64,.69],[14,66,.29]],[[0,67,.40],[3,69,.21],[6,71,.42],[9,76,.45],[12,74,.40],[15,71,.17]],[[0,69,.44],[4,66,.44],[8,64,.75],[14,62,.3]]];
+ const solo=[[[0,76,.41],[2,79,.20],[5,81,.36],[7,82,.2],[8,81,.46],[11,79,.2],[14,76,.32]],[[0,74,.65],[5,76,.30],[8,79,.42],[11,81,.2],[14,83,.34]],[[0,83,.44],[3,81,.21],[6,79,.35],[8,76,.46],[12,74,.37]],[[0,71,.66],[5,74,.3],[8,76,.79],[14,67,.25]]];
+ let start=0;for(const [section,len] of form){parts.push({section,start:start+1,bars:len});start+=len;}
+ for(let b=0;b<104;b++){
+ const intro=b<8,brk=b>=24&&b<32||b>=64&&b<72,build=b>=72&&b<80,peak=b>=80&&b<96,out=b>=96,full=b>=8&&b<24||b>=32&&b<64||peak,p=b%4;
+ const pause=[31,71,79].includes(b),limit=pause?12:16,events=[];if(pause)pauses.push(b);
+ const add=(st,n,d,v,voice,extra={})=>{if(st<0||st>=limit||d<=0||v<=0)return;events.push({beat:st/4,note:n,dur:Math.min(d,(limit-st)/4),velocity:v,voice,...extra});};
+ const put=(st,voice,expectedKey,isAccent=false,isGhost=false)=>{if(st<limit)chart.push({bar:b+1,step:st,voice,expectedKey,isAccent,isGhost});};
+ const h=(peak?[0,2,1,3]:b>=64&&b<72?[4,2,5,3]:build?[4,1,2,3]:[0,1,0,3])[p],root=roots[h],ch=tones[h];
+ const ks=full?(p%2?[0,3,10,14]:[0,6,8,11]):intro?(b<2?[]:b<4?[0,8]:[0,6,10]):build?(b<76?[0,8]:[0,6,8,11]):out?(b<100?[0,8]:[]):[];
+ for(const st of ks)add(st,0,.33,peak?.95:full?.86:.66,'crimeKick');
+ if(ks.length){for(const st of [4,12])add(st,0,.23,peak?.86:full?.75:.51,'crimeLiquidSnare');for(const st of [2,6,10,14])add(st,0,.17,full?.43:.29,'crimeHat',{open:st===14,pan:.28,swing:.16});if(full||build&&b>=76)for(const st of [1,3,5,7,9,11,13,15])add(st,0,.055,st%4===3?.27:.13,'crimeHat',{pan:st%4===3?-.48:.36,swing:.21});if(full)for(const st of [7,15])add(st,0,.09,.23,'crimeLiquidSnare',{pan:-.15,swing:.19});}
+ if(full||intro&&b>=4||build&&b>=76||out&&b<100)for(const [i,[st,n,d]] of bass[p].entries())add(st,root+n-12,d,i===0?.96:.72,'crimeTrouserBass',{cutoff:peak?1.4:1.0+.24*Math.sin(b*.6),slide:i===5,swing:st%2?.16:0});
+ if(!out||b<102)for(const [i,st] of (brk?[2,10]:[2,5,7,10,14]).entries()){if(intro&&b<4&&i%2)continue;for(const [j,n] of ch.entries())add(st,n,.16,peak?.46:full?.36:.22,'crimeClav',{cutoff:peak?1.25:.78,pan:(j-1.5)*.25,swing:st%2?.17:0});}
+ if(brk||intro&&b<4||build||peak||out)ch.forEach((n,i)=>add(0,n,3.65,peak?.24:brk?.40:.20,'crimeHouseChoir',{pan:(i-1.5)*.30}));
+ if(b>=4&&b<24||b>=32&&b<64||b>=68&&b<96||out&&b<100){const phrase=b>=48&&b<64?solo[p]:hook[p];for(const [i,[st,n,d]] of phrase.entries()){if((b<8||brk||build&&b<76)&&i%2)continue;add(st,n,d,peak?.90:full?.75:.46,'crimeTrouserWah',{cutoff:peak?1.45:full?1.0:.72,wobble:b>=48&&b<64?2.8:1.7,wide:peak?1:.52,swing:st%2?.14:0});if(peak&&b>=88)add(st,n-12,d,.31,'crimeTrouserWah',{cutoff:1.1,wobble:1.5,wide:.7,pan:-.30});}}
+ if(full&&b>=16||build&&b>=76)for(const [i,st] of [3,7,13].entries())add(st,ch[(i+p)%4]+12,.19,peak?.42:.28,'crimeBrass',{cutoff:1.1,pan:i%2?.48:-.44,swing:.13});
+ if(build||[7,23,30,31,47,63,70,71,95].includes(b)){add(0,root,3.6,.26+(b%8)*.045,'crimeSweep',{cutoff:.6+(b%8)*.13});if(build&&b>=76)for(let st=8;st<limit;st+=b===79?1:2)add(st,0,.09,.24+(b%4)*.07,'crimeLiquidSnare');}
+ if(!pause){if(ks.length){for(const st of ks)put(st,kick,K,st===0);for(const st of [4,12])put(st,snare,F,true);if(full||build&&b>=76)for(const st of [2,6,10,14])put(st,hat,J,false,st===14);}else if(brk&&b%4===2)put(0,kick,K,true);}
+ const intensity=peak?1.04:full?.88:brk?.36:build?.44+(b-72)*.076:out?Math.max(.1,.73-(b-96)*.085):.31+b*.054;
+ bars.push(events.sort((a,b)=>a.beat-b.beat));mix.push({section:parts.find(x=>b+1>=x.start&&b+1<x.start+x.bars).section,chord:['Em7','A9','Gmaj7','B7','Cmaj7','F#m7b5'][h],intensity,phrase:[intensity*.94,pause?.08:intensity],wide:peak?1:brk?.80:.64,delay:brk?.35:peak?.18:.12});
+ }
+ const score={name,title:name,bpm,key:'E minor / blues',genre:'Psychedelic funk',bars,mix,pauses,parts,index,chart:chart.sort((a,b)=>a.bar-b.bar||a.step-b.step||a.expectedKey.localeCompare(b.expectedKey))};score.kickSteps=bars.map((_,i)=>score.chart.filter(n=>n.bar===i+1&&n.voice===kick).map(n=>n.step));score.steps=bars.map(events=>Array.from({length:16},(_,step)=>events.filter(e=>Math.floor(e.beat*4)===step)));return score;
+})();
+
+const newDanceScores=[pumpkinAcidScore,cardiganScore,evidenceScore,staplerScore,fugitiveScore,hatAccompliceScore,mushroomScore,rabbitDiscoScore,cardboardScore,ascendScore,trousersScore];
 SONGBOOK.push(...newDanceScores.map(score=>({name:score.name,bpm:score.bpm})));
 
 const levels=SONGBOOK.map((song,i)=>{
@@ -2586,6 +2618,11 @@ function buildCrimeAudio(ctx,score){
    layer='bass';const f=hz(e.note),lp=filter('lowpass',900,1.2),cut=bound((e.cutoff||1)*1500,400,2800);lp.frequency.setValueAtTime(cut,t);lp.frequency.exponentialRampToValueAtTime(cut*.25,t+Math.min(d,.12));blend(osc('sawtooth',f*2,-4),.43,lp);blend(osc('triangle',f*2,4),.25,lp);lp.connect(amp);blend(osc('sine',f),.66,amp);peak=.27*v;attack=.004;decay=.055;sustain=.51;release=.035;
   }else if(kind==='crimeAscendLead'){
    layer='lead';const f=hz(e.note),lp=filter('lowpass',2100,.78),cut=bound((e.cutoff||1)*3300,700,6500),w=e.wide||.5;lp.frequency.setValueAtTime(cut*.50,t);lp.frequency.exponentialRampToValueAtTime(cut,t+Math.min(.07,d*.5));lp.frequency.exponentialRampToValueAtTime(cut*.72,t+d);for(const [det,g] of [[-17,.12],[-9,.17],[0,.22],[9,.17],[17,.12]])blend(osc('sawtooth',f,det*w),g,lp);blend(osc('triangle',f),.32,lp);lp.connect(amp);peak=.20*v;attack=.022;decay=.09;sustain=.78;release=.18;
+
+  }else if(kind==='crimeTrouserBass'){
+   layer='bass';const f=hz(e.note),lp=filter('lowpass',900,2.2),cut=bound((e.cutoff||1)*1700,380,3200);lp.frequency.setValueAtTime(cut,t);lp.frequency.exponentialRampToValueAtTime(cut*.22,t+Math.min(.15,d));const a=osc('sawtooth',f*2,-4),b=osc('triangle',f*2,4);if(e.slide){a.frequency.exponentialRampToValueAtTime(f*2*1.05946,t+d);b.frequency.exponentialRampToValueAtTime(f*2*1.05946,t+d)}blend(a,.45,lp);blend(b,.32,lp);lp.connect(amp);blend(osc('sine',f),.66,amp);peak=.29*v;attack=.003;decay=.075;sustain=.46;release=.045;
+  }else if(kind==='crimeTrouserWah'){
+   layer='lead';const f=hz(e.note),w=e.wide||.5,cut=bound((e.cutoff||1)*2000,600,3900),bp=filter('bandpass',cut,2.3),lp=filter('lowpass',4100,.7),lfo=osc('sine',(e.wobble||1.7)/beatSec),depth=ctx.createGain(),drive=ctx.createGain(),shape=ctx.createWaveShaper(),trim=ctx.createGain();all.push(depth,drive,shape,trim);depth.gain.value=cut*.38;lfo.connect(depth).connect(bp.frequency);bp.frequency.setValueAtTime(cut*.65,t);bp.frequency.exponentialRampToValueAtTime(cut,t+Math.min(.045,d*.4));blend(osc('sawtooth',f,-9*w),.48,bp);blend(osc('square',f,7*w),.27,bp);blend(osc('triangle',f),.40,lp);bp.connect(lp);drive.gain.value=1.8;shape.curve=sat;trim.gain.value=.7;lp.connect(drive).connect(shape).connect(trim).connect(amp);peak=.25*v;attack=.009;decay=.075;sustain=.61;release=.095;
   }else if(kind==='crimeAcid'){
    layer='bass';const f=hz(e.note),lp=filter('lowpass',650,e.accent?7.0:5.2),drive=ctx.createGain(),shape=ctx.createWaveShaper(),trim=ctx.createGain();all.push(drive,shape,trim);drive.gain.value=2.7;shape.curve=sat;trim.gain.value=.57;
    const cut=bound((e.cutoff||1)*(e.accent?2800:1650),320,4500);
