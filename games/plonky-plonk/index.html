@@ -446,29 +446,29 @@ main > section.panel .wicked-mouth-apparatus{padding-inline:16px;margin-inline:-
 /* Approved module 13 — Pumpkin's Copper Party Transmitter, in the right boiler-room wing. */
 .pumpkin-party-station{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;margin:12px 0 0 auto;width:max-content;max-width:100%;z-index:5}
 .pumpkin-party-station .pumpkin-sprite-emblem{position:relative;isolation:isolate;width:68px;height:46px;overflow:visible}
-.pumpkin-party-station .pumpkin-sprite-emblem::before{content:"";position:absolute;inset:-20% -12%;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 50% 55%,#ffba6366 0%,#f08b3033 42%,transparent 73%);opacity:.7;animation:pumpkin-party-glow 4.8s ease-in-out infinite alternate}
-.pumpkin-party-station .pumpkin-sprite-emblem svg{filter:drop-shadow(0 0 5px #ffb45eaa) drop-shadow(0 0 10px #e68c4655);transition:filter 240ms ease,transform 240ms ease}
-main:has(#stop:not(:disabled)) .pumpkin-sprite-emblem svg{filter:drop-shadow(0 0 7px #ffd18dcc) drop-shadow(0 0 13px #ec943b77)}
+.pumpkin-party-station .pumpkin-sprite-emblem::before{content:"";position:absolute;inset:-80% -65%;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 50% 55%,#ffe2a4cc 0%,#ffaf5990 24%,#f08b304a 47%,transparent 72%);opacity:.85;animation:pumpkin-party-glow 4.8s ease-in-out infinite alternate}
+.pumpkin-party-station .pumpkin-sprite-emblem svg{filter:drop-shadow(0 0 4px #ffe3ad) drop-shadow(0 0 13px #ffbd62d9) drop-shadow(0 0 22px #f49a4770);transition:filter 240ms ease,transform 240ms ease}
+main:has(#stop:not(:disabled)) .pumpkin-sprite-emblem svg{filter:drop-shadow(0 0 6px #fff0c8) drop-shadow(0 0 16px #ffd18df2) drop-shadow(0 0 28px #ff9f57a0)}
 .pumpkin-party-station:has(.pumpkin-transmitter:active) .pumpkin-sprite-emblem svg{transform:rotate(-6deg) scale(1.04)}
-@keyframes pumpkin-party-glow{from{opacity:.44}to{opacity:.95}}
+@keyframes pumpkin-party-glow{from{opacity:.75}to{opacity:1}}
 .pumpkin-party-station .pumpkin-transmitter{
  position:relative;min-height:44px;min-width:68px;isolation:isolate;
- border:1px solid #543b30;border-radius:12px 10px 14px 11px;
+ border:1px solid #315a42;border-radius:12px 10px 14px 11px;
  background:
- radial-gradient(circle 2px at 5px 5px,#efd19d 40%,#755133 75%,transparent 100%) top left/10px 10px no-repeat,
- radial-gradient(circle 2px at 5px 5px,#efd19d 40%,#755133 75%,transparent 100%) top right/10px 10px no-repeat,
- radial-gradient(circle 2px at 5px 5px,#efd19d 40%,#755133 75%,transparent 100%) bottom left/10px 10px no-repeat,
- radial-gradient(circle 2px at 5px 5px,#efd19d 40%,#755133 75%,transparent 100%) bottom right/10px 10px no-repeat,
- linear-gradient(155deg,#ba9068,#956d4d 52%,#77513b);
- box-shadow:0 0 0 2px #30252d,0 3px 0 #3b2c2c,inset 0 2px 2px #f4d6a875;
+ radial-gradient(circle 2px at 5px 5px,#d8f9c9 40%,#648e70 75%,transparent 100%) top left/10px 10px no-repeat,
+ radial-gradient(circle 2px at 5px 5px,#d8f9c9 40%,#648e70 75%,transparent 100%) top right/10px 10px no-repeat,
+ radial-gradient(circle 2px at 5px 5px,#d8f9c9 40%,#648e70 75%,transparent 100%) bottom left/10px 10px no-repeat,
+ radial-gradient(circle 2px at 5px 5px,#d8f9c9 40%,#648e70 75%,transparent 100%) bottom right/10px 10px no-repeat,
+ linear-gradient(155deg,#a0d5a6,#619a80 52%,#3b6a50);
+ box-shadow:0 0 0 2px #233f30,0 3px 0 #254334,inset 0 2px 2px #d8f9c999,0 0 8px #c4e9b7e8,0 0 20px #91eab2a0,0 0 34px #91eab24a;
  padding:6px 6px 5px;line-height:1.1;
 }
 .pumpkin-party-station .transmitter-lamp{position:absolute;top:3px;right:9px;width:5px;height:5px;border-radius:50%;background:#a8f1b9;box-shadow:0 0 5px #9aefaa;pointer-events:none}
-.pumpkin-party-station .transmitter-cap{display:flex;gap:3px;align-items:center;justify-content:center;border-radius:8px 10px 9px 7px;padding:4px;background:linear-gradient(155deg,#f0d09e,#d1a16a 52%,#b18755);color:#39291f;font-weight:850;font-size:11px;white-space:nowrap;box-shadow:0 0 0 1px #5c402e,0 3px 0 #61452f,inset 0 2px 2px #fff0cc88;transition:transform 220ms cubic-bezier(.2,1.5,.4,1),box-shadow 160ms ease}
+.pumpkin-party-station .transmitter-cap{display:flex;gap:3px;align-items:center;justify-content:center;border-radius:8px 10px 9px 7px;padding:4px;background:radial-gradient(ellipse at 30% 12%,#efffdbbb,transparent 75%),linear-gradient(155deg,#d8f9c9,#a0d5a6 52%,#619a80);color:#203d30;font-weight:850;font-size:11px;white-space:nowrap;box-shadow:0 0 0 1px #315a42,0 3px 0 #315a42,inset 0 2px 2px #efffdbbb,0 0 8px #c4e9b7b0;transition:transform 220ms cubic-bezier(.2,1.5,.4,1),box-shadow 160ms ease}
 .pumpkin-party-station .transmitter-cap svg{width:13px;height:13px;flex:none}
 .pumpkin-party-station .pumpkin-transmitter:hover .transmitter-cap{filter:brightness(1.08)}
 .pumpkin-party-station .pumpkin-transmitter:active{transform:none}
-.pumpkin-party-station .pumpkin-transmitter:active .transmitter-cap{transform:translateY(2px) scale(.98,.9);box-shadow:0 0 0 1px #5c402e,inset 0 2px 4px #674c3777;transition-duration:65ms}
+.pumpkin-party-station .pumpkin-transmitter:active .transmitter-cap{transform:translateY(2px) scale(.98,.9);box-shadow:0 0 0 1px #315a42,inset 0 2px 4px #315a4277,0 0 12px #c4e9b7c0;transition-duration:65ms}
 .pumpkin-party-station .pumpkin-transmitter:focus-visible{outline:2px solid #baf3c9;outline-offset:4px}
 .pumpkin-party-station #plonkyShareStatus:empty{display:none}
 .pumpkin-party-station #plonkyShareStatus{position:absolute;right:0;top:100%;max-width:100%;font-size:11px;color:#f4e1c5;overflow-wrap:anywhere;background:#35293b;padding:3px 6px;border-radius:5px;z-index:6}
@@ -483,6 +483,9 @@ main:has(#stop:not(:disabled)) .pumpkin-sprite-emblem svg{filter:drop-shadow(0 0
 @media(prefers-reduced-motion:reduce){.pumpkin-party-station .pumpkin-sprite-emblem::before{animation:none;opacity:.7}.pumpkin-party-station .pumpkin-sprite-emblem svg,.pumpkin-party-station .transmitter-cap{transition:none}.pumpkin-party-station:has(.pumpkin-transmitter:active) .pumpkin-sprite-emblem svg,.pumpkin-party-station .pumpkin-transmitter:active .transmitter-cap{transform:none}}
 @media(forced-colors:active){.pumpkin-party-station .pumpkin-sprite-emblem::before,.pumpkin-party-station .transmitter-lamp{display:none}.pumpkin-party-station .pumpkin-sprite-emblem svg{filter:none!important}.pumpkin-party-station .pumpkin-transmitter,.pumpkin-party-station .transmitter-cap{background:ButtonFace;color:ButtonText;box-shadow:none;border:1px solid ButtonText}.pumpkin-party-station #plonkyShareStatus{background:Canvas;color:CanvasText}}
 
+.pumpkin-party-station .pumpkin-transmitter::before{content:"";position:absolute;inset:-65% -45%;z-index:-1;pointer-events:none;background:radial-gradient(ellipse,#d8f9c980 0%,#91eab255 35%,transparent 72%);animation:pumpkin-party-glow 4.8s ease-in-out infinite alternate;animation-delay:-2.4s}
+@media(prefers-reduced-motion:reduce){.pumpkin-party-station .pumpkin-transmitter::before{animation:none;opacity:.85}}
+@media(forced-colors:active){.pumpkin-party-station .pumpkin-transmitter::before{display:none}}
 /* Owner approved layout refinement — lowered, completely stationary percussion pads. */
 main > section.panel .keys{margin-top:27px}
 main > section.panel .keys .pad,main > section.panel .keys .pad .piston-cap{
