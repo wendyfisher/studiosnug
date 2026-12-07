@@ -185,7 +185,30 @@ const MEME_DICTIONARY = Object.freeze([
   "I was magnificent.",
   "I am entitled to compensation.",
   "I am going to lie down.",
-  "You may inform the others."
+  "You may inform the others.",
+  "I have no regrets.",
+  "I was left unsupervised.",
+  "I had access to the keys.",
+  "I am easily corrupted.",
+  "I have certain weaknesses.",
+  "I misunderstood nothing.",
+  "I may have overreacted.",
+  "I was curious.",
+  "I cannot be trusted.",
+  "I took liberties.",
+  "I made it worse.",
+  "I am very suggestible.",
+  "I was feeling ambitious.",
+  "I have concealed my involvement.",
+  "I may be implicated.",
+  "I did it for attention.",
+  "I was immensely pleased with myself.",
+  "I have become a nuisance.",
+  "I knew there would be repercussions.",
+  "I have an accomplice.",
+  "I underestimated the consequences.",
+  "I made several copies.",
+  "I would do it again."
 ]);
 function createCaptionRotation(dictionary=MEME_DICTIONARY,random=Math.random){
   let remaining=[],last;
