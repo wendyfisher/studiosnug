@@ -11,7 +11,7 @@ let state=123456789;const random=()=>((state=(Math.imul(state,1664525)+101390422
 const math=Object.create(Math);math.random=random;
 const context=vm.createContext({console,Math:math,document,localStorage,location:{search:''},URLSearchParams,Path2D:class{},window:{},navigator:{},performance:{now:()=>0},setTimeout:()=>0,clearTimeout(){}});
 const root='library/nazar/play/';
-for(const name of ['craft','art','graph-steps','curriculum','everyday','progression','discovery','game'])vm.runInContext(readFileSync(root+name+'.js','utf8'),context,{filename:name+'.js'});
+for(const name of ['craft','art','graph-steps','curriculum','everyday','progression','discovery','semantic-visuals','game'])vm.runInContext(readFileSync(root+name+'.js','utf8'),context,{filename:name+'.js'});
 const run=src=>vm.runInContext(src,context);
 const audit=run(`(()=>{
  const problems=[],seen=new Set(),reached=new Set();
@@ -49,3 +49,6 @@ console.log(JSON.stringify(audit,null,2));assert.deepEqual(Array.from(audit.prob
 const rewind=run(`(()=>{let before=displayedLevel();const known=Object.keys(data.discovery.known).length;const result=goBackFive();return {before,after:displayedLevel(),known,afterKnown:Object.keys(data.discovery.known).length,result}})()`);
 assert.equal(rewind.after,rewind.before-5);assert.equal(rewind.known,rewind.afterKnown);assert.ok(rewind.result);
 console.log('PASS: long-run discovery, occasional errors, spaced review, all prerequisite nodes, numeric extension, rewind, rendering smoke.');
+
+const semantic=run(`(()=>{const m=new ConceptVisualMapper();return {tiers:STUDIO_VISUAL_EXAMPLES.map(x=>m.map(x).tier),unknown:m.map('the apple fell').tier,urdu:m.map('Yeh laal seb hai.').prop,metaphors:Object.keys(STUDIO_METAPHORS).length,round:m.fromRound({icon:'🥣'}).prop,diagram:m.fromRound({study:'graph:test'})}})()`);
+assert.deepEqual(Array.from(semantic.tiers),[1,2,3,4]);assert.equal(semantic.unknown,0);assert.equal(semantic.urdu,'apple');assert.equal(semantic.metaphors,5);assert.equal(semantic.round,'bowl');assert.equal(semantic.diagram,null);console.log('PASS semantic mapper: four tiers, Urdu noun, unknown rejection, live round adapter');

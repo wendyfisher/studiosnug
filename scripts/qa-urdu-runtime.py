@@ -67,6 +67,19 @@ with sync_playwright() as p:
     assert page.evaluate("saveKey.startsWith('nazar-practice-v1:')")
     assert page.evaluate("JSON.parse(localStorage.getItem('nazar-practice-v1')).turn")>=1
     page.close()
+    lab=browser.new_page(viewport={"width":1000,"height":800})
+    lab.on("pageerror",lambda e:errors.append(str(e)))
+    lab.goto(URL.rstrip("/")+"/semantic-demo.html",wait_until="networkidle")
+    for tier in range(1,5):
+        expect(lab.locator("#caption")).to_contain_text("Tier "+str(tier))
+        assert lab.evaluate("document.querySelector('#canvas').getContext('2d').getImageData(600,255,1,1).data[3]===255")
+        if tier<4: lab.locator("#next").click()
+    lab.locator("#metaphors button").nth(1).click()
+    expect(lab.locator("#caption")).to_contain_text("Tier 4")
+    lab.locator("#bench").click()
+    expect(lab.locator("#benchmark")).to_contain_text("Cold p95")
+    print(lab.locator("#benchmark").inner_text())
+    lab.close()
     for width in [360,768]:
         mobile=browser.new_page(viewport={"width":width,"height":800})
         mobile.on("pageerror",lambda e:errors.append(str(e)))
