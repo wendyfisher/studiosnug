@@ -369,6 +369,22 @@ body.workbench-home{margin:0;min-height:100vh;background-color:#48182a;backgroun
 .workbench-home .featured-library-patch:focus-visible{outline:3px solid #ffe3a7;outline-offset:4px}
 @media(prefers-reduced-motion:reduce){.workbench-home .featured-library-patch.patch-loaded,.workbench-home .featured-library-patch.patch-loaded img{animation:none!important;transform:none;translate:none;scale:none}}
 @media(forced-colors:active){.workbench-home .featured-library-patch.patch-loaded{animation:none!important;filter:none!important;color:LinkText;border:1px solid LinkText}.workbench-home .featured-library-patch.patch-loaded img{display:none!important}.workbench-home .featured-library-patch.patch-loaded span{position:static;width:auto;height:auto;clip-path:none;margin:0;overflow:visible;white-space:normal}}
+
+/* Owner-approved portrait monster felt pockets: the exact photographed trays, reshaped without rotating faces. */
+.workbench-home .snug-featured-grid{max-width:920px;margin-inline:auto;gap:clamp(12px,3vw,32px)}
+.workbench-home .snug-featured-card.felt-tray{position:relative;box-sizing:border-box;isolation:isolate;width:100%;max-width:440px;justify-self:center;min-width:0;aspect-ratio:520/684;min-height:0;padding:clamp(65px,9vw,94px) clamp(42px,6vw,76px) clamp(46px,6vw,63px);gap:clamp(8px,1.2vw,14px);border:0;border-image:none;border-radius:0;background:transparent var(--felt-tray-art) center/100% 100% no-repeat;background-clip:border-box;filter:drop-shadow(1px 4px 4px #211a2090)}
+.felt-tray-plum{--felt-tray-art:url('/assets/materials/featured-trays/plum.webp?v=3b807bfe');}
+.felt-tray-moss{--felt-tray-art:url('/assets/materials/featured-trays/moss.webp?v=c06db1c5');}
+.workbench-home .felt-tray .snug-featured-art{flex:0 0 auto;aspect-ratio:2/1;min-height:0;border-radius:6px 4px 7px 5px}
+.workbench-home .felt-tray .snug-featured-copy{box-sizing:border-box;min-width:0;padding:10px;background:#e8d3af url('/assets/materials/functional-controls/recycled-monster-paper.svg?v=1') center/cover no-repeat;border-radius:4px 6px 3px 5px;box-shadow:1px 3px 4px #211a206b;gap:7px}
+.workbench-home .felt-tray .snug-featured-copy h3{font-size:clamp(1.05rem,2.1vw,1.3rem);line-height:1.2}
+.workbench-home .felt-tray .snug-featured-copy p{font-size:.95rem;line-height:1.4}
+.workbench-home .felt-tray .snug-featured-copy .snug-featured-kicker{font-size:.73rem}
+.workbench-home .felt-tray .snug-featured-play{flex-shrink:0}
+@media(max-width:800px) and (min-width:621px){.workbench-home .snug-featured-card.felt-tray{padding:60px 42px 47px}.workbench-home .felt-tray .snug-featured-art{aspect-ratio:2.25/1}}
+@media(max-width:620px){.workbench-home .snug-featured-grid{gap:24px}.workbench-home .snug-featured-card.felt-tray{width:100%;max-width:420px;padding:clamp(60px,17vw,87px) clamp(40px,12vw,68px) clamp(44px,12vw,58px);gap:9px}}
+@media(max-width:360px){.workbench-home .snug-featured-card.felt-tray{padding:58px 37px 45px}.workbench-home .felt-tray .snug-featured-copy{padding:8px}}
+@media(forced-colors:active){.workbench-home .snug-featured-card.felt-tray{aspect-ratio:auto;padding:12px;border:1px solid CanvasText;background:Canvas!important;filter:none}.workbench-home .felt-tray .snug-featured-copy{background:Canvas!important;box-shadow:none}}
 </style></head><body class="workbench-home"><a class="skip" href="#main">Skip to content</a><header class="snug-composition"><div class="scene-wrap"><nav aria-label="Main navigation" class="home-priority-nav"><a class="primary-game-nav" href="/games.html">Play games</a><a href="/" aria-current="page">Home</a><a href="/about.html">About</a><a href="/shop.html">Shop</a><a href="/support.html">Support</a></nav></div></header><main id="main" class="meme-home-main" data-meme-home>
 <section class="meme-machine" aria-labelledby="meme-machine-title">
 <div class="meme-machine-heading"><a class="meme-studio-mark" href="/about.html"><img src="/assets/materials/handmade-kit/wordmark-monster-wide.webp" width="1600" height="412" alt="Studio Snug" decoding="async"></a><p class="meme-eyebrow">An invention of dubious provenance</p><h1 id="meme-machine-title">Monster Meme Generator</h1><p>Make mischief. Send a beast to the group chat.</p><p class="machine-inventor">Assembled by Iggy. Inspected by absolutely nobody.</p></div>
@@ -392,11 +408,11 @@ body.workbench-home{margin:0;min-height:100vh;background-color:#48182a;backgroun
 <section class="snug-featured" id="featured-games" aria-labelledby="featured-games-title">
 <h2 id="featured-games-title" class="featured-library-heading"><a class="featured-library-patch" href="/games.html"><img src="/assets/materials/handmade-buttons/explore-library-teacup.webp?v=78279043" width="1958" height="803" alt="" decoding="async" onload="this.parentElement.classList.add('patch-loaded')" onerror="this.hidden=true;this.parentElement.classList.remove('patch-loaded')"><span>Explore our game library</span></a></h2>
 <div class="snug-featured-grid">
-<article class="snug-featured-card">
+<article class="snug-featured-card felt-tray felt-tray-plum">
 <div class="snug-featured-art snug-urdu-art" aria-hidden="true"><img src="/assets/materials/sherbert/amigurumi-siblings/strawberry-f.webp" alt="" loading="lazy" decoding="async"><img src="/assets/materials/sherbert/amigurumi-siblings/pistachio-j.webp" alt="" loading="lazy" decoding="async"></div>
 <div class="snug-featured-copy"><p class="snug-featured-kicker">Languages · Free to play</p><h3>Urdu Picture Matching Game</h3><p>Discover Urdu through pictures, listening and quick matching rounds. No prior Urdu required.</p><a class="snug-featured-play" href="/library/nazar/play/">Start learning<span class="snug-featured-sr"> Urdu</span></a></div>
 </article>
-<article class="snug-featured-card">
+<article class="snug-featured-card felt-tray felt-tray-moss">
 <div class="snug-featured-art snug-drum-art" aria-hidden="true"><div class="snug-music-material"></div><div class="snug-rhythm-strip"><span>Kick</span><span class="snug-beat"></span><span class="snug-beat rest"></span><span class="snug-beat"></span><span class="snug-beat rest"></span><span>Snare</span><span class="snug-beat rest"></span><span class="snug-beat"></span><span class="snug-beat rest"></span><span class="snug-beat"></span><span>Hi-hat</span><span class="snug-beat"></span><span class="snug-beat"></span><span class="snug-beat"></span><span class="snug-beat"></span></div></div>
 <div class="snug-featured-copy"><p class="snug-featured-kicker">Music · Free to play</p><h3>Plonky-Plonk Can't Snooze Because Drums</h3><p>Read rhythms, find the groove and play kick, snare and hi-hat along with original music.</p><a class="snug-featured-play" href="/games/plonky-plonk/">Play the drums<span class="snug-featured-sr"> in Plonky-Plonk</span></a></div>
 </article>
