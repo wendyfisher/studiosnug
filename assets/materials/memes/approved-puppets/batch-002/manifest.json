@@ -1,0 +1,83 @@
+{
+  "version": "approved-photo-batch-002",
+  "selection": "Seven owner-approved photographs from two shoots; only the newer blue-and-white teacup image retained. Batch 001 remains active.",
+  "assets": [
+    {
+      "id": "puppet-011",
+      "name": "Puppet #011 · Potato-stamping gargoyle",
+      "mood": "sinister",
+      "src": "/assets/materials/memes/approved-puppets/batch-002/011-potato-stamp.png",
+      "description": "A smirking burlap gargoyle stamps paperwork with a potato",
+      "pack": "potato",
+      "emotion": "sinister",
+      "git_blob_sha": "458127cd5b76127be0ede2b3b209f5d48628c37e",
+      "selection": "batch A #1"
+    },
+    {
+      "id": "puppet-012",
+      "name": "Puppet #012 · Double-colander gremlin",
+      "mood": "dorky",
+      "src": "/assets/materials/memes/approved-puppets/batch-002/012-double-colander.png",
+      "description": "A frayed patchwork gremlin raises its arms beneath two colander helmets",
+      "pack": "colander",
+      "emotion": "delighted",
+      "git_blob_sha": "ebb5315ce6d159aff3fb08b22d967721aae40488",
+      "selection": "batch A #5"
+    },
+    {
+      "id": "puppet-013",
+      "name": "Puppet #013 · Cardigan-dwelling ghoul",
+      "mood": "cozy",
+      "src": "/assets/materials/memes/approved-puppets/batch-002/013-cardigan-ghoul.png",
+      "description": "A long-necked shaggy ghoul slumps through a knitted cardigan",
+      "pack": "cardigan",
+      "emotion": "confused",
+      "git_blob_sha": "eb0198e8e83fa0ac953a6607de33ce8a68466bec",
+      "selection": "batch A #6"
+    },
+    {
+      "id": "puppet-014",
+      "name": "Puppet #014 · Potato tribunal gargoyle",
+      "mood": "sinister",
+      "src": "/assets/materials/memes/approved-puppets/batch-002/014-potato-tribunal.png",
+      "description": "A horned burlap gargoyle glares while stamping a document with a potato",
+      "pack": "potato",
+      "emotion": "sinister",
+      "git_blob_sha": "ac3738e7d84d2bc9aa0b35e00e048fc7baacc1cb",
+      "selection": "batch B #2"
+    },
+    {
+      "id": "puppet-015",
+      "name": "Puppet #015 · Teacup button-eyed sprite",
+      "mood": "dorky",
+      "src": "/assets/materials/memes/approved-puppets/batch-002/015-teacup-button-eyes.png",
+      "description": "A scraggly black sprite with crossed button eyes cries out inside a blue-and-white teacup",
+      "pack": "teacup",
+      "emotion": "anxious",
+      "git_blob_sha": "26c86125410e151ece6d06aeb3480e2f8c73e459",
+      "selection": "batch B #3, supersedes earlier teacup variants"
+    },
+    {
+      "id": "puppet-016",
+      "name": "Puppet #016 · Broken-biscuit moth",
+      "mood": "cozy",
+      "src": "/assets/materials/memes/approved-puppets/batch-002/016-broken-biscuit-moth.png",
+      "description": "A sorrowful fuzzy moth holds a broken biscuit beside a rain-streaked window",
+      "pack": "biscuit",
+      "emotion": "pathetic",
+      "git_blob_sha": "234d112d3e2ba8e7e096ecd05c2ab83b973191f5",
+      "selection": "batch B #4"
+    },
+    {
+      "id": "puppet-017",
+      "name": "Puppet #017 · Toaster outrage cyclops",
+      "mood": "unhinged",
+      "src": "/assets/materials/memes/approved-puppets/batch-002/017-toaster-outrage.png",
+      "description": "A wild pink cyclops raises its arms and snarls at a vintage toaster",
+      "pack": "toaster",
+      "emotion": "furious",
+      "git_blob_sha": "b34df80dc28d6bf6490c62a9c761f69e7de3a806",
+      "selection": "batch B #5"
+    }
+  ]
+}
