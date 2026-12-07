@@ -18,6 +18,7 @@ jobs:
       - name: Validate renderer and both entry points
         run: |
           node --check monster-memes/engine.js
+          node monster-memes/dictionary.test.cjs
           ! grep -Eiq 'think[- ]lump' monster-memes/engine.js
           ! grep -Fq '<textarea id="bottom"' index.html
           ! grep -Fq '<textarea id="bottom"' monster-memes/index.html

@@ -9,60 +9,68 @@ const pick=a=>a[Math.floor(Math.random()*a.length)];
 const $=id=>document.getElementById(id);
 const MOODS=["dorky","unhinged","sinister","embarrassed","cozy"];
 
-/* Studio Snug — seven-archetype caption engine, 2026-12-07. */
-const MonsterCaptionEngine = (function captionFactory(){
- const p={
- grand:['Existential','Geopolitical','Epistemological','Apocalyptic','Diplomatic','Metaphysical','Constitutional','Sovereign','Ontological','Forensic','Ecclesiastical','Macroeconomic','Catastrophic','Unauthorized','Institutional'],
- banal:['waffle','biscuit','teacup','sock','spatula','goose','button','potato','truffle','pantaloons','doily','muffin','pudding','cardigan','grabby-mitt'],
- events:['crisis','incident','inquiry','emergency','tribunal','conspiracy','collapse','audit','insurrection','dispute'],
- confession:['potato','bread','a clerical error','mostly stuffing','technically a sock','the problem','an unlicensed muffin'],
- formal:['Sovereign debt','Public order','Civil unrest','Moral panic','Due process','Existential dread'],
- comforts:['a ham sandwich','a warm biscuit','one damp sock','a tiny spoon','a soft blanket'],
- commands:['Hide the evidence','Unplug the router','Touch the doily','Secure the biscuit','Do not blink','Release the goose','Guard the truffle','Apologize to the cat','Close the door','Swallow your pride','Remain extremely small','Trust no cardigan'],
- urgentVerbs:['Hide','Release','Protect','Confiscate','Retrieve','Inspect','Unhand'],
- urgentEnds:['immediately','before dawn','without witnesses','or else','very quietly'],
- sensory:['Cold rain','Warm milk','Salt','Dust','Winter light','Soft ash','Moonlight','Last crumbs','Quiet thunder','Moth wings'],
- textures:['warm felt','old wool','wet velvet','cold glass','torn linen','a paper moon','a little sleeve','empty pockets','the windowsill'],
- poeticAdj:['Loneliest','Smallest','Last','Forgotten','Unclaimed','Unfinished','Tender'],
- poeticNouns:['button','biscuit','letter','mitten','lantern','thread','stitch'],
- denials:['There is no mistake','There was no second biscuit','You did not send that','This puppet is perfectly normal','Nothing happened before dawn','Nobody saw the spoon','There is no fourth mitten','We have never met','No truffle was confiscated'],
- bureauQualifiers:['Insufficient whimsy','Excessive sincerity','Unlicensed snuggling','Unauthorized crumbs','Questionable stuffing','Inadequate menace','Suspicious softness','Unacceptable kerfluffle'],
- kinetic:[['Smack',['spreadsheet','spatula','spindle']],['Blitz',['blanket','blintz','blouse']],['Bash',['biscuit','button','bureau']],['Crush',['croissant','crouton','crate']],['Clobber',['clock','clasp','clipboard']],['Squash',['squid','squeak','squash']],['Snatch',['snack','snail','snuffbox']],['Whack',['waffle','whisk','wheel']],['Pluck',['plum','plank','plushie']],['Stomp',['stamp','stool','stew']]],
- chaos:['Feral','Hostile','Rabid','Disgruntled','Unhinged','Vengeful','Rogue','Mutinous','Combustible','Riotous'],
- personas:['librarian','accountant','tailor','archivist','academic','notary','dentist','curator','choirmaster','tea sommelier','embroiderer','treasurer'],
- personaActions:['chooses chaos','demands tribute','declares mutiny','goes rogue','rejects civilization','seizes power']};
- const bureauStatus={'Audit':['pending','required','deferred'],'Permission':['revoked','denied','withheld'],'Application':['pending','denied','deferred'],'Inspection':['pending','required'],'Access':['revoked','denied','suspended'],'Appeal':['pending','denied'],'Compliance':['required'],'Revisions':['required'],'Snack privileges':['revoked','suspended'],'Biscuit allocation':['withheld','suspended']};
- const denialStatus={'Nothing':['requires further discussion','can be proven'],'No one':['was ever here','has been implicated'],'Nobody':['was ever here','has been implicated'],'This puppet':['requires further discussion','is under investigation'],'The biscuit':['was ever here','is under investigation'],'The goose':['has been implicated','is under investigation'],'The incident':['requires further discussion','can be proven']};
- const profiles={derpy:[42,10,5,12,8,13,10],sinister:[9,33,5,12,27,7,7],pathetic:[9,4,39,27,10,4,7],furious:[10,24,3,5,12,27,19],suspicious:[15,18,5,25,25,4,8],delighted:[35,10,8,5,5,25,12],exhausted:[15,5,30,23,20,2,5],confused:[37,8,13,24,8,5,5],anxious:[13,26,15,22,18,3,3],neutral:[22,15,13,13,13,12,12]};
- const aliases={derpy:/\b(derpy|goofy|silly|dopey|clumsy|dorky)\b/i,sinister:/\b(sinister|evil|menacing|malevolent|villainous|creepy|malicious)\b/i,pathetic:/\b(innocent|pathetic|sad|weepy|vulnerable|lonely|forlorn|pitiful|melancholy|embarrassed)\b/i,furious:/\b(furious|angry|feral|enraged|rage|irritated|unhinged)\b/i,suspicious:/\b(suspicious|skeptical|shifty|distrustful|paranoid|side.eye)\b/i,delighted:/\b(delighted|happy|joyful|gleeful|excited|ecstatic|mischievous)\b/i,exhausted:/\b(exhausted|tired|sleepy|weary|burnt.out|burned.out|cozy)\b/i,confused:/\b(confused|bewildered|perplexed|puzzled|baffled)\b/i,anxious:/\b(anxious|afraid|worried|panicked|panic|terrified|nervous|alarmed)\b/i};
- function profileFor(value){const s=String(value??'').replace(/([a-z])([A-Z])/g,'$1 $2').replace(/[_-]/g,' ');return Object.keys(aliases).find(k=>aliases[k].test(s))||'neutral'}
- function create(rng=Math.random,historySize=40){
- const recent=new Set(),pick=a=>a[Math.floor(rng()*a.length)];
- const weighted=w=>{let roll=rng()*w.reduce((s,n)=>s+n,0);for(let i=0;i<w.length;i++){roll-=w[i];if(roll<0)return i}return w.length-1};
- const generators=[
- ()=>pick([()=>`${pick(p.grand)} ${pick(p.banal)}`,()=>`${pick(p.grand)} ${pick(p.banal)} ${pick(p.events)}`,()=>`I am ${pick(p.confession)}`,()=>`${pick(p.formal)} and ${pick(p.comforts)}`])(),
- ()=>pick([()=>pick(p.commands),()=>`${pick(p.urgentVerbs)} the ${pick(p.banal)} ${pick(p.urgentEnds)}`])(),
- ()=>pick([()=>`${pick(p.sensory)} ${pick(['on','in','against'])} ${pick(p.textures)}`,()=>`The ${pick(p.poeticAdj).toLowerCase()} ${pick(p.poeticNouns)}`])(),
- ()=>pick([()=>pick(p.denials),()=>{const s=pick(Object.keys(denialStatus));return `${s} ${pick(denialStatus[s])}`}])(),
- ()=>pick([()=>{const s=pick(Object.keys(bureauStatus));return `${s} ${pick(bureauStatus[s])}`},()=>pick(p.bureauQualifiers),()=>`Denied: ${pick(p.bureauQualifiers).toLowerCase()}`])(),
- ()=>{const [v,o]=pick(p.kinetic);return `${v} the ${pick(o)}`},
- ()=>pick([()=>`${pick(p.chaos)} ${pick(p.personas)}`,()=>`${pick(p.personas)} ${pick(p.personaActions)}`])()];
- const format=raw=>{const t=raw.trim().replace(/\s+/g,' ').replace(/[.!?]+$/,'');return t.charAt(0).toUpperCase()+t.slice(1)+'.'};
- const keyFor=t=>t.toLowerCase().replace(/[^a-z0-9\s-]/g,'').replace(/\s+/g,' ').trim();
- const valid=t=>{const n=t.trim().split(/\s+/).length;return n>=2&&n<=6&&!/\b(?:me when|that feeling when|chronicles of|tale of|pov|think\x2dlump)\b/i.test(t)&&(t.match(/\b(?:of|the)\b/gi)||[]).length<=1};
- const remember=t=>{recent.add(keyFor(t));while(recent.size>historySize)recent.delete(recent.values().next().value);return t};
- function generate(monsterArchetype,emotion){const face=profileFor(emotion),monster=profileFor(monsterArchetype);const w=face==='neutral'?profiles[monster]:monster==='neutral'?profiles[face]:profiles[face].map((n,i)=>.85*n+.15*profiles[monster][i]);const style=weighted(w);
- for(let i=0;i<80;i++){const t=format(generators[style]());if(valid(t)&&!recent.has(keyFor(t)))return remember(t)}
- for(let i=0;i<150;i++){const t=format(generators[weighted(w)]());if(valid(t)&&!recent.has(keyFor(t)))return remember(t)}
- for(const raw of ['Biscuit jurisdiction','Unlicensed softness','Feral notary','The last mitten']){const t=format(raw);if(!recent.has(keyFor(t)))return remember(t)}
- return remember('Biscuit jurisdiction.')}
- return {generate,clearHistory:()=>recent.clear()}}
- return {create};
-})();
-const activeMonsterCaptions = MonsterCaptionEngine.create();
-function generateMemeCaption(monsterArchetype, emotion) { return activeMonsterCaptions.generate(monsterArchetype, emotion); }
-const PHOTO_EMOTIONS = {"puppet-001":"anxious","puppet-002":"pathetic","puppet-003":"exhausted","puppet-004":"sinister","puppet-005":"derpy","puppet-006":"anxious","puppet-007":"innocent","puppet-008":"sinister","puppet-009":"anxious","puppet-010":"derpy","puppet-011":"sinister","puppet-012":"delighted","puppet-013":"confused","puppet-014":"sinister","puppet-015":"anxious","puppet-016":"pathetic","puppet-017":"furious","puppet-018":"delighted","puppet-019":"derpy","puppet-020":"suspicious","puppet-021":"anxious","puppet-022":"anxious","puppet-023":"exhausted","puppet-024":"suspicious","puppet-025":"confused"};
-function captionForAsset(a){return generateMemeCaption(a.mood,PHOTO_EMOTIONS[a.id]||a.mood)}
+/* BEGIN MEME DICTIONARY — owner-approved captions only.
+ * Add new entries here only after Wendy approves the exact wording.
+ * Do not synthesize, normalize, or rewrite captions at runtime.
+ */
+const MEME_DICTIONARY = Object.freeze([
+  "We have never met.",
+  "Access revoked.",
+  "The incident requires further discussion.",
+  "Revisions required.",
+  "The loneliest biscuit.",
+  "Geopolitical potato.",
+  "Civil unrest.",
+  "No one was ever here.",
+  "Hide the evidence.",
+  "Unhand the spatula very quietly.",
+  "This is no mistake.",
+  "Appeal pending.",
+  "Nothing happened here.",
+  "I am bread.",
+  "Swallow your pride.",
+  "I shall go rogue.",
+  "I am a clerical error.",
+  "The loneliest muffin.",
+  "Unplug the router.",
+  "Close the door.",
+  "I did not send that.",
+  "Moral panic and a ham sandwich.",
+  "I am invisible.",
+  "Don't blink.",
+  "Toy confiscated.",
+  "Apologize to the cat.",
+  "Mutiny.",
+  "I am the problem.",
+  "This requires snuggles.",
+  "I choose chaos.",
+  "You unfinished mitten.",
+  "Goose inspector.",
+  "You have no proof.",
+  "Touch it."
+]);
+function createCaptionRotation(dictionary=MEME_DICTIONARY,random=Math.random){
+  let remaining=[],last;
+  return function nextCaption(){
+    if(!remaining.length){
+      remaining=dictionary.slice();
+      for(let i=remaining.length-1;i>0;i--){
+        const j=Math.floor(random()*(i+1));
+        [remaining[i],remaining[j]]=[remaining[j],remaining[i]];
+      }
+      // Avoid a repeat across the boundary between complete rotations.
+      if(remaining.length>1&&remaining[remaining.length-1]===last){
+        [remaining[0],remaining[remaining.length-1]]=[remaining[remaining.length-1],remaining[0]];
+      }
+    }
+    last=remaining.pop();
+    return last;
+  };
+}
+const nextDictionaryCaption=createCaptionRotation();
+function generateMemeCaption(){return nextDictionaryCaption()}
+function captionForAsset(){return generateMemeCaption()}
+/* END MEME DICTIONARY */
 const pool=m=>ASSETS.filter(a=>m==="all"||a.mood===m);
 const find=id=>ASSETS.find(a=>a.id===id)||ASSETS[0];
 const opt=(sel,a)=>{let o=document.createElement("option");o.value=a.id;o.textContent=a.name;sel.append(o)};
@@ -72,8 +80,7 @@ function status(t){$("status").textContent=t}
 const cache=new Map();
 function load(a){if(cache.has(a.src)){const old=cache.get(a.src);cache.delete(a.src);cache.set(a.src,old);return old}const p=new Promise((res,rej)=>{const im=new Image();im.onload=()=>res(im);im.onerror=()=>rej(Error("Could not load "+a.name));im.src=a.src});cache.set(a.src,p);while(cache.size>4)cache.delete(cache.keys().next().value);p.catch(()=>{if(cache.get(a.src)===p)cache.delete(a.src)});return p}
 
-// Scenario-first comedy. The visible prop and the caption share a semantic anchor.
-// Randomness is confined to visual details and compatible joke variants.
+// Legacy procedural scene definitions; all caption choices use the curated dictionary.
 const SCENES=[{"id":"biscuit","name":"The biscuit theft","mood":"embarrassed","prop":"biscuit","pose":"guilt"},{"id":"yarn","name":"Yarn acquisition incident","mood":"unhinged","prop":"yarn","pose":"ecstatic"},{"id":"tea","name":"The teacup tower","mood":"dorky","prop":"cups","pose":"wobble"},{"id":"paperclip","name":"A very small grudge","mood":"sinister","prop":"clip","pose":"scheme"},{"id":"blanket","name":"The blanket burrow","mood":"cozy","prop":"blanket","pose":"sleep"},{"id":"books","name":"The midnight footnote","mood":"unhinged","prop":"books","pose":"ecstatic"},{"id":"toast","name":"Toast emergency","mood":"embarrassed","prop":"toast","pose":"panic"},{"id":"hat","name":"The hat catastrophe","mood":"dorky","prop":"hat","pose":"wobble"},{"id":"cake","name":"Cake evidence","mood":"embarrassed","prop":"cake","pose":"guilt"},{"id":"lamp","name":"The lamplight vigil","mood":"cozy","prop":"lamp","pose":"sleep"},{"id":"jam","name":"The jam catastrophe","mood":"embarrassed","prop":"jam","pose":"guilt"},{"id":"sock","name":"The sock mystery","mood":"dorky","prop":"sock","pose":"wobble"}];
 const SCENE_PAIRS=[{"a":"blanket","b":"books"},{"a":"tea","b":"toast"},{"a":"blanket","b":"yarn"},{"a":"biscuit","b":"cake"},{"a":"lamp","b":"paperclip"},{"a":"sock","b":"hat"}];
 const sceneBy=id=>SCENES.find(s=>s.id===id)||SCENES[0];
@@ -349,10 +356,10 @@ function setSceneSelection(){ $("scenario").value=sceneA; }
 function proceduralRandom(all){const m=$("mood").value,fmt=$("format").value;if(all){identitySeed=seed32();variationSeed=seed32();variationB=seed32();
  if(fmt==="comparison"){const choices=pairCandidates(m);if(choices.length){currentPair=pick(choices);sceneA=currentPair.a;sceneB=currentPair.b}else{currentPair=null;const scenes=SCENES.filter(x=>m==="all"||x.mood===m);sceneA=pick(scenes).id;sceneB=pick(SCENES.filter(x=>x.id!==sceneA)).id}}
  else{const choices=SCENES.filter(x=>(m==="all"||x.mood===m)&&x.id!==sceneA);sceneA=pick(choices.length?choices:SCENES.filter(x=>m==="all"||x.mood===m)).id;currentPair=null}}
- setSceneSelection();applyCaption(generateMemeCaption(sceneBy(sceneA).mood,sceneBy(sceneA).pose==="panic"?"anxious":sceneBy(sceneA).pose==="guilt"?"pathetic":sceneBy(sceneA).pose==="sleep"?"exhausted":sceneBy(sceneA).pose==="scheme"?"sinister":sceneBy(sceneA).pose==="ecstatic"?"delighted":"derpy"));update()
+ setSceneSelection();applyCaption(generateMemeCaption());update()
 }
 function stillRandom(all){const m=$("mood").value;if(all){$("pose").value=different(m,$("pose").value).id;if($("format").value==="comparison")$("pose2").value=different("all",$("pose").value).id}
- const a=find($("pose").value);applyCaption(captionForAsset(a));update()
+ applyCaption(captionForAsset());update()
 }
 function proceduralAsset(id){const scene=sceneBy(id);return {id,name:scene.name,description:scene.name+"; a newly assembled wool puppet in the "+scene.pose+" pose",mood:scene.mood}}
 
@@ -397,5 +404,5 @@ $("share").onclick=()=>{const blob=readyBlob;if(!blob||busy)return;const file=ne
  try{imageCopy(blob).then(()=>status("Meme image copied. Paste it into your chat.")).catch(()=>{download(blob);status("Image clipboard unavailable; PNG download requested.")})}catch{download(blob)}};
 $("copyText").onclick=()=>{const msg=message();const fallback=()=>{const f=$("copyFallback");f.hidden=false;f.value=msg;f.focus();f.select();status("Select and copy the caption and link manually.")};try{if(!navigator.clipboard?.writeText){fallback();return}navigator.clipboard.writeText(msg).then(()=>status("Caption and link copied.")).catch(fallback)}catch{fallback()}};
 $("sourceMode").value="library";$("pose").value=ASSETS[0].id;$("pose2").value=ASSETS[1].id;$("scenario").value=sceneA;
-if(document.querySelector("[data-meme-home]")){applyCaption(captionForAsset(ASSETS[0]));update()}else stillRandom(true);
+if(document.querySelector("[data-meme-home]")){applyCaption(captionForAsset());update()}else stillRandom(true);
 })();

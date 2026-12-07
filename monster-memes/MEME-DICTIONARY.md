@@ -1,0 +1,17 @@
+# Studio Snug Meme Dictionary
+
+The canonical approved list is the `MEME_DICTIONARY` array in [engine.js](engine.js). Both the homepage and the full editor use it. The first 34 entries were approved by Wendy on December 7, 2026.
+
+## Editorial policy
+
+- Propose new captions in conversation. Add only the exact captions Wendy explicitly approves.
+- Preserve wording, capitalization, punctuation and deliberate fragments. Single-word captions are welcome.
+- Aim for dry, terse, strangely authoritative utterances; bureaucratic verdicts; unexplained denials; quiet imperatives; absurd self-identification; grand stakes paired with small mundane things; tender melancholy; and oddly specific insults or job titles.
+- Prefer implication over explanation. No generic reaction-meme lead-ins, forced lore, or random word assembly. Do not turn examples into automatic fill-in-the-blank templates.
+- The photograph and caption may create an unexpected juxtaposition; no requirement to describe the visible object.
+
+## Runtime
+
+A shuffled rotation draws every approved caption once per cycle and prevents a repeat at the cycle boundary. No procedural caption generation, external service, or fallback captions. Manual caption editing remains available to visitors without modifying the dictionary.
+
+Run `node --check monster-memes/engine.js` and `node monster-memes/dictionary.test.cjs` before release.
