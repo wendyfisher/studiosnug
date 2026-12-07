@@ -495,3 +495,14 @@ body::after{
  .tablet-screen .amigurumi-options .choice.good{border:3px solid Highlight}
  .tablet-screen .amigurumi-options .choice.bad{border:3px dashed CanvasText}
 }
+
+/* Confine motion to each letter's own art cell, even at maximum squash.
+   The live sentence remains in its own unobstructed grid cell. */
+.tablet-screen .amigurumi-options .sibling-art-window{
+ grid-area:puppet;display:grid;place-items:center;min-width:0;width:100%;
+ height:var(--puppet-height);overflow:hidden;pointer-events:none;
+}
+.tablet-screen .amigurumi-options .sibling-art-window .sibling-puppet{
+ width:100%;height:100%;max-width:100%;min-width:0;object-fit:contain;
+}
+@media(forced-colors:active){.tablet-screen .amigurumi-options .sibling-art-window{display:none}}
