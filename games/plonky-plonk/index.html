@@ -1326,7 +1326,38 @@ const cardboardScore=(()=>{
  const score={name,title:name,bpm,key:'E minor / blues',genre:'Big beat',bars,mix,pauses,parts,index,chart:chart.sort((a,b)=>a.bar-b.bar||a.step-b.step||a.expectedKey.localeCompare(b.expectedKey))};score.kickSteps=bars.map((_,i)=>score.chart.filter(n=>n.bar===i+1&&n.voice===kick).map(n=>n.step));score.steps=bars.map(events=>Array.from({length:16},(_,step)=>events.filter(e=>Math.floor(e.beat*4)===step)));return score;
 })();
 
-const newDanceScores=[pumpkinAcidScore,cardiganScore,evidenceScore,staplerScore,fugitiveScore,hatAccompliceScore,mushroomScore,rabbitDiscoScore,cardboardScore];
+
+/* Song 25 — Even the Tiny Monsters Ascend. Original melodic progressive trance, 134 BPM. */
+const ascendScore=(()=>{
+ const name='Even the Tiny Monsters Ascend',bpm=134,index=24,bars=[],mix=[],chart=[],pauses=[],parts=[];
+ const form=[['A Small Light in the Workshop',8],['The First Little Wings',16],['Breakdown: The World Goes Quiet',8],['Drop I: Lift Off',16],['A Sky Full of Scraps',16],['Breakdown: Everything Is Made of Stars',16],['The Last Thread of Gravity',8],['CLIMAX: Even the Tiny Monsters Ascend',24],['Home Among the Stars',8]];
+ const roots=[42,38,45,40,47,49],tones=[[54,57,61,68],[54,57,61,64],[57,61,64,71],[56,59,64,66],[57,62,66,69],[56,59,61,65]];
+ const melody=[[[0,73,.9],[4,76,.65],[7,78,.20],[8,81,1.18],[14,78,.38]],[[0,76,.88],[5,73,.65],[8,69,.90],[13,71,.55]],[[0,73,.65],[3,76,.22],[6,78,.40],[8,83,1.05],[13,81,.62]],[[0,80,.80],[4,76,.64],[8,73,1.15],[14,71,.35]]];
+ const answer=[[[2,85,.25],[6,83,.30],[11,81,.45]],[[2,81,.25],[7,78,.25],[12,76,.45]],[[2,85,.25],[7,88,.25],[12,85,.45]],[[2,83,.25],[7,80,.25],[12,76,.45]]];
+ let start=0;for(const [section,len] of form){parts.push({section,start:start+1,bars:len});start+=len;}
+ for(let b=0;b<120;b++){
+ const intro=b<8,brk=b>=24&&b<32||b>=64&&b<80,build=b>=80&&b<88,peak=b>=88&&b<112,out=b>=112,full=b>=8&&b<24||b>=32&&b<64||peak,p=b%4;
+ const pause=[31,79,87].includes(b),limit=pause?12:16,events=[];if(pause)pauses.push(b);
+ const add=(st,n,d,v,voice,extra={})=>{if(st<0||st>=limit||d<=0||v<=0)return;events.push({beat:st/4,note:n,dur:Math.min(d,(limit-st)/4),velocity:v,voice,...extra});};
+ const put=(st,voice,expectedKey,isAccent=false,isGhost=false)=>{if(st<limit)chart.push({bar:b+1,step:st,voice,expectedKey,isAccent,isGhost});};
+ const h=(peak?[2,3,0,1]:b>=64&&b<80?[1,2,4,0]:build?[4,1,3,5]:[0,1,2,3])[p],root=roots[h],ch=tones[h];
+ const ks=full?[0,4,8,12]:intro?(b<4?[]:[0,8]):build?(b<84?[0,8]:[0,4,8,12]):out?(b<116?[0,4,8,12]:b<118?[0,8]:[]):[];
+ for(const st of ks)add(st,0,.34,peak?.98:full?.89:.67,'crimeKick');
+ if(ks.length){for(const st of [4,12])add(st,0,.22,peak?.82:full?.72:.49,'crimeClap');for(const st of [2,6,10,14])add(st,0,.19,full?.46:.29,'crimeHat',{open:true,pan:.29});if(full||build&&b>=84)for(const st of [1,3,5,7,9,11,13,15])add(st,0,.052,st%4===3?.26:.15,'crimeHat',{pan:st%4===3?-.45:.36,swing:.03});}
+ if(full||intro&&b>=6||build&&b>=84||out&&b<116)for(let q=0;q<4;q++){for(const off of [1,2,3]){const st=q*4+off,n=root-12+(off===3&&q===3&&p===3?12:0);add(st,n,.20,off===2?.86:.64,'crimeAscendBass',{cutoff:peak?1.4:full?1.02:.70});}}
+ if(!out||b<119)for(const [i,n] of ch.entries()){add(0,n,3.72,peak?.42:brk?.56:.31,'crimeHouseChoir',{pan:(i-1.5)*.31});if(peak||brk&&b>=72)add(0,n+12,3.55,peak?.22:.18,'crimeHouseChoir',{pan:(1.5-i)*.26});}
+ if(!out||b<118){const grid=brk&&b<72?[0,6,12]:intro&&b<4?[2,6,10,14]:[0,2,4,6,8,10,12,14];for(const [i,st] of grid.entries())add(st,ch[(i+p)%4]+12+(i%4===3?12:0),.17,peak?.43:full?.35:.23,'crimeHousePluck',{cutoff:peak?1.45:build?.54+(b-80)*.12:.81,pan:i%2?.57:-.52});}
+ if(b>=8&&b<24||b>=28&&b<64||b>=68&&b<112||out&&b<118)for(const [i,[st,n,d]] of melody[p].entries()){if((b<16||brk&&b<72||build&&b<84)&&i%2)continue;add(st,n,d,peak?.91:full?.72:.53,'crimeAscendLead',{cutoff:peak?1.4:full?1.0:.65,wide:peak?1:.48});if(peak&&b>=100)add(st,n-12,d,.31,'crimeAscendLead',{cutoff:.95,wide:.75,pan:-.28});}
+ if(b>=40&&b<64||peak)for(const [i,[st,n,d]] of answer[p].entries())add(st,n,d,peak?.37:.24,'crimeHousePluck',{cutoff:peak?1.25:.87,pan:i%2?.60:-.53});
+ if(build||[7,23,30,31,47,63,78,79,111].includes(b)){add(0,root,3.65,.27+(b%8)*.05,'crimeSweep',{cutoff:.55+(b%8)*.15});if(build&&b>=84||b===31||b===79)for(let st=8;st<limit;st+=b===87?1:2)add(st,0,.08,.23+(b%4)*.08,'crimeClap');}
+ if(!pause){if(ks.length){[0,8].forEach(st=>put(st,kick,K,st===0));[4,12].forEach(st=>put(st,snare,F,true));if(full||build&&b>=84)[2,6,10,14].forEach(st=>put(st,hat,J,false,st===14));}else if(brk&&b%4===2)put(0,kick,K,true);}
+ const intensity=peak?1.04:full?.87:brk?.36:build?.43+(b-80)*.077:out?Math.max(.10,.73-(b-112)*.085):.31+b*.054;
+ bars.push(events.sort((a,b)=>a.beat-b.beat));mix.push({section:parts.find(x=>b+1>=x.start&&b+1<x.start+x.bars).section,chord:['F#m9','Dmaj9','Aadd9','Eadd9','Bm7','C#7'][h],intensity,phrase:[intensity*.94,pause?.08:intensity],wide:peak?1:brk?.88:.64,delay:brk?.40:peak?.19:.13});
+ }
+ const score={name,title:name,bpm,key:'F-sharp minor → A major',genre:'Melodic progressive trance',bars,mix,pauses,parts,index,chart:chart.sort((a,b)=>a.bar-b.bar||a.step-b.step||a.expectedKey.localeCompare(b.expectedKey))};score.kickSteps=bars.map((_,i)=>score.chart.filter(n=>n.bar===i+1&&n.voice===kick).map(n=>n.step));score.steps=bars.map(events=>Array.from({length:16},(_,step)=>events.filter(e=>Math.floor(e.beat*4)===step)));return score;
+})();
+
+const newDanceScores=[pumpkinAcidScore,cardiganScore,evidenceScore,staplerScore,fugitiveScore,hatAccompliceScore,mushroomScore,rabbitDiscoScore,cardboardScore,ascendScore];
 SONGBOOK.push(...newDanceScores.map(score=>({name:score.name,bpm:score.bpm})));
 
 const levels=SONGBOOK.map((song,i)=>{
@@ -2550,6 +2581,11 @@ function buildCrimeAudio(ctx,score){
    layer='percussion';const bp=filter('bandpass',2300,.85),body=osc('triangle',195),drive=ctx.createGain(),shape=ctx.createWaveShaper(),trim=ctx.createGain();all.push(drive,shape,trim);drive.gain.value=1.7;shape.curve=sat;trim.gain.value=.7;body.frequency.exponentialRampToValueAtTime(118,t+.045);blend(body,.25,drive);blend(noise(),.74,bp);bp.connect(drive).connect(shape).connect(trim).connect(amp);peak=.29*v;attack=.002;decay=.055;sustain=.1;release=.05;
   }else if(kind==='crimeCardboardRiff'){
    layer='lead';const f=hz(e.note),lp=filter('lowpass',1900,1.5),cut=bound((e.cutoff||1)*2450,500,4600),drive=ctx.createGain(),shape=ctx.createWaveShaper(),trim=ctx.createGain();all.push(drive,shape,trim);drive.gain.value=2.7;shape.curve=sat;trim.gain.value=.58;lp.frequency.setValueAtTime(cut*.64,t);lp.frequency.exponentialRampToValueAtTime(cut,t+Math.min(.024,d*.4));lp.frequency.exponentialRampToValueAtTime(cut*.4,t+d);const w=e.wide||.5;for(const [type,det,g] of [['sawtooth',-12*w,.45],['square',8*w,.30],['triangle',0,.25]]){const o=osc(type,f,det);if(e.slide)o.frequency.exponentialRampToValueAtTime(f*1.05946,t+d);blend(o,g,lp)}lp.connect(drive).connect(shape).connect(trim).connect(amp);peak=.24*v;attack=.004;decay=.07;sustain=.54;release=.06;
+
+  }else if(kind==='crimeAscendBass'){
+   layer='bass';const f=hz(e.note),lp=filter('lowpass',900,1.2),cut=bound((e.cutoff||1)*1500,400,2800);lp.frequency.setValueAtTime(cut,t);lp.frequency.exponentialRampToValueAtTime(cut*.25,t+Math.min(d,.12));blend(osc('sawtooth',f*2,-4),.43,lp);blend(osc('triangle',f*2,4),.25,lp);lp.connect(amp);blend(osc('sine',f),.66,amp);peak=.27*v;attack=.004;decay=.055;sustain=.51;release=.035;
+  }else if(kind==='crimeAscendLead'){
+   layer='lead';const f=hz(e.note),lp=filter('lowpass',2100,.78),cut=bound((e.cutoff||1)*3300,700,6500),w=e.wide||.5;lp.frequency.setValueAtTime(cut*.50,t);lp.frequency.exponentialRampToValueAtTime(cut,t+Math.min(.07,d*.5));lp.frequency.exponentialRampToValueAtTime(cut*.72,t+d);for(const [det,g] of [[-17,.12],[-9,.17],[0,.22],[9,.17],[17,.12]])blend(osc('sawtooth',f,det*w),g,lp);blend(osc('triangle',f),.32,lp);lp.connect(amp);peak=.20*v;attack=.022;decay=.09;sustain=.78;release=.18;
   }else if(kind==='crimeAcid'){
    layer='bass';const f=hz(e.note),lp=filter('lowpass',650,e.accent?7.0:5.2),drive=ctx.createGain(),shape=ctx.createWaveShaper(),trim=ctx.createGain();all.push(drive,shape,trim);drive.gain.value=2.7;shape.curve=sat;trim.gain.value=.57;
    const cut=bound((e.cutoff||1)*(e.accent?2800:1650),320,4500);
