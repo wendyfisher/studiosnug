@@ -396,10 +396,15 @@ body::after{
 .amigurumi-options[data-pressed=j]{--yarn-lean:7deg}
 .amigurumi-options[data-pressed] .sibling-thread{animation:sibling-yarn-wiggle 480ms ease-out both}
 @media(min-width:901px){
- .tablet-screen .picture-row{flex:1 1 0;min-height:90px;align-items:stretch}
- .tablet-screen .art{min-height:0;display:grid;align-items:center}
- .tablet-screen .art canvas,.tablet-screen .art canvas.diagram{height:100%;max-height:100%;min-height:0;object-fit:contain}
- .tablet-screen .level{align-self:center}
+ /* Let the host/progress panel determine the row's minimum height.
+    A definite canvas height avoids percentage-height grid overflow and
+    keeps the answer hit areas clear of the Words learned link. */
+ .tablet-screen .picture-row{flex:0 0 auto;min-height:0;align-items:center;grid-template-rows:auto}
+ .tablet-screen .art{min-height:0;display:block}
+ .tablet-screen .art canvas,.tablet-screen .art canvas.diagram{height:clamp(88px,11.4cqw,134px);width:100%;min-height:0;object-fit:contain}
+ .tablet-screen .level{align-self:center;min-height:0}
+ .tablet-screen .level #host{max-width:44px;margin-bottom:2px}
+ .tablet-screen .amigurumi-options{--puppet-height:clamp(52px,6.6cqw,78px)}
 }
 @media(max-width:900px){
  .tablet-screen .amigurumi-options{--puppet-height:clamp(72px,15vw,110px)}
