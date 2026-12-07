@@ -171,9 +171,10 @@ with sync_playwright() as p:
     assert music.evaluate("""() => {
         const p=document.querySelector('.rabbit-apparatus'),im=p.querySelector('.rabbit-art'),s=p.querySelector('#musicVolume');
         return im.complete && im.naturalWidth===1774 && im.naturalHeight===887 && p.dataset.music==='on'
-            && getComputedStyle(s,'::-webkit-slider-thumb').backgroundImage.includes('rabbit-amber-bead.webp')
+            && [...document.styleSheets].some(sheet=>{try{return [...sheet.cssRules].some(rule=>rule.cssText.includes('#musicVolume::-webkit-slider-thumb')&&rule.cssText.includes('rabbit-amber-bead.webp'))}catch{return false}})
             && getComputedStyle(s).pointerEvents==='auto' && getComputedStyle(im).pointerEvents==='none';
     }"""),"Rabbit artwork and live photographic bead must load"
+    assert music.evaluate("""async () => {const i=new Image();i.src="/assets/materials/sherbert/listening-apparatus/rabbit-amber-bead.webp";await i.decode();return i.naturalWidth===119 && i.naturalHeight===122}"""),"Amber bead must decode at native dimensions"
     music.locator("#musicVolume").focus()
     music.keyboard.press("End")
     assert music.evaluate("urduMusic.volume === 1")
