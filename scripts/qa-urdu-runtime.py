@@ -29,6 +29,10 @@ with sync_playwright() as p:
         const i=b.querySelector('.sibling-puppet'),t=b.querySelector('span[lang]'),a=i.getBoundingClientRect(),s=t.getBoundingClientRect(),p=b.getBoundingClientRect();
         return i.src.includes('dark-') && a.height>=100 && a.left>=p.left && a.right<=p.right && s.left>=p.left && s.right<=p.right && (a.right<=s.left || s.right<=a.left || a.bottom<=s.top) && getComputedStyle(b).backgroundImage.includes('oatmeal-felt.webp');
     })"""),"Large dark puppets and legible text must share paper without overlap"
+    assert page.evaluate("""() => {
+        const s=document.querySelector('.tablet-screen'),r=s.getBoundingClientRect(),p=document.querySelector('.amigurumi-options').getBoundingClientRect(),a=document.querySelector('.picture-row').getBoundingClientRect();
+        return p.top>=r.top && p.bottom<=r.bottom-2 && a.bottom<=p.top && s.scrollHeight<=s.clientHeight+2
+    }"""),"Entire large F/J assembly must fit above the lower case edge without scrolling"
     page.keyboard.press("f" if side==0 else "j")
     expect(page.locator(".choice").nth(side)).to_have_class("choice good sibling-pressed")
     expect(page.locator(".amigurumi-options")).to_have_attribute("data-pressed","f" if side==0 else "j")
