@@ -1138,7 +1138,38 @@ const evidenceScore=(()=>{
  const score={name,title:name,bpm,key:'A minor → C major',genre:'Progressive breaks',bars,mix,pauses,parts,index,chart:chart.sort((a,b)=>a.bar-b.bar||a.step-b.step||a.expectedKey.localeCompare(b.expectedKey))};score.kickSteps=bars.map((_,i)=>score.chart.filter(n=>n.bar===i+1&&n.voice===kick).map(n=>n.step));score.steps=bars.map(events=>Array.from({length:16},(_,step)=>events.filter(e=>Math.floor(e.beat*4)===step)));return score;
 })();
 
-const newDanceScores=[pumpkinAcidScore,cardiganScore,evidenceScore];
+
+/* Song 19 — Do Not Feed the Industrial Stapler. Original industrial dance, 128 BPM. */
+const staplerScore=(()=>{
+ const name='Do Not Feed the Industrial Stapler',bpm=128,index=18,bars=[],mix=[],chart=[],pauses=[],parts=[];
+ const form=[['Switch On',8],['The Stapler Has Demands',16],['Breakdown: Safety Inspection',8],['Drop I: Unlicensed Machinery',16],['The Biscuit Incident',8],['Breakdown: Emergency Stop',8],['Pressure Exceeds Recommendations',8],['CLIMAX: Industrial Stapler Ascendant',16],['Unplug Immediately',8]];
+ const harmony=[[38,[50,53,57,64]],[34,[46,53,57,60]],[43,[55,58,62,65]],[33,[45,52,55,61]]];
+ const bass=[[[0,0,.31],[3,0,.19],[6,12,.31],[8,0,.37],[11,3,.22],[14,1,.28]],[[0,0,.45],[4,7,.23],[7,0,.18],[9,12,.35],[12,0,.36],[15,7,.17]],[[0,0,.36],[3,12,.19],[6,7,.31],[8,0,.31],[11,3,.23],[14,7,.28]],[[0,0,.32],[3,7,.22],[6,12,.28],[9,0,.38],[12,7,.24],[15,11,.16]]];
+ const hook=[[[0,62,.42],[3,65,.20],[5,63,.42],[8,62,.67],[12,69,.43],[15,65,.19]],[[0,65,.62],[4,62,.43],[7,60,.20],[8,58,.82],[13,60,.42]],[[0,62,.42],[3,65,.20],[5,67,.42],[8,70,.67],[12,69,.43],[15,67,.19]],[[0,64,.45],[4,61,.45],[8,57,.65],[12,61,.55],[15,62,.18]]];
+ let start=0;for(const [section,len] of form){parts.push({section,start:start+1,bars:len});start+=len;}
+ for(let b=0;b<96;b++){
+ const intro=b<8,brk=b>=24&&b<32||b>=56&&b<64,build=b>=64&&b<72,peak=b>=72&&b<88,out=b>=88,full=b>=8&&b<24||b>=32&&b<56||peak,p=b%4;
+ const pause=[31,63,71].includes(b),limit=pause?12:16,events=[];if(pause)pauses.push(b);
+ const add=(st,n,d,v,voice,extra={})=>{if(st<0||st>=limit||d<=0||v<=0)return;events.push({beat:st/4,note:n,dur:Math.min(d,(limit-st)/4),velocity:v,voice,...extra});};
+ const put=(st,voice,expectedKey,isAccent=false,isGhost=false)=>{if(st<limit)chart.push({bar:b+1,step:st,voice,expectedKey,isAccent,isGhost});};
+ const h=(peak?[0,2,1,3]:[0,1,2,3])[p],[root,tones]=harmony[h];
+ const ks=full?[0,4,8,12]:intro?(b<2?[]:b<4?[0,8]:[0,4,8,12]):build?(b<68?[0,8]:[0,4,8,12]):out?(b<92?[0,4,8,12]:b<94?[0,8]:[]):[];
+ for(const st of ks)add(st,0,.36,peak?1:full?.92:.72,'crimeKick');
+ if(ks.length){for(const st of [4,12])add(st,0,.24,full?.80:.54,'crimeClap');for(const st of [2,6,10,14])add(st,0,.15,full?.45:.28,'crimeHat',{open:true,pan:.3});if(full||build&&b>=68)for(const st of [1,3,5,7,9,11,13,15])add(st,0,.052,st%4===3?.28:.15,'crimeHat',{pan:st%4===3?-.42:.42,swing:.08});}
+ if(full||intro&&b>=4||build&&b>=66||out&&b<92){for(const [i,[st,n,d]] of bass[p].entries()){add(st,root+n,d,i%3===0?.94:.71,'crimeBass',{acid:true,cutoff:peak?1.7:full?1.04+.38*Math.sin(b*.53):.66,slide:i===5?.045:0,scoop:i===2?.85:0,duck:ks.includes(st),swing:st%2?.06:0});if(i===0||i===3)add(st,root+n-12,d,.34,'crimeHouseSub');}}
+ if(!out||b<94){const metalGrid=brk?[3,10]:intro&&b<4?[0,6,11]:[1,3,7,10,15];for(const [i,st] of metalGrid.entries()){add(st,root+24+(i%3)*5,.17,peak?.78:full?.60:.43,'crimeMetal',{pan:i%2?.65:-.55,swing:st%2?.06:0});if(peak&&i%2===0)add(st,root+36,.11,.39,'crimeMetal',{pan:i%2?-.65:.55});}}
+ if(b>=8&&b<24||b>=32&&b<56||b>=60&&b<88||out&&b<92){for(const [i,[st,n,d]] of hook[p].entries()){if((b<16||brk||build&&b<68)&&i%2)continue;add(st,n,d,peak?.91:full?.76:.47,'crimeStaplerLead',{cutoff:peak?1.55:full?1.10:.73,wide:peak?1:.55,pan:0});if(peak&&b>=80)add(st,n+12,d,.33,'crimeStaplerLead',{cutoff:1.23,wide:.8,pan:.33});}}
+ if(full&&b>=16||build&&b>=68){for(const [i,st] of [2,5,9,13].entries())add(st,root+24+[0,7,1,12][(i+p)%4],.18,peak?.51:.36,'crimeAcid',{accent:i%2===0,slide:i===3,cutoff:peak?1.3:.78,pan:i%2?.42:-.42});}
+ if(brk||build||peak||intro&&b<4||out){tones.forEach((n,i)=>add(0,n,3.65,peak?.27:brk?.42:.25,'crimeHouseChoir',{pan:(i-1.5)*.28}));}
+ if(build||[7,23,30,31,47,55,62,63,87].includes(b)){add(0,root,3.6,.34+(b%8)*.05,'crimeSweep',{cutoff:.65+(b%8)*.16});if(b%8>=5)for(let st=8;st<limit;st+=b%8===7?1:2)add(st,0,.08,.25+(b%8)*.05,'crimeClap');}
+ if(!pause){if(ks.length){[0,8].forEach(st=>put(st,kick,K,st===0));[4,12].forEach(st=>put(st,snare,F,true));if(full||build&&b>=68)[2,6,10,14].forEach(st=>put(st,hat,J,false,st===14));}else if(brk&&b%4===2)put(0,kick,K,true);}
+ const intensity=peak?1.06:full?.91:brk?.34:build?.46+(b-64)*.075:out?Math.max(.12,.75-(b-88)*.085):.37+b*.06;
+ bars.push(events.sort((a,b)=>a.beat-b.beat));mix.push({section:parts.find(x=>b+1>=x.start&&b+1<x.start+x.bars).section,chord:['Dm(add9)','Bbmaj9','Gm7','A7'][h],intensity,phrase:[intensity*.94,pause?.08:intensity],wide:peak?1:brk?.8:.6,delay:brk?.34:peak?.16:.10});
+ }
+ const score={name,title:name,bpm,key:'D minor',genre:'Industrial dance',bars,mix,pauses,parts,index,chart:chart.sort((a,b)=>a.bar-b.bar||a.step-b.step||a.expectedKey.localeCompare(b.expectedKey))};score.kickSteps=bars.map((_,i)=>score.chart.filter(n=>n.bar===i+1&&n.voice===kick).map(n=>n.step));score.steps=bars.map(events=>Array.from({length:16},(_,step)=>events.filter(e=>Math.floor(e.beat*4)===step)));return score;
+})();
+
+const newDanceScores=[pumpkinAcidScore,cardiganScore,evidenceScore,staplerScore];
 SONGBOOK.push(...newDanceScores.map(score=>({name:score.name,bpm:score.bpm})));
 
 const levels=SONGBOOK.map((song,i)=>{
@@ -2320,6 +2351,11 @@ function buildCrimeAudio(ctx,score){
    blend(osc('triangle',f),.48,lp);lp.connect(amp);peak=.19*v;attack=.018;decay=.09;sustain=.74;release=.15;
   }else if(kind==='crimeHouseChoir'){
    layer='pad';const f=hz(e.note),lp=filter('lowpass',2200,.7),vowel=filter('bandpass',1050,1.05);blend(osc('triangle',f,-5),.58,lp);blend(osc('sawtooth',f,5),.26,vowel);vowel.connect(lp);lp.connect(amp);peak=.075*v;attack=.18;decay=.22;sustain=.8;release=.3;
+
+  }else if(kind==='crimeStaplerLead'){
+   layer='lead';const f=hz(e.note),lp=filter('lowpass',1600,2.1),bp=filter('bandpass',Math.min(2400,f*3.5),2.4),drive=ctx.createGain(),shape=ctx.createWaveShaper(),trim=ctx.createGain();all.push(drive,shape,trim);drive.gain.value=2.1;shape.curve=sat;trim.gain.value=.62;
+   const cut=bound((e.cutoff||1)*2200,500,4200);lp.frequency.setValueAtTime(cut*.44,t);lp.frequency.exponentialRampToValueAtTime(cut,t+Math.min(.025,d*.4));lp.frequency.exponentialRampToValueAtTime(cut*.48,t+d);
+   const width=e.wide||.5;blend(osc('sawtooth',f,-10*width),.40,lp);blend(osc('square',f,9*width),.22,lp);blend(osc('triangle',f*2.013),.30,bp);bp.connect(lp);lp.connect(drive).connect(shape).connect(trim).connect(amp);peak=.23*v;attack=.008;decay=.08;sustain=.56;release=.075;
   }else if(kind==='crimeAcid'){
    layer='bass';const f=hz(e.note),lp=filter('lowpass',650,e.accent?7.0:5.2),drive=ctx.createGain(),shape=ctx.createWaveShaper(),trim=ctx.createGain();all.push(drive,shape,trim);drive.gain.value=2.7;shape.curve=sat;trim.gain.value=.57;
    const cut=bound((e.cutoff||1)*(e.accent?2800:1650),320,4500);
