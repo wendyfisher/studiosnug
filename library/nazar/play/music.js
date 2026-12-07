@@ -10,7 +10,8 @@
  const wanted=()=>engaged&&preferences.enabled&&!document.hidden&&!pageAway;
  const save=()=>{try{localStorage.setItem(key,JSON.stringify(preferences))}catch{}};
  function render(){
-   toggle.textContent=preferences.enabled?'Music on':'Music off';
+   toggle.querySelector('.rabbit-toggle-text').textContent=preferences.enabled?'Music on':'Music off';
+   toggle.closest('.rabbit-apparatus').dataset.music=preferences.enabled?'on':'off';
    toggle.setAttribute('aria-pressed',String(preferences.enabled));
    slider.value=String(Math.round(preferences.volume*100));percent.textContent=slider.value+'%';
  }

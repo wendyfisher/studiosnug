@@ -168,6 +168,30 @@ with sync_playwright() as p:
     music.goto(URL,wait_until="networkidle")
     assert music.evaluate("urduMusic.stream === null")
     expect(music.locator("#musicToggle")).to_have_text("Music on")
+    assert music.evaluate("""() => {
+        const p=document.querySelector('.rabbit-apparatus'),im=p.querySelector('.rabbit-art'),s=p.querySelector('#musicVolume');
+        return im.complete && im.naturalWidth===1774 && im.naturalHeight===887 && p.dataset.music==='on'
+            && getComputedStyle(s,'::-webkit-slider-thumb').backgroundImage.includes('rabbit-amber-bead.webp')
+            && getComputedStyle(s).pointerEvents==='auto' && getComputedStyle(im).pointerEvents==='none';
+    }"""),"Rabbit artwork and live photographic bead must load"
+    music.locator("#musicVolume").focus()
+    music.keyboard.press("End")
+    assert music.evaluate("urduMusic.volume === 1")
+    expect(music.locator("#musicPercent")).to_have_text("100%")
+    music.keyboard.press("Home")
+    assert music.evaluate("urduMusic.volume === 0")
+    expect(music.locator("#musicPercent")).to_have_text("0%")
+    music.locator("#musicVolume").evaluate("(el)=>{el.value=55;el.dispatchEvent(new Event('input',{bubbles:true}))}")
+    # Actual pointer drag, not merely dispatching a synthetic input event.
+    bead=music.locator("#musicVolume").bounding_box()
+    x,y,w=bead["x"],bead["y"],bead["width"]
+    music.mouse.move(x+w*.55,y+bead["height"]/2)
+    music.mouse.down()
+    music.mouse.move(x+w*.82,y+bead["height"]/2,steps=5)
+    music.mouse.up()
+    assert music.evaluate("urduMusic.volume > 0.65"),"Physical drag must change the real volume"
+    music.locator("#musicVolume").evaluate("(el)=>{el.value=55;el.dispatchEvent(new Event('input',{bubbles:true}))}")
+
     music.locator("#timerMode").click()
     music.locator("#action").click()
     music.wait_for_function("urduMusic.stream?.running === true")
@@ -185,6 +209,7 @@ with sync_playwright() as p:
     music.locator("#musicVolume").evaluate("(el)=>{el.value=31;el.dispatchEvent(new Event('input',{bubbles:true}))}")
     assert music.evaluate("urduMusic.volume === 0.31 && urduMusic.stream.volume === 0.31")
     music.locator("#musicToggle").click()
+    expect(music.locator(".rabbit-apparatus")).to_have_attribute("data-music","off")
     music.wait_for_function("!urduMusic.stream.running")
     music.wait_for_function("urduMusic.stream.ctx.state === 'suspended'")
     halted=music.evaluate("urduMusic.stream.score.step")
