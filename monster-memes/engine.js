@@ -662,7 +662,32 @@ const MEME_DICTIONARY = Object.freeze([
   "I have created a small technical problem.",
   "I require a competent adult.",
   "I have accidentally enabled something.",
-  "I shall blame the software."
+  "I shall blame the software.",
+  "I was attempting to remain mysterious.",
+  "I require affection.",
+  "This was not supposed to be romantic.",
+  "I have mistaken eye contact for intimacy.",
+  "I am attempting to be alluring.",
+  "I am awaiting correspondence.",
+  "I shall pretend to be indifferent.",
+  "I require a little reassurance.",
+  "I have chosen my favorite human.",
+  "Please hold my little hand.",
+  "I have been charmed against my will.",
+  "I have lowered my defenses.",
+  "I am attempting to impress you.",
+  "I have compromised my mysterious reputation.",
+  "I was trying to be subtle.",
+  "I have rehearsed this conversation.",
+  "Please continue adoring me.",
+  "I shall make you a little present.",
+  "I have behaved with insufficient dignity.",
+  "I am attempting to conceal my delight.",
+  "My affections have become evident.",
+  "I am experiencing a little yearning.",
+  "Please be fond of me.",
+  "I have succumbed to your charms.",
+  "You may keep my heart."
 ]);
 function createCaptionRotation(dictionary=MEME_DICTIONARY,random=Math.random){
   let remaining=[],last;

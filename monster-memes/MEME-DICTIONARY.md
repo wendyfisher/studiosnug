@@ -15,3 +15,5 @@ The canonical approved list is the `MEME_DICTIONARY` array in [engine.js](engine
 A shuffled rotation draws every approved caption once per cycle and prevents a repeat at the cycle boundary. No procedural caption generation, external service, or fallback captions. Manual caption editing remains available to visitors without modifying the dictionary.
 
 Run `node --check monster-memes/engine.js` and `node monster-memes/dictionary.test.cjs` before release.
+
+Round thirty: 25 newly approved romantic captions; 674 total.
