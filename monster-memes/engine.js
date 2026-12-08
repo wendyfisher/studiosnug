@@ -823,7 +823,29 @@ const MEME_DICTIONARY = Object.freeze([
   "My involvement was peripheral.",
   "The arrangement suits me.",
   "I regret the inconvenience, not the incident.",
-  "Gerald remains at large."
+  "Gerald remains at large.",
+  "Authorization pending.",
+  "Please remain where you are.",
+  "Your application was ambitious.",
+  "The investigation continues.",
+  "Report to the little office.",
+  "An administrative oversight.",
+  "The regulations are quite specific.",
+  "Your request has been noted.",
+  "The department denies responsibility.",
+  "The council requires an explanation.",
+  "Kindly identify yourself.",
+  "This matter falls outside my jurisdiction.",
+  "The treasurer is missing.",
+  "The committee voted against it.",
+  "Please refrain from improvising.",
+  "The official position is unclear.",
+  "The permit was for one goose.",
+  "A satisfactory explanation remains elusive.",
+  "Gerald was acting in an unofficial capacity.",
+  "The department regrets nothing.",
+  "A provisional arrangement.",
+  "Please await your summons."
 ]);
 function createCaptionRotation(dictionary=MEME_DICTIONARY,random=Math.random){
   let remaining=[],last;

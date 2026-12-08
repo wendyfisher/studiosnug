@@ -25,3 +25,5 @@ Round thirty-two: 27 newly approved magnificent ego captions; 725 total.
 Round thirty-three: 46 newly approved embarrassment captions, including Wendy's exact revisions; 771 total. Overlapping selections use the revised wording. Previously approved captions remain unchanged.
 
 Round thirty-four: 39 newly approved suspicious-creature captions; 810 total.
+
+Round thirty-five: 22 newly approved bureaucratic captions; 832 total. Unselected captions will be re-auditioned after stylistic revisions; do not publish them without individual approval.
