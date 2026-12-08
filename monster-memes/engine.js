@@ -628,7 +628,18 @@ const MEME_DICTIONARY = Object.freeze([
   "I am cultivating stillness.",
   "I have forgotten why I got up.",
   "I shall be taking my repose.",
-  "I am a creature of leisure."
+  "I am a creature of leisure.",
+  "I cannot keep doing this for the French.",
+  "Gerald knows what he did.",
+  "I have never met that spoon.",
+  "My application to become ungovernable.",
+  "A concerning development.",
+  "Unhand me.",
+  "I had such ambitious actions for this afternoon.",
+  "A small creature with enormous administrative burdens.",
+  "I had hoped to become a cloud.",
+  "I shall not be managed.",
+  "Unqualified and proceeding anyway."
 ]);
 function createCaptionRotation(dictionary=MEME_DICTIONARY,random=Math.random){
   let remaining=[],last;
