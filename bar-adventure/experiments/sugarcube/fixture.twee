@@ -1,0 +1,29 @@
+:: StoryTitle
+Bar benchmark
+:: StoryData
+{"ifid":"C71426B6-8BEA-44C6-B025-31DA6B326289","format":"SugarCube","format-version":"2.37.3","start":"Start"}
+:: StoryInit
+<<set $sd=50, $co=50, $cash=10000, $inventory=10, $callback=false, $notebook=false>>
+:: Start
+N0
+<<link "Use existing channel" "Middle">><<set $sd -= Math.floor($sd*0.2), $cash -= 2000>><</link>>
+<<link "Use independent channel" "Middle">><<set $sd += Math.floor((100-$sd)*0.2), $cash -= 1000, $callback=true>><</link>>
+:: Middle
+N1
+<<link "Use own design" "Report">><<set $co -= Math.floor($co*0.2), $cash += 3000, $inventory -= 2>><</link>>
+<<link "Use customer request" "Report">><<set $co += Math.floor((100-$co)*0.2), $cash += 2000, $inventory -= 1>><</link>>
+:: Report
+<<set $notebook=true>>
+N2
+<<if $callback>>Independent channel callback.<</if>>
+Notebook unlocked. Unit cost: <<= 1200/6>> cents.
+State: $sd, $co, $cash, $inventory
+<<if $sd < 50>><<if $co < 50>>[[Finish|Neighborhood]]<<else>>[[Finish|Insider]]<</if>><<else>><<if $co < 50>>[[Finish|Publican]]<<else>>[[Finish|Trailblazer]]<</if>><</if>>
+:: Neighborhood
+Neighborhood Institution
+:: Insider
+Industry Insider
+:: Publican
+Independent Publican
+:: Trailblazer
+Trailblazer
