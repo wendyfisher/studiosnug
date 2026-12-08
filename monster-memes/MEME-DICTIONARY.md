@@ -21,3 +21,5 @@ Round thirty: 25 newly approved romantic captions; 674 total.
 Round thirty-one: 24 newly approved indignation captions; 698 total.
 
 Round thirty-two: 27 newly approved magnificent ego captions; 725 total.
+
+Round thirty-three: 46 newly approved embarrassment captions, including Wendy's exact revisions; 771 total. Overlapping selections use the revised wording. Previously approved captions remain unchanged.
