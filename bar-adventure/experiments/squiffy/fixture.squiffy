@@ -1,0 +1,80 @@
+@set sd = 50
+@set co = 50
+@set cash = 10000
+@set inventory = 10
+@set callback = false
+@set notebook = false
+
+N0
+
+[[Use existing channel]](existing)
+
+[[Use independent channel]](independent)
+
+[[existing]]:
+    squiffy.set("sd", squiffy.get("sd") - Math.floor(squiffy.get("sd") * 0.2));
+    squiffy.set("cash", squiffy.get("cash") - 2000);
+
+[[Continue]](middle)
+
+[[independent]]:
+    squiffy.set("sd", squiffy.get("sd") + Math.floor((100 - squiffy.get("sd")) * 0.2));
+    squiffy.set("cash", squiffy.get("cash") - 1000);
+    squiffy.set("callback", true);
+
+[[Continue]](middle)
+
+[[middle]]:
+N1
+
+[[Use own design]](vision)
+
+[[Use customer request]](market)
+
+[[vision]]:
+    squiffy.set("co", squiffy.get("co") - Math.floor(squiffy.get("co") * 0.2));
+    squiffy.set("cash", squiffy.get("cash") + 3000);
+    squiffy.set("inventory", squiffy.get("inventory") - 2);
+
+[[Continue]](report)
+
+[[market]]:
+    squiffy.set("co", squiffy.get("co") + Math.floor((100 - squiffy.get("co")) * 0.2));
+    squiffy.set("cash", squiffy.get("cash") + 2000);
+    squiffy.set("inventory", squiffy.get("inventory") - 1);
+
+[[Continue]](report)
+
+[[report]]:
+    squiffy.set("notebook", true);
+    squiffy.set("unit_cost", 1200 / 6);
+    const s = squiffy.get("sd"), c = squiffy.get("co");
+    squiffy.set("neighborhood", s < 50 && c < 50);
+    squiffy.set("insider", s < 50 && c >= 50);
+    squiffy.set("publican", s >= 50 && c < 50);
+
+N2
+
+{{#if callback}}Independent channel callback.{{/if}}
+
+Notebook unlocked. Unit cost: {{unit_cost}} cents.
+
+State: {{sd}}, {{co}}, {{cash}}, {{inventory}}
+
+{{#if neighborhood}}[[Finish]](neighborhood_end){{else}}{{#if insider}}[[Finish]](insider_end){{else}}{{#if publican}}[[Finish]](publican_end){{else}}[[Finish]](trailblazer_end){{/if}}{{/if}}{{/if}}
+
+[[neighborhood_end]]:
+@end
+Neighborhood Institution
+
+[[insider_end]]:
+@end
+Industry Insider
+
+[[publican_end]]:
+@end
+Independent Publican
+
+[[trailblazer_end]]:
+@end
+Trailblazer
