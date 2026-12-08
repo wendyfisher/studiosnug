@@ -505,7 +505,19 @@ const MEME_DICTIONARY = Object.freeze([
   "I have plans with my yarn.",
   "The instructions were misleading.",
   "Please respect my unfinished projects.",
-  "I have exercised considerable restraint at the yarn shop."
+  "I have exercised considerable restraint at the yarn shop.",
+  "I object to domestic labor.",
+  "I have accomplished one thing.",
+  "I shall deal with it tomorrow.",
+  "The vacuum frightens me.",
+  "I have made a start.",
+  "I cleaned in anticipation of your arrival.",
+  "Nobody appreciates my labor.",
+  "I have been domesticated against my will.",
+  "I require recognition for this achievement.",
+  "I shall tackle this after a restorative nap.",
+  "I have done enough for civilization today.",
+  "I require applause."
 ]);
 function createCaptionRotation(dictionary=MEME_DICTIONARY,random=Math.random){
   let remaining=[],last;
