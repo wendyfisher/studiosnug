@@ -33,3 +33,5 @@ Round thirty-six: 15 newly approved revised bureaucratic and user-authored capti
 Round thirty-seven: 32 newly approved parliamentary captions; 879 total.
 
 Round thirty-eight: 33 newly approved courtroom captions; 912 total.
+
+Round thirty-nine: 25 newly approved scientific inquiry captions; 937 total.

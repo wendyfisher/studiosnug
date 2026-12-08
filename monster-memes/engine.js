@@ -925,7 +925,32 @@ const MEME_DICTIONARY = Object.freeze([
   "I request clemency.",
   "My client acted in good faith.",
   "The evidence suggests otherwise.",
-  "I entered through the usual door."
+  "I entered through the usual door.",
+  "For science.",
+  "I question the hypothesis.",
+  "Nobody anticipated this outcome.",
+  "I conducted an experiment.",
+  "The data troubles me.",
+  "I reject your findings.",
+  "Further experimentation may prove unwise.",
+  "I volunteer as a test subject.",
+  "I question your methodology.",
+  "I propose a different approach.",
+  "Nobody accounted for Gerald.",
+  "A fascinating development.",
+  "I detected a disturbance.",
+  "The experiment took an unexpected turn.",
+  "An anomaly.",
+  "I discovered something in the cupboard.",
+  "I shall publish my findings.",
+  "I neglected the safety protocols.",
+  "Observe from a distance.",
+  "We encountered resistance.",
+  "I refuse to disclose my methodology.",
+  "I question the integrity of the data.",
+  "I attribute this to gravity.",
+  "An unprecedented discovery.",
+  "Science demands sacrifices."
 ]);
 function createCaptionRotation(dictionary=MEME_DICTIONARY,random=Math.random){
   let remaining=[],last;
