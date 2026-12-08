@@ -639,7 +639,8 @@ const MEME_DICTIONARY = Object.freeze([
   "A small creature with enormous administrative burdens.",
   "I had hoped to become a cloud.",
   "I shall not be managed.",
-  "Unqualified and proceeding anyway."
+  "Unqualified and proceeding anyway.",
+  "Gerald remains under investigation."
 ]);
 function createCaptionRotation(dictionary=MEME_DICTIONARY,random=Math.random){
   let remaining=[],last;
