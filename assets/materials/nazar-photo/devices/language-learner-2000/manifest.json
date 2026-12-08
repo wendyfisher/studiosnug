@@ -1,0 +1,21 @@
+{
+  "id": "language-learner-2000",
+  "status": "owner-approved-reference",
+  "approvedAt": "2026-12-07",
+  "master": {
+    "path": "assets/materials/nazar-photo/devices/language-learner-2000/approved-master.png",
+    "width": 1448,
+    "height": 1086,
+    "bytes": 2908819,
+    "gitBlob": "82c2ca5acd04c5b532385304bfc649d1c8ef00c2",
+    "sha256": "440fd8f37c6c8e38eb43f441a7ba6424d92b6fa3476b1851b5fed67a0352918c"
+  },
+  "camera": "overhead-leaning-player-no-hands",
+  "runtimeStatus": "not-integrated",
+  "pending": [
+    "blank screen plate",
+    "registered rabbit shadow",
+    "functional compositor",
+    "QA and production verification"
+  ]
+}
