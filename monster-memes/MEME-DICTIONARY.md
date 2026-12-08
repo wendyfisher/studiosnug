@@ -29,3 +29,5 @@ Round thirty-four: 39 newly approved suspicious-creature captions; 810 total.
 Round thirty-five: 22 newly approved bureaucratic captions; 832 total. Unselected captions will be re-auditioned after stylistic revisions; do not publish them without individual approval.
 
 Round thirty-six: 15 newly approved revised bureaucratic and user-authored captions; 847 total.
+
+Round thirty-seven: 32 newly approved parliamentary captions; 879 total.
