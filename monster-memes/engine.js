@@ -640,7 +640,29 @@ const MEME_DICTIONARY = Object.freeze([
   "I had hoped to become a cloud.",
   "I shall not be managed.",
   "Unqualified and proceeding anyway.",
-  "Gerald remains under investigation."
+  "Gerald remains under investigation.",
+  "I have forgotten my password.",
+  "I have accidentally replied to everyone.",
+  "The internet has misled me.",
+  "I require technical assistance.",
+  "I clicked something.",
+  "I have deleted something important.",
+  "The algorithm understands me.",
+  "I am being monitored.",
+  "I was promised a user-friendly experience.",
+  "The printer has chosen violence.",
+  "I am attempting to download something.",
+  "I have installed questionable software.",
+  "I shall consult the internet.",
+  "I have exceeded my available memory.",
+  "I have forgotten my username.",
+  "I was not prepared for two-factor authentication.",
+  "The file has disappeared.",
+  "I have made the situation considerably worse.",
+  "I have created a small technical problem.",
+  "I require a competent adult.",
+  "I have accidentally enabled something.",
+  "I shall blame the software."
 ]);
 function createCaptionRotation(dictionary=MEME_DICTIONARY,random=Math.random){
   let remaining=[],last;
