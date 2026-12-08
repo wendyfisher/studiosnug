@@ -1015,7 +1015,8 @@ const MEME_DICTIONARY = Object.freeze([
   "Permit me my eccentricities.",
   "I shall remain peculiar.",
   "Let the mischief commence.",
-  "I know something you don't."
+  "I know something you don't.",
+  "Compulsory potatoes."
 ]);
 function createCaptionRotation(dictionary=MEME_DICTIONARY,random=Math.random){
   let remaining=[],last;
