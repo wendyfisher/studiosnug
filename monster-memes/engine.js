@@ -845,7 +845,22 @@ const MEME_DICTIONARY = Object.freeze([
   "Gerald was acting in an unofficial capacity.",
   "The department regrets nothing.",
   "A provisional arrangement.",
-  "Please await your summons."
+  "Please await your summons.",
+  "Rehabilitated.",
+  "I move to adjourn.",
+  "We uncovered further irregularities.",
+  "I propose a formal inquiry.",
+  "Your credentials raise questions.",
+  "Consider this a trial appointment.",
+  "We monitor the premises.",
+  "Expect more paperwork.",
+  "Your complaint amused us.",
+  "Who authorized this gathering?",
+  "Nobody expected your participation.",
+  "We amended the regulations.",
+  "Your objection complicates the paperwork.",
+  "Someone forgot the deputy.",
+  "Your presence complicates matters."
 ]);
 function createCaptionRotation(dictionary=MEME_DICTIONARY,random=Math.random){
   let remaining=[],last;
