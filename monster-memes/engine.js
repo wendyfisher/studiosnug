@@ -614,7 +614,21 @@ const MEME_DICTIONARY = Object.freeze([
   "I am experiencing aesthetic delight.",
   "I shall establish my own movement.",
   "I am dangerously inspired.",
-  "I have introduced additional eyeballs."
+  "I have introduced additional eyeballs.",
+  "I object to consciousness.",
+  "I have retired for the day.",
+  "I have made myself unavailable.",
+  "I was not finished sleeping.",
+  "I am preparing for hibernation.",
+  "I am unavailable until further notice.",
+  "I am conserving my little energies.",
+  "I shall investigate the underside of my eyelids.",
+  "I require a restorative slumber.",
+  "Please respect my hibernation schedule.",
+  "I am cultivating stillness.",
+  "I have forgotten why I got up.",
+  "I shall be taking my repose.",
+  "I am a creature of leisure."
 ]);
 function createCaptionRotation(dictionary=MEME_DICTIONARY,random=Math.random){
   let remaining=[],last;
