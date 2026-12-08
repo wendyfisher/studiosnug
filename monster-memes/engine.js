@@ -441,7 +441,18 @@ const MEME_DICTIONARY = Object.freeze([
   "The chocolate is gone.",
   "I have exercised considerable restraint.",
   "I ate it under duress.",
-  "I have crumbs in unfortunate places."
+  "I have crumbs in unfortunate places.",
+  "The cat is in charge.",
+  "I answer to the cat.",
+  "I am merely the staff.",
+  "The cat knows too much.",
+  "I am being supervised.",
+  "I have been judged.",
+  "The cat has assumed control.",
+  "I have been deemed inadequate.",
+  "I live to serve.",
+  "I am being held against my will.",
+  "My cat made me do it."
 ]);
 function createCaptionRotation(dictionary=MEME_DICTIONARY,random=Math.random){
   let remaining=[],last;
