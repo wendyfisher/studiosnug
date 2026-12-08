@@ -1,0 +1,15 @@
+/* Environment 01: exact approved photo; independent from gameplay and tablet. */
+@media (forced-colors:none) {
+ body.nazar-kitchen-1987 { background-color:#35251f; background-image:none; }
+ body.nazar-kitchen-1987::before { display:none; }
+ body.nazar-kitchen-1987::after {
+   background-color:#35251f;
+   background-image:url('/assets/materials/nazar-photo/environments/dads-kitchen-1987/master.png');
+   background-repeat:no-repeat;
+   background-position:center bottom;
+   background-size:cover;
+ }
+ @media(max-width:700px) and (orientation:portrait) {
+   body.nazar-kitchen-1987::after { background-position:center top; background-size:100% auto; }
+ }
+}

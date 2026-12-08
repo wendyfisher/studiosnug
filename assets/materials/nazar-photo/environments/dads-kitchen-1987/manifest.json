@@ -1,0 +1,45 @@
+{
+  "id": "dads-kitchen-1987",
+  "status": "owner-approved-master",
+  "approvedAt": "2026-12-07",
+  "master": {
+    "path": "assets/materials/nazar-photo/environments/dads-kitchen-1987/master.png",
+    "width": 1672,
+    "height": 941,
+    "bytes": 2255633,
+    "gitBlob": "0b9ddf5ed8795b0b3cc47f9d074af6caf725f7cb",
+    "sha256": "0bb845f07a0fe057b298503dd383e6cb93b9655db082e7487561894767e0f62a"
+  },
+  "styleBoard": {
+    "path": "assets/materials/nazar-photo/environments/dads-kitchen-1987/style-board.png",
+    "gitBlob": "f310daba9b8c4727f701ba6dd25a0dd2fa67a2a9",
+    "status": "derived-proposed-design"
+  },
+  "placement": {
+    "status": "proposed",
+    "centerX": 0.49,
+    "envelope": [
+      0.24,
+      0.3,
+      0.74,
+      0.94
+    ],
+    "baseY": [
+      0.88,
+      0.94
+    ],
+    "contactLine": [
+      0.29,
+      0.9,
+      0.69,
+      0.9
+    ]
+  },
+  "companionAngles": [
+    "A-master-approved",
+    "B-left-proposed",
+    "C-right-proposed",
+    "D-elevated-proposed",
+    "E-reverse-proposed"
+  ]
+}

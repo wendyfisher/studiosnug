@@ -41,3 +41,7 @@ Create independently reviewable concept/asset candidates and a non-production co
 
 ## Status
 Design and repository inspection only. No new photographic assets produced or approved, no runtime edits, no production deployment or tests claimed. Next: generate and review the matched first-shot stage and bowl/milk/porridge/spoon plates, then implement a reversible isolated preview and coverage audit before live migration.
+
+
+## Subsequent owner-approved environment decision
+The learner's outer environment is now a real-world photographic setting, not a handmade miniature room. The approved master is [Dad's kitchen, 1987](URDU-ENVIRONMENT-01-DADS-KITCHEN.md). This more recent, scoped decision supersedes the earlier outer-background and overhead interface camera proposal; the semantic stage and other game visuals remain governed by their existing standards until changed. See the new guide for the revised stack, placement and companion camera plan.
