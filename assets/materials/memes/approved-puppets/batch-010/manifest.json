@@ -1,0 +1,43 @@
+{
+  "batch": "010",
+  "approval": "Owner approved selections 1, 3, 4 only; original PNG bytes preserved. Selection 2 excluded.",
+  "active_after_release": 27,
+  "images": [
+    {
+      "id": "puppet-050",
+      "name": "Puppet #050 · Passenger train",
+      "mood": "cozy",
+      "src": "/assets/materials/memes/approved-puppets/batch-010/050-passenger-train.png",
+      "description": "Scraggly purple puppet gazes out a passenger train window with a travel mug",
+      "pack": "transit",
+      "emotion": "thoughtful",
+      "git_sha": "f1152dff6fa3179d1c1f2a8a0be0258e47147082",
+      "format": "png",
+      "selection": 1
+    },
+    {
+      "id": "puppet-051",
+      "name": "Puppet #051 · Shopping mall",
+      "mood": "dorky",
+      "src": "/assets/materials/memes/approved-puppets/batch-010/051-shopping-mall.png",
+      "description": "Wide-eyed horned puppet on a mall bench clutching a pastry in a paper bag",
+      "pack": "shopping",
+      "emotion": "startled",
+      "git_sha": "23a28e250aa8bfec1bdda42a553302e0ba981520",
+      "format": "png",
+      "selection": 3
+    },
+    {
+      "id": "puppet-052",
+      "name": "Puppet #052 · Municipal coffee stand",
+      "mood": "cozy",
+      "src": "/assets/materials/memes/approved-puppets/batch-010/052-municipal-coffee-stand.png",
+      "description": "Scraggly purple-and-cream puppet holds a plain takeaway cup at an outdoor coffee stand",
+      "pack": "coffee",
+      "emotion": "delighted",
+      "git_sha": "256c5504400f1dd03b446506025567b16b207c1b",
+      "format": "png",
+      "selection": 4
+    }
+  ]
+}
