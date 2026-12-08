@@ -517,7 +517,22 @@ const MEME_DICTIONARY = Object.freeze([
   "I require recognition for this achievement.",
   "I shall tackle this after a restorative nap.",
   "I have done enough for civilization today.",
-  "I require applause."
+  "I require applause.",
+  "I am attempting to comprehend.",
+  "I am intellectually ambitious.",
+  "The deadline is approaching.",
+  "I have understood approximately nothing.",
+  "This requires further research.",
+  "I have consulted Wikipedia.",
+  "I shall pretend to understand.",
+  "I have discovered a rabbit hole.",
+  "I have developed a theory.",
+  "I have forgotten everything.",
+  "I am insufficiently qualified.",
+  "I have learned something unfortunate.",
+  "I have made an astonishing discovery.",
+  "My argument is compelling. To me.",
+  "I know enough to be dangerous."
 ]);
 function createCaptionRotation(dictionary=MEME_DICTIONARY,random=Math.random){
   let remaining=[],last;
