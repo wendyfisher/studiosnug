@@ -589,7 +589,32 @@ const MEME_DICTIONARY = Object.freeze([
   "I have put it somewhere safe.",
   "I was supposed to be leaving.",
   "I cannot account for the last three hours.",
-  "I have a new plan."
+  "I have a new plan.",
+  "I have a vision.",
+  "This is intentional.",
+  "I have established an aesthetic.",
+  "I am developing a technique.",
+  "I refuse to explain my art.",
+  "I have exceeded my original ambitions.",
+  "I am pursuing a creative impulse.",
+  "I have made a tremendous mess.",
+  "I have been overtaken by an idea.",
+  "I am expressing myself.",
+  "It is a stylistic decision.",
+  "I am cultivating an artistic temperament.",
+  "I have created an abomination.",
+  "The resemblance is unfortunate.",
+  "I have become absorbed.",
+  "I have abandoned conventional technique.",
+  "I am developing a body of work.",
+  "I require uninterrupted creative time.",
+  "I am investigating beauty.",
+  "I am not accepting constructive criticism.",
+  "I shall pursue this obsession.",
+  "I am experiencing aesthetic delight.",
+  "I shall establish my own movement.",
+  "I am dangerously inspired.",
+  "I have introduced additional eyeballs."
 ]);
 function createCaptionRotation(dictionary=MEME_DICTIONARY,random=Math.random){
   let remaining=[],last;
