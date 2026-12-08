@@ -550,7 +550,20 @@ const MEME_DICTIONARY = Object.freeze([
   "I was enjoying my own company.",
   "I have concealed myself effectively.",
   "I was not expecting enthusiasm.",
-  "I shall return to my burrow."
+  "I shall return to my burrow.",
+  "I am developing powers.",
+  "I am practicing witchcraft.",
+  "I have become unnecessarily powerful.",
+  "I am interfering with the natural order.",
+  "I have been dabbling.",
+  "I have disturbed something ancient.",
+  "I shall retreat to my tower.",
+  "I have been cursed with enthusiasm.",
+  "I am meddling with unseen forces.",
+  "I am not accepting mortal responsibilities.",
+  "The universe is being unreasonable.",
+  "I am awaiting a sign.",
+  "I have glimpsed the ineffable."
 ]);
 function createCaptionRotation(dictionary=MEME_DICTIONARY,random=Math.random){
   let remaining=[],last;
