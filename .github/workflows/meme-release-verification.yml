@@ -5,6 +5,7 @@ on:
     paths:
       - 'index.html'
       - 'monster-memes/**'
+      - 'assets/materials/memes/approved-puppets/**'
       - '.github/workflows/meme-release-verification.yml'
   workflow_dispatch:
 permissions:
@@ -23,9 +24,9 @@ jobs:
           ! grep -Eiq 'think[- ]lump' monster-memes/engine.js
           ! grep -Fq '<textarea id="bottom"' index.html
           ! grep -Fq '<textarea id="bottom"' monster-memes/index.html
-          grep -Fq 'feral-realism-approved-seventeen-r46' index.html
-          grep -Fq 'feral-realism-approved-seventeen-r46' monster-memes/index.html
-          grep -Fq 'feral-realism-approved-seventeen-r46' monster-memes/home-loader.js
+          grep -Fq 'feral-realism-approved-twenty-four-r47' index.html
+          grep -Fq 'feral-realism-approved-twenty-four-r47' monster-memes/index.html
+          grep -Fq 'feral-realism-approved-twenty-four-r47' monster-memes/home-loader.js
       - name: Verify exact production files
         shell: bash
         run: |
@@ -34,13 +35,13 @@ jobs:
           tmp=$(mktemp -d)
           trap 'rm -rf "$tmp"' EXIT
           check() {
-            for path in index.html monster-memes/index.html monster-memes/engine.js monster-memes/home-loader.js $(node -e 'const m=require("./assets/materials/memes/approved-puppets/batch-008/manifest.json");console.log(m.images.map(a=>a.src.slice(1)).join(" "))'); do
+            for path in index.html monster-memes/index.html monster-memes/engine.js monster-memes/home-loader.js $(node -e 'const m=require("./assets/materials/memes/approved-puppets/batch-009/manifest.json");console.log(m.images.map(a=>a.src.slice(1)).join(" "))'); do
               curl --fail --silent --show-error --location --connect-timeout 5 --max-time 12 -H 'Cache-Control: no-cache' "$origin/$path?v=$GITHUB_SHA" -o "$tmp/file" || return 1
               cmp "$path" "$tmp/file" || return 1
             done
           }
           for attempt in {1..6}; do
-            if check; then echo 'All four production files match the committed meme update.'; exit 0; fi
+            if check; then echo 'All four production files and seven PNGs match the committed meme update.'; exit 0; fi
             if [ "$attempt" != 6 ]; then sleep 15; fi
           done
           echo '::error::The production website has not served the exact committed meme release.'

@@ -1,0 +1,91 @@
+{
+  "batch": "009",
+  "approval": "Owner approved selections 2, 3, 4, 7, 8, 9, 10 only; original PNG bytes preserved.",
+  "active_after_release": 24,
+  "images": [
+    {
+      "id": "puppet-043",
+      "name": "Puppet #043 · Municipal coffee",
+      "mood": "cozy",
+      "src": "/assets/materials/memes/approved-puppets/batch-009/043-municipal-coffee.png",
+      "description": "A weary gray puppet holds a paper cup in a fluorescent municipal cafeteria",
+      "pack": "coffee",
+      "emotion": "weary",
+      "git_sha": "442cec788415eb86ef925be87c6eacea1cf714ca",
+      "format": "png",
+      "selection": 2
+    },
+    {
+      "id": "puppet-044",
+      "name": "Puppet #044 · Mall excursion",
+      "mood": "dorky",
+      "src": "/assets/materials/memes/approved-puppets/batch-009/044-mall-frappe.png",
+      "description": "Wide-eyed scraggly puppet sips an iced drink on a mall bench",
+      "pack": "shopping",
+      "emotion": "startled",
+      "git_sha": "1f874ff415579f95487f73862b07f22c0bb0762c",
+      "format": "png",
+      "selection": 3
+    },
+    {
+      "id": "puppet-045",
+      "name": "Puppet #045 · Casino excursion",
+      "mood": "unhinged",
+      "src": "/assets/materials/memes/approved-puppets/batch-009/045-casino.png",
+      "description": "Shaggy puppet looks anxiously at a slot machine under neon lights",
+      "pack": "casino",
+      "emotion": "anxious",
+      "git_sha": "8db64f8e850d137aa26e8506a960c9a127129871",
+      "format": "png",
+      "selection": 4
+    },
+    {
+      "id": "puppet-046",
+      "name": "Puppet #046 · Spaghetti night",
+      "mood": "cozy",
+      "src": "/assets/materials/memes/approved-puppets/batch-009/046-spaghetti.png",
+      "description": "Furry puppet lifts a forkful of spaghetti in a warmly lit Italian restaurant",
+      "pack": "dining",
+      "emotion": "delighted",
+      "git_sha": "978fe6ea964b24c7a48cff098cf2c48846db82bc",
+      "format": "png",
+      "selection": 7
+    },
+    {
+      "id": "puppet-047",
+      "name": "Puppet #047 · Domestic cooking",
+      "mood": "dorky",
+      "src": "/assets/materials/memes/approved-puppets/batch-009/047-kitchen.png",
+      "description": "Long-nosed puppet in a floral apron stirs a skillet in a worn kitchen",
+      "pack": "cooking",
+      "emotion": "focused",
+      "git_sha": "c7ffc538bce88fb0b63593d63dda5c726c1c1295",
+      "format": "png",
+      "selection": 8
+    },
+    {
+      "id": "puppet-048",
+      "name": "Puppet #048 · Municipal transit",
+      "mood": "cozy",
+      "src": "/assets/materials/memes/approved-puppets/batch-009/048-bus-stop.png",
+      "description": "Scraggly puppet waits at a rain-soaked bus shelter",
+      "pack": "transit",
+      "emotion": "patient",
+      "git_sha": "ece492bbc59747c4ce2879298632ba680a2af37f",
+      "format": "png",
+      "selection": 9
+    },
+    {
+      "id": "puppet-049",
+      "name": "Puppet #049 · Community college",
+      "mood": "embarrassed",
+      "src": "/assets/materials/memes/approved-puppets/batch-009/049-community-college.png",
+      "description": "Exhausted puppet student rests its head on one paw beside textbooks and a laptop",
+      "pack": "college",
+      "emotion": "exhausted",
+      "git_sha": "4c2b80441b1c9d54d8e7f142f69e11dedc3b207b",
+      "format": "png",
+      "selection": 10
+    }
+  ]
+}
