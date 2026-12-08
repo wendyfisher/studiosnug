@@ -40,3 +40,6 @@ When Git network access is unavailable but connectors are available, transfer on
 
 ## Urdu Picture Matching Game — owner-approved environment 01 (2026-12-07 Pacific)
 The exact fifth 1987 rainy kitchen photograph is locked Layer 1. Read [the environment style board and placement/angle specification](standards/URDU-ENVIRONMENT-01-DADS-KITCHEN.md) before editing the game. The outer learner environment is an explicit real-world photographic exception to Handmade World; the device/interior and other projects retain prior standards. Preserve master bytes, separate layers, existing gameplay, and do not infer that companion views or new apparatus have been approved. Current Layer 1 update uses separate CSS; physical device placement and future photo assets remain pending. See the guide for verification status.
+
+## Mandatory meme photo release pipeline
+Read [MEME-PUBLISHING-PIPELINE.md](standards/MEME-PUBLISHING-PIPELINE.md) and [approval queue](monster-memes/publishing/queue.json) before any new photo work. Archive approval and source IDs immediately. Current checkpoint: 27 committed, 14 approved pending, target 41; train #5 excluded. Original hashes recorded; transfer blocked. This supersedes previous batch-010 handoff counts. Use the reusable publisher and verify production separately.

@@ -1,0 +1,183 @@
+{
+  "schema": 1,
+  "batches": [
+    {
+      "batch": "011",
+      "theme": "bus-stop",
+      "approval": "I approve all of these!",
+      "approved_on": "2026-12-07",
+      "entries": [
+        {
+          "selection": 1,
+          "source_file_id": "file_00000000f97881f58e2d51b987bed3c9",
+          "filename": "image-gen-1(20261208-060947).png",
+          "bytes": 2633587,
+          "decision": "approved",
+          "status": "pending",
+          "id": "puppet-053",
+          "git_sha": "2c400ecf6b9612e6fafb37a3c03aa5f65d14ffed",
+          "sha256": "42755d14d676a0526bcbb99e814136ce992cf18eedb8beebb882eb676cd92a0a"
+        },
+        {
+          "selection": 2,
+          "source_file_id": "file_0000000028f082128f898d072ae7189a",
+          "filename": "image-gen-2(20261208-060949).png",
+          "bytes": 2935737,
+          "decision": "approved",
+          "status": "pending",
+          "id": "puppet-054",
+          "git_sha": "e8ff7c12d65bcdfb47030aa1c6764047d7063461",
+          "sha256": "0d1098b0611e0ce7ae5509ee481773fb02990f4f567c49c8c31eee88413afe2c"
+        },
+        {
+          "selection": 3,
+          "source_file_id": "file_000000008c2481f8918b072493656451",
+          "filename": "image-gen-3(20261208-060950).png",
+          "bytes": 2987892,
+          "decision": "approved",
+          "status": "pending",
+          "id": "puppet-055",
+          "git_sha": "d6d401e3345d01157c5707f4b5225ecb2c7e587a",
+          "sha256": "95dcf01343785df0a557a0a4e064c8a4f56e249cd7521141caa78f225fbedecb"
+        },
+        {
+          "selection": 4,
+          "source_file_id": "file_000000009e4881f589ab52ba9fd98f74",
+          "filename": "image-gen-4(20261208-060951).png",
+          "bytes": 2814694,
+          "decision": "approved",
+          "status": "pending",
+          "id": "puppet-056",
+          "git_sha": "3b52193e9abe68bbfcc43908e9ec8aefe9432fdf",
+          "sha256": "aae151f8b2dad5810309dd4aea7ef021ffaf641fad286b71b3b97b2472ed083c"
+        },
+        {
+          "selection": 5,
+          "source_file_id": "file_00000000b5d481f5ac9837639617f35d",
+          "filename": "image-gen-5(9).png",
+          "bytes": 2427127,
+          "decision": "approved",
+          "status": "pending",
+          "id": "puppet-057",
+          "git_sha": "e152980d6dad4d9d18ecef6cb057ffad47f4e468",
+          "sha256": "a9da78e92c09187f4dc24b5e9dfa8862053ce534f1830ac61316389cbc592fa1"
+        }
+      ]
+    },
+    {
+      "batch": "012",
+      "theme": "passenger-train",
+      "approval": "I approve all but #5.",
+      "approved_on": "2026-12-07",
+      "entries": [
+        {
+          "selection": 1,
+          "source_file_id": "file_000000007910822fa7872d5f7e72e452",
+          "filename": "image-gen-1(20261208-061208).png",
+          "bytes": 2640181,
+          "decision": "approved",
+          "status": "pending",
+          "id": "puppet-058",
+          "git_sha": "39c6a1ccd6116ae6f91b14fe19acbad149221f56",
+          "sha256": "8e0140e755802e382a91a8952ebac220ccc6b475329e7b3cc0eff15c80becfa5"
+        },
+        {
+          "selection": 2,
+          "source_file_id": "file_000000000c84820d9d53797b0c773a7d",
+          "filename": "image-gen-2(20261208-061209).png",
+          "bytes": 2829483,
+          "decision": "approved",
+          "status": "pending",
+          "id": "puppet-059",
+          "git_sha": "ffde292c2a61f4a8e02667c986bb4b047c33b4c0",
+          "sha256": "893f9c2c82137685f9d4a11bf2bff11477149967b02d4fd392e2f3814e6bef33"
+        },
+        {
+          "selection": 3,
+          "source_file_id": "file_000000001c6081f597ecea58f5463276",
+          "filename": "image-gen-3(20261208-061209).png",
+          "bytes": 2581233,
+          "decision": "approved",
+          "status": "pending",
+          "id": "puppet-060",
+          "git_sha": "80adff0e852ebe8ce416f8033107e1685a6a96f2",
+          "sha256": "29bf4f1fe7bda014c08055384182d5be4ee003805e915fa3c48dbbfb9569969b"
+        },
+        {
+          "selection": 4,
+          "source_file_id": "file_00000000c718820dacd818212b494baa",
+          "filename": "image-gen-4(20261208-061210).png",
+          "bytes": 2883593,
+          "decision": "approved",
+          "status": "pending",
+          "id": "puppet-061",
+          "git_sha": "e418ffa2766e2c0c7fdeaea0bdc12eba6a0915d1",
+          "sha256": "1f5be799ab558170d0c6cfbb729e96b15c48860fbd46ac9e311e040fde7d9411"
+        },
+        {
+          "selection": 5,
+          "source_file_id": "file_00000000c4d881f59df67e56e7c07ead",
+          "filename": "image-gen-5(10).png",
+          "bytes": 2265096,
+          "decision": "rejected",
+          "status": "excluded"
+        },
+        {
+          "selection": 6,
+          "source_file_id": "file_000000009ba481f8afba6f54c4c91530",
+          "filename": "image-gen-6(7).png",
+          "bytes": 2499920,
+          "decision": "approved",
+          "status": "pending",
+          "id": "puppet-062",
+          "git_sha": "00e39149e7f07097f6428103f77d7b551ea92867",
+          "sha256": "9d26207069006bbad7035f139b9d8baf4f2c2cdbde8eb43dc66fe0d3790c16ef"
+        },
+        {
+          "selection": 7,
+          "source_file_id": "file_0000000081dc8212b6e43880fc727973",
+          "filename": "image-gen-7(5).png",
+          "bytes": 2483759,
+          "decision": "approved",
+          "status": "pending",
+          "id": "puppet-063",
+          "git_sha": "253833c305960e1c86058886acab2c34499891d4",
+          "sha256": "49f21070139df4442e9f7e4c1e050f472264d036bf2f9fdb5a789956a4bada8a"
+        },
+        {
+          "selection": 8,
+          "source_file_id": "file_0000000039fc81f59dfe24fa7bbb43c0",
+          "filename": "image-gen-8(4).png",
+          "bytes": 2949427,
+          "decision": "approved",
+          "status": "pending",
+          "id": "puppet-064",
+          "git_sha": "83661cac7b5712889ce8365b9faf5dcd387f5c6b",
+          "sha256": "1dff15b04d5e449fd3bec71304c396ef4e2eeb5661cafa59ea55673f60f9e57e"
+        },
+        {
+          "selection": 9,
+          "source_file_id": "file_0000000059d481f584a5a699ff4d1674",
+          "filename": "image-gen-9(4).png",
+          "bytes": 2887373,
+          "decision": "approved",
+          "status": "pending",
+          "id": "puppet-065",
+          "git_sha": "137bd1ce713983467fea257580c18b00d2974116",
+          "sha256": "24b8deed2b8ffdc3bdcd608fdc13a15d69eedf540bd7bae0fdfe3c6b7d9c0738"
+        },
+        {
+          "selection": 10,
+          "source_file_id": "file_000000004f6881f594933e1f593af4e3",
+          "filename": "image-gen-10(3).png",
+          "bytes": 2741865,
+          "decision": "approved",
+          "status": "pending",
+          "id": "puppet-066",
+          "git_sha": "ede07700cd0d3509ed4b8fa6d93bd6b8aab2df95",
+          "sha256": "966b226e4928bfb7f0cdcd70a3936f001851c7576a6107a241d470a3d747556b"
+        }
+      ]
+    }
+  ]
+}

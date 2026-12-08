@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "active_count": 27,
+  "cache_token": "feral-realism-approved-twenty-seven-r48",
+  "revision": 48,
+  "legacy_unmanifested": [
+    "puppet-026",
+    "puppet-027",
+    "puppet-028",
+    "puppet-029",
+    "puppet-030",
+    "puppet-031",
+    "puppet-032"
+  ],
+  "production_status": "not_verified_in_this_release"
+}
