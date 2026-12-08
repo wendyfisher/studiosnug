@@ -31,3 +31,5 @@ Round thirty-five: 22 newly approved bureaucratic captions; 832 total. Unselecte
 Round thirty-six: 15 newly approved revised bureaucratic and user-authored captions; 847 total.
 
 Round thirty-seven: 32 newly approved parliamentary captions; 879 total.
+
+Round thirty-eight: 33 newly approved courtroom captions; 912 total.
