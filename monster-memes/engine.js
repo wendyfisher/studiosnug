@@ -427,7 +427,21 @@ const MEME_DICTIONARY = Object.freeze([
   "I shall address this after coffee.",
   "Unlicensed caffeine consumption.",
   "Coffee privileges revoked.",
-  "Proceed with the caffeination."
+  "Proceed with the caffeination.",
+  "The coffee was insufficient.",
+  "I have coffee and unreasonable expectations.",
+  "I am preparing to tolerate humanity.",
+  "I require a little treat.",
+  "I was told there would be dessert.",
+  "I shall eat privately.",
+  "I cannot be left alone with this.",
+  "That was merely an appetizer.",
+  "I have developed an appetite.",
+  "I have hidden the good ones.",
+  "The chocolate is gone.",
+  "I have exercised considerable restraint.",
+  "I ate it under duress.",
+  "I have crumbs in unfortunate places."
 ]);
 function createCaptionRotation(dictionary=MEME_DICTIONARY,random=Math.random){
   let remaining=[],last;
