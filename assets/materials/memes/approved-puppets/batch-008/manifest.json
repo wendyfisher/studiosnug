@@ -1,0 +1,117 @@
+{
+  "batch": "008",
+  "approval": "Owner-approved in conversation; exactly ten new images, no rejected variants.",
+  "active_after_release": 17,
+  "images": [
+    {
+      "id": "puppet-033",
+      "name": "Puppet #033 · Night out",
+      "mood": "unhinged",
+      "src": "/assets/materials/memes/approved-puppets/batch-008/033-night-out.png",
+      "description": "Flash-lit shaggy purple and gray puppet holding a martini at night",
+      "pack": "nightlife",
+      "emotion": "gleeful",
+      "git_sha": "98aba704cf7651516b0013ba09a17e4e088e9a55",
+      "format": "png"
+    },
+    {
+      "id": "puppet-034",
+      "name": "Puppet #034 · Late-night fries",
+      "mood": "dorky",
+      "src": "/assets/materials/memes/approved-puppets/batch-008/034-night-fries.png",
+      "description": "Scraggly monster puppet eating fries beside a wet street at night",
+      "pack": "fries",
+      "emotion": "delighted",
+      "git_sha": "c0df5c9d973ee1697e4cfafe66644c4fbd03c905",
+      "format": "png"
+    },
+    {
+      "id": "puppet-035",
+      "name": "Puppet #035 · Laundromat glamour",
+      "mood": "unhinged",
+      "src": "/assets/materials/memes/approved-puppets/batch-008/035-laundromat-glamour.png",
+      "description": "Feather-boa puppet in a laundromat with a martini",
+      "pack": "laundry",
+      "emotion": "gleeful",
+      "git_sha": "64af911a8c1bfbe3598cd5ce1d192a91424a1847",
+      "format": "png"
+    },
+    {
+      "id": "puppet-036",
+      "name": "Puppet #036 · Party side-eye",
+      "mood": "sinister",
+      "src": "/assets/materials/memes/approved-puppets/batch-008/036-party-side-eye.png",
+      "description": "Half-lidded puppet in sequins at a crowded evening party",
+      "pack": "nightlife",
+      "emotion": "skeptical",
+      "git_sha": "932dfe968cd72cec5266da15cf04433a27b327bb",
+      "format": "png"
+    },
+    {
+      "id": "puppet-037",
+      "name": "Puppet #037 · Parking lot glamour",
+      "mood": "embarrassed",
+      "src": "/assets/materials/memes/approved-puppets/batch-008/037-parking-lot-glamour.png",
+      "description": "Blue-gray puppet in a feather boa beside a foggy diner parking lot",
+      "pack": "nightlife",
+      "emotion": "uncertain",
+      "git_sha": "2f174787ffbbdcb9116c875620a40b65f2b308dd",
+      "format": "png"
+    },
+    {
+      "id": "puppet-038",
+      "name": "Puppet #038 · Baking incident",
+      "mood": "dorky",
+      "src": "/assets/materials/memes/approved-puppets/batch-008/038-baking.png",
+      "description": "Flour-dusted purple-gray puppet stirring batter in a kitchen",
+      "pack": "baking",
+      "emotion": "delighted",
+      "git_sha": "0b69f846fb283230a1ae38c5c2c2da373d2be2d8",
+      "format": "png"
+    },
+    {
+      "id": "puppet-039",
+      "name": "Puppet #039 · Private reading time",
+      "mood": "cozy",
+      "src": "/assets/materials/memes/approved-puppets/batch-008/039-reading.png",
+      "description": "Bespectacled puppet reading in an armchair beside a stained-glass lamp",
+      "pack": "reading",
+      "emotion": "absorbed",
+      "git_sha": "817b10bd1b203588748bc8af7960be2e2dd6a82a",
+      "format": "png"
+    },
+    {
+      "id": "puppet-040",
+      "name": "Puppet #040 · Family vacation",
+      "mood": "unhinged",
+      "src": "/assets/materials/memes/approved-puppets/batch-008/040-family-vacation.png",
+      "description": "Four scruffy monster puppets pose for a waterfall vacation selfie",
+      "pack": "vacation",
+      "emotion": "excited",
+      "git_sha": "14cb28401ea618025506e037fc4344531ee4bd4d",
+      "format": "png"
+    },
+    {
+      "id": "puppet-041",
+      "name": "Puppet #041 · Lake selfie",
+      "mood": "dorky",
+      "src": "/assets/materials/memes/approved-puppets/batch-008/041-lake-selfie.webp",
+      "description": "Scruffy puppet takes a wide-angle selfie beside a mountain lake",
+      "pack": "vacation",
+      "emotion": "excited",
+      "git_sha": "b6c1f3f591d2863d0b169a31180ba8519a80bedf",
+      "format": "webp"
+    },
+    {
+      "id": "puppet-042",
+      "name": "Puppet #042 · Eighties glamour portrait",
+      "mood": "dorky",
+      "src": "/assets/materials/memes/approved-puppets/batch-008/042-glamour-shots.png",
+      "description": "Purple puppet in a feather boa and sequins with teased blonde hair in a vintage studio portrait",
+      "pack": "glamour",
+      "emotion": "confident",
+      "git_sha": "0867db9aa2db7991ee0f528be2ce81c37727c78c",
+      "format": "png"
+    }
+  ]
+}
