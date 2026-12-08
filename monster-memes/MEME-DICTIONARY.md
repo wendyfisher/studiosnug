@@ -19,3 +19,5 @@ Run `node --check monster-memes/engine.js` and `node monster-memes/dictionary.te
 Round thirty: 25 newly approved romantic captions; 674 total.
 
 Round thirty-one: 24 newly approved indignation captions; 698 total.
+
+Round thirty-two: 27 newly approved magnificent ego captions; 725 total.
