@@ -17,3 +17,5 @@ A shuffled rotation draws every approved caption once per cycle and prevents a r
 Run `node --check monster-memes/engine.js` and `node monster-memes/dictionary.test.cjs` before release.
 
 Round thirty: 25 newly approved romantic captions; 674 total.
+
+Round thirty-one: 24 newly approved indignation captions; 698 total.
