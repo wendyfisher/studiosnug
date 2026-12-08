@@ -452,7 +452,26 @@ const MEME_DICTIONARY = Object.freeze([
   "I have been deemed inadequate.",
   "I live to serve.",
   "I am being held against my will.",
-  "My cat made me do it."
+  "My cat made me do it.",
+  "I have found my purpose.",
+  "I cannot resist because pumpkin.",
+  "I am emotionally attached to a squash.",
+  "The pumpkin stays.",
+  "I am in my pumpkin era.",
+  "Nobody understands my devotion.",
+  "I am prepared for autumn.",
+  "I was promised a pumpkin.",
+  "Do not question the pumpkin.",
+  "I am experiencing pumpkin envy.",
+  "I am a pumpkin enthusiast.",
+  "I shall take the large one.",
+  "I am having a pumpkin moment.",
+  "The pumpkin comes with me.",
+  "I identify as autumn.",
+  "I have acquired a suspiciously large pumpkin.",
+  "Please respect my pumpkin lifestyle.",
+  "This requires additional pumpkins.",
+  "The pumpkin is in charge."
 ]);
 function createCaptionRotation(dictionary=MEME_DICTIONARY,random=Math.random){
   let remaining=[],last;
