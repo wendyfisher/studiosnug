@@ -471,7 +471,24 @@ const MEME_DICTIONARY = Object.freeze([
   "I have acquired a suspiciously large pumpkin.",
   "Please respect my pumpkin lifestyle.",
   "This requires additional pumpkins.",
-  "The pumpkin is in charge."
+  "The pumpkin is in charge.",
+  "I cannot explain the pumpkins.",
+  "I was reading.",
+  "I have developed an attachment to the villain.",
+  "I am conducting research.",
+  "I shall emerge when I've finished.",
+  "I have purchased additional literature.",
+  "I require silence and a good lamp.",
+  "The plot has thickened.",
+  "I have plans with my book.",
+  "I have become nocturnal.",
+  "My sympathies lie with the villain.",
+  "I have been influenced by literature.",
+  "I have entered another universe.",
+  "I have neglected my earthly obligations.",
+  "The library understands me.",
+  "I shall consult the literature.",
+  "I prefer the company of books."
 ]);
 function createCaptionRotation(dictionary=MEME_DICTIONARY,random=Math.random){
   let remaining=[],last;
