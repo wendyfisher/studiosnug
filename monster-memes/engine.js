@@ -532,7 +532,25 @@ const MEME_DICTIONARY = Object.freeze([
   "I have learned something unfortunate.",
   "I have made an astonishing discovery.",
   "My argument is compelling. To me.",
-  "I know enough to be dangerous."
+  "I know enough to be dangerous.",
+  "Please don't introduce me.",
+  "I am avoiding eye contact.",
+  "I shall remain in the car.",
+  "I am making an appearance.",
+  "I am hiding in the bathroom.",
+  "I am pretending not to recognize you.",
+  "I shall communicate in writing.",
+  "I am here against my better judgment.",
+  "I thought this was optional.",
+  "Please continue without me.",
+  "I have chosen solitude.",
+  "I shall be charming another day.",
+  "I have run out of pleasantries.",
+  "I am unavailable for small talk.",
+  "I was enjoying my own company.",
+  "I have concealed myself effectively.",
+  "I was not expecting enthusiasm.",
+  "I shall return to my burrow."
 ]);
 function createCaptionRotation(dictionary=MEME_DICTIONARY,random=Math.random){
   let remaining=[],last;
