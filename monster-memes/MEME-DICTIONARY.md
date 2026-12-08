@@ -41,3 +41,5 @@ Round forty: 28 newly approved espionage captions; 965 total.
 Round forty-one: 36 newly approved Studio Snug captions; 1001 total. The initial goal of 1,000 individually approved unique captions has been reached.
 
 Round forty-two: one newly approved user-authored caption, “I know something you don't.”; 1,002 total.
+
+Round forty-three: one newly approved caption, “Compulsory potatoes.”; 1,003 total.
