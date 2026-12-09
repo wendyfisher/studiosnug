@@ -80,7 +80,7 @@ function renderSemanticRound(r){
 }
 function draw(r){
  $('canvas').classList.toggle('diagram',Boolean(r.study));$('canvas').dataset.artStyle=r.study?'diagram':WOODLAND_VERSION;
- if(r.study)studyPicture(r);else if(!renderSemanticRound(r)){const prior=woodlandMode;woodlandMode=true;try{if(r.icon)everydayPicture(r.icon,r.semantic);else picture(r.item,r.tint,r.q,r.v);}finally{woodlandMode=prior;}}document.querySelector('.amigurumi-options').removeAttribute('data-pressed');choices.forEach((b,i)=>{b.lastElementChild.textContent=r.answers?r.answers[i]:sentence(i===r.side?r.target:r.foil,r.item);b.className='choice';b.disabled=true});$('art').className='art';const visual=$('canvas');if(visual.animate&&typeof matchMedia==='function'&&!matchMedia('(prefers-reduced-motion: reduce)').matches){cardEntrance?.cancel();cardEntrance=visual.animate([{transform:'translateY(1px) rotate(-.2deg)'},{transform:'none'}],{duration:120,easing:'ease-out'});} $('bar').style.transform='scaleX(1)';$('clock').textContent=untimed?'Untimed':'◷　'+roundDurationMs/1000+' s'}
+ if(r.study)studyPicture(r);else if(!renderSemanticRound(r)){const prior=woodlandMode;woodlandMode=true;try{if(r.icon)everydayPicture(r.icon,r.semantic);else picture(r.item,r.tint,r.q,r.v);}finally{woodlandMode=prior;}}document.querySelector('.amigurumi-options').removeAttribute('data-pressed');choices.forEach((b,i)=>{b.lastElementChild.textContent=r.answers?r.answers[i]:sentence(i===r.side?r.target:r.foil,r.item);b.className='choice';b.disabled=true});$('art').className='art';const visual=$('canvas');if(visual.animate&&typeof matchMedia==='function'&&!matchMedia('(prefers-reduced-motion: reduce)').matches){cardEntrance?.cancel();cardEntrance=visual.animate([{transform:'translateY(-5px)',opacity:.83},{transform:'none',opacity:1}],{duration:120,easing:'ease-out'});} $('bar').style.transform='scaleX(1)';$('clock').textContent=untimed?'Untimed':'◷　'+roundDurationMs/1000+' s'}
 function plan(){
  const previousLevel=displayedLevel();
  round=nextInput();save();progress();
@@ -95,10 +95,7 @@ function tick(){if(mode!=='play')return;if(untimed){$('clock').textContent='Unti
 function answer(i){if(mode!=='play'||!armed)return;armed=false;clearTimeout(timer);if(performance.now()>=deadline)i=-1;mode='result';let ok=i===round.side;data.turn++;
  scoreInput(round,ok);
  save();progress();choices.forEach(b=>b.disabled=true);if(i>=0){choices[i].classList.add(ok?'good':'bad','sibling-pressed');document.querySelector('.amigurumi-options').dataset.pressed=i===0?'f':'j';}if(!ok)choices[round.side].classList.add('good');$('art').classList.add(ok?'good':'bad');$('status').textContent=ok?(round.lesson===data.path.index?'✓ Correct':'✓ Remembered from an earlier level'):i<0?'Time up · See the highlighted sentence.':'See the highlighted sentence.';if(i<0){$('clock').textContent='◷　0 s';$('bar').style.transform='scaleX(0)'}tone(ok);deadline=performance.now()+1000;feedbackJob=setTimeout(plan,1000)}
-choices.forEach((b,i)=>b.onclick=()=>answer(i));document.addEventListener('keydown',e=>{if(e.repeat||e.ctrlKey||e.metaKey||e.altKey||e.isComposing||e.target?.closest?.('input,textarea,select,[contenteditable=true]'))return;
- const key=e.key.toLowerCase();
- if(key==='f')answer(0);
- if(key==='j')answer(1)});
+const tactile=window.NazarTactile.bind({choices,keys:[...document.querySelectorAll('.device-key')],canAnswer:()=>mode==='play'&&armed,getRound:()=>round,onAnswer:answer,getAudio:()=>{audioReady();return audio},isMuted:()=>data.mute===true});
 let paused;
 function pausePractice(){
  if(mode!=='play'&&mode!=='result')return;
