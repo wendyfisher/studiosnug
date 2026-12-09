@@ -12,7 +12,7 @@ permissions:
 jobs:
   browser:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -29,17 +29,39 @@ jobs:
         run: |
           python3 -m http.server 8765 >/tmp/urdu-http.log 2>&1 &
           python3 scripts/qa-urdu-runtime.py
-      - name: Check exact deployed game and browser behavior
+      - name: Verify production bytes (allow for Cloudflare deployment)
+        shell: bash
         run: |
           set -eu
           url=https://studiosnug.wendywisemanfisher.workers.dev/library/nazar/play/
-          for i in {1..12}; do
-            if curl -fsSL --max-time 15 "$url?v=$GITHUB_SHA" -o /tmp/urdu-live && cmp -s /tmp/urdu-live library/nazar/play/index.html; then break; fi
-            sleep 10
-          done
-          cmp /tmp/urdu-live library/nazar/play/index.html
+          origin=https://studiosnug.wendywisemanfisher.workers.dev/
+          tmp=$(mktemp -d)
+          trap 'rm -rf "$tmp"' EXIT
+          deadline=$((SECONDS + 210))
+          verify() {
+            local remote="$1" file="$2" code=000
+            while :; do
+              rm -f "$tmp/body"
+              code=$(curl -sSL --connect-timeout 8 --max-time 15 -H 'Cache-Control: no-cache' -o "$tmp/body" -w '%{http_code}' "$remote") || code=000
+              if [ "$code" = 200 ] && cmp -s "$file" "$tmp/body"; then
+                echo "PASS $remote: exact repository bytes"
+                return 0
+              fi
+              echo "Pending $remote: HTTP $code or byte mismatch"
+              if [ "$SECONDS" -ge "$deadline" ]; then
+                echo "::error::Production readiness failed for $remote (HTTP $code); expected $file"
+                return 1
+              fi
+              sleep 8
+            done
+          }
+          verify "$url?v=$GITHUB_SHA" library/nazar/play/index.html
+          verify "$url" library/nazar/play/index.html
           for f in library/nazar/play/*.js library/nazar/play/*.css; do
-            curl -fsSL --max-time 15 "$url$(basename "$f")?v=$GITHUB_SHA" -o /tmp/urdu-js
-            cmp "$f" /tmp/urdu-js
+            verify "$url$(basename "$f")?v=$GITHUB_SHA" "$f"
           done
-          python3 scripts/qa-urdu-runtime.py "$url"
+          for f in assets/materials/nazar-photo/devices/language-learner-2000/approved-master.png assets/materials/nazar-photo/environments/dads-kitchen-1987/master.png; do
+            verify "$origin$f?v=$GITHUB_SHA" "$f"
+          done
+      - name: Test deployed browser behavior
+        run: python3 scripts/qa-urdu-runtime.py https://studiosnug.wendywisemanfisher.workers.dev/library/nazar/play/
