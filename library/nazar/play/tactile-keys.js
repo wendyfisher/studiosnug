@@ -3,9 +3,9 @@
 'use strict';
 function bind({choices,keys,canAnswer,getRound,onAnswer,getAudio,isMuted=()=>false,doc=document,win=window}){
  const held=new Set(), pointers=new Map(), pending=new Map(), active=[new Set(),new Set()];
- const all=choices.concat(keys), side=b=>all.indexOf(b)%2;
+ const all=choices.concat(keys), side=b=>all.indexOf(b)%2, since=[0,0], springs=[null,null];
  function sync(){keys.forEach((b,i)=>b.setAttribute('aria-disabled',String(choices[i].disabled)));}
- function visual(i){const down=active[i].size>0;[choices[i],keys[i]].forEach(b=>b.toggleAttribute('data-tactile-down',down));}
+ function visual(i,down){[choices[i],keys[i]].forEach(b=>b.toggleAttribute('data-tactile-down',down));}
  function sound(i,release){
   let ac;try{ac=getAudio();}catch{return;} if(!ac||isMuted())return;
   function play(){
@@ -24,8 +24,8 @@ function bind({choices,keys,canAnswer,getRound,onAnswer,getAudio,isMuted=()=>fal
   }
   if(ac.state==='running')play();else if(ac.state==='suspended'||ac.state==='interrupted'){try{Promise.resolve(ac.resume()).then(play).catch(()=>{});}catch{}}
  }
- function press(i,id){if(active[i].has(id))return;const first=!active[i].size;active[i].add(id);visual(i);if(first)sound(i,false);}
- function release(i,id){if(!active[i].delete(id))return;visual(i);if(!active[i].size)sound(i,true);}
+ function press(i,id){if(active[i].has(id))return;const first=!active[i].size;active[i].add(id);if(first){if(springs[i]!=null)win.clearTimeout(springs[i]);since[i]=Date.now();visual(i,true);sound(i,false);}}
+ function release(i,id){if(!active[i].delete(id)||active[i].size)return;sound(i,true);const delay=Math.max(0,65-(Date.now()-since[i]));if(springs[i]!=null)win.clearTimeout(springs[i]);springs[i]=win.setTimeout(()=>{springs[i]=null;if(!active[i].size)visual(i,false);},delay);}
  function pulse(i){const id=Symbol();press(i,id);win.setTimeout(()=>release(i,id),85);}
  function clear(){for(const [i,s] of active.entries())for(const id of [...s])release(i,id);held.clear();pointers.clear();pending.clear();}
  function editable(e){return e.target?.closest?.('input,textarea,select,[contenteditable]:not([contenteditable="false"])');}
