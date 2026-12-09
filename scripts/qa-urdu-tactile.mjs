@@ -18,7 +18,7 @@ doc.elementFromPoint=()=>point;
 const param=()=>({setValueAtTime(v){},exponentialRampToValueAtTime(){}});
 const ac={state:'running',sampleRate:48000,currentTime:0,destination:{},createGain:()=>({gain:param(),connect(){}}),createOscillator:()=>({frequency:{setValueAtTime(v){pitches.push(v);},exponentialRampToValueAtTime(){}},connect(){},start(){},stop(){}}),createBuffer:(_c,n)=>({getChannelData:()=>new Float32Array(n)}),createBufferSource:()=>({connect(){},start(){sources++;}}),createBiquadFilter:()=>({frequency:{},Q:{},connect(){}})};
 const context=vm.createContext({window:win,document:doc,Symbol,Set,Map,Date,Math,Promise,Number,String});
-vm.runInContext(readFileSync('library/nazar/play/tactile-keys.js','utf8'),context);
+vm.runInContext(readFileSync('library/nazar/play/tactile-keys-v2.js','utf8'),context);
 win.NazarTactile.bind({doc,win,choices,keys,canAnswer:()=>running,getRound:()=>round,onAnswer:i=>{hits.push(i);running=false;},getAudio:()=>ac,isMuted:()=>muted});
 const next=()=>{running=true;round={};};
 const evt=(key,extra={})=>({key,...extra});

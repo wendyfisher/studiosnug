@@ -13,4 +13,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: node scripts/qa-urdu-engine.mjs
+      - run: |
+          node scripts/qa-urdu-engine.mjs
+          node scripts/qa-urdu-tactile.mjs

@@ -11,7 +11,7 @@ let state=123456789;const random=()=>((state=(Math.imul(state,1664525)+101390422
 const math=Object.create(Math);math.random=random;
 const context=vm.createContext({console,Math:math,document,localStorage,location:{search:''},URLSearchParams,Path2D:class{},window:{addEventListener(){},setTimeout:()=>0,clearTimeout(){}},navigator:{},performance:{now:()=>0},setTimeout:()=>0,clearTimeout(){}});
 const root='library/nazar/play/';
-for(const name of ['craft','woodland-chibi','art','graph-steps','curriculum','everyday','progression','discovery','semantic-visuals','tactile-keys','game'])vm.runInContext(readFileSync(root+name+'.js','utf8'),context,{filename:name+'.js'});
+for(const name of ['craft','woodland-chibi','art','graph-steps','curriculum','everyday','progression','discovery','semantic-visuals','tactile-keys-v2','game'])vm.runInContext(readFileSync(root+name+'.js','utf8'),context,{filename:name+'.js'});
 const run=src=>vm.runInContext(src,context);
 const audit=run(`(()=>{
  const problems=[],seen=new Set(),reached=new Set();

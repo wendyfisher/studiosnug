@@ -16,7 +16,7 @@ with sync_playwright() as p:
     expect(page.locator("#prompt")).to_have_count(0)
     expect(page.locator("#scene")).to_have_count(0)
     expect(page.locator(".rabbit-toggle-text")).to_be_visible()
-    expect(page.locator(".rabbit-volume-label")).to_be_hidden()
+    assert page.locator(".rabbit-volume-label").evaluate("el=>getComputedStyle(el).clipPath !== 'none' && el.getBoundingClientRect().width<=1")
     expect(page.locator("#musicToggle")).to_have_attribute("aria-label","Turn music off")
     expect(page.locator("#musicVolume")).to_be_visible()
     expect(page.locator("#lvl")).to_have_text("Level 1")

@@ -75,7 +75,3 @@ main{max-width:min(1180px,96vw);margin:12px auto 24px;padding:0}
  .device-screen .choice.good{outline:3px solid Highlight}.device-screen .choice.bad{outline:3px dashed CanvasText}
 }
 @media(prefers-reduced-motion:reduce){.key-face,.device-screen .choice,.track i{transition:none!important}.device-key[data-tactile-down] .key-face,.device-screen .choice[data-tactile-down]{transform:none;outline:2px solid #ffdd80}}
-
-/* Retain the existing independent volume control with an accessible label. */
-.music-controls{gap:10px}.music-strip #musicVolume{display:block;width:clamp(70px,18vw,130px);accent-color:#d7a063;min-height:28px}.music-strip .rabbit-volume-label{display:block;position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;white-space:nowrap}
-.device-screen .choice[data-tactile-down].good{background:#dbe8b9}.device-screen .choice[data-tactile-down].bad{background:#f5c4ac}

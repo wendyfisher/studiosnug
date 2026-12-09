@@ -1,0 +1,81 @@
+/* Registered over the immutable, owner-approved 1448 x 1086 photograph.
+   Printed image plates and live controls are independent from the photo. */
+:root{--device:url('/assets/materials/nazar-photo/devices/language-learner-2000/approved-master.png');color-scheme:dark}
+[hidden]{display:none!important}
+body.nazar-kitchen-1987{color:#f7e8d0;background:#302019;min-height:100vh}
+body.nazar-kitchen-1987::after{content:"";position:fixed;inset:0;z-index:-1;background:url('/assets/materials/nazar-photo/environments/dads-kitchen-1987/master.png') center/cover no-repeat;opacity:.48;pointer-events:none}
+main{max-width:min(1180px,96vw);margin:12px auto 24px;padding:0}
+.music-strip{display:flex;justify-content:center;align-items:center;margin:8px auto 0}
+.music-strip img,.music-strip .rabbit-minus,.music-strip .rabbit-plus,.music-strip label,.music-strip input{display:none}
+.music-controls{display:flex;align-items:center}
+#musicToggle,.practice-actions button,#back,#shareGame{border:1px solid #b99a70;border-radius:8px;background:#38291f;color:#fff2d9;padding:9px 13px;min-height:44px}
+.device-stage{position:relative;width:100%;aspect-ratio:4/3;background:#9f7549;border-radius:4%;isolation:isolate;box-shadow:0 12px 36px #0007;container-type:inline-size}
+.device-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:fill;border-radius:inherit;pointer-events:none}
+.device-screen{position:absolute;inset:20.2% 15.75% 25.05% 16.25%;border-radius:4% 4% 3% 3%;background:#f0d2a1;color:#302519;box-shadow:inset 0 0 1.2cqw #75451f99;overflow:hidden;display:grid;grid-template-rows:auto minmax(0,1fr) auto auto;gap:.55cqw;padding:1.15cqw}
+.device-screen .heading{margin:0;display:flex;justify-content:space-between;align-items:center;gap:8px;min-width:0}
+.device-screen h1{font:700 clamp(13px,1.85cqw,23px)/1.2 Georgia;letter-spacing:0}
+.device-screen .level{display:flex;align-items:center;gap:.7cqw;font:600 clamp(10px,1.35cqw,17px)/1.2 ui-monospace,monospace;flex-wrap:wrap}
+.device-screen #host{display:none}
+.device-screen #wordCount{margin:0;color:inherit;font:inherit;white-space:nowrap}
+.device-screen .track{width:5cqw;min-width:24px;height:7px;margin:0;background:#b69c70}
+.device-screen .track i{background:#47713c}
+.device-screen .picture-row{display:block;min-height:0;position:relative}
+.device-screen .art{height:100%;position:relative;overflow:hidden;background:#f7dfb1;border:1px solid #9f7247;border-radius:7px;box-shadow:inset 0 0 10px #9e603244}
+.device-screen .art canvas,.device-screen .art canvas.diagram{display:block;width:100%;height:100%;object-fit:contain;background:#f4dcad}
+.device-screen .art::after{content:"";position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 0 1.8cqw #a85c2b44;background:linear-gradient(110deg,#ffeab01c,transparent 42%,#fcb45313);border-radius:inherit}
+.device-screen .clock{top:3px;right:4px;font:600 clamp(10px,1.35cqw,16px)/1.3 ui-monospace,monospace;padding:3px 5px;border-radius:3px;background:#30251fe8;color:#fff0c9;z-index:1}
+.device-screen .timebar{height:4px;background:#926127;z-index:1}
+.device-screen #ingredients{font:italic clamp(10px,1.25cqw,15px)/1.15 Georgia;margin:0;color:#53371c;text-align:center}
+.device-screen .options{margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.65cqw}
+.device-screen .choice{min-width:0;min-height:3.6cqw;border:1px solid #986f48;border-radius:5px;background:#f9e7c8;color:#2e2118;padding:.45cqw .7cqw;display:flex;align-items:center;justify-content:center;gap:.7cqw;text-align:center;font:700 clamp(12px,1.75cqw,24px)/1.18 Georgia;overflow-wrap:anywhere;box-shadow:0 2px 0 #a97b4a;transition:transform 85ms,box-shadow 85ms,filter 85ms}
+.device-screen .choice kbd{font:700 .75em ui-monospace,monospace;border:1px solid #85613d;border-radius:4px;min-width:1.6em;padding:.2em}
+.device-screen .choice.good{background:#dbe8b9;border-color:#47713c;outline:2px solid #47713c;text-decoration:underline}
+.device-screen .choice.bad{background:#f5c4ac;border-color:#a5412e;outline:2px dashed #a5412e}
+.device-screen .art.good{outline:2px solid #47713c}.device-screen .art.bad{outline:2px dashed #a5412e}
+.device-screen .choice[data-tactile-down]{transform:translateY(2px) scale(.99);box-shadow:0 0 0 #a97b4a;filter:brightness(1.07)}
+.device-screen .choice:enabled:hover{background-color:#fff2db}
+.device-keys{position:absolute;inset:0;pointer-events:none}
+.device-key{position:absolute;top:81.05%;width:16.3%;height:13.85%;border:0;border-radius:18%;background:#302319;pointer-events:auto;padding:0;touch-action:manipulation;isolation:isolate}
+.device-key[data-side=f]{left:19.55%;--x:23.36%;--color:#a9492e}
+.device-key[data-side=j]{left:64.35%;--x:76.88%;--color:#586937}
+.key-face{position:absolute;inset:0;display:grid;place-items:center;border-radius:inherit;background-color:var(--color);box-shadow:0 .45cqw .5cqw #21130f99;transition:transform 155ms cubic-bezier(.2,1.45,.45,1),box-shadow 155ms,filter 155ms;overflow:hidden;color:#f1deba;font:700 clamp(26px,5.6cqw,80px)/1 Georgia}
+.photo-ready .key-face{background-image:var(--device);background-size:613.497% 722.022%;background-position:var(--x) 94.08%;color:transparent}
+.device-key[data-tactile-down] .key-face{transform:translateY(.58cqw) scale(.97,.96);box-shadow:0 .07cqw .16cqw #21130f88;filter:brightness(1.12);transition-duration:65ms}
+.device-key[aria-disabled=true]{cursor:default}
+.device-key:focus-visible,.device-screen .choice:focus-visible{outline:3px solid #ffdd80;outline-offset:3px}
+.rabbit-shadow{position:absolute;inset:0;pointer-events:none;overflow:hidden;opacity:.10}
+.rabbit-shadow::before,.rabbit-shadow::after{content:"";position:absolute;width:12%;height:59%;bottom:-3%;background:#493321;border-radius:75% 85% 30% 35%;filter:blur(1.8cqw);transform-origin:bottom center}
+.rabbit-shadow::before{left:27%;transform:rotate(-24deg)}.rabbit-shadow::after{right:27%;transform:rotate(24deg)}
+.practice-actions{margin:12px auto 0;padding:10px 14px;background:#302019e8;border:1px solid #a78559;border-radius:10px;color:#f7e8d0;max-width:900px}
+#intro,#intro strong,.status,#saveWarning{color:#f7e8d0}#intro{margin:0 0 8px;font-size:14px}
+.practice-actions .actions{margin:0;flex-wrap:wrap}
+#timerMode,#easier,#restart,#shareGame{margin:8px 6px 0 0;text-decoration:none;font-size:13px}
+#collection{background:#f7e7cd;color:#30251d;border-radius:10px}#collection a{display:inline-block;margin-top:10px}
+#cards figure{color:#30251d}
+@media(min-width:700px) and (min-height:540px){main{max-width:min(1180px,96vw,calc((100svh - 125px)*4/3))}}
+@media(max-width:699px),(forced-colors:active){
+ main{max-width:100%;padding:0 9px}
+ .device-stage{aspect-ratio:auto;padding:10px;display:flex;flex-direction:column;gap:9px;border-radius:12px}
+ .device-photo{display:none}
+ .device-screen{position:relative;inset:auto;border-radius:8px;padding:9px;gap:8px;grid-template-rows:auto minmax(130px,auto) auto auto;overflow:visible}
+ .device-screen .heading{flex-wrap:wrap}.device-screen h1{font-size:18px}.device-screen .level{font-size:12px;gap:8px}
+ .device-screen .picture-row{min-height:145px;height:clamp(155px,47vw,300px)}
+ .device-screen .art canvas,.device-screen .art canvas.diagram{height:100%}
+ .device-screen .choice{font-size:clamp(15px,4vw,22px);min-height:48px;padding:8px 5px}
+ .device-screen .clock{font-size:13px}.device-screen #ingredients{font-size:14px}
+ .device-keys{position:relative;inset:auto;display:flex;justify-content:space-around;gap:18px;pointer-events:auto}
+ .device-key,.device-key[data-side]{position:relative;inset:auto;width:min(30%,130px);height:auto;aspect-ratio:1.57;min-height:48px}
+ .key-face{font-size:32px}.device-key[data-tactile-down] .key-face{transform:translateY(3px) scale(.97)}
+ .rabbit-shadow{display:none}
+}
+@media(forced-colors:active){
+ .device-stage,.device-screen,.device-screen .art,.device-screen .choice,.practice-actions{background:Canvas;color:CanvasText;border:1px solid CanvasText}
+ .photo-ready .key-face,.key-face{background:ButtonFace!important;color:ButtonText!important;border:2px solid ButtonText}
+ .device-screen .art::after,body.nazar-kitchen-1987::after{display:none}
+ .device-screen .choice.good{outline:3px solid Highlight}.device-screen .choice.bad{outline:3px dashed CanvasText}
+}
+@media(prefers-reduced-motion:reduce){.key-face,.device-screen .choice,.track i{transition:none!important}.device-key[data-tactile-down] .key-face,.device-screen .choice[data-tactile-down]{transform:none;outline:2px solid #ffdd80}}
+
+/* Retain the existing independent volume control with an accessible label. */
+.music-controls{gap:10px}.music-strip #musicVolume{display:block;width:clamp(70px,18vw,130px);accent-color:#d7a063;min-height:28px}.music-strip .rabbit-volume-label{display:block;position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;white-space:nowrap}
+.device-screen .choice[data-tactile-down].good{background:#dbe8b9}.device-screen .choice[data-tactile-down].bad{background:#f5c4ac}
