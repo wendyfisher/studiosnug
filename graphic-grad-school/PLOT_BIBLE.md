@@ -1,0 +1,8 @@
+# Plot Bible — Velvet Twilight
+Version 1.0, 2026-12-08. Keep the master anthology open-ended; never assemble final omnibus before explicit authorization. Current fictional Issue 01: three musicians discover the difference between incentives and belonging. No real-world source text or links here; exact source, script, provenance and backups in private Drive.
+Structure: 12 narrative pages, Kishōtenketsu (V1 §3.2), four equal 3-page phases. Hook = score/goal prioritized over singer. Resolution = same composition, score peripheral, singers active together. Theme: game structures can invite participation; relational joy must not become contingent on a scoreboard.
+Ki pp1–3 (0–25%): Nettle tries to prepare the ensemble; a hesitant singer cannot begin; instructor devises attainable tasks and tokens.
+Shō pp4–6 (25–50%): tasks enable practice; Clack accumulates tokens, Mallow tentatively sings; a system optimized for visible achievements leaves quiet practice unseen.
+Ten pp7–9 (50–75%): score and token reward become a barrier; scattered tokens reveal the contrast between recognition and belonging; Clack gives up his advantage, Nettle listens rather than counts.
+Ketsu pp10–12 (75–100%): participation becomes voluntary, rehearsal transforms into music, shared performance fulfills original purpose. Page 12 closure; optional four-page wrap/cover separately for print imposition. No cliffhanger beyond issue ending unless later chronology requires.
+Continuity anchors VT-C001-R1, VT-C002-R1, VT-C003-R1; VT-E001-R1 through E003-R1. Private issue script holds exact shot, lighting, text, geometry and QA state.
