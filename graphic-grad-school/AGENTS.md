@@ -1,0 +1,2 @@
+# Graphic Grad School — session entrypoint
+Read [STYLE_AND_LAYOUT_BIBLE.md](STYLE_AND_LAYOUT_BIBLE.md) at every session start and before each issue, act or batch. It governs this illustrated project only. Recover approved character/environment canon, reference reports and omnibus state before producing pages. Never guess missing canon. No issue production until owner authorization. Keep private source material out of this public repository. Update canon only after explicit approval and record verified commits.
