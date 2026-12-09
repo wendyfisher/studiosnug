@@ -86,6 +86,27 @@ with sync_playwright() as p:
     assert page.evaluate("saveKey.startsWith('nazar-practice-v1:')")
     assert page.evaluate("JSON.parse(localStorage.getItem('nazar-practice-v1')).turn")>=1
     page.close()
+    # Exercise BOTH keys in BOTH input modes, independent of random correct side.
+    explicit=browser.new_page(viewport={"width":1280,"height":800})
+    explicit.on("pageerror",lambda e:errors.append(str(e)))
+    explicit.goto(URL,wait_until="networkidle")
+    explicit.locator("#action").click()
+    for mechanism in ["keyboard","illustrated"]:
+        for side,keyname in enumerate(["f","j"]):
+            explicit.wait_for_function("mode === 'play'")
+            physical=explicit.locator(".device-key").nth(side)
+            turn=explicit.evaluate("data.turn")
+            correct=explicit.evaluate("round.side") == side
+            if mechanism=="keyboard":
+                explicit.keyboard.down(keyname)
+                expect(physical).to_have_attribute("data-tactile-down","")
+                explicit.keyboard.up(keyname)
+            else:
+                physical.click()
+            expect(explicit.locator(".choice").nth(side)).to_have_class("choice "+("good" if correct else "bad")+" sibling-pressed")
+            assert explicit.evaluate("data.turn")==turn+1, f"{mechanism} {keyname} must submit exactly once"
+    explicit.close()
+    print("PASS: both F and J independently submit exactly once via keyboard and illustrated buttons.")
     lab=browser.new_page(viewport={"width":1000,"height":800})
     lab.on("pageerror",lambda e:errors.append(str(e)))
     lab.goto(URL.rstrip("/")+"/semantic-demo.html",wait_until="networkidle")
