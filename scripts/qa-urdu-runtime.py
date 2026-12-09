@@ -21,6 +21,13 @@ with sync_playwright() as p:
     expect(page.locator("#musicVolume")).to_be_visible()
     expect(page.locator("#lvl")).to_have_text("Level 1")
     expect(page.locator("#action")).to_have_text("Begin practice")
+    transport=page.locator("#deviceStage > #action.amber-transport")
+    expect(transport).to_be_visible()
+    assert transport.evaluate("""async b => {
+      const r=b.getBoundingClientRect(),s=document.querySelector('.device-screen').getBoundingClientRect();
+      const i=new Image();i.src='/assets/materials/nazar-photo/devices/language-learner-2000/amber-transport-crop.png';await i.decode();
+      return r.right<=s.left && r.width>=44 && r.height>=44 && i.naturalWidth===265 && i.naturalHeight===292;
+    }"""),"Approved amber play/pause control must be left of the screen and load its exact crop"
     page.locator("#action").click()
     expect(page.locator(".choice").first).to_be_enabled()
     assert page.evaluate("semanticCardRenderer instanceof CardCompositor && semanticCardRenderer.style === 'woodland-chibi-v2' && semanticCardRenderer.metrics.ms >= 0"),"Live practice must actually invoke the new compositor"

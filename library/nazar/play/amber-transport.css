@@ -1,0 +1,32 @@
+/* Owner-approved option 2 + placement C. The photographed button is a
+   separate crop, not a replacement of the immutable apparatus photograph. */
+.device-stage > #action.amber-transport {
+ position:absolute; left:2.05%; top:52.25%; width:10.8%; height:19.2%;
+ min-width:44px; min-height:44px; padding:0 .15em .24em; border:0;
+ border-radius:7%; background:transparent; color:#fff4d4; cursor:pointer;
+ display:flex; align-items:flex-end; justify-content:center; text-align:center;
+ font:700 clamp(10px,1.25cqw,15px)/1.05 system-ui,sans-serif;
+ text-shadow:0 1px 2px #29150c,0 0 4px #29150c;
+ isolation:isolate; z-index:3; touch-action:manipulation;
+}
+.amber-transport::before {
+ content:""; position:absolute; inset:0 0 auto; width:100%; aspect-ratio:265/292;
+ background:url('/assets/materials/nazar-photo/devices/language-learner-2000/amber-transport-crop.png') center/contain no-repeat;
+ border-radius:9%; box-shadow:0 .3cqw .5cqw #38211399;
+ transform-origin:center; transition:transform 130ms,filter 130ms,box-shadow 130ms; z-index:-1;
+}
+.amber-transport::after {
+ content:""; position:absolute; inset:auto 0 0; height:24%; background:#392317eb;
+ border-radius:4px; z-index:-1;
+}
+.amber-transport:hover::before {filter:brightness(1.12)}
+.amber-transport:active::before {transform:translateY(.3cqw) scale(.96);filter:brightness(1.16);box-shadow:0 1px 2px #38211399}
+.device-stage > #action:focus-visible {outline:3px solid #ffdc77;outline-offset:3px}
+@media(max-width:699px),(forced-colors:active) {
+ .device-stage > #action.amber-transport {position:relative;inset:auto;width:84px;height:109px;align-self:flex-start;flex:none;font-size:12px}
+}
+@media(forced-colors:active) {
+ .device-stage > #action.amber-transport {background:ButtonFace;color:ButtonText;border:2px solid ButtonText;text-shadow:none;height:55px;width:auto;padding:8px;align-items:center}
+ .amber-transport::before,.amber-transport::after {display:none}
+}
+@media(prefers-reduced-motion:reduce) {.amber-transport::before {transition:none}.amber-transport:active::before {transform:none;outline:2px solid #ffd66b}}
