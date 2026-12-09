@@ -43,3 +43,6 @@ The exact fifth 1987 rainy kitchen photograph is locked Layer 1. Read [the envir
 
 ## Mandatory meme photo release pipeline
 Read [MEME-PUBLISHING-PIPELINE.md](standards/MEME-PUBLISHING-PIPELINE.md) and [approval queue](monster-memes/publishing/queue.json) before any new photo work. Archive approval and source IDs immediately. Current checkpoint: 27 committed, 14 approved pending, target 41; train #5 excluded. Original hashes recorded; transfer blocked. This supersedes previous batch-010 handoff counts. Use the reusable publisher and verify production separately.
+
+## Graphic Grad School — separate illustrated project
+For work in Graphic Grad School, start with [the scoped session entrypoint](graphic-grad-school/AGENTS.md) and [Velvet Twilight style bible](graphic-grad-school/STYLE_AND_LAYOUT_BIBLE.md). This owner-approved illustrated project has separate visual standards; do not apply the site's photographic puppet requirement to its comics. Keep private source papers outside the public repository.
