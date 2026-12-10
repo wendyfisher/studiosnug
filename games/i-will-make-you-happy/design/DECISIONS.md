@@ -7,3 +7,5 @@
 - 2026-12-10: Owner instructed HOLD on Step 2 until all ten volumes are uploaded. Archive incoming originals only. Volume 05 archived unchanged (142 numbered entries).
 
 - 2026-12-10: Volume 06 archived unchanged (115 numbered entries). Owner requires 20 comedic auditions per Order and personal winner selection; supersedes representative sample humor approval. Audition interface/workflow amendment pending selection; no processing authorized.
+
+- 2026-12-10: Owner chose Comedy Tournament. Lock v1.1: F/J head-to-head, single elimination of 20, 19 votes and explicit winner approval; final opponent retained as finalist. Standalone offline HTML tool, export/import review JSON, no public deployment. Actual Orders remain on HOLD until all ten volumes and GO.
