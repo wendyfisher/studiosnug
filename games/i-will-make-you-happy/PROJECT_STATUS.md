@@ -53,3 +53,5 @@ Celestial Kaleidoscope interaction design approved (two modes and all five addit
 Celestial Kaleidoscope physical concept 3 selected. Next: determine placement/scale or develop glowing firefly jars. No final asset transfer or implementation yet.
 
 Telescope placement, scale and animations approved. Next creative checkpoint: firefly jars. Final asset transfer and implementation remain pending; content hold unchanged.
+
+Firefly jar direction: one large interactive habitat approved in principle; detailed mechanics, physical appearance and implementation pending. Content processing hold remains.

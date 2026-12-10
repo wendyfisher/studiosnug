@@ -39,3 +39,6 @@ Owner chose option 3 from the latest separate telescope-shaped reference photogr
 
 ### Celestial Kaleidoscope — placement and animation approved
 Owner approved right side of writing desk, approximately 18 virtual inches long, gentle stained-glass shimmer as interaction cue, crystal charm sways on touch/activation, and transition toward circular eyepiece view. Keep selected option 3 silhouette and previously approved two-mode mechanics. Responsive placement may reflow to preserve readable controls; explicit accessible activation and reduced-motion alternatives required. No asset transfer or production implementation yet. Next feature: glowing firefly jars. Their individual appearance, count, placement, and ambient/interactive behavior remain open for approval.
+
+## Feature 03 — The great firefly jar
+Owner directs a single very large, spectacular interactive firefly jar instead of multiple small firefly habitats. Make it an important environmental focal point and optional free-play ecosystem, not merely a decorative light. Preserve the approved firefly-to-ceiling-star completion mechanic. Detailed physical design, exact scale, placement, interaction behaviors and performance budgets to be proposed and approved individually. No final jar artwork or runtime implementation yet.

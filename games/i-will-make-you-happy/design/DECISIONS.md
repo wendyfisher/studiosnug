@@ -33,3 +33,5 @@
 - Owner chose telescope-shaped Celestial Kaleidoscope option 3 from latest separate photos (generation 95d7d73c-a0bb-4ee4-be86-5fa11351c618); requires one option per reference image. Final asset and placement pending.
 
 - Owner approved telescope placement, scale (approx. 18 virtual inches), subtle shimmer, touch-activated charm sway and eyepiece transition. Next: firefly jars. No runtime changes.
+
+- Owner chose one very large interactive firefly jar rather than a collection of small habitats. Develop its appearance and rich optional interactions; retain Ever-Turning Sky mechanic.
