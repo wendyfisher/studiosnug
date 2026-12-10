@@ -51,3 +51,5 @@ Telescope design direction changed to Celestial Kaleidoscope (C). Live in-chat o
 Celestial Kaleidoscope interaction design approved (two modes and all five additions). Next: choose photographic instrument concept. No runtime changes, final asset transfer or content processing yet.
 
 Celestial Kaleidoscope physical concept 3 selected. Next: determine placement/scale or develop glowing firefly jars. No final asset transfer or implementation yet.
+
+Telescope placement, scale and animations approved. Next creative checkpoint: firefly jars. Final asset transfer and implementation remain pending; content hold unchanged.
