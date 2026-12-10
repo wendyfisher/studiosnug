@@ -1,0 +1,255 @@
+{
+  "orderId": "v01-s15-o007",
+  "batchId": "v01-second-audition-r3",
+  "revision": 3,
+  "decision": "champion-approved",
+  "ownerApproved": true,
+  "approvalScope": "exact player-facing Order text only",
+  "winnerId": "c09",
+  "winnerText": "Name one free pleasure available now without a delivery truck.",
+  "finalistId": "c15",
+  "votes": [
+    "c02",
+    "c22",
+    "c01",
+    "c10",
+    "c06",
+    "c09",
+    "c17",
+    "c24",
+    "c15",
+    "c20",
+    "c22",
+    "c10",
+    "c09",
+    "c24",
+    "c15",
+    "c22",
+    "c09",
+    "c15",
+    "c09"
+  ],
+  "matches": [
+    {
+      "match": 1,
+      "pair": [
+        "c02",
+        "c11"
+      ],
+      "winner": "c02",
+      "loser": "c11"
+    },
+    {
+      "match": 2,
+      "pair": [
+        "c21",
+        "c22"
+      ],
+      "winner": "c22",
+      "loser": "c21"
+    },
+    {
+      "match": 3,
+      "pair": [
+        "c01",
+        "c14"
+      ],
+      "winner": "c01",
+      "loser": "c14"
+    },
+    {
+      "match": 4,
+      "pair": [
+        "c10",
+        "c13"
+      ],
+      "winner": "c10",
+      "loser": "c13"
+    },
+    {
+      "match": 5,
+      "pair": [
+        "c06",
+        "c16"
+      ],
+      "winner": "c06",
+      "loser": "c16"
+    },
+    {
+      "match": 6,
+      "pair": [
+        "c05",
+        "c09"
+      ],
+      "winner": "c09",
+      "loser": "c05"
+    },
+    {
+      "match": 7,
+      "pair": [
+        "c17",
+        "c03"
+      ],
+      "winner": "c17",
+      "loser": "c03"
+    },
+    {
+      "match": 8,
+      "pair": [
+        "c23",
+        "c24"
+      ],
+      "winner": "c24",
+      "loser": "c23"
+    },
+    {
+      "match": 9,
+      "pair": [
+        "c15",
+        "c08"
+      ],
+      "winner": "c15",
+      "loser": "c08"
+    },
+    {
+      "match": 10,
+      "pair": [
+        "c12",
+        "c20"
+      ],
+      "winner": "c20",
+      "loser": "c12"
+    },
+    {
+      "match": 11,
+      "pair": [
+        "c02",
+        "c22"
+      ],
+      "winner": "c22",
+      "loser": "c02"
+    },
+    {
+      "match": 12,
+      "pair": [
+        "c01",
+        "c10"
+      ],
+      "winner": "c10",
+      "loser": "c01"
+    },
+    {
+      "match": 13,
+      "pair": [
+        "c06",
+        "c09"
+      ],
+      "winner": "c09",
+      "loser": "c06"
+    },
+    {
+      "match": 14,
+      "pair": [
+        "c17",
+        "c24"
+      ],
+      "winner": "c24",
+      "loser": "c17"
+    },
+    {
+      "match": 15,
+      "pair": [
+        "c15",
+        "c20"
+      ],
+      "winner": "c15",
+      "loser": "c20"
+    },
+    {
+      "match": 16,
+      "pair": [
+        "c22",
+        "c10"
+      ],
+      "winner": "c22",
+      "loser": "c10"
+    },
+    {
+      "match": 17,
+      "pair": [
+        "c09",
+        "c24"
+      ],
+      "winner": "c09",
+      "loser": "c24"
+    },
+    {
+      "match": 18,
+      "pair": [
+        "c15",
+        "c22"
+      ],
+      "winner": "c15",
+      "loser": "c22"
+    },
+    {
+      "match": 19,
+      "pair": [
+        "c09",
+        "c15"
+      ],
+      "winner": "c09",
+      "loser": "c15"
+    }
+  ],
+  "replacementEvents": [
+    {
+      "type": "replace-pair",
+      "afterVotes": [
+        "c02"
+      ],
+      "priorRevision": 1,
+      "rejectedIds": [
+        "c18",
+        "c07"
+      ],
+      "replacementIds": [
+        "c21",
+        "c22"
+      ],
+      "feedback": "Make them clearer and funnier.",
+      "nextRevision": 2
+    },
+    {
+      "type": "replace-pair",
+      "afterVotes": [
+        "c02",
+        "c22",
+        "c01",
+        "c10",
+        "c06",
+        "c09",
+        "c17"
+      ],
+      "priorRevision": 2,
+      "rejectedIds": [
+        "c19",
+        "c04"
+      ],
+      "replacementIds": [
+        "c23",
+        "c24"
+      ],
+      "feedback": "Make them clearer and funnier; canonical meme syntax default, clarity exception.",
+      "nextRevision": 3
+    }
+  ],
+  "rejectedIds": [
+    "c18",
+    "c07",
+    "c19",
+    "c04"
+  ],
+  "verification": "Replayed initial seed, all 19 votes and both replacement checkpoints; exact canonical winning text matched. Extra sentence delimiter in submitted message not stored.",
+  "releaseStatus": "pending evidence review, feedback hooks and final release gate"
+}

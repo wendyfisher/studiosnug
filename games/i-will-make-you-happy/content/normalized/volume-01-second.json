@@ -38,9 +38,9 @@
       ],
       "flags": []
     },
-    "comicMechanism": null,
-    "revisedOrder": null,
-    "tone": null,
+    "comicMechanism": "logistics",
+    "revisedOrder": "Name one free pleasure available now without a delivery truck.",
+    "tone": "deadpan",
     "questAction": null,
     "replyHooks": {
       "riffPool": []
@@ -48,15 +48,15 @@
     "review": {
       "status": "draft",
       "flags": [
-        "Source study not independently retrieved; feedback hooks pending."
+        "Exact humor wording owner-approved; source evidence review and feedback hooks pending. Not release-approved."
       ],
-      "revision": 1,
-      "approvalRef": null,
+      "revision": 3,
+      "approvalRef": "content/selections/v01-s15-o007-r3-champion.json",
       "qa": {
-        "syntax": "pending",
-        "feasibility": "pending",
-        "integrity": "pending",
-        "comedy": "pending"
+        "syntax": "pass",
+        "feasibility": "pass",
+        "integrity": "pass",
+        "comedy": "pass"
       }
     },
     "hygiene": {
