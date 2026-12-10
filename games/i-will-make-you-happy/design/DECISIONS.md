@@ -27,3 +27,5 @@
 - Owner approved Ever-Turning Sky, firefly star illumination, rotating canopy and telescope constellation archive. Telescope concept development next; implementation pending.
 
 - Owner changed telescope direction to C, Celestial Kaleidoscope, replacing B. Proposed interactive geometric kaleidoscope mode alongside approved constellation archive; exact interaction and visual design pending approval.
+
+- Owner approved two-mode Celestial Kaleidoscope and all five proposed additions: tumbling glass, gentle mechanical sounds, occasional new fragments after Orders, shareable pattern images and optional ambient music. Generate photographic physical-design options for individual approval; implementation pending.
