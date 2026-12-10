@@ -8,3 +8,12 @@ AGENTS.md
 standards/
 assets/characters/character-guide.md
 wrangler.jsonc
+
+# I Will Make You Happy: internal production artifacts
+games/i-will-make-you-happy/AGENTS.md
+games/i-will-make-you-happy/PROJECT_STATUS.md
+games/i-will-make-you-happy/design/
+games/i-will-make-you-happy/content/
+games/i-will-make-you-happy/assets/
+games/i-will-make-you-happy/qa/
+games/i-will-make-you-happy/tools/

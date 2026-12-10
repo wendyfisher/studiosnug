@@ -1,0 +1,409 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Editorial Order record v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "volume",
+    "sourceIndex",
+    "orderIndex",
+    "source",
+    "originalText",
+    "mechanism",
+    "originalMode",
+    "revisedMode",
+    "gameplayMode",
+    "category",
+    "tags",
+    "energy",
+    "durationSeconds",
+    "accessibility",
+    "comicMechanism",
+    "revisedOrder",
+    "tone",
+    "questAction",
+    "replyHooks",
+    "review"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^v(?:0[1-9]|10)-s[0-9]{2,}-o[0-9]{3,}$"
+    },
+    "volume": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 10
+    },
+    "sourceIndex": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "orderIndex": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "title",
+        "originalPath",
+        "locator",
+        "url",
+        "evidenceType",
+        "evidenceStatus"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "title": {
+          "type": "string"
+        },
+        "originalPath": {
+          "type": "string"
+        },
+        "locator": {
+          "type": "string"
+        },
+        "url": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "evidenceType": {
+          "enum": [
+            "empirical",
+            "review",
+            "protocol",
+            "philosophy",
+            "secondary",
+            "other",
+            "unclassified"
+          ]
+        },
+        "evidenceStatus": {
+          "enum": [
+            "unreviewed",
+            "mechanism-supported",
+            "adaptation-unvalidated",
+            "insufficient",
+            "not-applicable"
+          ]
+        }
+      }
+    },
+    "originalText": {
+      "type": "string",
+      "minLength": 1
+    },
+    "mechanism": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "originalMode": {
+      "enum": [
+        "talk",
+        "action",
+        null
+      ]
+    },
+    "revisedMode": {
+      "enum": [
+        "talk",
+        "action",
+        null
+      ]
+    },
+    "gameplayMode": {
+      "enum": [
+        "talk",
+        "quest",
+        "wildcard",
+        null
+      ]
+    },
+    "category": {
+      "enum": [
+        "notice",
+        "connect",
+        "savor",
+        "move",
+        "laugh",
+        null
+      ]
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "energy": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "low",
+          "curious",
+          "restless"
+        ]
+      }
+    },
+    "durationSeconds": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1,
+      "maximum": 120
+    },
+    "accessibility": {
+      "type": "object",
+      "required": [
+        "requirements",
+        "alternatives",
+        "flags"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "requirements": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "alternatives": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "flags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        }
+      }
+    },
+    "comicMechanism": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "revisedOrder": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "tone": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "questAction": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "replyHooks": {
+      "type": "object",
+      "required": [
+        "riffPool"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "riffPool": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        }
+      }
+    },
+    "review": {
+      "type": "object",
+      "required": [
+        "status",
+        "flags",
+        "revision",
+        "approvalRef",
+        "qa"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "enum": [
+            "draft",
+            "needs-revision",
+            "approved",
+            "retired"
+          ]
+        },
+        "flags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "approvalRef": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "qa": {
+          "type": "object",
+          "required": [
+            "syntax",
+            "feasibility",
+            "integrity",
+            "comedy"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "syntax": {
+              "enum": [
+                "pending",
+                "pass",
+                "fail"
+              ]
+            },
+            "feasibility": {
+              "enum": [
+                "pending",
+                "pass",
+                "fail"
+              ]
+            },
+            "integrity": {
+              "enum": [
+                "pending",
+                "pass",
+                "fail"
+              ]
+            },
+            "comedy": {
+              "enum": [
+                "pending",
+                "pass",
+                "fail"
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "review": {
+            "properties": {
+              "status": {
+                "const": "approved"
+              }
+            }
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "mechanism": {
+            "type": "string",
+            "minLength": 1
+          },
+          "revisedMode": {
+            "enum": [
+              "talk",
+              "action"
+            ]
+          },
+          "gameplayMode": {
+            "enum": [
+              "talk",
+              "quest",
+              "wildcard"
+            ]
+          },
+          "category": {
+            "enum": [
+              "notice",
+              "connect",
+              "savor",
+              "move",
+              "laugh"
+            ]
+          },
+          "energy": {
+            "minItems": 1
+          },
+          "durationSeconds": {
+            "type": "integer"
+          },
+          "revisedOrder": {
+            "type": "string",
+            "minLength": 1
+          },
+          "tone": {
+            "type": "string",
+            "minLength": 1
+          },
+          "comicMechanism": {
+            "type": "string",
+            "minLength": 1
+          },
+          "replyHooks": {
+            "properties": {
+              "riffPool": {
+                "minItems": 1
+              }
+            }
+          },
+          "review": {
+            "properties": {
+              "approvalRef": {
+                "type": "string",
+                "minLength": 1
+              },
+              "qa": {
+                "properties": {
+                  "syntax": {
+                    "const": "pass"
+                  },
+                  "feasibility": {
+                    "const": "pass"
+                  },
+                  "integrity": {
+                    "const": "pass"
+                  },
+                  "comedy": {
+                    "const": "pass"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

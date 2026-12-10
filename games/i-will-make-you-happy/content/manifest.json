@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "countMethod": "Numbered list item starts; not deduplicated or QA validated.",
+  "volumes": [
+    {
+      "volume": 1,
+      "original": "content/originals/volume-01.md",
+      "originalGitBlob": "7af1349de92ad2aa332610c38cb18bc21450ceda",
+      "numberedOrders": 131,
+      "received": true,
+      "normalized": 0,
+      "humorTuned": 0,
+      "qaPassed": 0,
+      "approved": 0,
+      "live": 0
+    },
+    {
+      "volume": 2,
+      "original": "content/originals/volume-02.md",
+      "originalGitBlob": "af8668d1ede193afe5399c0554cf57c5209dc83a",
+      "numberedOrders": 126,
+      "received": true,
+      "normalized": 0,
+      "humorTuned": 0,
+      "qaPassed": 0,
+      "approved": 0,
+      "live": 0
+    },
+    {
+      "volume": 3,
+      "original": "content/originals/volume-03.md",
+      "originalGitBlob": "86fe27f0df46b64a81ba13682dace7094ee4a50a",
+      "numberedOrders": 107,
+      "received": true,
+      "normalized": 0,
+      "humorTuned": 0,
+      "qaPassed": 0,
+      "approved": 0,
+      "live": 0
+    },
+    {
+      "volume": 4,
+      "original": "content/originals/volume-04.md",
+      "originalGitBlob": "719ef95b0f1bcb8f8018931bf935b14164590fca",
+      "numberedOrders": 98,
+      "received": true,
+      "normalized": 0,
+      "humorTuned": 0,
+      "qaPassed": 0,
+      "approved": 0,
+      "live": 0
+    },
+    {
+      "volume": 5,
+      "original": null,
+      "originalGitBlob": null,
+      "numberedOrders": null,
+      "received": false,
+      "normalized": 0,
+      "humorTuned": 0,
+      "qaPassed": 0,
+      "approved": 0,
+      "live": 0
+    },
+    {
+      "volume": 6,
+      "original": null,
+      "originalGitBlob": null,
+      "numberedOrders": null,
+      "received": false,
+      "normalized": 0,
+      "humorTuned": 0,
+      "qaPassed": 0,
+      "approved": 0,
+      "live": 0
+    },
+    {
+      "volume": 7,
+      "original": null,
+      "originalGitBlob": null,
+      "numberedOrders": null,
+      "received": false,
+      "normalized": 0,
+      "humorTuned": 0,
+      "qaPassed": 0,
+      "approved": 0,
+      "live": 0
+    },
+    {
+      "volume": 8,
+      "original": null,
+      "originalGitBlob": null,
+      "numberedOrders": null,
+      "received": false,
+      "normalized": 0,
+      "humorTuned": 0,
+      "qaPassed": 0,
+      "approved": 0,
+      "live": 0
+    },
+    {
+      "volume": 9,
+      "original": null,
+      "originalGitBlob": null,
+      "numberedOrders": null,
+      "received": false,
+      "normalized": 0,
+      "humorTuned": 0,
+      "qaPassed": 0,
+      "approved": 0,
+      "live": 0
+    },
+    {
+      "volume": 10,
+      "original": null,
+      "originalGitBlob": null,
+      "numberedOrders": null,
+      "received": false,
+      "normalized": 0,
+      "humorTuned": 0,
+      "qaPassed": 0,
+      "approved": 0,
+      "live": 0
+    }
+  ]
+}

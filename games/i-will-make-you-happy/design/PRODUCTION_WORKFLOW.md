@@ -1,0 +1,20 @@
+# Production workflow v1.0 — approved 2026-12-10
+
+Wendy makes creative decisions; the assistant manages production. Read scoped and root AGENTS, status, decisions, recent commits and relevant standards at each session. Commit coherent verified work and record next steps. No unattended work claims.
+
+1. [AUTO] Headquarters: preserve originals, schema, manifest, folders, logs, verified commit. No rewriting or runtime code.
+2. [AUTO + APPROVE] Pipeline: before each ingestion batch explain scope and obtain GO. Normalize, assign stable IDs, tag, check duplicates, flag evidence and feasibility issues. Keep original words unchanged. Volumes 05–10 use the same pipeline.
+3. [AUTO + APPROVE] Comedy calibration: audition approximately 15–20 diverse Orders initially, expand as owner requests. Keep/rewrite/reject per item; record exact revisions and refine rules. Separately approve feedback voice. Examples are not automatically approved.
+4. [APPROVE] Sensory identity: resolve Pocket Observatory versus photographic Handmade World requirements explicitly, then approve concrete visuals/audio before implementing.
+5. [AUTO + APPROVE] Playable build: four-file vanilla runtime, no external dependencies. Implement all blueprint state, dealer, feedback, animations, audio, keepsakes, sharing and cabinet. Test and present playable build for milestone approval.
+6. [AUTO + APPROVE] All ten volumes: preserve, normalize/tag, evidence/feasibility review, humor rewrite, feedback hooks, four QA gates, approval, merge. GO for each batch. Batch release approval uses samples plus full list and flagged borderline cases; only individual acceptance establishes the owner's reaction. No unapproved/failed records live.
+7. [AUTO + APPROVE] Launch: full content/runtime QA, mobile 375px and desktop 1280px+, accessibility, privacy, performance, storage, sharing, PNG fallback, file:// fallback, stable IDs, dealer and invalid hashes. Integrate studio discovery and player-controlled sharing. Owner authorizes launch; verify actual live deployment, record URL and tests.
+
+## Alignment and authority
+Before major shifts: what changes, why, what stays unchanged, GO or ADJUST. Assistant handles file organization, JSON, coding, bug fixes, automated tests, Git commits and deployment verification. Owner controls creative direction, humor/feedback, visuals/audio, new ingestion batches, playable milestones, major departures and launch. Do not ask for routine technical approvals. Never silently replace approved work. Preserve functioning features and source bytes. No secrets or confidential/restricted content in public repo. Internal work excluded from static deployment; GitHub Pages publishing must use a release-only artifact, not whole repository. No public game until approved.
+
+## Commands
+GO = next scoped checkpoint; Continue = recover status and resume; Nudge = advance authorized work now; Status = progress; Review = next approval batch; Play = latest verified build; Hold = stop. Incoming uploads are archival only, not authorization to normalize/rewrite/publish.
+
+## Data architecture
+Originals -> normalized -> candidates -> approved -> generated prompts.json. Permanent ID v03-s07-o005; use ordered source headings and original item indices, never renumber existing IDs. Preserve historical approval revisions and tombstones; retired shared IDs resolve gracefully. Distinguish editorial TALK/ACTION from runtime talk/quest/wildcard; wildcard retains underlying interaction type in editorial metadata and needs a dispatch rule at implementation. Runtime schema follows original blueprint; generated export selects only id, mode, category, energy, tone, prompt, questAction, replyHooks. Stable IDs across updates. Do not silently broaden evidence or force inaccessible actions. Duration includes all steps. Keep citations and rationale off player sentences. QA includes duplicate IDs/text, schema, provenance, approval, duration, word count, editorial grammar and integrity, comedy; automated checks do not substitute for human judgment.
