@@ -41,3 +41,5 @@ Primary editorial interface: interactive head-to-head tournament directly in cha
 [Art direction](design/ART_DIRECTION.md): Handmade Observatory, hybrid seated desk viewpoint, first generated palette reference (blackberry/copper/candle-cream) approved. Next: room features. No runtime artwork transferred or code implemented. Content processing still awaits scoped GO.
 
 All ten environment features approved; next creative checkpoint: constellation ceiling concept. No final feature assets or runtime implementation yet.
+
+Ceiling concept B approved. Next checkpoint: scalable star illumination and sky archive behavior; no runtime implementation yet.

@@ -21,3 +21,6 @@ Owner approved all ten features (2026-12-10). Individual design, exact reference
 9. Shelves of mysterious specimens
 10. A resident monster astronomer
 Develop one feature at a time, starting with the embroidered velvet constellation ceiling. Preserve blackberry/copper/candle-cream palette, hybrid seated viewpoint and readable responsive interaction area. Constellation completion lights are a proposed implementation to develop within the original gameplay blueprint; no final visual asset approved yet.
+
+## Feature 01 — Celestial Canopy
+Owner selected option B (center panel) of the ceiling triptych, generated reference file_000000007a94821283f80a57a3b3b21e, generation 53b383b9-09eb-4b1a-adae-d394244e7db7. Gathered blackberry velvet supported by copper/brass ribs, hanging handmade celestial ornaments and warm points of light. Concept approved, binary transfer and final composition pending. Owner wants an illuminated star per completed round but asks how to support thousands without overcrowding. Proposed (not yet approved): finite registered embroidered anchor positions per sky panel, seamless rotation to successive virtual sky panels, permanent star-to-specimen mapping and browsable archive via telescope; no quotas, visible progress counters or loss of older stars. Design and test responsive alignment before implementation.
