@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "Editorial Order record v1",
+  "title": "Editorial Order record v2",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -24,7 +24,8 @@
     "tone",
     "questAction",
     "replyHooks",
-    "review"
+    "review",
+    "hygiene"
   ],
   "properties": {
     "id": {
@@ -310,6 +311,26 @@
           }
         }
       }
+    },
+    "hygiene": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "ruleVersion"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "pending",
+            "clear",
+            "quarantined"
+          ]
+        },
+        "ruleVersion": {
+          "const": 1
+        }
+      }
     }
   },
   "allOf": [
@@ -399,6 +420,30 @@
                     "const": "pass"
                   }
                 }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "review": {
+            "properties": {
+              "status": {
+                "const": "approved"
+              }
+            }
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "hygiene": {
+            "properties": {
+              "status": {
+                "const": "clear"
               }
             }
           }

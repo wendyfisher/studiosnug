@@ -6,3 +6,5 @@ Volume 05: source blob hash matches upload; 142 numbered entries; total 604. No 
 Volume 06: source blob hash matches upload; 115 numbered entries; total 719. No editorial QA.
 
 Volume 07: source blob hash matches upload; 130 numbered entries; total 849. No editorial QA.
+
+Volume 09: source blob hash matches upload; 107 numbered entries; total 956. No editorial QA. New hygiene gate required; no scan executed yet. Test cases and export checks specified in design/CONTENT_HYGIENE.md.

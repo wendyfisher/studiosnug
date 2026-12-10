@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "countMethod": "Numbered list item starts; not deduplicated or QA validated.",
   "volumes": [
     {
@@ -12,7 +12,10 @@
       "humorTuned": 0,
       "qaPassed": 0,
       "approved": 0,
-      "live": 0
+      "live": 0,
+      "cullScanned": 0,
+      "culled": 0,
+      "cullPending": 0
     },
     {
       "volume": 2,
@@ -24,7 +27,10 @@
       "humorTuned": 0,
       "qaPassed": 0,
       "approved": 0,
-      "live": 0
+      "live": 0,
+      "cullScanned": 0,
+      "culled": 0,
+      "cullPending": 0
     },
     {
       "volume": 3,
@@ -36,7 +42,10 @@
       "humorTuned": 0,
       "qaPassed": 0,
       "approved": 0,
-      "live": 0
+      "live": 0,
+      "cullScanned": 0,
+      "culled": 0,
+      "cullPending": 0
     },
     {
       "volume": 4,
@@ -48,7 +57,10 @@
       "humorTuned": 0,
       "qaPassed": 0,
       "approved": 0,
-      "live": 0
+      "live": 0,
+      "cullScanned": 0,
+      "culled": 0,
+      "cullPending": 0
     },
     {
       "volume": 5,
@@ -60,7 +72,10 @@
       "humorTuned": 0,
       "qaPassed": 0,
       "approved": 0,
-      "live": 0
+      "live": 0,
+      "cullScanned": 0,
+      "culled": 0,
+      "cullPending": 0
     },
     {
       "volume": 6,
@@ -72,7 +87,10 @@
       "humorTuned": 0,
       "qaPassed": 0,
       "approved": 0,
-      "live": 0
+      "live": 0,
+      "cullScanned": 0,
+      "culled": 0,
+      "cullPending": 0
     },
     {
       "volume": 7,
@@ -84,7 +102,10 @@
       "humorTuned": 0,
       "qaPassed": 0,
       "approved": 0,
-      "live": 0
+      "live": 0,
+      "cullScanned": 0,
+      "culled": 0,
+      "cullPending": 0
     },
     {
       "volume": 8,
@@ -96,19 +117,25 @@
       "humorTuned": 0,
       "qaPassed": 0,
       "approved": 0,
-      "live": 0
+      "live": 0,
+      "cullScanned": 0,
+      "culled": 0,
+      "cullPending": 0
     },
     {
       "volume": 9,
-      "original": null,
-      "originalGitBlob": null,
-      "numberedOrders": null,
-      "received": false,
+      "original": "content/originals/volume-09.md",
+      "originalGitBlob": "039df9b98ee3cd2e08ac6b9fb076f0153705d4fe",
+      "numberedOrders": 107,
+      "received": true,
       "normalized": 0,
       "humorTuned": 0,
       "qaPassed": 0,
       "approved": 0,
-      "live": 0
+      "live": 0,
+      "cullScanned": 0,
+      "culled": 0,
+      "cullPending": 0
     },
     {
       "volume": 10,
@@ -120,7 +147,10 @@
       "humorTuned": 0,
       "qaPassed": 0,
       "approved": 0,
-      "live": 0
+      "live": 0,
+      "cullScanned": 0,
+      "culled": 0,
+      "cullPending": 0
     }
   ]
 }
