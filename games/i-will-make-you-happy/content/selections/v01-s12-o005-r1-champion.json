@@ -1,0 +1,216 @@
+{
+  "orderId": "v01-s12-o005",
+  "batchId": "v01-eighth-audition-r1",
+  "revision": 1,
+  "decision": "champion-approved",
+  "ownerApproved": true,
+  "approvalScope": "exact player-facing Order text only",
+  "winnerId": "c04",
+  "winnerText": "Who deserves fifteen seconds of gratitude for your last meal?",
+  "finalistId": "c16",
+  "votes": [
+    "c11",
+    "c01",
+    "c19",
+    "c16",
+    "c04",
+    "c13",
+    "c17",
+    "c20",
+    "c09",
+    "c06",
+    "c11",
+    "c16",
+    "c04",
+    "c20",
+    "c06",
+    "c16",
+    "c04",
+    "c16",
+    "c04"
+  ],
+  "matches": [
+    {
+      "match": 1,
+      "pair": [
+        "c11",
+        "c03"
+      ],
+      "winner": "c11",
+      "loser": "c03"
+    },
+    {
+      "match": 2,
+      "pair": [
+        "c08",
+        "c01"
+      ],
+      "winner": "c01",
+      "loser": "c08"
+    },
+    {
+      "match": 3,
+      "pair": [
+        "c19",
+        "c05"
+      ],
+      "winner": "c19",
+      "loser": "c05"
+    },
+    {
+      "match": 4,
+      "pair": [
+        "c14",
+        "c16"
+      ],
+      "winner": "c16",
+      "loser": "c14"
+    },
+    {
+      "match": 5,
+      "pair": [
+        "c04",
+        "c10"
+      ],
+      "winner": "c04",
+      "loser": "c10"
+    },
+    {
+      "match": 6,
+      "pair": [
+        "c13",
+        "c02"
+      ],
+      "winner": "c13",
+      "loser": "c02"
+    },
+    {
+      "match": 7,
+      "pair": [
+        "c17",
+        "c07"
+      ],
+      "winner": "c17",
+      "loser": "c07"
+    },
+    {
+      "match": 8,
+      "pair": [
+        "c20",
+        "c12"
+      ],
+      "winner": "c20",
+      "loser": "c12"
+    },
+    {
+      "match": 9,
+      "pair": [
+        "c09",
+        "c18"
+      ],
+      "winner": "c09",
+      "loser": "c18"
+    },
+    {
+      "match": 10,
+      "pair": [
+        "c06",
+        "c15"
+      ],
+      "winner": "c06",
+      "loser": "c15"
+    },
+    {
+      "match": 11,
+      "pair": [
+        "c11",
+        "c01"
+      ],
+      "winner": "c11",
+      "loser": "c01"
+    },
+    {
+      "match": 12,
+      "pair": [
+        "c19",
+        "c16"
+      ],
+      "winner": "c16",
+      "loser": "c19"
+    },
+    {
+      "match": 13,
+      "pair": [
+        "c04",
+        "c13"
+      ],
+      "winner": "c04",
+      "loser": "c13"
+    },
+    {
+      "match": 14,
+      "pair": [
+        "c17",
+        "c20"
+      ],
+      "winner": "c20",
+      "loser": "c17"
+    },
+    {
+      "match": 15,
+      "pair": [
+        "c09",
+        "c06"
+      ],
+      "winner": "c06",
+      "loser": "c09"
+    },
+    {
+      "match": 16,
+      "pair": [
+        "c11",
+        "c16"
+      ],
+      "winner": "c16",
+      "loser": "c11"
+    },
+    {
+      "match": 17,
+      "pair": [
+        "c04",
+        "c20"
+      ],
+      "winner": "c04",
+      "loser": "c20"
+    },
+    {
+      "match": 18,
+      "pair": [
+        "c06",
+        "c16"
+      ],
+      "winner": "c16",
+      "loser": "c06"
+    },
+    {
+      "match": 19,
+      "pair": [
+        "c04",
+        "c16"
+      ],
+      "winner": "c04",
+      "loser": "c16"
+    }
+  ],
+  "replacementEvents": [],
+  "rejectedIds": [],
+  "corpusReference": {
+    "index": 48,
+    "caption": "I cannot be held responsible.",
+    "structure": "responsibility interrogative",
+    "source": "monster-memes/engine.js",
+    "revision": "2636b52451edb7a96b2b5caa3dd83610c5e724b7"
+  },
+  "verification": "All 19 votes replayed against canonical seed; exact winning text and pinned corpus reference matched.",
+  "releaseStatus": "pending evidence review, feedback hooks and final release gate"
+}

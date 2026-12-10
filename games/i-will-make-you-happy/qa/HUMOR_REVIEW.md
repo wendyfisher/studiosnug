@@ -31,3 +31,5 @@ Seventh audition: 20 traced source constructions, questions/commands/permissions
 Champion approval: v01-s10-o003 r1 c02 — Please acknowledge the good times made possible by one nearby object. Replayed 19 votes, finalist c16. Corpus origin: Please acknowledge my efforts. Exact wording approved; evidence and feedback pending.
 
 Eighth audition: 20 traced source constructions, gratitude and disproportionate recognition. Source references checked against pinned dictionary. Selection pending.
+
+Champion approval: v01-s12-o005 r1 c04 — Who deserves fifteen seconds of gratitude for your last meal? Replayed 19 votes, finalist c16. Corpus origin: I cannot be held responsible. Exact wording approved; evidence and feedback pending. Short direct question preferred to more elaborate ceremonial commands in this ballot; do not overgeneralize.
