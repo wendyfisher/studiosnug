@@ -40,9 +40,9 @@
         "No handling, purchase, or physical movement required."
       ]
     },
-    "comicMechanism": null,
-    "revisedOrder": null,
-    "tone": null,
+    "comicMechanism": "disproportionate gratitude",
+    "revisedOrder": "Please acknowledge the good times made possible by one nearby object.",
+    "tone": "deadpan",
     "questAction": null,
     "replyHooks": {
       "riffPool": []
@@ -50,15 +50,15 @@
     "review": {
       "status": "draft",
       "flags": [
-        "Source evidence and feedback hooks pending; talk adaptation requires evidence review."
+        "Exact humor wording owner-approved; source evidence review and feedback hooks pending. Not release-approved."
       ],
       "revision": 1,
-      "approvalRef": null,
+      "approvalRef": "content/selections/v01-s10-o003-r1-champion.json",
       "qa": {
-        "syntax": "pending",
-        "feasibility": "pending",
-        "integrity": "pending",
-        "comedy": "pending"
+        "syntax": "pass",
+        "feasibility": "pass",
+        "integrity": "pass",
+        "comedy": "pass"
       }
     },
     "hygiene": {
