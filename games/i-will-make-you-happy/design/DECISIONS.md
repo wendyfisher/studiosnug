@@ -13,3 +13,5 @@
 - 2026-12-10: Volume 07 archived unchanged (130 numbered entries). Owner mandated phone/tablet/desktop parity and approved the existing Comedy Tournament interface. Creative sign-off only; cross-device QA remains required. Workflow v1.2. No processing authorized.
 
 - 2026-12-10: Volume 09 archived unchanged (107 numbered entries), out of sequence; 08, 10 pending. Owner requires mandatory automatic named-person/institution/organization culling before auditioning all volumes; workflow v1.3. Source headings/citations alone do not trigger exclusion; original bytes remain unchanged. Filter implementation/testing deferred to Step 2 GO.
+
+- 2026-12-10: Volumes 08 and 10 archived unchanged; all ten volumes received (1213 numbered entries). Collection complete; HOLD until explicit GO for Step 2, including hygiene implementation/testing before first ingestion batch.

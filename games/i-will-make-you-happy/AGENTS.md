@@ -6,3 +6,5 @@ Mandatory 20-version Comedy Tournament approval for each Order before publicatio
 Read design/CROSS_DEVICE_STANDARD.md before implementation or release. Mandatory phone/tablet/desktop parity for game and tournament. Owner approved tournament interface; technical gate pending. Workflow v1.2 supersedes v1.1.
 
 Mandatory named-entity hygiene filter before candidate generation, see design/CONTENT_HYGIENE.md and workflow v1.3. Preserve originals, archive excluded Orders in data/culled/. Do not process until collection HOLD lifted.
+
+All ten volumes now archived. Collection complete; HOLD until explicit owner GO for Step 2 Volume 01 only. Implement and test hygiene filter before ingestion; no humor generation or game implementation yet.
