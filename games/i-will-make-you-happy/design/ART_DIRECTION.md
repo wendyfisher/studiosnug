@@ -7,3 +7,17 @@ Owner decisions, 2026-12-10.
 - Material language: embroidered velvet stars, visibly fabricated instruments and fittings, worn wood, paper, jars and warm lamps; physical construction, believable shadows, accessible controls. Final materials and exact color values remain subject to development.
 - Next approval: room features and composition; then UI object language, ambient life. Maintain original interaction blueprint and cross-device requirements.
 - Original four-file/zero external image asset constraint must be reconciled explicitly with photographic assets before implementation. Locally hosted assets versus embedded assets pending; no final implementation or public release authorized.
+
+## Approved environmental feature inventory
+Owner approved all ten features (2026-12-10). Individual design, exact references, scale, placement, implementation and animation remain pending.
+1. Embroidered velvet constellation ceiling
+2. Handmade brass telescope
+3. Glowing firefly jars
+4. Cabinet of Small Wonders
+5. Suspended miniature solar system
+6. Warm, crooked lanterns
+7. Well-worn velvet writing desk
+8. Handmade astronomical instruments
+9. Shelves of mysterious specimens
+10. A resident monster astronomer
+Develop one feature at a time, starting with the embroidered velvet constellation ceiling. Preserve blackberry/copper/candle-cream palette, hybrid seated viewpoint and readable responsive interaction area. Constellation completion lights are a proposed implementation to develop within the original gameplay blueprint; no final visual asset approved yet.

@@ -19,3 +19,5 @@
 - Owner approved in-chat tournament as primary editorial interface; standalone tool remains backup. No content processing authorized by interface approval.
 
 - Owner approved Handmade Observatory (B), hybrid seated desk viewpoint (C), and top of three generated palette concept photos (blackberry/copper/candle-cream). First concept reference only; no final runtime artwork approved. Room features next. Content processing hold unchanged.
+
+- Owner approved all ten observatory features listed in ART_DIRECTION.md; develop individually starting with ceiling. Approval covers feature inclusion, not final asset or placement.
