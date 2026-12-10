@@ -46,3 +46,6 @@ Read [MEME-PUBLISHING-PIPELINE.md](standards/MEME-PUBLISHING-PIPELINE.md) and [a
 
 ## Graphic Grad School — separate illustrated project
 For work in Graphic Grad School, start with [the scoped session entrypoint](graphic-grad-school/AGENTS.md) and [Velvet Twilight style bible](graphic-grad-school/STYLE_AND_LAYOUT_BIBLE.md). This owner-approved illustrated project has separate visual standards; do not apply the site's photographic puppet requirement to its comics. Keep private source papers outside the public repository.
+
+## Plonky-Plonk — approved incremental rhythm curriculum (2026-12-10)
+Read [curriculum and music production standard](standards/PLONKY-PLONK-CURRICULUM-AND-MUSIC.md) before composing, charting or modifying pedagogy. Owner approved the 98–99% familiar / 1–2% new beat-cell workflow. Preserve all 28 established song versions, expressive instrument palette, approved arrangements, and saves. New rational-time engine and isolated rehearsal lab are development-stage; do not claim full migration or live browser verification. Existing rehearsal studio now links to the lab. See the standard for tests and remaining tasks.
