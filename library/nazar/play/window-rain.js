@@ -16,7 +16,7 @@
   const between = (a,b) => a+Math.random()*(b-a);
   const rain = panes.map(p => ({
     p,
-    distant:Array.from({length:25},()=>({x:between(p.x,p.x+p.w),y:between(-25,p.h),v:between(78,166),len:between(7,19),alpha:between(.025,.105)})),
+    distant:Array.from({length:25},()=>({x:between(p.x,p.x+p.w),y:between(-25,p.h),v:between(78,166),len:between(7,19),alpha:between(.065,.18)})),
     drops:Array.from({length:19},()=>({x:between(p.x+3,p.x+p.w-3),y:between(0,p.h),r:between(.65,1.7),v:between(5,19),wait:between(0,7),phase:between(0,6.28),trail:between(8,28)}))
   }));
   let frame=0,last=0,scale=1,offsetX=0,offsetY=0,dpr=1,viewW=0,viewH=0;
@@ -65,7 +65,7 @@
         ctx.beginPath();ctx.ellipse(a.x+.25,a.y+.6,a.r,a.r*1.4,0,0,Math.PI*2);
         ctx.fillStyle='rgba(7,21,42,.27)';ctx.fill();
         ctx.beginPath();ctx.ellipse(a.x-.35,a.y-.25,a.r*.56,a.r*.75,0,0,Math.PI*2);
-        ctx.fillStyle='rgba(188,216,250,.39)';ctx.fill();
+        ctx.fillStyle='rgba(188,216,250,.55)';ctx.fill();
       }
       ctx.restore();
     }

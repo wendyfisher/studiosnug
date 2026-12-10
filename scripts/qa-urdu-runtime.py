@@ -28,7 +28,25 @@ with sync_playwright() as p:
       const i=new Image();i.src='/assets/materials/nazar-photo/devices/language-learner-2000/amber-transport-crop.png';await i.decode();
       return r.right<=s.left && r.width>=44 && r.height>=44 && i.naturalWidth===265 && i.naturalHeight===292;
     }"""),"Approved amber play/pause control must be left of the screen and load its exact crop"
-    page.locator("#action").click()
+    starter=page.locator("#guessingStart")
+    expect(starter).to_be_visible()
+    assert starter.evaluate("""async b => {
+      const s=document.querySelector('.device-screen').getBoundingClientRect(),r=b.getBoundingClientRect(),i=b.querySelector('img');await i.decode();
+      return Math.abs(r.x+r.width/2-s.x-s.width/2)<2 && Math.abs(r.y+r.height/2-s.y-s.height/2)<2 && i.naturalWidth===766 && i.naturalHeight===336;
+    }"""),"Approved photo start button must be centered in screen"
+    assert page.evaluate("mode==='idle' && data.turn===0")
+    # Sample actual raster output, not merely presence of the canvas element.
+    page.wait_for_function("""() => {
+      const c=document.querySelector('#window-rain'),p=c.getContext('2d').getImageData(0,0,c.width,c.height).data;
+      return p.some((x,i)=>i%4===3 && x>0);
+    }""")
+    assert page.evaluate("""async () => {
+      const c=document.querySelector('#window-rain'),s=getComputedStyle(c);
+      const a=c.toDataURL();await new Promise(r=>setTimeout(r,350));
+      return a!==c.toDataURL() && s.pointerEvents==='none' && s.position==='fixed';
+    }"""),"Rain must render changing pixels and be pointer transparent"
+    starter.click()
+    expect(page.locator("#guessingOverlay")).to_be_hidden()
     expect(page.locator(".choice").first).to_be_enabled()
     assert page.evaluate("semanticCardRenderer instanceof CardCompositor && semanticCardRenderer.style === 'woodland-chibi-v2' && semanticCardRenderer.metrics.ms >= 0"),"Live practice must actually invoke the new compositor"
     assert page.evaluate("document.querySelector('#canvas').dataset.artStyle==='woodland-chibi-v2'")
@@ -145,7 +163,9 @@ with sync_playwright() as p:
         mobile.goto(URL,wait_until="networkidle")
         expect(mobile.locator("#action")).to_be_visible()
         assert mobile.evaluate("document.documentElement.scrollWidth <= innerWidth"),f"Horizontal overflow at {width}"
-        mobile.locator("#action").click()
+        expect(mobile.locator("#guessingStart")).to_be_visible()
+        mobile.locator("#guessingStart").tap()
+        expect(mobile.locator("#guessingOverlay")).to_be_hidden()
         assert mobile.evaluate("semanticCardRenderer instanceof CardCompositor && semanticCardRenderer.cache.size > 0"),"Mobile must use the semantic renderer"
         side=mobile.evaluate("round.side")
         keys=mobile.locator(".device-key")
@@ -234,6 +254,8 @@ with sync_playwright() as p:
     assert narrow.evaluate("document.documentElement.scrollWidth <= innerWidth"),"Horizontal overflow at 320px"
     expect(narrow.locator("#timerMode")).to_be_visible()
     assert narrow.evaluate("getComputedStyle(document.querySelector('.track i')).transitionDuration")=="0s"
+    expect(narrow.locator("#window-rain")).to_be_hidden()
+    assert narrow.locator("#guessingStart").evaluate("el=>getComputedStyle(el).animationName")=="none"
     narrow.close()
     art=browser.new_page(viewport={"width":1280,"height":800})
     art.on("pageerror",lambda e:errors.append(str(e)))
