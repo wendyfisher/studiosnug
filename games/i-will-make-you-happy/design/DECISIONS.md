@@ -3,3 +3,5 @@
 - Original blueprint and humor manual preserved unchanged. Manual governs Orders; feedback voice pending separate approval.
 - Pending: Pocket Observatory art exception/adaptation, audio/feedback examples, GitHub Pages versus current Cloudflare integration. No approval inferred.
 - Step 1 uses source blob hashes, count of numbered items, JSON editorial schema, generated runtime export later. No game code yet.
+
+- 2026-12-10: Owner instructed HOLD on Step 2 until all ten volumes are uploaded. Archive incoming originals only. Volume 05 archived unchanged (142 numbered entries).

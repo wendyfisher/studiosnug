@@ -9,21 +9,21 @@ Updated 2026-12-10. Owner approved production workflow v1.0. Step 1 headquarters
 | 02 | Yes | 126 | 0 | 0 | 0 | 0 | 0 |
 | 03 | Yes | 107 | 0 | 0 | 0 | 0 | 0 |
 | 04 | Yes | 98 | 0 | 0 | 0 | 0 | 0 |
-| 05 | Pending | — | 0 | 0 | 0 | 0 | 0 |
+| 05 | Yes | 142 | 0 | 0 | 0 | 0 | 0 |
 | 06 | Pending | — | 0 | 0 | 0 | 0 | 0 |
 | 07 | Pending | — | 0 | 0 | 0 | 0 | 0 |
 | 08 | Pending | — | 0 | 0 | 0 | 0 | 0 |
 | 09 | Pending | — | 0 | 0 | 0 | 0 | 0 |
 | 10 | Pending | — | 0 | 0 | 0 | 0 | 0 |
-Total: 462 numbered entries across four received volumes (not yet deduplicated or validated). Volume 05 announced, but no attachment accessible at this checkpoint. 05–10 pending.
+Total: 604 numbered entries across five received volumes (not yet deduplicated or validated). 06–10 pending.
  
 ## Start here
 - [Workflow](design/PRODUCTION_WORKFLOW.md) · [Game blueprint](design/GAME_DESIGN.md) · [Humor manual](design/HUMOR_ORDERS_MANUAL.md)
 - [Manifest](content/manifest.json) · [Schema](content/order-schema.json) · [Originals](content/originals/)
 - [Decisions](design/DECISIONS.md) · [Content QA](qa/CONTENT_QA.md) · [Release log](qa/RELEASE_LOG.md)
 
-## Next checkpoint — awaiting GO
-Step 2, Volume 01 only: preserve original, assign stable IDs, normalize/tag, identify duplicates, feasibility and evidence issues. No humor rewrites or game implementation. Incoming volumes may be archived separately.
+## HOLD — collect remaining volumes first
+Owner instructed HOLD on Step 2 until all ten volumes are uploaded. Archive incoming originals only. After Volume 10, present alignment checkpoint and await GO for Volume 01 normalization/tagging. No humor rewrites or game implementation.
  
 ## Verification
-Six source blob hashes matched upload originals during transfer. GitHub commit containing this file is the Step 1 checkpoint (inspect git history for actual SHA); prior inspected main head ad64c52a51f2a4da212a67e0d36088c3461ba554. No browser tests, playable URL or deployment claim. No final artwork or audio yet. Visual exception, feedback voice and deployment strategy pending approval.
+Seven source blob hashes matched upload originals during transfer. Step 1 checkpoint: 8e56499cc192b7f93ac41bd64ad0cc7aeb602171. Current archive update: inspect Git history for actual SHA. No browser tests, playable URL or deployment claim. No final artwork or audio yet. Visual exception, feedback voice and deployment strategy pending approval.
