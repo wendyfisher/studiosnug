@@ -40,9 +40,9 @@
         "Never require intimate disclosure or identifying details."
       ]
     },
-    "comicMechanism": null,
-    "revisedOrder": null,
-    "tone": null,
+    "comicMechanism": "sovereignty",
+    "revisedOrder": "Favor me with a favorite story from your life, preferably a short one.",
+    "tone": "deadpan",
     "questAction": null,
     "replyHooks": {
       "riffPool": []
@@ -50,15 +50,15 @@
     "review": {
       "status": "draft",
       "flags": [
-        "Source evidence and feedback hooks pending."
+        "Exact humor wording owner-approved; source evidence review and feedback hooks pending. Not release-approved. Preserve skip and accessibility alternatives."
       ],
       "revision": 1,
-      "approvalRef": null,
+      "approvalRef": "content/selections/v01-s12-o004-r1-champion.json",
       "qa": {
-        "syntax": "pending",
-        "feasibility": "pending",
-        "integrity": "pending",
-        "comedy": "pending"
+        "syntax": "pass",
+        "feasibility": "pass",
+        "integrity": "pass",
+        "comedy": "pass"
       }
     },
     "hygiene": {

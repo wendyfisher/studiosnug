@@ -88,3 +88,5 @@ Third humor champion selected: v01-s09-o002 r1 c20. All 19 votes verified. Three
 Corpus-driven syntax method approved and codified. Fifth audition v01-s23-o003 r1: 20 source-traced drafts for two minutes of rest. 104 cumulative candidates, three humor champions, zero release-approved Orders. Evidence and feedback pending.
 
 Fifth ballot complete but unconfirmed; provisional c08 preserved without approval. Sixth audition v01-s12-o004 r1: 20 corpus-traced story-retelling candidates. Three confirmed champions, 124 candidates, zero release approvals.
+
+Fifth and sixth tournament champions explicitly approved: v01-s23-o003 r1 c08 and v01-s12-o004 r1 c19. Both 19-vote ballots validated; fifth unconfirmed record retained as history and superseded by explicit approval. Five humor-approved sentences; zero release-approved Orders. Evidence and feedback hooks pending; no deployment.

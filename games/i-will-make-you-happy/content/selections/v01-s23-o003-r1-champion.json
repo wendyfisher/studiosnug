@@ -1,0 +1,217 @@
+{
+  "orderId": "v01-s23-o003",
+  "batchId": "v01-fifth-audition-r1",
+  "revision": 1,
+  "decision": "champion-approved",
+  "ownerApproved": true,
+  "approvalScope": "exact player-facing Order text only",
+  "winnerId": "c08",
+  "winnerText": "I require two minutes of rest from you.",
+  "finalistId": "c04",
+  "votes": [
+    "c16",
+    "c02",
+    "c14",
+    "c08",
+    "c04",
+    "c09",
+    "c01",
+    "c20",
+    "c03",
+    "c07",
+    "c02",
+    "c08",
+    "c04",
+    "c01",
+    "c07",
+    "c08",
+    "c04",
+    "c08",
+    "c08"
+  ],
+  "matches": [
+    {
+      "match": 1,
+      "pair": [
+        "c16",
+        "c18"
+      ],
+      "winner": "c16",
+      "loser": "c18"
+    },
+    {
+      "match": 2,
+      "pair": [
+        "c02",
+        "c11"
+      ],
+      "winner": "c02",
+      "loser": "c11"
+    },
+    {
+      "match": 3,
+      "pair": [
+        "c06",
+        "c14"
+      ],
+      "winner": "c14",
+      "loser": "c06"
+    },
+    {
+      "match": 4,
+      "pair": [
+        "c19",
+        "c08"
+      ],
+      "winner": "c08",
+      "loser": "c19"
+    },
+    {
+      "match": 5,
+      "pair": [
+        "c04",
+        "c12"
+      ],
+      "winner": "c04",
+      "loser": "c12"
+    },
+    {
+      "match": 6,
+      "pair": [
+        "c17",
+        "c09"
+      ],
+      "winner": "c09",
+      "loser": "c17"
+    },
+    {
+      "match": 7,
+      "pair": [
+        "c01",
+        "c05"
+      ],
+      "winner": "c01",
+      "loser": "c05"
+    },
+    {
+      "match": 8,
+      "pair": [
+        "c13",
+        "c20"
+      ],
+      "winner": "c20",
+      "loser": "c13"
+    },
+    {
+      "match": 9,
+      "pair": [
+        "c03",
+        "c15"
+      ],
+      "winner": "c03",
+      "loser": "c15"
+    },
+    {
+      "match": 10,
+      "pair": [
+        "c07",
+        "c10"
+      ],
+      "winner": "c07",
+      "loser": "c10"
+    },
+    {
+      "match": 11,
+      "pair": [
+        "c16",
+        "c02"
+      ],
+      "winner": "c02",
+      "loser": "c16"
+    },
+    {
+      "match": 12,
+      "pair": [
+        "c14",
+        "c08"
+      ],
+      "winner": "c08",
+      "loser": "c14"
+    },
+    {
+      "match": 13,
+      "pair": [
+        "c04",
+        "c09"
+      ],
+      "winner": "c04",
+      "loser": "c09"
+    },
+    {
+      "match": 14,
+      "pair": [
+        "c01",
+        "c20"
+      ],
+      "winner": "c01",
+      "loser": "c20"
+    },
+    {
+      "match": 15,
+      "pair": [
+        "c03",
+        "c07"
+      ],
+      "winner": "c07",
+      "loser": "c03"
+    },
+    {
+      "match": 16,
+      "pair": [
+        "c02",
+        "c08"
+      ],
+      "winner": "c08",
+      "loser": "c02"
+    },
+    {
+      "match": 17,
+      "pair": [
+        "c04",
+        "c01"
+      ],
+      "winner": "c04",
+      "loser": "c01"
+    },
+    {
+      "match": 18,
+      "pair": [
+        "c07",
+        "c08"
+      ],
+      "winner": "c08",
+      "loser": "c07"
+    },
+    {
+      "match": 19,
+      "pair": [
+        "c04",
+        "c08"
+      ],
+      "winner": "c08",
+      "loser": "c04"
+    }
+  ],
+  "replacementEvents": [],
+  "rejectedIds": [],
+  "corpusReference": {
+    "index": 108,
+    "caption": "I require solitude.",
+    "structure": "first-person requirement + object + possessive recipient",
+    "source": "monster-memes/engine.js",
+    "revision": "0ea06b5b12985c9db8260bb833c3c5ac8bafa9f4"
+  },
+  "verification": "All 19 votes replayed against canonical seed; exact winning text matched. Explicit approval matches previously saved unconfirmed ballot.",
+  "releaseStatus": "pending evidence review, feedback hooks and final release gate",
+  "supersedes": "content/selections/v01-s23-o003-r1-unconfirmed.json"
+}

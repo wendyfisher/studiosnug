@@ -22,3 +22,6 @@ Champion approval: v01-s09-o002 r1 c20 — Send a kind text without expecting so
 Fifth audition v01-s23-o003: 20 distinct source-caption references and editorial construction descriptions checked against pinned dictionary. Some imperative forms share basic grammar but differ in complement/ framing; permissions and declarative verdicts tested for action clarity. No owner selection yet.
 
 Fifth observed ballot replayed, provisional c08; no explicit approval. Sixth audition: 20 traced source constructions; owner selection pending.
+
+Champion approval: v01-s23-o003 r1 c08 — I require two minutes of rest from you. All 19 votes replayed; finalist c04. Corpus origin: I require solitude. Exact wording approved; evidence and feedback pending.
+Champion approval: v01-s12-o004 r1 c19 — Favor me with a favorite story from your life, preferably a short one. All 19 votes replayed; finalist c03. Corpus origin: I decline this particular adventure. Exact wording approved; evidence and feedback pending.

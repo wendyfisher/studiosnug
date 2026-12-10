@@ -40,25 +40,25 @@
         "Do not interrupt essential care, driving or other safety-critical duties. No forced stillness or posture."
       ]
     },
-    "comicMechanism": null,
-    "revisedOrder": null,
-    "tone": null,
-    "questAction": null,
+    "comicMechanism": "absurd demand",
+    "revisedOrder": "I require two minutes of rest from you.",
+    "tone": "deadpan",
+    "questAction": "I require two minutes of rest from you.",
     "replyHooks": {
       "riffPool": []
     },
     "review": {
       "status": "draft",
       "flags": [
-        "Source evidence and feedback hooks pending; no efficacy claim."
+        "Exact humor wording owner-approved; source evidence review and feedback hooks pending. Not release-approved. Preserve skip and accessibility alternatives."
       ],
       "revision": 1,
-      "approvalRef": null,
+      "approvalRef": "content/selections/v01-s23-o003-r1-champion.json",
       "qa": {
-        "syntax": "pending",
-        "feasibility": "pending",
-        "integrity": "pending",
-        "comedy": "pending"
+        "syntax": "pass",
+        "feasibility": "pass",
+        "integrity": "pass",
+        "comedy": "pass"
       }
     },
     "hygiene": {
