@@ -2,3 +2,5 @@
 Read PROJECT_STATUS.md, design/PRODUCTION_WORKFLOW.md, design/DECISIONS.md and root AGENTS.md before work. Read original blueprint and humor manual before creative changes. Owner approval controls every major transition. Never overwrite originals, silently change approved creative work, or publish unapproved prompts. Use stable IDs and record verification. Internal docs are not navigation. Current HOLD: archive remaining volumes only; after all ten are received, present alignment checkpoint and wait for GO for Volume 01 normalization.
 
 Mandatory 20-version Comedy Tournament approval for each Order before publication. See design/PRODUCTION_WORKFLOW.md v1.1 and tools/auditioner/README.md. Tool authorized; actual content remains on HOLD.
+
+Read design/CROSS_DEVICE_STANDARD.md before implementation or release. Mandatory phone/tablet/desktop parity for game and tournament. Owner approved tournament interface; technical gate pending. Workflow v1.2 supersedes v1.1.

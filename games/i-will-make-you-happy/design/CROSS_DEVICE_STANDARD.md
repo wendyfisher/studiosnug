@@ -1,0 +1,18 @@
+# Mandatory cross-device compatibility — owner requirement, 2026-12-10
+
+Scope: all player-facing game states and the internal Comedy Tournament, including import/export, confirmation, undo, skipping, error states, and sharing where applicable. Phones, tablets, and desktops are equal first-class targets. No desktop-first shrink-down. This is release-blocking.
+
+## Layout
+- Fluid responsive layout; viewport meta width=device-width, initial-scale=1, viewport-fit=cover; never disable pinch zoom. Use 100dvh with fallback, safe-area padding, flexible grid/flex tracks, min-width:0; adapt to portrait/landscape and available height. Readable type and comfortable spacing, including at 200% text zoom.
+- No horizontal page overflow, clipping, competing nested scroll areas, or unreachable controls. Fit primary controls in available viewport whenever practical; when content or virtual keyboard reduces space, permit a single natural vertical scroll rather than forcing clipping. Long Orders, answers, and feedback must wrap. All interactive hit areas at least 44x44 CSS px with breathing room.
+- Pointer Events for gesture/press feedback; semantic button activation via click for keyboard/assistive tech, one activation path to prevent duplicates. Handle pointercancel, focus and release; touch-action:manipulation on relevant controls; hover styles only on hover-capable devices; do not disable browser zoom or scrolling globally.
+- Keyboard shortcuts optional. Every gameplay and editorial action must work via touch and mouse alone. Maintain keyboard focus visibility, sensible tab order and screen-reader labels.
+- Text input: keep prompt context and submission accessible with mobile virtual keyboard open; use visualViewport where supported, dynamic sizing and natural scrolling, no fixed overlays trapping submit. Avoid iOS focus zoom with input font size >=16 CSS px. Test real keyboard appearance, dismissal and rotation without lost text.
+
+## Audio and sharing
+- Unlock/resume Web Audio in first eligible trusted tap/click or keyboard gesture. Handle suspended/interrupted contexts and retry on next gesture, mute/unmute and background/foreground transitions. Never block game if audio unavailable; indicate sound disabled/blocked rather than claiming universal autoplay. Test iOS Safari and Android Chrome on real devices.
+- Feature-detect navigator.share and navigator.canShare for files. Native share for PNG keepsakes where supported and challenge URLs. Clipboard API for links/images where supported; fall back to downloadable PNG, selectable link/manual copy. Handle cancellation separately from failure. No share without deliberate player action. No disclosure of private data.
+
+## QA gate
+For every candidate build verify 375px mobile, 768px tablet, 1280px+ desktop; both orientations for mobile/tablet (including short-height landscape), plus safe-area and keyboard scenarios. Run layout, controls, no duplicate activation, text inputs, accessibility, storage/reload, audio, sharing and fallback tests as applicable. Tournament: complete all 19 votes and explicit approval via touch alone, undo/skip/reject, import/export and resume. No real candidate content required for QA.
+Record viewport/orientation, browser/device, test method, commit, results and blockers. Emulated dimensions are not proof of actual mobile Safari/Chrome audio, native share sheets, virtual keyboards or file handling. Obtain real-device verification before marking all-device ready; untested items remain pending. Owner interface approval is creative approval, not technical certification. No release if mandatory checks fail or remain unverified. No public deployment of the editorial tool without separate approval.
