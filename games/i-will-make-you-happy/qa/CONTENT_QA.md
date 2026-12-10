@@ -12,3 +12,5 @@ Volume 09: source blob hash matches upload; 107 numbered entries; total 956. No 
 Volumes 08 and 10: source blob hashes match uploads; 135 and 122 numbered entries respectively; total 1213 across all ten volumes. No editorial QA or culling run.
 
 Volume 01: 131 parsed stable IDs, 7 named-person culls, 0 quarantines, 124 clear. Rule-based alias + proper-name heuristics and manual audit against original lines; 15 JS fixtures passed (named people, institutions, organizations, aliases, ambiguity, source heading, generic phrases, contaminated/unapproved export). General NER coverage incomplete; final runtime exporter not wired. First Order source-text mechanism checked; primary evidence not independently inspected. One normalized draft, 20 variants pass editorial pre-audition checks; no owner approval. Other eligible orders still need normalization, evidence and feasibility review.
+
+Second source Order v01-s15-o007 hygiene-clear from Volume 01 audit; twenty candidate strings checked against current alias lexicon and capitalized-name heuristic, sentence ending, length and editorial clarity. Independent evidence verification pending.

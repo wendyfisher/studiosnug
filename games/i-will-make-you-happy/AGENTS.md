@@ -12,3 +12,5 @@ All ten volumes now archived. Collection complete; HOLD until explicit owner GO 
 Use in-chat tournament as primary editorial interface per workflow v1.4; validate submitted results against canonical candidate revisions before committing. Standalone backup retained.
 
 Owner GO received for Volume 01 first actual tournament. First-pass scan complete, first eligible Order candidates committed; remaining normalization/generation and later volumes await scoped continuation. No public export or game release authorized.
+
+Mandatory clarity-first gate and Neither works pair replacement per production workflow amendment. Preserve and replay exact prior votes and replacement events; no forced winner.

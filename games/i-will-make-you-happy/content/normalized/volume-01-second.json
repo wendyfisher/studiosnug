@@ -1,0 +1,67 @@
+[
+  {
+    "id": "v01-s15-o007",
+    "volume": 1,
+    "sourceIndex": 15,
+    "orderIndex": 7,
+    "source": {
+      "title": "15. The Voluntary Simplicity Movement: Reimagining the Good Life beyond Consumer Culture",
+      "originalPath": "content/originals/volume-01.md",
+      "locator": "line 144; section 15, item 7",
+      "url": null,
+      "evidenceType": "unclassified",
+      "evidenceStatus": "unreviewed"
+    },
+    "originalText": "Notice the difference between passive luxury and \"outwardly simple, inwardly rich\" living, and name one simple pleasure you can savor in the next two minutes.",
+    "mechanism": "Name an immediately available simple pleasure; reframe sufficiency as a source of enjoyment rather than material luxury.",
+    "originalMode": "talk",
+    "revisedMode": "talk",
+    "gameplayMode": "talk",
+    "category": "savor",
+    "tags": [
+      "voluntary simplicity",
+      "sufficiency",
+      "savoring"
+    ],
+    "energy": [
+      "low",
+      "curious",
+      "restless"
+    ],
+    "durationSeconds": 20,
+    "accessibility": {
+      "requirements": [
+        "one short answer"
+      ],
+      "alternatives": [
+        "skip or choose another Order"
+      ],
+      "flags": []
+    },
+    "comicMechanism": null,
+    "revisedOrder": null,
+    "tone": null,
+    "questAction": null,
+    "replyHooks": {
+      "riffPool": []
+    },
+    "review": {
+      "status": "draft",
+      "flags": [
+        "Source study not independently retrieved; feedback hooks pending."
+      ],
+      "revision": 1,
+      "approvalRef": null,
+      "qa": {
+        "syntax": "pending",
+        "feasibility": "pending",
+        "integrity": "pending",
+        "comedy": "pending"
+      }
+    },
+    "hygiene": {
+      "status": "clear",
+      "ruleVersion": 1
+    }
+  }
+]

@@ -5,7 +5,7 @@ Updated 2026-12-10. Owner approved production workflow v1.4. Step 1 headquarters
 ## Current inventory
 | Volume | Received | Numbered Orders | Normalized | Humor tuned | QA passed | Approved | Live |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 01 | Yes | 131 | 1 | 1 | 1 | 0 | 0 |
+| 01 | Yes | 131 | 2 | 2 | 2 | 0 | 0 |
 | 02 | Yes | 126 | 0 | 0 | 0 | 0 | 0 |
 | 03 | Yes | 107 | 0 | 0 | 0 | 0 | 0 |
 | 04 | Yes | 98 | 0 | 0 | 0 | 0 | 0 |
@@ -70,3 +70,5 @@ Current moon placement: left pedestal version selected after comparison; superse
 
 ## Active comedy checkpoint — first GO received
 Volume 01 scanned: 131; 7 culled, 0 quarantined, 124 hygiene-clear. First eligible Order normalized and 20 candidate variants committed for owner tournament. No other Order normalized or candidate-generated yet. Other volumes held. Candidate QA covers source-action integrity, not independent source-paper verification. Rule-based entity recognizer and 15 fixtures executed in JS; not a trained general NER model. Manual source-text review plus fail-closed gate required; no release export implemented. Candidate winner not yet approved; no live game changes.
+
+Second audition: v01-s15-o007 rev1 prepared, 20 fresh clarity-reviewed candidates. First audition skipped with zero votes, not rejected or approved. Pair-level rejection and clarity-first amendment approved; in-chat control added; actual pair replacement and standalone parity not yet tested. No approved Orders or live export.
