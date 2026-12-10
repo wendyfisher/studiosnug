@@ -1,0 +1,43 @@
+/* Prop atlas registration. Original approved tablet, room and screen coordinates untouched.
+   The patch is flat felt; the recorder and rewind have case contact; the pony stands on its hooves. */
+html[data-alpha-props=ready] .guessing-patch{width:min(62%,340px,calc(100% * 530 / 500));aspect-ratio:530/500;filter:drop-shadow(-1px 2px 1px #23150daa) drop-shadow(-3px 5px 4px #24140d44)}
+html[data-alpha-props=ready] #guessingStart{left:21%;top:72%;width:56%;height:20%;border-radius:30%}
+html[data-alpha-props=ready] .cassette-player.music-strip{aspect-ratio:700/476}
+html[data-alpha-props=ready] .cassette-player .cassette-photo img{filter:drop-shadow(-1px 3px 2px #1b0e09b0) drop-shadow(-5px 8px 5px #21120944)}
+html[data-alpha-props=ready] .cassette-reel{width:11.1%;height:15.5%;transform:none;opacity:1}
+html[data-alpha-props=ready] .reel-a{left:36.3%;top:33.2%}
+html[data-alpha-props=ready] .reel-b{left:62.3%;top:33.2%}
+html[data-alpha-props=ready] .reel-a i{background-image:var(--new-reel-a)}
+html[data-alpha-props=ready] .reel-b i{background-image:var(--new-reel-b)}
+html[data-alpha-props=ready] .cassette-glass{clip-path:polygon(23% 25%,87% 25%,89% 59%,22% 59%)}
+html[data-alpha-props=ready] .cassette-led{left:27.15%;top:65.6%;width:3%;height:4.4%}
+html[data-alpha-props=ready] .cassette-player #musicToggle{left:14.6%;top:67%;width:9.2%;height:16%;min-width:24px;min-height:28px;transform:none}
+html[data-alpha-props=ready] .cassette-player #musicToggle i{background-image:var(--new-switch)}
+html[data-alpha-props=ready] .cassette-player #musicVolume{left:55%;top:76.5%;width:30%;height:44px;transform:translateY(-50%)}
+html[data-alpha-props=ready] .cassette-player #musicVolume::-webkit-slider-thumb{width:clamp(24px,3vw,48px);height:clamp(12px,1.5vw,22px);margin-top:calc((6px - clamp(12px,1.5vw,22px))/2);background-image:var(--new-thumb)}
+html[data-alpha-props=ready] .cassette-player #musicVolume::-moz-range-thumb{width:clamp(24px,3vw,48px);height:clamp(12px,1.5vw,22px);background-image:var(--new-thumb)}
+html[data-alpha-props=ready] .rewind-hardware{aspect-ratio:685/410}
+html[data-alpha-props=ready] .rewind-photo{background-size:100% 100%;background-position:center;clip-path:none;filter:drop-shadow(-1px 2px 1px #190c08b0) drop-shadow(-3px 5px 3px #21120944)}
+html[data-alpha-props=ready] .rewind-key{background-image:var(--new-rewind-photo);background-size:100% 100%;background-position:center;clip-path:inset(18% 16% 45% 52% round 9%)}
+html[data-alpha-props=ready] .rewind-counter{left:17.6%;top:26%;width:13%;height:21%;transform:none;background:linear-gradient(#53402b,#c4ab81 23%,#b9a07d 77%,#594632);font-size:clamp(10px,1.15vw,18px)}
+html[data-alpha-props=ready] .rewind-led{left:41.3%;top:33%;width:3.8%}
+html[data-alpha-props=ready] .pony-art{aspect-ratio:510/512}
+html[data-alpha-props=ready] .pony-art::before{inset:94% 13% 1% 25%;filter:blur(1.7px);background:#1b0e08a8;transform:skewX(-22deg)}
+html[data-alpha-props=ready] .pony-art canvas{filter:drop-shadow(-1px 1px 1px #20110c66)}
+html[data-alpha-props=ready] .pony-tag{font-size:clamp(10px,1vw,13px);padding:6px 8px 5px}
+@media(min-width:1050px) and (min-aspect-ratio:4/3) and (forced-colors:none){
+ html[data-alpha-props=ready] .cassette-player.music-strip{left:3vw;bottom:5vh;width:clamp(160px,17vw,290px);right:auto}
+ html[data-alpha-props=ready] .rewind-peripheral{right:3.5vw;bottom:5vh;width:clamp(105px,8.6vw,160px);transform:rotate(1deg)}
+ html[data-alpha-props=ready] .pony-peripheral{left:auto;right:5vw;top:auto;bottom:calc(5vh + clamp(63px,5.15vw,96px) + 32px);width:clamp(78px,6.3vw,116px)}
+ html[data-alpha-props=ready] .pony-tag{left:50%;top:calc(100% - 2px);transform:translateX(-50%) rotate(-7deg)}
+}
+@media(max-width:1049px),(max-aspect-ratio:4/3){
+ html[data-alpha-props=ready] .cassette-player #musicToggle{min-width:44px;min-height:44px}
+ html[data-alpha-props=ready] .guessing-patch{width:min(64%,260px)}
+}
+@media(forced-colors:active){
+ html[data-alpha-props=ready] .cassette-player.music-strip{aspect-ratio:auto}
+ html[data-alpha-props=ready] .cassette-player #musicToggle,html[data-alpha-props=ready] .cassette-player #musicVolume{position:static;transform:none;width:auto;min-width:44px;min-height:44px}
+ html[data-alpha-props=ready] .cassette-player #musicVolume{min-width:120px}
+ html[data-alpha-props=ready] .guessing-patch{filter:none}
+}
