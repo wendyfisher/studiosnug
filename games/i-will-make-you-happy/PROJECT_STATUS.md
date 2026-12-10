@@ -45,3 +45,5 @@ All ten environment features approved; next creative checkpoint: constellation c
 Ceiling concept B approved. Next checkpoint: scalable star illumination and sky archive behavior; no runtime implementation yet.
 
 Ever-Turning Sky mechanic approved; telescope archive and star illumination/rotation approved conceptually. Next: telescope appearance and interaction design. No runtime implementation yet; content processing hold remains.
+
+Telescope design direction changed to Celestial Kaleidoscope (C). Live in-chat optical concept proposed; no production code or final assets. Prior B concept photos not approved. Await interaction design and photographic references. Content hold unchanged.

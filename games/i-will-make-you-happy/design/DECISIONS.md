@@ -25,3 +25,5 @@
 - Owner selected Celestial Canopy (option B) ceiling concept; scalable star behavior pending approval.
 
 - Owner approved Ever-Turning Sky, firefly star illumination, rotating canopy and telescope constellation archive. Telescope concept development next; implementation pending.
+
+- Owner changed telescope direction to C, Celestial Kaleidoscope, replacing B. Proposed interactive geometric kaleidoscope mode alongside approved constellation archive; exact interaction and visual design pending approval.
