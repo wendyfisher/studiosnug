@@ -31,9 +31,9 @@ with sync_playwright() as p:
     starter=page.locator("#guessingStart")
     expect(starter).to_be_visible()
     assert starter.evaluate("""async b => {
-      const s=document.querySelector('.device-screen').getBoundingClientRect(),r=b.getBoundingClientRect(),i=b.querySelector('img');await i.decode();
-      return Math.abs(r.x+r.width/2-s.x-s.width/2)<2 && Math.abs(r.y+r.height/2-s.y-s.height/2)<2 && i.naturalWidth===766 && i.naturalHeight===336;
-    }"""),"Approved photo start button must be centered in screen"
+      const s=document.querySelector('.device-screen').getBoundingClientRect(),r=document.querySelector('#guessingPatch').getBoundingClientRect(),i=document.querySelector('#guessingPatch img'),hit=b.getBoundingClientRect();await i.decode();
+      return Math.abs(r.x+r.width/2-s.x-s.width/2)<2 && Math.abs(r.y+r.height/2-s.y-s.height/2)<2 && i.naturalWidth===768 && i.naturalHeight===512 && hit.width<r.width*.4 && hit.height>=44 && hit.top>r.top+r.height*.6;
+    }"""),"Approved sunshine patch centered with separate START hit area"
     assert page.evaluate("mode==='idle' && data.turn===0")
     # Sample actual raster output, not merely presence of the canvas element.
     page.wait_for_function("""() => {
@@ -45,14 +45,7 @@ with sync_playwright() as p:
       const a=c.toDataURL();await new Promise(r=>setTimeout(r,350));
       return a!==c.toDataURL() && s.pointerEvents==='none' && s.position==='fixed';
     }"""),"Rain must render changing pixels and be pointer transparent"
-    steam=page.locator("#mug-steam")
-    expect(steam).to_be_visible()
-    assert steam.evaluate("""async c => {
-      const r=c.getBoundingClientRect(),s=document.querySelector('#deviceStage').getBoundingClientRect(),k=Math.max(document.documentElement.clientWidth/1672,innerHeight/941),x=(document.documentElement.clientWidth-1672*k)/2+313*k,y=(innerHeight-941*k)/2+455*k;
-      const pixels=c.getContext('2d').getImageData(0,0,c.width,c.height).data;
-      const a=c.toDataURL();await new Promise(resolve=>setTimeout(resolve,400));
-      return pixels.some((v,i)=>i%4===3&&v>0) && a!==c.toDataURL() && getComputedStyle(c).pointerEvents==='none' && x<s.left && Math.abs(r.left+99*k-x)<2 && Math.abs(r.top+228*k-y)<2;
-    }"""),"Steam must move, remain registered to exposed mug and never intercept controls"
+    expect(page.locator("#mug-steam")).to_be_hidden()
     starter.click()
     expect(page.locator("#guessingOverlay")).to_be_hidden()
     expect(page.locator(".choice").first).to_be_enabled()
