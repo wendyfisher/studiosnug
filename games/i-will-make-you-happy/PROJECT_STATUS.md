@@ -63,3 +63,5 @@ Great Firefly Jar concept 4 selected. Next: scale and placement approval, then C
 Gameplay workspace revised to twice prior schematic height. Next: approve revised composition and jar placement, then Cabinet of Small Wonders. No runtime changes or new final assets.
 
 Moon pedestal and lunar phase lighting approved; straight telescope correction requested. Revised composition concept to be reviewed. No final asset transfer or production implementation; content hold unchanged.
+
+Moon placement corrected to suspended upper right. Previous pedestal composition rejected; new reference pending review. No production implementation or final artwork transfer.

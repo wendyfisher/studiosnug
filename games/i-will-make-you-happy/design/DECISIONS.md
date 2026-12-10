@@ -43,3 +43,5 @@
 - Owner requires gameplay workspace twice the height of the preceding schematic; recompose desk and prioritize interaction space. Preserve responsive requirements and selected concepts. Jar placement proposal remains pending.
 
 - Owner approved simplified composition and lunar pedestal/phase lighting mechanic; straighten warped telescope into proper straight optical tube. Preserve clear desk and selected objects; generate updated reference for review. Implementation pending.
+
+- Owner corrected moon placement: suspended upper right (C), no pedestal. Supersedes previous left pedestal interpretation. Other lunar mechanics unchanged.
