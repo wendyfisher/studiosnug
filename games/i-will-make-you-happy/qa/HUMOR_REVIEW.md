@@ -25,3 +25,5 @@ Fifth observed ballot replayed, provisional c08; no explicit approval. Sixth aud
 
 Champion approval: v01-s23-o003 r1 c08 — I require two minutes of rest from you. All 19 votes replayed; finalist c04. Corpus origin: I require solitude. Exact wording approved; evidence and feedback pending.
 Champion approval: v01-s12-o004 r1 c19 — Favor me with a favorite story from your life, preferably a short one. All 19 votes replayed; finalist c03. Corpus origin: I decline this particular adventure. Exact wording approved; evidence and feedback pending.
+
+Seventh audition: 20 traced source constructions, questions/commands/permissions/verdicts and reframing. Source references verified against pinned dictionary. Selection pending.

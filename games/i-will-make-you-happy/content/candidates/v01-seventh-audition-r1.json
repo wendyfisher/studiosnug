@@ -1,0 +1,496 @@
+{
+  "version": 3,
+  "batchId": "v01-seventh-audition-r1",
+  "orders": [
+    {
+      "id": "v01-s10-o003",
+      "revision": 1,
+      "originalText": "Pick one object sitting near you right now and deliberately shift your focus from owning it as a \"thing\" to the real-life experiences it lets you have.",
+      "candidates": [
+        {
+          "id": "c01",
+          "text": "What adventures has an object near you made possible?",
+          "comicMechanism": "unexpected accomplice",
+          "words": 9,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 94,
+            "caption": "Who sent you?",
+            "structure": "interrogative about agency",
+            "source": "monster-memes/engine.js",
+            "revision": "d278b539c8f08c203a302d8e24cd431ecafa2315"
+          },
+          "syntaxNote": "Editorial adaptation of source construction; wording adjusted to keep experience rather than ownership as focus."
+        },
+        {
+          "id": "c02",
+          "text": "Please acknowledge the good times made possible by one nearby object.",
+          "comicMechanism": "disproportionate gratitude",
+          "words": 11,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 209,
+            "caption": "Please acknowledge my efforts.",
+            "structure": "polite acknowledgment of contribution",
+            "source": "monster-memes/engine.js",
+            "revision": "d278b539c8f08c203a302d8e24cd431ecafa2315"
+          },
+          "syntaxNote": "Editorial adaptation of source construction; wording adjusted to keep experience rather than ownership as focus."
+        },
+        {
+          "id": "c03",
+          "text": "I require a report on the fun made possible by one nearby object.",
+          "comicMechanism": "self-appointed authority",
+          "words": 13,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 68,
+            "caption": "I require an explanation.",
+            "structure": "first-person demand for account",
+            "source": "monster-memes/engine.js",
+            "revision": "d278b539c8f08c203a302d8e24cd431ecafa2315"
+          },
+          "syntaxNote": "Editorial adaptation of source construction; wording adjusted to keep experience rather than ownership as focus."
+        },
+        {
+          "id": "c04",
+          "text": "Consider one nearby object an accomplice in your favorite activities.",
+          "comicMechanism": "reclassification",
+          "words": 10,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 96,
+            "caption": "Consider this a warning.",
+            "structure": "consider + object + predicative noun",
+            "source": "monster-memes/engine.js",
+            "revision": "d278b539c8f08c203a302d8e24cd431ecafa2315"
+          },
+          "syntaxNote": "Editorial adaptation of source construction; wording adjusted to keep experience rather than ownership as focus."
+        },
+        {
+          "id": "c05",
+          "text": "Behold one nearby object responsible for a pleasant experience in your life.",
+          "comicMechanism": "magnificent attention",
+          "words": 12,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 281,
+            "caption": "Behold.",
+            "structure": "behold + object + causal relative clause",
+            "source": "monster-memes/engine.js",
+            "revision": "d278b539c8f08c203a302d8e24cd431ecafa2315"
+          },
+          "syntaxNote": "Editorial adaptation of source construction; wording adjusted to keep experience rather than ownership as focus."
+        },
+        {
+          "id": "c06",
+          "text": "What do you get to experience because you own one nearby object?",
+          "comicMechanism": "ownership reversal",
+          "words": 12,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 97,
+            "caption": "That belongs to me.",
+            "structure": "ownership declaration inverted into question",
+            "source": "monster-memes/engine.js",
+            "revision": "d278b539c8f08c203a302d8e24cd431ecafa2315"
+          },
+          "syntaxNote": "Editorial adaptation of source construction; wording adjusted to keep experience rather than ownership as focus."
+        },
+        {
+          "id": "c07",
+          "text": "Which nearby object deserves more credit for the experiences it makes possible?",
+          "comicMechanism": "underestimated object",
+          "words": 12,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 50,
+            "caption": "You underestimate me.",
+            "structure": "which-subject question + comparative credit",
+            "source": "monster-memes/engine.js",
+            "revision": "d278b539c8f08c203a302d8e24cd431ecafa2315"
+          },
+          "syntaxNote": "Editorial adaptation of source construction; wording adjusted to keep experience rather than ownership as focus."
+        },
+        {
+          "id": "c08",
+          "text": "Reconsider one nearby possession in terms of the fun it makes possible.",
+          "comicMechanism": "perspective shift",
+          "words": 12,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 55,
+            "caption": "Reconsider your position.",
+            "structure": "reconsider + object + explanatory frame",
+            "source": "monster-memes/engine.js",
+            "revision": "d278b539c8f08c203a302d8e24cd431ecafa2315"
+          },
+          "syntaxNote": "Editorial adaptation of source construction; wording adjusted to keep experience rather than ownership as focus."
+        },
+        {
+          "id": "c09",
+          "text": "What enjoyable activity does one nearby object facilitate on your premises?",
+          "comicMechanism": "suspicious jurisdiction",
+          "words": 11,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 327,
+            "caption": "For what purpose?",
+            "structure": "what + activity + object-agent question",
+            "source": "monster-memes/engine.js",
+            "revision": "d278b539c8f08c203a302d8e24cd431ecafa2315"
+          },
+          "syntaxNote": "Editorial adaptation of source construction; wording adjusted to keep experience rather than ownership as focus."
+        },
+        {
+          "id": "c10",
+          "text": "Give one nearby object some credit for a good experience.",
+          "comicMechanism": "disproportionate recognition",
+          "words": 10,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 501,
+            "caption": "I require recognition for this achievement.",
+            "structure": "recognition demand transformed into award imperative",
+            "source": "monster-memes/engine.js",
+            "revision": "d278b539c8f08c203a302d8e24cd431ecafa2315"
+          },
+          "syntaxNote": "Editorial adaptation of source construction; wording adjusted to keep experience rather than ownership as focus."
+        },
+        {
+          "id": "c11",
+          "text": "Nominate one nearby object for services rendered to your enjoyment.",
+          "comicMechanism": "award ceremony",
+          "words": 10,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 876,
+            "caption": "I nominate the biscuit.",
+            "structure": "nominate + noun + award complement",
+            "source": "monster-memes/engine.js",
+            "revision": "d278b539c8f08c203a302d8e24cd431ecafa2315"
+          },
+          "syntaxNote": "Editorial adaptation of source construction; wording adjusted to keep experience rather than ownership as focus."
+        },
+        {
+          "id": "c12",
+          "text": "For this investigation, describe one pleasure made possible by a nearby object.",
+          "comicMechanism": "investigative framing",
+          "words": 12,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 29,
+            "caption": "This requires snuggles.",
+            "structure": "fronted institutional-purpose phrase + experiential imperative",
+            "source": "monster-memes/engine.js",
+            "revision": "d278b539c8f08c203a302d8e24cd431ecafa2315"
+          },
+          "syntaxNote": "Editorial adaptation of source construction; wording adjusted to keep experience rather than ownership as focus."
+        },
+        {
+          "id": "c13",
+          "text": "Tell me what one nearby object lets you enjoy rather than what it cost.",
+          "comicMechanism": "indifference to price",
+          "words": 14,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 89,
+            "caption": "That is not your concern.",
+            "structure": "contrastive concern + requested target",
+            "source": "monster-memes/engine.js",
+            "revision": "d278b539c8f08c203a302d8e24cd431ecafa2315"
+          },
+          "syntaxNote": "Editorial adaptation of source construction; wording adjusted to keep experience rather than ownership as focus."
+        },
+        {
+          "id": "c14",
+          "text": "One nearby object's contribution to your good times deserves a brief review.",
+          "comicMechanism": "unexpectedly serious inquiry",
+          "words": 12,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 3,
+            "caption": "The incident requires further discussion.",
+            "structure": "subject requires + noun complement",
+            "source": "monster-memes/engine.js",
+            "revision": "d278b539c8f08c203a302d8e24cd431ecafa2315"
+          },
+          "syntaxNote": "Editorial adaptation of source construction; wording adjusted to keep experience rather than ownership as focus."
+        },
+        {
+          "id": "c15",
+          "text": "Kindly identify one nearby object with a distinguished record of enabling fun.",
+          "comicMechanism": "formal identification",
+          "words": 12,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 821,
+            "caption": "Kindly identify yourself.",
+            "structure": "kindly identify + object with qualification",
+            "source": "monster-memes/engine.js",
+            "revision": "d278b539c8f08c203a302d8e24cd431ecafa2315"
+          },
+          "syntaxNote": "Editorial adaptation of source construction; wording adjusted to keep experience rather than ownership as focus."
+        },
+        {
+          "id": "c16",
+          "text": "Observe the little pleasures made possible by one nearby possession.",
+          "comicMechanism": "recognition",
+          "words": 10,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 978,
+            "caption": "Observe my little accomplishments.",
+            "structure": "observe + object + possessive contribution",
+            "source": "monster-memes/engine.js",
+            "revision": "d278b539c8f08c203a302d8e24cd431ecafa2315"
+          },
+          "syntaxNote": "Editorial adaptation of source construction; wording adjusted to keep experience rather than ownership as focus."
+        },
+        {
+          "id": "c17",
+          "text": "You have my permission to appreciate one nearby object for the fun it enables.",
+          "comicMechanism": "unsolicited permission",
+          "words": 14,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 74,
+            "caption": "I will permit it.",
+            "structure": "speaker permission + infinitive",
+            "source": "monster-memes/engine.js",
+            "revision": "d278b539c8f08c203a302d8e24cd431ecafa2315"
+          },
+          "syntaxNote": "Editorial adaptation of source construction; wording adjusted to keep experience rather than ownership as focus."
+        },
+        {
+          "id": "c18",
+          "text": "Name one nearby object as evidence of the fun you've had using it.",
+          "comicMechanism": "courtroom transfer",
+          "words": 13,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 911,
+            "caption": "The evidence suggests otherwise.",
+            "structure": "evidence noun + direct request",
+            "source": "monster-memes/engine.js",
+            "revision": "d278b539c8f08c203a302d8e24cd431ecafa2315"
+          },
+          "syntaxNote": "Editorial adaptation of source construction; wording adjusted to keep experience rather than ownership as focus."
+        },
+        {
+          "id": "c19",
+          "text": "Imagine the honorary title one nearby object deserves for the fun it enables.",
+          "comicMechanism": "magnificent appointment",
+          "words": 13,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 719,
+            "caption": "I have achieved legendary status in my own household.",
+            "structure": "imagine + embedded honorary-title question",
+            "source": "monster-memes/engine.js",
+            "revision": "d278b539c8f08c203a302d8e24cd431ecafa2315"
+          },
+          "syntaxNote": "Editorial adaptation of source construction; wording adjusted to keep experience rather than ownership as focus."
+        },
+        {
+          "id": "c20",
+          "text": "Distinguished owner of things, consider the fun one nearby object makes possible.",
+          "comicMechanism": "ceremonial address",
+          "words": 12,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 707,
+            "caption": "Please address me appropriately.",
+            "structure": "direct address + imperative + complement",
+            "source": "monster-memes/engine.js",
+            "revision": "d278b539c8f08c203a302d8e24cd431ecafa2315"
+          },
+          "syntaxNote": "Editorial adaptation of source construction; wording adjusted to keep experience rather than ownership as focus."
+        }
+      ]
+    }
+  ],
+  "evidenceNote": "Source-text adaptation: attend to experiences enabled by one nearby possession rather than acquisition. Original study not independently reviewed; no efficacy claim.",
+  "reviewStatus": "awaiting-owner",
+  "calibration": {
+    "source": "monster-memes/engine.js MEME_DICTIONARY",
+    "sourceRevision": "d278b539c8f08c203a302d8e24cd431ecafa2315",
+    "sourceCount": 1005,
+    "structures": 20,
+    "priorChampions": [
+      "I require two minutes of rest from you.",
+      "Favor me with a favorite story from your life, preferably a short one."
+    ],
+    "note": "Test questions, requests, verdicts, reframing and concrete comic roles; diversity judged editorially."
+  },
+  "bracket": {
+    "type": "single-elimination",
+    "seedIndices": [
+      10,
+      0,
+      8,
+      14,
+      4,
+      16,
+      2,
+      9,
+      12,
+      6,
+      18,
+      3,
+      11,
+      5,
+      1,
+      17,
+      19,
+      7,
+      13,
+      15
+    ],
+    "playInMatches": 4,
+    "byes": 12,
+    "algorithm": "pop first two, append winner, repeat",
+    "votesRequired": 19,
+    "pairReplacement": "After both rejected, preserve prior votes and queue; replace active two candidate IDs with unique new IDs in a new canonical revision. Record rejection and replacement event, replay prior decisions against their original candidate IDs; no eliminated candidate may re-enter. Pair replacement does not count as a vote."
+  }
+}

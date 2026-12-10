@@ -1,0 +1,69 @@
+[
+  {
+    "id": "v01-s10-o003",
+    "volume": 1,
+    "sourceIndex": 10,
+    "orderIndex": 3,
+    "source": {
+      "title": "10. Buyer's remorse or missed opportunity? Differential regrets for material and experiential purchases - PubMed",
+      "originalPath": "content/originals/volume-01.md",
+      "locator": "line 101; section 10, item 3",
+      "url": null,
+      "evidenceType": "unclassified",
+      "evidenceStatus": "unreviewed"
+    },
+    "originalText": "Pick one object sitting near you right now and deliberately shift your focus from owning it as a \"thing\" to the real-life experiences it lets you have.",
+    "mechanism": "Shift attention from possessing a nearby object to the lived experiences it enables.",
+    "originalMode": "action",
+    "revisedMode": "talk",
+    "gameplayMode": "talk",
+    "category": "savor",
+    "tags": [
+      "experiential value",
+      "attention",
+      "ordinary objects"
+    ],
+    "energy": [
+      "low",
+      "curious",
+      "restless"
+    ],
+    "durationSeconds": 30,
+    "accessibility": {
+      "requirements": [
+        "choose a nearby object or recall one; one short reflection"
+      ],
+      "alternatives": [
+        "mental response or skip"
+      ],
+      "flags": [
+        "No handling, purchase, or physical movement required."
+      ]
+    },
+    "comicMechanism": null,
+    "revisedOrder": null,
+    "tone": null,
+    "questAction": null,
+    "replyHooks": {
+      "riffPool": []
+    },
+    "review": {
+      "status": "draft",
+      "flags": [
+        "Source evidence and feedback hooks pending; talk adaptation requires evidence review."
+      ],
+      "revision": 1,
+      "approvalRef": null,
+      "qa": {
+        "syntax": "pending",
+        "feasibility": "pending",
+        "integrity": "pending",
+        "comedy": "pending"
+      }
+    },
+    "hygiene": {
+      "status": "clear",
+      "ruleVersion": 1
+    }
+  }
+]
