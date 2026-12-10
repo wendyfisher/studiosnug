@@ -40,25 +40,25 @@
         "No deep forced breaths, breath holding, required posture or visual-only input. Stop if uncomfortable."
       ]
     },
-    "comicMechanism": null,
-    "revisedOrder": null,
-    "tone": null,
-    "questAction": null,
+    "comicMechanism": "modal permission + contrastive scope",
+    "revisedOrder": "You may notice the room instead of your troubles for three slow breaths.",
+    "tone": "deadpan",
+    "questAction": "You may notice the room instead of your troubles for three slow breaths.",
     "replyHooks": {
       "riffPool": []
     },
     "review": {
       "status": "draft",
       "flags": [
-        "Source evidence and feedback hooks pending; no clinical or cognitive efficacy claim."
+        "Exact humor wording owner-approved; source evidence review and feedback hooks pending. Not release-approved. Preserve comfortable unforced breathing, normal breathing alternative and skip. No clinical efficacy claim."
       ],
       "revision": 1,
-      "approvalRef": null,
+      "approvalRef": "content/selections/v01-s08-o001-r1-champion.json",
       "qa": {
-        "syntax": "pending",
-        "feasibility": "pending",
-        "integrity": "pending",
-        "comedy": "pending"
+        "syntax": "pass",
+        "feasibility": "pass",
+        "integrity": "pass",
+        "comedy": "pass"
       }
     },
     "hygiene": {

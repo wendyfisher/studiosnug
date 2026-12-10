@@ -1,0 +1,216 @@
+{
+  "orderId": "v01-s08-o001",
+  "batchId": "v01-tenth-audition-r1",
+  "revision": 1,
+  "decision": "champion-approved",
+  "ownerApproved": true,
+  "approvalScope": "exact player-facing Order text only",
+  "winnerId": "c19",
+  "winnerText": "You may notice the room instead of your troubles for three slow breaths.",
+  "finalistId": "c13",
+  "votes": [
+    "c14",
+    "c10",
+    "c05",
+    "c13",
+    "c03",
+    "c19",
+    "c06",
+    "c16",
+    "c09",
+    "c15",
+    "c10",
+    "c13",
+    "c19",
+    "c16",
+    "c15",
+    "c13",
+    "c19",
+    "c13",
+    "c19"
+  ],
+  "matches": [
+    {
+      "match": 1,
+      "pair": [
+        "c07",
+        "c14"
+      ],
+      "winner": "c14",
+      "loser": "c07"
+    },
+    {
+      "match": 2,
+      "pair": [
+        "c01",
+        "c10"
+      ],
+      "winner": "c10",
+      "loser": "c01"
+    },
+    {
+      "match": 3,
+      "pair": [
+        "c20",
+        "c05"
+      ],
+      "winner": "c05",
+      "loser": "c20"
+    },
+    {
+      "match": 4,
+      "pair": [
+        "c02",
+        "c13"
+      ],
+      "winner": "c13",
+      "loser": "c02"
+    },
+    {
+      "match": 5,
+      "pair": [
+        "c17",
+        "c03"
+      ],
+      "winner": "c03",
+      "loser": "c17"
+    },
+    {
+      "match": 6,
+      "pair": [
+        "c19",
+        "c08"
+      ],
+      "winner": "c19",
+      "loser": "c08"
+    },
+    {
+      "match": 7,
+      "pair": [
+        "c06",
+        "c12"
+      ],
+      "winner": "c06",
+      "loser": "c12"
+    },
+    {
+      "match": 8,
+      "pair": [
+        "c04",
+        "c16"
+      ],
+      "winner": "c16",
+      "loser": "c04"
+    },
+    {
+      "match": 9,
+      "pair": [
+        "c09",
+        "c18"
+      ],
+      "winner": "c09",
+      "loser": "c18"
+    },
+    {
+      "match": 10,
+      "pair": [
+        "c11",
+        "c15"
+      ],
+      "winner": "c15",
+      "loser": "c11"
+    },
+    {
+      "match": 11,
+      "pair": [
+        "c14",
+        "c10"
+      ],
+      "winner": "c10",
+      "loser": "c14"
+    },
+    {
+      "match": 12,
+      "pair": [
+        "c05",
+        "c13"
+      ],
+      "winner": "c13",
+      "loser": "c05"
+    },
+    {
+      "match": 13,
+      "pair": [
+        "c03",
+        "c19"
+      ],
+      "winner": "c19",
+      "loser": "c03"
+    },
+    {
+      "match": 14,
+      "pair": [
+        "c06",
+        "c16"
+      ],
+      "winner": "c16",
+      "loser": "c06"
+    },
+    {
+      "match": 15,
+      "pair": [
+        "c09",
+        "c15"
+      ],
+      "winner": "c15",
+      "loser": "c09"
+    },
+    {
+      "match": 16,
+      "pair": [
+        "c10",
+        "c13"
+      ],
+      "winner": "c13",
+      "loser": "c10"
+    },
+    {
+      "match": 17,
+      "pair": [
+        "c19",
+        "c16"
+      ],
+      "winner": "c19",
+      "loser": "c16"
+    },
+    {
+      "match": 18,
+      "pair": [
+        "c15",
+        "c13"
+      ],
+      "winner": "c13",
+      "loser": "c15"
+    },
+    {
+      "match": 19,
+      "pair": [
+        "c19",
+        "c13"
+      ],
+      "winner": "c19",
+      "loser": "c13"
+    }
+  ],
+  "replacementEvents": [],
+  "rejectedIds": [],
+  "corpusReference": {
+    "index": 91,
+    "caption": "You may go.",
+    "structure": "modal permission + contrastive scope",
+    "source": "monster-memes/engine.js",
+    "revision": "a3cf298db52611e9ab616bf9c2c246c25afec585"
+  },
+  "verification": "All 19 votes replayed against canonical seed; exact winning text and pinned corpus reference matched.",
+  "releaseStatus": "pending evidence review, feedback hooks and final release gate"
+}
