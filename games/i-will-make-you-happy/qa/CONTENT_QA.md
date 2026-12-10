@@ -16,3 +16,5 @@ Volume 01: 131 parsed stable IDs, 7 named-person culls, 0 quarantines, 124 clear
 Second source Order v01-s15-o007 hygiene-clear from Volume 01 audit; twenty candidate strings checked against current alias lexicon and capitalized-name heuristic, sentence ending, length and editorial clarity. Independent evidence verification pending.
 
 Third audition source hygiene-clear, twenty variants checked for aliases, name heuristics, length, punctuation, uniqueness and editorial four gates plus clarity. Source-text adaptation only; independent source review pending.
+
+Fourth audition source hygiene-clear; candidate strings checked for alias matches, proper-name heuristics, length, punctuation, uniqueness, editorial gates and clarity. Draft/skip alternative required; source evidence review pending.

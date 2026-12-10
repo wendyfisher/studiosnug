@@ -1,0 +1,332 @@
+{
+  "version": 2,
+  "batchId": "v01-fourth-audition-r1",
+  "orders": [
+    {
+      "id": "v01-s09-o002",
+      "revision": 1,
+      "originalText": "Send a quick, zero-strings-attached encouraging text to someone you care about right now—not to get a reply, just to leave their day slightly better than you found it.",
+      "candidates": [
+        {
+          "id": "c01",
+          "text": "Send someone a kind text without attaching an invoice.",
+          "comicMechanism": "invoice mismatch",
+          "words": 9,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass"
+        },
+        {
+          "id": "c02",
+          "text": "Text someone something kind without expecting a parade in your honor.",
+          "comicMechanism": "disproportionate praise",
+          "words": 11,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass"
+        },
+        {
+          "id": "c03",
+          "text": "Send a kind text in a brief departure from the profit motive.",
+          "comicMechanism": "anti-profit",
+          "words": 12,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass"
+        },
+        {
+          "id": "c04",
+          "text": "Text someone something kind without expecting a return on your investment.",
+          "comicMechanism": "investment contrast",
+          "words": 11,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass"
+        },
+        {
+          "id": "c05",
+          "text": "Send someone a kind text without requesting payment in compliments.",
+          "comicMechanism": "repayment in compliments",
+          "words": 10,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass"
+        },
+        {
+          "id": "c06",
+          "text": "Send a kind text as an act of generosity without witnesses.",
+          "comicMechanism": "unobserved kindness",
+          "words": 11,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass"
+        },
+        {
+          "id": "c07",
+          "text": "Text someone something encouraging with no expectation of a statue.",
+          "comicMechanism": "monument scale",
+          "words": 10,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass"
+        },
+        {
+          "id": "c08",
+          "text": "Send a kind text without establishing a loyalty program.",
+          "comicMechanism": "commercial loyalty",
+          "words": 9,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass"
+        },
+        {
+          "id": "c09",
+          "text": "Text someone something kind without keeping score on a clipboard.",
+          "comicMechanism": "concrete scorekeeping",
+          "words": 10,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass"
+        },
+        {
+          "id": "c10",
+          "text": "Send a kind text without opening negotiations for a second text.",
+          "comicMechanism": "unnecessary negotiations",
+          "words": 11,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass"
+        },
+        {
+          "id": "c11",
+          "text": "Give someone a kind text with no repayment schedule.",
+          "comicMechanism": "debt reclassification",
+          "words": 9,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass"
+        },
+        {
+          "id": "c12",
+          "text": "Send a kind text without requiring a formal statement of gratitude.",
+          "comicMechanism": "formal gratitude",
+          "words": 11,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass"
+        },
+        {
+          "id": "c13",
+          "text": "Text someone a kind thought without seeking a medal for your service.",
+          "comicMechanism": "magnificent self-importance",
+          "words": 12,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass"
+        },
+        {
+          "id": "c14",
+          "text": "Send a kind text without recruiting another member of your fan club.",
+          "comicMechanism": "fan club",
+          "words": 12,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass"
+        },
+        {
+          "id": "c15",
+          "text": "Send someone a kind text with no demands for further correspondence.",
+          "comicMechanism": "recipient sovereignty",
+          "words": 11,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass"
+        },
+        {
+          "id": "c16",
+          "text": "Text someone something kind without waiting for the applause.",
+          "comicMechanism": "ceremonial applause",
+          "words": 9,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass"
+        },
+        {
+          "id": "c17",
+          "text": "Send a kind text with no reply necessary for the survival of civilization.",
+          "comicMechanism": "civilization scale",
+          "words": 13,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass"
+        },
+        {
+          "id": "c18",
+          "text": "Send someone a kind text without demanding visitation rights to their attention.",
+          "comicMechanism": "jurisdiction",
+          "words": 12,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass"
+        },
+        {
+          "id": "c19",
+          "text": "Send someone a kind text with no reply required, even in writing.",
+          "comicMechanism": "redundant formal requirement",
+          "words": 12,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass"
+        },
+        {
+          "id": "c20",
+          "text": "Send a kind text without expecting so much as a handshake.",
+          "comicMechanism": "ordinary social ritual",
+          "words": 11,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass"
+        }
+      ]
+    }
+  ],
+  "evidenceNote": "Source-text adaptation of unconditional encouragement. Source heading concerns donations; independent source verification pending, no efficacy claim. Optional draft/skip accessible alternative; never require a reply or contact.",
+  "reviewStatus": "awaiting-owner",
+  "calibration": {
+    "sources": [
+      "content/selections/v01-s15-o007-r3-champion.json",
+      "content/selections/v01-s17-o002-r1-champion.json"
+    ],
+    "inference": "Concrete unexpected detail and ordinary action, plus disproportionate autonomy; test various mechanisms on connection rather than extrapolate from two wins."
+  },
+  "bracket": {
+    "type": "single-elimination",
+    "seedIndices": [
+      0,
+      5,
+      16,
+      8,
+      6,
+      3,
+      11,
+      19,
+      2,
+      14,
+      9,
+      12,
+      4,
+      18,
+      13,
+      7,
+      10,
+      17,
+      1,
+      15
+    ],
+    "playInMatches": 4,
+    "byes": 12,
+    "algorithm": "pop first two, append winner, repeat",
+    "votesRequired": 19,
+    "pairReplacement": "After both rejected, preserve prior votes and queue; replace active two candidate IDs with unique new IDs in a new canonical revision. Record rejection and replacement event, replay prior decisions against their original candidate IDs; no eliminated candidate may re-enter. Pair replacement does not count as a vote."
+  }
+}

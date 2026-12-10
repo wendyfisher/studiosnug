@@ -1,0 +1,70 @@
+[
+  {
+    "id": "v01-s09-o002",
+    "volume": 1,
+    "sourceIndex": 9,
+    "orderIndex": 2,
+    "source": {
+      "title": "9. 2. The Nature of Donations | Mises Institute",
+      "originalPath": "content/originals/volume-01.md",
+      "locator": "line 93; section 9, item 2",
+      "url": null,
+      "evidenceType": "unclassified",
+      "evidenceStatus": "unreviewed"
+    },
+    "originalText": "Send a quick, zero-strings-attached encouraging text to someone you care about right now—not to get a reply, just to leave their day slightly better than you found it.",
+    "mechanism": "Offer brief unconditional encouragement to a person without expectation of reciprocation, praise or response.",
+    "originalMode": "action",
+    "revisedMode": "action",
+    "gameplayMode": "quest",
+    "category": "connect",
+    "tags": [
+      "kindness",
+      "social connection",
+      "nonreciprocal encouragement"
+    ],
+    "energy": [
+      "low",
+      "curious",
+      "restless"
+    ],
+    "durationSeconds": 45,
+    "accessibility": {
+      "requirements": [
+        "one short kind message; safe appropriate contact if sending"
+      ],
+      "alternatives": [
+        "draft without sending",
+        "skip if contact is unwanted or unavailable"
+      ],
+      "flags": [
+        "Never require a reply or disclosure; sending is optional and player-controlled."
+      ]
+    },
+    "comicMechanism": null,
+    "revisedOrder": null,
+    "tone": null,
+    "questAction": null,
+    "replyHooks": {
+      "riffPool": []
+    },
+    "review": {
+      "status": "draft",
+      "flags": [
+        "Source evidence and feedback hooks pending; no efficacy claim."
+      ],
+      "revision": 1,
+      "approvalRef": null,
+      "qa": {
+        "syntax": "pending",
+        "feasibility": "pending",
+        "integrity": "pending",
+        "comedy": "pending"
+      }
+    },
+    "hygiene": {
+      "status": "clear",
+      "ruleVersion": 1
+    }
+  }
+]

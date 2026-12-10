@@ -14,3 +14,5 @@ Champion approval: v01-s15-o007 r3 c09 — Name one free pleasure available now 
 Third audition v01-s17-o002: twenty variants with varied mechanisms including concrete restrictions, implied backstory and sovereignty; calibrated on c09 win. Owner selection pending.
 
 Champion approval: v01-s17-o002 r1 c20 — Cancel one unnecessary task in a small but significant act of mutiny. Replayed 19 votes, finalist c18. Exact wording approved. Calibration signal: ordinary action with disproportionate rebellion; not a universal preference rule. Evidence and feedback pending.
+
+Fourth audition v01-s09-o002: twenty candidates on unconditional encouragement, calibrated using delivery-truck and mutiny champions; preserve concrete punchlines and genuine kindness. Selection pending.
