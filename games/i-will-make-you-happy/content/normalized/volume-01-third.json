@@ -1,0 +1,69 @@
+[
+  {
+    "id": "v01-s17-o002",
+    "volume": 1,
+    "sourceIndex": 17,
+    "orderIndex": 2,
+    "source": {
+      "title": "17. A post-growth Europe critical to survive and thrive, urge over 400 civil society groups and experts - Club of Rome",
+      "originalPath": "content/originals/volume-01.md",
+      "locator": "line 158; section 17, item 2",
+      "url": null,
+      "evidenceType": "unclassified",
+      "evidenceStatus": "unreviewed"
+    },
+    "originalText": "Picture a \"slower yet sweeter mode of living\" for the rest of your day, and drop one unnecessary hurry or task right now.",
+    "mechanism": "Immediately relinquish one truly optional task to reduce unnecessary pressure and allow unhurried time.",
+    "originalMode": "action",
+    "revisedMode": "action",
+    "gameplayMode": "quest",
+    "category": "savor",
+    "tags": [
+      "voluntary simplicity",
+      "rest",
+      "optional task"
+    ],
+    "energy": [
+      "low",
+      "curious",
+      "restless"
+    ],
+    "durationSeconds": 20,
+    "accessibility": {
+      "requirements": [
+        "identify a genuinely unnecessary task"
+      ],
+      "alternatives": [
+        "skip if none"
+      ],
+      "flags": [
+        "Do not cancel essential obligations or transfer them to others; mental cancellation sufficient."
+      ]
+    },
+    "comicMechanism": null,
+    "revisedOrder": null,
+    "tone": null,
+    "questAction": null,
+    "replyHooks": {
+      "riffPool": []
+    },
+    "review": {
+      "status": "draft",
+      "flags": [
+        "Source evidence and feedback hooks pending; no efficacy claim."
+      ],
+      "revision": 1,
+      "approvalRef": null,
+      "qa": {
+        "syntax": "pending",
+        "feasibility": "pending",
+        "integrity": "pending",
+        "comedy": "pending"
+      }
+    },
+    "hygiene": {
+      "status": "clear",
+      "ruleVersion": 1
+    }
+  }
+]

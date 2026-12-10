@@ -1,0 +1,329 @@
+{
+  "version": 2,
+  "batchId": "v01-third-audition-r1",
+  "orders": [
+    {
+      "id": "v01-s17-o002",
+      "revision": 1,
+      "originalText": "Picture a \"slower yet sweeter mode of living\" for the rest of your day, and drop one unnecessary hurry or task right now.",
+      "candidates": [
+        {
+          "id": "c01",
+          "text": "Cancel one unnecessary task without convening a press conference.",
+          "comicMechanism": "public ceremony mismatch",
+          "words": 9,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass"
+        },
+        {
+          "id": "c02",
+          "text": "Remove one unnecessary task from today's list of national emergencies.",
+          "comicMechanism": "scale reversal",
+          "words": 10,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass"
+        },
+        {
+          "id": "c03",
+          "text": "Cancel one unnecessary task without hiring a replacement.",
+          "comicMechanism": "unexpected replacement",
+          "words": 8,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass"
+        },
+        {
+          "id": "c04",
+          "text": "Drop one unnecessary task in the interest of having a pleasant afternoon.",
+          "comicMechanism": "plain motive",
+          "words": 12,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass"
+        },
+        {
+          "id": "c05",
+          "text": "Retire one unnecessary task before it develops a pension plan.",
+          "comicMechanism": "implied institutional backstory",
+          "words": 10,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass"
+        },
+        {
+          "id": "c06",
+          "text": "Cancel one unnecessary task with the confidence of a monarch.",
+          "comicMechanism": "magnificent sovereignty",
+          "words": 10,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass"
+        },
+        {
+          "id": "c07",
+          "text": "Cross one unnecessary task off your mental list without adding another.",
+          "comicMechanism": "scope constraint",
+          "words": 11,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass"
+        },
+        {
+          "id": "c08",
+          "text": "Cancel one unnecessary task without arranging a farewell dinner.",
+          "comicMechanism": "farewell ceremony",
+          "words": 9,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass"
+        },
+        {
+          "id": "c09",
+          "text": "Dismiss one unnecessary task from your service.",
+          "comicMechanism": "authority",
+          "words": 7,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass"
+        },
+        {
+          "id": "c10",
+          "text": "Cancel one unnecessary task on the grounds of having a life.",
+          "comicMechanism": "grounds for exemption",
+          "words": 11,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass"
+        },
+        {
+          "id": "c11",
+          "text": "Drop one unnecessary task from today's ambitious program of events.",
+          "comicMechanism": "unexpected agenda",
+          "words": 10,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass"
+        },
+        {
+          "id": "c12",
+          "text": "Cancel one unnecessary task without notifying the entire neighborhood.",
+          "comicMechanism": "disproportionate notification",
+          "words": 9,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass"
+        },
+        {
+          "id": "c13",
+          "text": "Cancel one unnecessary task for lack of a compelling plot.",
+          "comicMechanism": "narrative criteria",
+          "words": 10,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass"
+        },
+        {
+          "id": "c14",
+          "text": "Spare yourself one unnecessary task on this otherwise historic day.",
+          "comicMechanism": "historical scale",
+          "words": 10,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass"
+        },
+        {
+          "id": "c15",
+          "text": "Cancel one unnecessary task without renting a conference room.",
+          "comicMechanism": "concrete logistics",
+          "words": 9,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass"
+        },
+        {
+          "id": "c16",
+          "text": "Drop one unnecessary task in a rare display of restraint.",
+          "comicMechanism": "deadpan judgment",
+          "words": 10,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass"
+        },
+        {
+          "id": "c17",
+          "text": "Cancel one unnecessary task before it acquires its own stationery.",
+          "comicMechanism": "material personification",
+          "words": 10,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass"
+        },
+        {
+          "id": "c18",
+          "text": "Cancel one unnecessary task in protest against your own administration.",
+          "comicMechanism": "self-directed rebellion",
+          "words": 10,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass"
+        },
+        {
+          "id": "c19",
+          "text": "Cancel one unnecessary task without a minute of silence.",
+          "comicMechanism": "ceremonial restraint",
+          "words": 9,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass"
+        },
+        {
+          "id": "c20",
+          "text": "Cancel one unnecessary task in a small but significant act of mutiny.",
+          "comicMechanism": "sovereignty",
+          "words": 12,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass"
+        }
+      ]
+    }
+  ],
+  "evidenceNote": "Source text supports editorial adaptation of dropping one unnecessary task; primary source not independently inspected, no efficacy claim.",
+  "reviewStatus": "awaiting-owner",
+  "calibration": {
+    "source": "content/selections/v01-s15-o007-r3-champion.json",
+    "inference": "Prefer plain action and concrete, disproportionate restrictions, with diverse alternatives. One winning ballot is not a universal rule."
+  },
+  "bracket": {
+    "type": "single-elimination",
+    "seedIndices": [
+      14,
+      1,
+      9,
+      6,
+      4,
+      17,
+      11,
+      12,
+      0,
+      15,
+      8,
+      3,
+      16,
+      10,
+      19,
+      7,
+      2,
+      13,
+      18,
+      5
+    ],
+    "playInMatches": 4,
+    "byes": 12,
+    "algorithm": "pop first two, append winner, repeat",
+    "votesRequired": 19,
+    "pairReplacement": "After both rejected, preserve prior votes and queue; replace active two candidate IDs with unique new IDs in a new canonical revision. Record rejection and replacement event, replay prior decisions against their original candidate IDs; no eliminated candidate may re-enter. Pair replacement does not count as a vote."
+  }
+}

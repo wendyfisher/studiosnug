@@ -10,3 +10,5 @@ First audition skipped, zero votes. Second audition v01-s15-o007 rev1: 20 clear 
 Second audition pair rejection: validated c02 first vote and active pair c18/c07 against canonical seed. Archived both rejects, added c21/c22 after hygiene and editorial checks, saved revision 2 queue. Remaining vote count 18. No winner approved.
 
 Champion approval: v01-s15-o007 r3 c09 — Name one free pleasure available now without a delivery truck. Replayed 19 votes, two replacements, finalist c15. Exact text approved; final source evidence and feedback hooks pending. No export.
+
+Third audition v01-s17-o002: twenty variants with varied mechanisms including concrete restrictions, implied backstory and sovereignty; calibrated on c09 win. Owner selection pending.
