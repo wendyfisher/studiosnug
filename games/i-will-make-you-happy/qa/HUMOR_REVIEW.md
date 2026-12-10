@@ -12,3 +12,5 @@ Second audition pair rejection: validated c02 first vote and active pair c18/c07
 Champion approval: v01-s15-o007 r3 c09 — Name one free pleasure available now without a delivery truck. Replayed 19 votes, two replacements, finalist c15. Exact text approved; final source evidence and feedback hooks pending. No export.
 
 Third audition v01-s17-o002: twenty variants with varied mechanisms including concrete restrictions, implied backstory and sovereignty; calibrated on c09 win. Owner selection pending.
+
+Champion approval: v01-s17-o002 r1 c20 — Cancel one unnecessary task in a small but significant act of mutiny. Replayed 19 votes, finalist c18. Exact wording approved. Calibration signal: ordinary action with disproportionate rebellion; not a universal preference rule. Evidence and feedback pending.

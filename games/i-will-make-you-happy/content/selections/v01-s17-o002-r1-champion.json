@@ -1,0 +1,209 @@
+{
+  "orderId": "v01-s17-o002",
+  "batchId": "v01-third-audition-r1",
+  "revision": 1,
+  "decision": "champion-approved",
+  "ownerApproved": true,
+  "approvalScope": "exact player-facing Order text only",
+  "winnerId": "c20",
+  "winnerText": "Cancel one unnecessary task in a small but significant act of mutiny.",
+  "finalistId": "c18",
+  "votes": [
+    "c02",
+    "c07",
+    "c18",
+    "c12",
+    "c16",
+    "c09",
+    "c11",
+    "c20",
+    "c14",
+    "c06",
+    "c02",
+    "c18",
+    "c09",
+    "c20",
+    "c14",
+    "c18",
+    "c20",
+    "c18",
+    "c20"
+  ],
+  "matches": [
+    {
+      "match": 1,
+      "pair": [
+        "c15",
+        "c02"
+      ],
+      "winner": "c02",
+      "loser": "c15"
+    },
+    {
+      "match": 2,
+      "pair": [
+        "c10",
+        "c07"
+      ],
+      "winner": "c07",
+      "loser": "c10"
+    },
+    {
+      "match": 3,
+      "pair": [
+        "c05",
+        "c18"
+      ],
+      "winner": "c18",
+      "loser": "c05"
+    },
+    {
+      "match": 4,
+      "pair": [
+        "c12",
+        "c13"
+      ],
+      "winner": "c12",
+      "loser": "c13"
+    },
+    {
+      "match": 5,
+      "pair": [
+        "c01",
+        "c16"
+      ],
+      "winner": "c16",
+      "loser": "c01"
+    },
+    {
+      "match": 6,
+      "pair": [
+        "c09",
+        "c04"
+      ],
+      "winner": "c09",
+      "loser": "c04"
+    },
+    {
+      "match": 7,
+      "pair": [
+        "c17",
+        "c11"
+      ],
+      "winner": "c11",
+      "loser": "c17"
+    },
+    {
+      "match": 8,
+      "pair": [
+        "c20",
+        "c08"
+      ],
+      "winner": "c20",
+      "loser": "c08"
+    },
+    {
+      "match": 9,
+      "pair": [
+        "c03",
+        "c14"
+      ],
+      "winner": "c14",
+      "loser": "c03"
+    },
+    {
+      "match": 10,
+      "pair": [
+        "c19",
+        "c06"
+      ],
+      "winner": "c06",
+      "loser": "c19"
+    },
+    {
+      "match": 11,
+      "pair": [
+        "c02",
+        "c07"
+      ],
+      "winner": "c02",
+      "loser": "c07"
+    },
+    {
+      "match": 12,
+      "pair": [
+        "c18",
+        "c12"
+      ],
+      "winner": "c18",
+      "loser": "c12"
+    },
+    {
+      "match": 13,
+      "pair": [
+        "c16",
+        "c09"
+      ],
+      "winner": "c09",
+      "loser": "c16"
+    },
+    {
+      "match": 14,
+      "pair": [
+        "c11",
+        "c20"
+      ],
+      "winner": "c20",
+      "loser": "c11"
+    },
+    {
+      "match": 15,
+      "pair": [
+        "c14",
+        "c06"
+      ],
+      "winner": "c14",
+      "loser": "c06"
+    },
+    {
+      "match": 16,
+      "pair": [
+        "c02",
+        "c18"
+      ],
+      "winner": "c18",
+      "loser": "c02"
+    },
+    {
+      "match": 17,
+      "pair": [
+        "c09",
+        "c20"
+      ],
+      "winner": "c20",
+      "loser": "c09"
+    },
+    {
+      "match": 18,
+      "pair": [
+        "c14",
+        "c18"
+      ],
+      "winner": "c18",
+      "loser": "c14"
+    },
+    {
+      "match": 19,
+      "pair": [
+        "c20",
+        "c18"
+      ],
+      "winner": "c20",
+      "loser": "c18"
+    }
+  ],
+  "replacementEvents": [],
+  "rejectedIds": [],
+  "verification": "All 19 votes replayed against canonical seed; exact winning text matched.",
+  "releaseStatus": "pending evidence review, feedback hooks and final release gate"
+}

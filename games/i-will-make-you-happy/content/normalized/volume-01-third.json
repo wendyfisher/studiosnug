@@ -40,25 +40,25 @@
         "Do not cancel essential obligations or transfer them to others; mental cancellation sufficient."
       ]
     },
-    "comicMechanism": null,
-    "revisedOrder": null,
-    "tone": null,
-    "questAction": null,
+    "comicMechanism": "sovereignty",
+    "revisedOrder": "Cancel one unnecessary task in a small but significant act of mutiny.",
+    "tone": "deadpan",
+    "questAction": "Cancel one unnecessary task in a small but significant act of mutiny.",
     "replyHooks": {
       "riffPool": []
     },
     "review": {
       "status": "draft",
       "flags": [
-        "Source evidence and feedback hooks pending; no efficacy claim."
+        "Exact humor wording owner-approved; source evidence review and feedback hooks pending. Not release-approved."
       ],
       "revision": 1,
-      "approvalRef": null,
+      "approvalRef": "content/selections/v01-s17-o002-r1-champion.json",
       "qa": {
-        "syntax": "pending",
-        "feasibility": "pending",
-        "integrity": "pending",
-        "comedy": "pending"
+        "syntax": "pass",
+        "feasibility": "pass",
+        "integrity": "pass",
+        "comedy": "pass"
       }
     },
     "hygiene": {

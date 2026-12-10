@@ -78,3 +78,5 @@ Second tournament rev2: first vote c02 preserved; c18/c07 rejected, replaced by 
 First humor champion selected: v01-s15-o007 r3 c09. All 19 votes and two pair replacements verified; 24 candidates for this Order, 44 total across two Orders. First Order skipped. One humor-approved sentence, zero release-approved Orders. Meme syntax precedence amendment recorded. Evidence and feedback hooks pending; no game deployment.
 
 Third audition prepared: v01-s17-o002 rev1, 20 variants of dropping one unnecessary task. First champion informs concrete punchlines and plain action; inference provisional. 64 total candidates, one humor-approved sentence, no release-approved orders.
+
+Second humor champion selected: v01-s17-o002 r1 c20. All 19 votes verified. Two humor-approved sentences, zero release-approved Orders. Evidence and feedback hooks pending; no deployment.
