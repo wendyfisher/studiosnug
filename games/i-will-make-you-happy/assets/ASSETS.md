@@ -8,3 +8,5 @@ Ten feature concepts approved for development; individual final asset approvals 
 Ceiling concept B (center panel of triptych file_000000007a94821283f80a57a3b3b21e) approved as design reference only. Final isolated asset/binary transfer pending.
 
 Approved telescope concept reference: file_000000008ea481f4b492d025003e99a4 (generation 95d7d73c-a0bb-4ee4-be86-5fa11351c618); third of latest separate telescope-shaped photographs. Binary not transferred; final runtime asset pending.
+
+Approved Great Firefly Jar concept reference: file_00000000810882128da615578997a3df, generation 0eed728f-1ff5-40b9-8e4b-17bd4507f4bf, fourth of five separate photos. Binary transfer and final layered runtime art pending.
