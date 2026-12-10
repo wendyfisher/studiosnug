@@ -60,7 +60,7 @@ jobs:
           for f in library/nazar/play/*.js library/nazar/play/*.css; do
             verify "$url$(basename "$f")?v=$GITHUB_SHA" "$f"
           done
-          for f in assets/materials/nazar-photo/devices/language-learner-2000/approved-master.png assets/materials/nazar-photo/environments/dads-kitchen-1987/master.png assets/materials/nazar-photo/devices/rewind-1987/approved-compact-reference.png; do
+          for f in assets/materials/nazar-photo/devices/language-learner-2000/approved-master.png assets/materials/nazar-photo/environments/dads-kitchen-1987/master.png assets/materials/nazar-photo/devices/rewind-1987/approved-compact-reference.png assets/materials/nazar-photo/devices/vampire-rabbit-pony/approved-option-1.png assets/materials/nazar-photo/devices/cassette-1987/cassette-base.webp assets/materials/nazar-photo/devices/language-learner-2000/sunshine-start-patch.webp; do
             verify "$origin$f?v=$GITHUB_SHA" "$f"
           done
       - name: Test deployed browser behavior

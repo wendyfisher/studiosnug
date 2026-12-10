@@ -315,11 +315,26 @@ with sync_playwright() as p:
     print("PASS: bounded material atlas, cached card substrate, archive swatches, material state restoration.")
     art.close()
 
+    # Toy sharing uses the existing native action and its approved photograph.
+    pony=browser.new_page(viewport={"width":1280,"height":800},reduced_motion="reduce")
+    pony.on("pageerror",lambda e:errors.append(str(e)))
+    pony.add_init_script("""Object.defineProperty(navigator, 'share', {configurable:true,value:async p=>{window.sharedGame=p;}})""")
+    pony.goto(URL,wait_until="networkidle")
+    expect(pony.locator(".pony-peripheral")).to_have_attribute("data-pony-ready","")
+    expect(pony.locator("#shareGame")).to_be_visible()
+    assert pony.locator("#ponyCanvas").evaluate("c=>c.getContext('2d').getImageData(0,0,1,1).data[3]===0")
+    pony.locator("#shareGame").click()
+    assert pony.evaluate("window.sharedGame.url===document.querySelector('link[rel=canonical]').href")
+    pony.close()
     # Compact rewind uses the real level and never blocks the mug or tablet.
     rewind=browser.new_page(viewport={"width":1280,"height":800})
     rewind.on("pageerror",lambda e:errors.append(str(e)))
     rewind.goto(URL,wait_until="networkidle")
     expect(rewind.locator("#easier")).to_be_disabled()
+    expect(rewind.locator(".rewind-peripheral")).to_have_attribute("data-cutout-ready","")
+    expect(rewind.locator(".rewind-label")).to_be_hidden()
+    rewind.locator(".rewind-peripheral").hover()
+    expect(rewind.locator(".rewind-label")).to_be_visible()
     assert rewind.evaluate("""async () => {
       const i=new Image();i.src='/assets/materials/nazar-photo/devices/rewind-1987/approved-compact-reference.png';await i.decode();
       const a=document.querySelector('.cassette-player').getBoundingClientRect(),d=document.querySelector('.device-stage').getBoundingClientRect(),r=document.querySelector('.rewind-peripheral').getBoundingClientRect();
