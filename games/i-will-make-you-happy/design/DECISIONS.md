@@ -5,3 +5,5 @@
 - Step 1 uses source blob hashes, count of numbered items, JSON editorial schema, generated runtime export later. No game code yet.
 
 - 2026-12-10: Owner instructed HOLD on Step 2 until all ten volumes are uploaded. Archive incoming originals only. Volume 05 archived unchanged (142 numbered entries).
+
+- 2026-12-10: Volume 06 archived unchanged (115 numbered entries). Owner requires 20 comedic auditions per Order and personal winner selection; supersedes representative sample humor approval. Audition interface/workflow amendment pending selection; no processing authorized.
