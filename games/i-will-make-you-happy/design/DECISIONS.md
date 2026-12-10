@@ -35,3 +35,5 @@
 - Owner approved telescope placement, scale (approx. 18 virtual inches), subtle shimmer, touch-activated charm sway and eyepiece transition. Next: firefly jars. No runtime changes.
 
 - Owner chose one very large interactive firefly jar rather than a collection of small habitats. Develop its appearance and rich optional interactions; retain Ever-Turning Sky mechanic.
+
+- Owner approved all twelve Great Firefly Jar mechanics. Physical reference selection, placement and implementation next; no final asset or technical QA approval inferred.
