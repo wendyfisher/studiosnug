@@ -1,0 +1,36 @@
+/* Photographic cutouts; native controls share the existing soundtrack state. */
+body.nazar-kitchen-1987{isolation:isolate}
+body.nazar-kitchen-1987::after{filter:brightness(var(--room-brightness,1)) saturate(var(--room-saturation,1));opacity:var(--room-opacity,.48)}
+#scene-window-light{position:fixed;pointer-events:none;z-index:-1;transform-origin:top left;background:var(--window-tint,transparent);opacity:var(--window-opacity,0);mix-blend-mode:screen;clip-path:polygon(57.6% 0,70.1% 0,70.1% 30.7%,57.6% 30.9%,57.6% 0,72.5% 0,88.3% 0,88.2% 30%,72.5% 30.3%,72.5% 0)}
+@media(min-width:700px) and (forced-colors:none){
+ .device-stage{background:transparent;box-shadow:none;border-radius:0}
+ .device-photo{border-radius:0;clip-path:polygon(0 24%,1.3% 16%,2.4% 11%,4% 8.9%,6.5% 7.8%,11% 7.5%,35% 7.3%,42% 7.1%,63.5% 6.5%,77% 6.6%,79.5% 6.2%,82% 6.4%,90% 7%,94.2% 8.3%,96.2% 10.5%,97.6% 15%,98.9% 23%,100% 34%,100% 71%,98.5% 88%,97.3% 94%,95.1% 98%,91.5% 100%,5% 100%,2.5% 97%,.7% 92%,0 85%);}
+ .device-stage::before{content:'';position:absolute;inset:8% 1% 0;pointer-events:none;border-radius:8%;box-shadow:0 14px 24px #140b0877}
+}
+.cassette-player.music-strip{position:relative;display:block;width:min(92vw,420px);aspect-ratio:900/542;margin:10px auto 20px;isolation:isolate;filter:brightness(var(--cassette-light,1));}
+.cassette-player::before{content:'';position:absolute;inset:44% 2% 0 7%;border-radius:50%;background:#150b07a8;filter:blur(9px);transform:translate(0,5%);z-index:-1;pointer-events:none}
+.cassette-photo{position:absolute;inset:0;pointer-events:none}
+.cassette-player .cassette-photo img{display:block;width:100%;height:100%;object-fit:contain}
+.cassette-reel{position:absolute;width:8.3%;height:12.3%;transform:rotate(-7deg) scaleY(.64);overflow:hidden;border-radius:50%;opacity:.93}
+.reel-a{left:52.3%;top:21.5%}.reel-b{left:67.8%;top:19.2%}
+.cassette-reel i{display:block;width:100%;height:100%;background:url('/assets/materials/nazar-photo/devices/cassette-1987/cassette-reel.webp') center/contain no-repeat;animation:reel-spin 2.2s linear infinite;animation-play-state:paused}
+.reel-b i{animation-duration:1.75s}
+[data-playing=true] .cassette-reel i{animation-play-state:running}
+@keyframes reel-spin{to{transform:rotate(360deg)}}
+.cassette-glass{position:absolute;inset:0;clip-path:polygon(46% 13%,77% 6%,88% 30%,55% 37%);background:linear-gradient(115deg,transparent 22%,var(--glass-reflect,#c3d9ef) 45%,transparent 67%);opacity:var(--glass-strength,.12);mix-blend-mode:screen}
+.cassette-led{position:absolute;left:28.65%;top:56.8%;width:2.35%;height:3.9%;border-radius:50%;background:#3e130c;box-shadow:inset 0 0 2px #c45b29}
+[data-playing=true] .cassette-led{background:radial-gradient(circle at 45% 40%,#fff3a2 10%,#ffb132 42%,#f24312 70%,#8a230b);box-shadow:0 0 6px #ff6a1a}
+.cassette-player .music-controls{position:absolute;inset:0;display:block;pointer-events:none}
+.cassette-player #musicToggle{position:absolute;left:16.7%;top:55%;width:8.6%;height:21%;min-width:44px;min-height:44px;border:0;padding:0;background:transparent;pointer-events:auto;transform:rotate(-7deg);border-radius:4px}
+.cassette-player #musicToggle i{position:absolute;inset:0;background:url('/assets/materials/nazar-photo/devices/cassette-1987/cassette-switch.webp') center/contain no-repeat;transition:transform .12s,filter .12s;pointer-events:none}
+.cassette-player[data-music=off] #musicToggle i{transform:scaleY(-1);filter:brightness(.78)}
+.cassette-player .rabbit-toggle-text{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;white-space:nowrap}
+.cassette-player #musicVolume{appearance:none;-webkit-appearance:none;position:absolute;left:33%;top:55.4%;width:20.5%;height:44px;min-height:44px;transform:rotate(-7deg);margin:0;background:transparent;pointer-events:auto;cursor:ew-resize}
+.cassette-player #musicVolume::-webkit-slider-runnable-track{height:6px;background:transparent}
+.cassette-player #musicVolume::-moz-range-track{height:6px;background:transparent}
+.cassette-player #musicVolume::-webkit-slider-thumb{appearance:none;-webkit-appearance:none;width:clamp(22px,4vw,48px);height:clamp(16px,2.6vw,32px);margin-top:calc((6px - clamp(16px,2.6vw,32px))/2);background:url('/assets/materials/nazar-photo/devices/cassette-1987/cassette-thumb.webp') center/100% 100% no-repeat;border:0;filter:drop-shadow(0 2px 2px #180b07aa)}
+.cassette-player #musicVolume::-moz-range-thumb{width:clamp(22px,4vw,48px);height:clamp(16px,2.6vw,32px);background:url('/assets/materials/nazar-photo/devices/cassette-1987/cassette-thumb.webp') center/100% 100% no-repeat;border:0}
+.cassette-player #musicToggle:focus-visible,.cassette-player #musicVolume:focus-visible{outline:3px solid #ffe7a5;outline-offset:3px}
+@media(min-width:1050px) and (min-aspect-ratio:4/3){main{left:-8vw;max-width:min(1180px,69vw,calc((100svh - 125px)*4/3))}.cassette-player.music-strip{position:fixed;right:1.5vw;bottom:3vh;width:clamp(260px,25vw,420px);margin:0;z-index:3}}
+@media(prefers-reduced-motion:reduce){.cassette-reel i{animation:none!important}.cassette-player #musicToggle i{transition:none}}
+@media(forced-colors:active){#scene-window-light,.cassette-photo,.cassette-player::before,.cassette-player #musicToggle i{display:none}.cassette-player.music-strip{position:relative;inset:auto;aspect-ratio:auto;filter:none}.cassette-player .music-controls{position:static;display:flex;gap:12px;pointer-events:auto}.cassette-player #musicToggle,.cassette-player #musicVolume{position:static;transform:none;width:auto;background:ButtonFace;border:1px solid ButtonText;color:ButtonText}.cassette-player #musicVolume{appearance:auto;-webkit-appearance:auto;min-width:120px}.cassette-player .rabbit-toggle-text{position:static;clip-path:none;width:auto;height:auto}}

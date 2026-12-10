@@ -11,7 +11,7 @@
  const save=()=>{try{localStorage.setItem(key,JSON.stringify(preferences))}catch{}};
  function render(){
    toggle.querySelector('.rabbit-toggle-text').textContent=preferences.enabled?'Music on':'Music off';
-   toggle.closest('.rabbit-apparatus').dataset.music=preferences.enabled?'on':'off';
+   const panel=toggle.closest('.rabbit-apparatus');panel.dataset.music=preferences.enabled?'on':'off';panel.dataset.playing=String(Boolean(stream?.running&&wanted()));
    toggle.setAttribute('aria-pressed',String(preferences.enabled));
    slider.value=String(Math.round(preferences.volume*100));percent.textContent=slider.value+'%';
    toggle.setAttribute('aria-label',preferences.enabled?'Turn music off':'Turn music on');
@@ -24,7 +24,7 @@
    render();
    if(!wanted()){
      if(stream?.running)stream.pause();
-     return;
+     render();return;
    }
    if(pending||stream?.running)return;
    if(typeof window.CozyStream!=='function'){fault=true;render();return}
