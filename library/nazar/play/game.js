@@ -1,6 +1,5 @@
 'use strict';
 const roundDurationMs=5000;
-let untimed=false;
 const $=id=>document.getElementById(id),choices=[...document.querySelectorAll('.choice')];
 const nouns={cup:'cup',book:'kitaab',bottle:'botal',key:'chaabi',ball:'gend',bowl:'pyaala'};
 const units=[...Object.keys(nouns),'red','blue','one','two','green','three','yellow','four','black','white'];
@@ -29,9 +28,9 @@ function stats(x){return data.record[x]||{hits:0,last:-100,errors:0,views:[]}}
 function learned(x){let s=stats(x);return s.hits>=3&&s.views.length>=2}
 const countWords=['Ek','Do','Teen','Chaar'];
 const colorWords={red:'laal',blue:'neela',green:'hara',yellow:'peela',black:'kaala',white:'safed'};
-// Restore the timed default once for older saves. Subsequent explicit choices persist.
-if(data.timerPreferenceVersion!==1){data.untimed=false;data.timerPreferenceVersion=1;}
-untimed=data.untimed===true;
+// Countdown is always enabled. Discard only obsolete timer preferences, not learning data.
+delete data.untimed;
+delete data.timerPreferenceVersion;
 data.practiceLevel ||= 0;
 data.matches ||= [];
 data.weak ||= {};
@@ -82,7 +81,7 @@ function renderSemanticRound(r){
 }
 function draw(r){
  $('canvas').classList.toggle('diagram',Boolean(r.study));$('canvas').dataset.artStyle=r.study?'diagram':WOODLAND_VERSION;
- if(r.study)studyPicture(r);else if(!renderSemanticRound(r)){const prior=woodlandMode;woodlandMode=true;try{if(r.icon)everydayPicture(r.icon,r.semantic);else picture(r.item,r.tint,r.q,r.v);}finally{woodlandMode=prior;}}document.querySelector('.amigurumi-options').removeAttribute('data-pressed');choices.forEach((b,i)=>{b.lastElementChild.textContent=r.answers?r.answers[i]:sentence(i===r.side?r.target:r.foil,r.item);b.className='choice';b.disabled=true});$('art').className='art';const visual=$('canvas');if(visual.animate&&typeof matchMedia==='function'&&!matchMedia('(prefers-reduced-motion: reduce)').matches){cardEntrance?.cancel();cardEntrance=visual.animate([{transform:'translateY(-5px)',opacity:.83},{transform:'none',opacity:1}],{duration:120,easing:'ease-out'});} $('bar').style.transform='scaleX(1)';$('clock').textContent=untimed?'Untimed':'◷　'+roundDurationMs/1000+' s'}
+ if(r.study)studyPicture(r);else if(!renderSemanticRound(r)){const prior=woodlandMode;woodlandMode=true;try{if(r.icon)everydayPicture(r.icon,r.semantic);else picture(r.item,r.tint,r.q,r.v);}finally{woodlandMode=prior;}}document.querySelector('.amigurumi-options').removeAttribute('data-pressed');choices.forEach((b,i)=>{b.lastElementChild.textContent=r.answers?r.answers[i]:sentence(i===r.side?r.target:r.foil,r.item);b.className='choice';b.disabled=true});$('art').className='art';const visual=$('canvas');if(visual.animate&&typeof matchMedia==='function'&&!matchMedia('(prefers-reduced-motion: reduce)').matches){cardEntrance?.cancel();cardEntrance=visual.animate([{transform:'translateY(-5px)',opacity:.83},{transform:'none',opacity:1}],{duration:120,easing:'ease-out'});} $('bar').style.transform='scaleX(1)';$('clock').textContent='◷　'+roundDurationMs/1000+' s'}
 function plan(){
  const previousLevel=displayedLevel();
  round=nextInput();save();progress();
@@ -91,12 +90,11 @@ function plan(){
  const parents=key==='seeds'||key.startsWith('old:')?[]:concept(key).parents;
  $('ingredients').textContent=parents.map(id=>concept(id).label).join(' + ');
  $('ingredients').hidden=!parents.length;
- draw(round);const entry=$('guessingOverlay');if(entry)entry.hidden=true;mode='play';armed=true;$('action').textContent='Pause';$('status').textContent='';choices.forEach(b=>b.disabled=false);deadline=untimed?Infinity:performance.now()+roundDurationMs;tick()
+ draw(round);const entry=$('guessingOverlay');if(entry)entry.hidden=true;mode='play';armed=true;$('action').textContent='Pause';$('status').textContent='';choices.forEach(b=>b.disabled=false);deadline=performance.now()+roundDurationMs;tick()
 }
 function tick(){
  clearTimeout(timer);timer=undefined;
  if(mode!=='play'||!armed)return;
- if(untimed){$('clock').textContent='Untimed';$('bar').style.transform='scaleX(1)';return;}
  const ms=Math.max(0,Math.min(roundDurationMs,deadline-performance.now()));
  $('clock').textContent='◷　'+Math.ceil(ms/1000)+' s';
  $('bar').style.transform='scaleX('+ms/roundDurationMs+')';
@@ -124,13 +122,6 @@ function resumePractice(){
  }else feedbackJob=setTimeout(plan,paused.remaining);
  paused=null;
 }
-function timerLabel(){const b=$('timerMode');b.textContent=untimed?'Timer OFF · Untimed':'Timer ON · 5 seconds';b.setAttribute('aria-pressed',String(!untimed));b.setAttribute('title',untimed?'Enable the five-second countdown':'Disable the countdown for untimed practice');}
-$('timerMode').onclick=()=>{
- untimed=!untimed;data.untimed=untimed;timerLabel();save();
- if(mode==='play'){clearTimeout(timer);deadline=untimed?Infinity:performance.now()+roundDurationMs;tick()}
- if(mode==='paused'&&paused.phase==='play'){paused.remaining=untimed?Infinity:roundDurationMs;paused.clock=untimed?'Untimed':'◷　5 s';$('bar').style.transform='scaleX(1)';}
- if(mode==='idle')$('clock').textContent=untimed?'Untimed':'◷　5 s';
-};
 $('action').onclick=()=>{
  if(mode==='idle'){audioReady();$('intro').hidden=true;plan()}
  else if(mode==='paused'){audioReady();resumePractice()}
@@ -177,6 +168,6 @@ $('restart').onclick=()=>{
  clearTimeout(feedbackJob);
  location.assign(url.href);
 };
-importProgress();upgradeEvidence();introduceDiscovery();timerLabel();save();
+importProgress();upgradeEvidence();introduceDiscovery();save();
 draw({target:'cup',foil:'book',item:'cup',tint:'green',q:1,v:1,side:0});progress();
 if(data.discovery.history[data.path.index]==='seeds')draw({item:'bowl',tint:'green',q:1,v:1,side:0,answers:['Yeh pyaala hai.','Yeh doodh hai.']});

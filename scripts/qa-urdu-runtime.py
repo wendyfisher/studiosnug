@@ -183,17 +183,9 @@ with sync_playwright() as p:
     timed=browser.new_page(viewport={"width":1024,"height":768})
     timed.on("pageerror",lambda e:errors.append(str(e)))
     timed.goto(URL,wait_until="networkidle")
-    expect(timed.locator("#timerMode")).to_have_text("Timer ON · 5 seconds")
-    timed.locator("#timerMode").click()
-    expect(timed.locator("#timerMode")).to_have_text("Timer OFF · Untimed")
+    expect(timed.locator("#timerMode")).to_have_count(0)
     timed.locator("#action").click()
-    expect(timed.locator("#clock")).to_have_text("Untimed")
-    timed.wait_for_timeout(5200)
-    assert timed.evaluate("data.turn")==0
-    timed.locator("#action").click()
-    expect(timed.locator("#clock")).to_have_text("Paused")
-    timed.locator("#action").click()
-    expect(timed.locator("#clock")).to_have_text("Untimed")
+    expect(timed.locator("#clock")).to_have_text("◷　5 s")
     wrong=1-timed.evaluate("round.side")
     timed.locator(".choice").nth(wrong).click()
     expect(timed.locator("#status")).to_contain_text("See the highlighted sentence")
@@ -205,10 +197,8 @@ with sync_playwright() as p:
     timed.keyboard.press("j")
     assert timed.evaluate("data.turn")==turn
     timed.reload(wait_until="networkidle")
-    expect(timed.locator("#timerMode")).to_have_text("Timer OFF · Untimed")
-    timed.locator("#timerMode").click()
+    expect(timed.locator("#timerMode")).to_have_count(0)
     timed.locator("#guessingStart").click()
-    expect(timed.locator("#timerMode")).to_have_attribute("aria-pressed","true")
     expect(timed.locator("#clock")).to_have_text("◷　4 s",timeout=2500)
     assert timed.locator("#bar").evaluate("el=>parseFloat(el.style.transform.slice(7))<0.95")
     timed.locator("#action").click()
@@ -223,10 +213,10 @@ with sync_playwright() as p:
 
     migrated=browser.new_page(viewport={"width":1024,"height":768})
     migrated.on("pageerror",lambda e:errors.append(str(e)))
-    migrated.add_init_script("""localStorage.setItem('nazar-practice-v1',JSON.stringify({turn:7,seen:{},record:{},untimed:true,mute:false}))""")
+    migrated.add_init_script("""localStorage.setItem('nazar-practice-v1',JSON.stringify({turn:7,seen:{},record:{},untimed:true,timerPreferenceVersion:1,mute:false}))""")
     migrated.goto(URL,wait_until="networkidle")
-    expect(migrated.locator("#timerMode")).to_have_text("Timer ON · 5 seconds")
-    assert migrated.evaluate("data.turn===7 && data.timerPreferenceVersion===1 && !untimed")
+    expect(migrated.locator("#timerMode")).to_have_count(0)
+    assert migrated.evaluate("data.turn===7 && !('untimed' in data) && !('timerPreferenceVersion' in data)")
     migrated.locator("#guessingStart").click()
     expect(migrated.locator("#clock")).to_have_text("◷　4 s",timeout=2500)
     migrated.close()
@@ -272,7 +262,7 @@ with sync_playwright() as p:
     narrow.on("pageerror",lambda e:errors.append(str(e)))
     narrow.goto(URL,wait_until="networkidle")
     assert narrow.evaluate("document.documentElement.scrollWidth <= innerWidth"),"Horizontal overflow at 320px"
-    expect(narrow.locator("#timerMode")).to_be_visible()
+    expect(narrow.locator("#timerMode")).to_have_count(0)
     assert narrow.evaluate("getComputedStyle(document.querySelector('.track i')).transitionDuration")=="0s"
     expect(narrow.locator("#window-rain")).to_be_hidden()
     expect(narrow.locator("#mug-steam")).to_be_hidden()
@@ -375,13 +365,13 @@ with sync_playwright() as p:
     assert music.evaluate("urduMusic.volume > 0.65"),"Physical drag must change the real volume"
     music.locator("#musicVolume").evaluate("(el)=>{el.value=55;el.dispatchEvent(new Event('input',{bubbles:true}))}")
 
-    music.locator("#timerMode").click()
     music.locator("#action").click()
     music.wait_for_function("urduMusic.stream?.running === true")
     expect(music.locator(".cassette-player")).to_have_attribute("data-playing","true")
     assert music.locator(".reel-a i").evaluate("el=>getComputedStyle(el).animationPlayState==='running'")
     music.evaluate("window.testStream=urduMusic.stream")
     music.wait_for_function("urduMusic.stream.score.step >= 4")
+    music.wait_for_function("mode === 'play' && deadline-performance.now()>1200")
     before=music.evaluate("urduMusic.stream.score.step")
     music.locator(".choice").nth(music.evaluate("round.side")).click()
     music.wait_for_function("mode === 'play'")
@@ -419,6 +409,6 @@ with sync_playwright() as p:
     print("PASS: music gesture unlock, same score through pause and collection, independent volume, mute/suspend/resume, preference persistence, restart isolation.")
     assert not errors,errors
     browser.close()
-print("PASS: untimed practice, timeout, wrong choice, duplicate-input prevention, timer persistence, six collection pages, corrupted-save recovery, blocked storage, 320px and reduced motion.")
+print("PASS: always-on countdown, timeout, wrong choice, duplicate-input prevention, legacy timer preference migration, six collection pages, corrupted-save recovery, blocked storage, 320px and reduced motion.")
 print("PASS: renamed game, script initialization, canvas, keyboard, click, timer pause, collection, reload persistence, new-run restart, desktop and mobile.")
 
