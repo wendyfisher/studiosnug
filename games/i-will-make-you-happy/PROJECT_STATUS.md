@@ -1,6 +1,6 @@
 # I Will Make You Happy — PROJECT_STATUS
 
-Updated 2026-12-10. Owner approved production workflow v1.3. Step 1 headquarters scaffold; no normalization, humor generation, game implementation or public release authorized yet.
+Updated 2026-12-10. Owner approved production workflow v1.4. Step 1 headquarters scaffold; no normalization, humor generation, game implementation or public release authorized yet.
 
 ## Current inventory
 | Volume | Received | Numbered Orders | Normalized | Humor tuned | QA passed | Approved | Live |
@@ -23,7 +23,7 @@ Total: 1213 numbered entries across all ten received volumes (not yet deduplicat
 - [Decisions](design/DECISIONS.md) · [Content QA](qa/CONTENT_QA.md) · [Release log](qa/RELEASE_LOG.md)
 
 ## Collection complete — HOLD pending GO
-Owner instructed HOLD on Step 2 until all ten volumes are uploaded. Archive incoming originals only. All ten volumes are now archived. Present alignment checkpoint and await GO to implement/test hygiene filter and process Volume 01 only. No humor rewrites or game implementation. New owner requirement: audition 20 distinct compliant comedic versions per Order; personal winner approval replaces representative-sample humor approval. Owner selected the Comedy Tournament (F/J head-to-head). Workflow v1.3 locked. Owner approved the Comedy Tournament interface; cross-device technical readiness is still pending. Standalone internal tool implemented at tools/auditioner/index.html; no real candidate batches generated.
+Owner instructed HOLD on Step 2 until all ten volumes are uploaded. Archive incoming originals only. All ten volumes are now archived. Present alignment checkpoint and await GO to implement/test hygiene filter and process Volume 01 only. No humor rewrites or game implementation. New owner requirement: audition 20 distinct compliant comedic versions per Order; personal winner approval replaces representative-sample humor approval. Owner selected the Comedy Tournament (F/J head-to-head). Workflow v1.4 locked. Owner approved the Comedy Tournament interface; cross-device technical readiness is still pending. Standalone internal tool implemented at tools/auditioner/index.html; no real candidate batches generated.
  
 ## Verification
 Twelve source blob hashes matched upload originals during transfer. Step 1 checkpoint: 8e56499cc192b7f93ac41bd64ad0cc7aeb602171. Current archive update: inspect Git history for actual SHA. Auditioner JS syntax and Chromium DOM interaction tests passed with simulated localStorage (direct navigation blocked by environment); actual file:// and real browser persistence not verified. No public auditioner or game deployment; no playable game URL. No final artwork or audio yet. Visual exception, feedback voice and deployment strategy pending approval.
@@ -33,3 +33,6 @@ See [cross-device standard](design/CROSS_DEVICE_STANDARD.md). Applies to game an
 
 ## Mandatory content hygiene
 See [CONTENT_HYGIENE.md](design/CONTENT_HYGIENE.md). Named people, institutions and organizations in source Order text are culled before 20-version auditioning. Exclusions logged in data/culled/; original uploads untouched. No culling run yet; filter implementation and tests pending Step 2 GO. Current scanned/culled: 0/0 (not yet evaluated).
+
+## In-chat tournament — owner approved
+Primary editorial interface: interactive head-to-head tournament directly in chat, 20 canonical variants, 19 votes, undo/reject/skip and explicit champion submission. Submission must carry canonical Order ID, candidate revision, vote history and exact winning candidate ID for validation and commit. Unsubmitted votes may not persist across sessions; keyboard shortcuts are not guaranteed in chat. Retain standalone HTML as backup. No demo or unsubmitted selection counts as approval. Collection complete; explicit GO still required for Step 2.

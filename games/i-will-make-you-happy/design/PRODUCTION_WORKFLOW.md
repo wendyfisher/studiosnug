@@ -1,4 +1,4 @@
-# Production workflow v1.3 — approved 2026-12-10
+# Production workflow v1.4 — approved 2026-12-10
 
 Wendy makes creative decisions; the assistant manages production. Read scoped and root AGENTS, status, decisions, recent commits and relevant standards at each session. Commit coherent verified work and record next steps. No unattended work claims.
 
@@ -27,3 +27,6 @@ Follow [CROSS_DEVICE_STANDARD.md](CROSS_DEVICE_STANDARD.md) for the game and tou
 
 ## Mandatory content hygiene gate
 Follow [CONTENT_HYGIENE.md](CONTENT_HYGIENE.md). Apply to all ten volumes before auditioning and recheck every authored player-facing field before export. Automated filter plus assistant review; fail closed on unresolved or prohibited content. Preserve originals and log culls in data/culled/. No processing during collection HOLD.
+
+## In-chat tournament — owner approved
+Primary editorial interface: interactive head-to-head tournament directly in chat, 20 canonical variants, 19 votes, undo/reject/skip and explicit champion submission. Submission must carry canonical Order ID, candidate revision, vote history and exact winning candidate ID for validation and commit. Unsubmitted votes may not persist across sessions; keyboard shortcuts are not guaranteed in chat. Retain standalone HTML as backup. No demo or unsubmitted selection counts as approval. Collection complete; explicit GO still required for Step 2.

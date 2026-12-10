@@ -8,3 +8,5 @@ Read design/CROSS_DEVICE_STANDARD.md before implementation or release. Mandatory
 Mandatory named-entity hygiene filter before candidate generation, see design/CONTENT_HYGIENE.md and workflow v1.3. Preserve originals, archive excluded Orders in data/culled/. Do not process until collection HOLD lifted.
 
 All ten volumes now archived. Collection complete; HOLD until explicit owner GO for Step 2 Volume 01 only. Implement and test hygiene filter before ingestion; no humor generation or game implementation yet.
+
+Use in-chat tournament as primary editorial interface per workflow v1.4; validate submitted results against canonical candidate revisions before committing. Standalone backup retained.
