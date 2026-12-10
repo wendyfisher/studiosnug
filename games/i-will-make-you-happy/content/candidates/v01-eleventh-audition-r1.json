@@ -1,0 +1,492 @@
+{
+  "version": 3,
+  "batchId": "v01-eleventh-audition-r1",
+  "orders": [
+    {
+      "id": "v01-s15-o005",
+      "revision": 1,
+      "originalText": "Ask yourself whether you have ever tried to fill an \"empty self\" with a purchase, and tell me one non-material source of meaning—like art, reading, or friendship—that actually fills you up.",
+      "candidates": [
+        {
+          "id": "c01",
+          "text": "What gives your life meaning that won't appear on a receipt?",
+          "comicMechanism": "purpose declaration inverted as question",
+          "words": 11,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 440,
+            "caption": "I have found my purpose.",
+            "structure": "purpose declaration inverted as question",
+            "source": "monster-memes/engine.js",
+            "revision": "1345294fca6bc4fd82649232b62526ebf5672b12"
+          },
+          "syntaxNote": "Editorial adaptation; focus on nonmaterial meaning rather than evaluating or condemning past purchases."
+        },
+        {
+          "id": "c02",
+          "text": "Name one treasure in your little empire that you cannot own.",
+          "comicMechanism": "possessive empire expanded into inventory command",
+          "words": 11,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 996,
+            "caption": "My little empire.",
+            "structure": "possessive empire expanded into inventory command",
+            "source": "monster-memes/engine.js",
+            "revision": "1345294fca6bc4fd82649232b62526ebf5672b12"
+          },
+          "syntaxNote": "Editorial adaptation; focus on nonmaterial meaning rather than evaluating or condemning past purchases."
+        },
+        {
+          "id": "c03",
+          "text": "I require one example of your wealth that has nothing to do with money.",
+          "comicMechanism": "speaker requirement + restricted object",
+          "words": 14,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 68,
+            "caption": "I require an explanation.",
+            "structure": "speaker requirement + restricted object",
+            "source": "monster-memes/engine.js",
+            "revision": "1345294fca6bc4fd82649232b62526ebf5672b12"
+          },
+          "syntaxNote": "Editorial adaptation; focus on nonmaterial meaning rather than evaluating or condemning past purchases."
+        },
+        {
+          "id": "c04",
+          "text": "Tell me what makes you flourish apart from your possessions.",
+          "comicMechanism": "flourishing intent adapted into what-clause request",
+          "words": 10,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 986,
+            "caption": "I intend to flourish.",
+            "structure": "flourishing intent adapted into what-clause request",
+            "source": "monster-memes/engine.js",
+            "revision": "1345294fca6bc4fd82649232b62526ebf5672b12"
+          },
+          "syntaxNote": "Editorial adaptation; focus on nonmaterial meaning rather than evaluating or condemning past purchases."
+        },
+        {
+          "id": "c05",
+          "text": "Name one reason life feels worthwhile other than owning things.",
+          "comicMechanism": "objection to a category + imperative adaptation",
+          "words": 10,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 970,
+            "caption": "I object to the entire afternoon.",
+            "structure": "objection to a category + imperative adaptation",
+            "source": "monster-memes/engine.js",
+            "revision": "1345294fca6bc4fd82649232b62526ebf5672b12"
+          },
+          "syntaxNote": "Editorial adaptation; focus on nonmaterial meaning rather than evaluating or condemning past purchases."
+        },
+        {
+          "id": "c06",
+          "text": "What's your favorite part of being alive that isn't a possession?",
+          "comicMechanism": "favorite verdict inverted into question",
+          "words": 11,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 236,
+            "caption": "That was my favorite.",
+            "structure": "favorite verdict inverted into question",
+            "source": "monster-memes/engine.js",
+            "revision": "1345294fca6bc4fd82649232b62526ebf5672b12"
+          },
+          "syntaxNote": "Editorial adaptation; focus on nonmaterial meaning rather than evaluating or condemning past purchases."
+        },
+        {
+          "id": "c07",
+          "text": "What gives your life meaning even though you cannot own it?",
+          "comicMechanism": "ownership predicate inverted into question",
+          "words": 11,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 97,
+            "caption": "That belongs to me.",
+            "structure": "ownership predicate inverted into question",
+            "source": "monster-memes/engine.js",
+            "revision": "1345294fca6bc4fd82649232b62526ebf5672b12"
+          },
+          "syntaxNote": "Editorial adaptation; focus on nonmaterial meaning rather than evaluating or condemning past purchases."
+        },
+        {
+          "id": "c08",
+          "text": "Declare one nonmaterial source of your personal magnificence.",
+          "comicMechanism": "legendary status + scope restriction",
+          "words": 8,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 719,
+            "caption": "I have achieved legendary status in my own household.",
+            "structure": "legendary status + scope restriction",
+            "source": "monster-memes/engine.js",
+            "revision": "1345294fca6bc4fd82649232b62526ebf5672b12"
+          },
+          "syntaxNote": "Editorial adaptation; focus on nonmaterial meaning rather than evaluating or condemning past purchases."
+        },
+        {
+          "id": "c09",
+          "text": "Name one thing that makes life feel rich apart from owning stuff.",
+          "comicMechanism": "sufficiency predicate + illustrative request",
+          "words": 12,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 84,
+            "caption": "That's quite enough.",
+            "structure": "sufficiency predicate + illustrative request",
+            "source": "monster-memes/engine.js",
+            "revision": "1345294fca6bc4fd82649232b62526ebf5672b12"
+          },
+          "syntaxNote": "Editorial adaptation; focus on nonmaterial meaning rather than evaluating or condemning past purchases."
+        },
+        {
+          "id": "c10",
+          "text": "Name one nonmaterial source of meaning worthy of founding a small civilization.",
+          "comicMechanism": "self-directed movement frame adapted into founding principle",
+          "words": 12,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 599,
+            "caption": "I shall establish my own movement.",
+            "structure": "self-directed movement frame adapted into founding principle",
+            "source": "monster-memes/engine.js",
+            "revision": "1345294fca6bc4fd82649232b62526ebf5672b12"
+          },
+          "syntaxNote": "Editorial adaptation; focus on nonmaterial meaning rather than evaluating or condemning past purchases."
+        },
+        {
+          "id": "c11",
+          "text": "What gives you a sense of purpose besides acquiring things?",
+          "comicMechanism": "purpose question + negative scope",
+          "words": 10,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 327,
+            "caption": "For what purpose?",
+            "structure": "purpose question + negative scope",
+            "source": "monster-memes/engine.js",
+            "revision": "1345294fca6bc4fd82649232b62526ebf5672b12"
+          },
+          "syntaxNote": "Editorial adaptation; focus on nonmaterial meaning rather than evaluating or condemning past purchases."
+        },
+        {
+          "id": "c12",
+          "text": "What matters to you more than any of your possessions?",
+          "comicMechanism": "interrogative comparative evaluation",
+          "words": 10,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 980,
+            "caption": "I question your commitment to coziness.",
+            "structure": "interrogative comparative evaluation",
+            "source": "monster-memes/engine.js",
+            "revision": "1345294fca6bc4fd82649232b62526ebf5672b12"
+          },
+          "syntaxNote": "Editorial adaptation; focus on nonmaterial meaning rather than evaluating or condemning past purchases."
+        },
+        {
+          "id": "c13",
+          "text": "Give one source of meaning beyond possessions its due recognition.",
+          "comicMechanism": "recognition imperative + recipient object",
+          "words": 10,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 501,
+            "caption": "I require recognition for this achievement.",
+            "structure": "recognition imperative + recipient object",
+            "source": "monster-memes/engine.js",
+            "revision": "1345294fca6bc4fd82649232b62526ebf5672b12"
+          },
+          "syntaxNote": "Editorial adaptation; focus on nonmaterial meaning rather than evaluating or condemning past purchases."
+        },
+        {
+          "id": "c14",
+          "text": "Under the revised definition of wealth, what makes your life rich?",
+          "comicMechanism": "fronted revised terms + modal question",
+          "words": 11,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 90,
+            "caption": "I have altered the terms.",
+            "structure": "fronted revised terms + modal question",
+            "source": "monster-memes/engine.js",
+            "revision": "1345294fca6bc4fd82649232b62526ebf5672b12"
+          },
+          "syntaxNote": "Editorial adaptation; focus on nonmaterial meaning rather than evaluating or condemning past purchases."
+        },
+        {
+          "id": "c15",
+          "text": "Choose one treasure in your life that takes up no shelf space.",
+          "comicMechanism": "choose imperative + appositive limit",
+          "words": 12,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 972,
+            "caption": "I choose the peculiar option.",
+            "structure": "choose imperative + appositive limit",
+            "source": "monster-memes/engine.js",
+            "revision": "1345294fca6bc4fd82649232b62526ebf5672b12"
+          },
+          "syntaxNote": "Editorial adaptation; focus on nonmaterial meaning rather than evaluating or condemning past purchases."
+        },
+        {
+          "id": "c16",
+          "text": "You may name something that makes your life rich besides your belongings.",
+          "comicMechanism": "permission + infinitive",
+          "words": 12,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 74,
+            "caption": "I will permit it.",
+            "structure": "permission + infinitive",
+            "source": "monster-memes/engine.js",
+            "revision": "1345294fca6bc4fd82649232b62526ebf5672b12"
+          },
+          "syntaxNote": "Editorial adaptation; focus on nonmaterial meaning rather than evaluating or condemning past purchases."
+        },
+        {
+          "id": "c17",
+          "text": "If shopping were abolished, what would still make your life meaningful?",
+          "comicMechanism": "world can wait + adapted conditional",
+          "words": 11,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 995,
+            "caption": "The world can wait.",
+            "structure": "world can wait + adapted conditional",
+            "source": "monster-memes/engine.js",
+            "revision": "1345294fca6bc4fd82649232b62526ebf5672b12"
+          },
+          "syntaxNote": "Editorial adaptation; focus on nonmaterial meaning rather than evaluating or condemning past purchases."
+        },
+        {
+          "id": "c18",
+          "text": "What brings meaning into your life that cannot be delivered in a cardboard box?",
+          "comicMechanism": "wh-question + concrete agent",
+          "words": 14,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 989,
+            "caption": "Who invited reality?",
+            "structure": "wh-question + concrete agent",
+            "source": "monster-memes/engine.js",
+            "revision": "1345294fca6bc4fd82649232b62526ebf5672b12"
+          },
+          "syntaxNote": "Editorial adaptation; focus on nonmaterial meaning rather than evaluating or condemning past purchases."
+        },
+        {
+          "id": "c19",
+          "text": "Describe one way your life feels rich that requires no additional shelf space.",
+          "comicMechanism": "ambition exceeded + contrastive request",
+          "words": 13,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 582,
+            "caption": "I have exceeded my original ambitions.",
+            "structure": "ambition exceeded + contrastive request",
+            "source": "monster-memes/engine.js",
+            "revision": "1345294fca6bc4fd82649232b62526ebf5672b12"
+          },
+          "syntaxNote": "Editorial adaptation; focus on nonmaterial meaning rather than evaluating or condemning past purchases."
+        },
+        {
+          "id": "c20",
+          "text": "Acknowledge one source of meaning in your life that isn't an object.",
+          "comicMechanism": "observe + possessive object adapted to acknowledgment",
+          "words": 12,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 978,
+            "caption": "Observe my little accomplishments.",
+            "structure": "observe + possessive object adapted to acknowledgment",
+            "source": "monster-memes/engine.js",
+            "revision": "1345294fca6bc4fd82649232b62526ebf5672b12"
+          },
+          "syntaxNote": "Editorial adaptation; focus on nonmaterial meaning rather than evaluating or condemning past purchases."
+        }
+      ]
+    }
+  ],
+  "evidenceNote": "Source-text adaptation: name a nonmaterial source of meaning (e.g., art, reading, friendship) rather than buying possessions to fill an emotional need. Omit potentially shaming retrospective purchase assessment. Independent source verification pending; no efficacy claim.",
+  "reviewStatus": "awaiting-owner",
+  "calibration": {
+    "source": "monster-memes/engine.js MEME_DICTIONARY",
+    "sourceRevision": "1345294fca6bc4fd82649232b62526ebf5672b12",
+    "sourceCount": 1005,
+    "structures": 20,
+    "note": "Understated questions and permission, ownership reversals, concrete objects and modest grandiosity. Editorial structure judgments, not formal parsing."
+  },
+  "bracket": {
+    "type": "single-elimination",
+    "seedIndices": [
+      0,
+      13,
+      7,
+      17,
+      4,
+      15,
+      9,
+      5,
+      16,
+      11,
+      6,
+      3,
+      2,
+      18,
+      8,
+      19,
+      10,
+      12,
+      1,
+      14
+    ],
+    "playInMatches": 4,
+    "byes": 12,
+    "algorithm": "pop first two, append winner, repeat",
+    "votesRequired": 19,
+    "pairReplacement": "After both rejected, preserve prior votes and queue; replace active two candidate IDs with unique new IDs in a new canonical revision. Record rejection and replacement event, replay prior decisions against their original candidate IDs; no eliminated candidate may re-enter. Pair replacement does not count as a vote."
+  }
+}

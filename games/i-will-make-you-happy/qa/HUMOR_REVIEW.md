@@ -41,3 +41,5 @@ Champion approval: v01-s13-o004 r1 c18 — What went slightly wrong on an outing
 Tenth audition: 20 source-traced candidates, concrete surroundings and restrained authority; selection pending.
 
 Champion approval: v01-s08-o001 r1 c19 — You may notice the room instead of your troubles for three slow breaths. Replayed 19 votes, finalist c13. Corpus origin: You may go. Exact wording approved; evidence and feedback pending. Gentle unsolicited permission prevailed over more formal release from obligations; provisional preference signal.
+
+Eleventh audition: 20 source-traced candidates, restrained questions, concrete contrasts, permissions and self-importance. Selection pending.

@@ -1,0 +1,69 @@
+[
+  {
+    "id": "v01-s15-o005",
+    "volume": 1,
+    "sourceIndex": 15,
+    "orderIndex": 5,
+    "source": {
+      "title": "15. The Voluntary Simplicity Movement: Reimagining the Good Life beyond Consumer Culture",
+      "originalPath": "content/originals/volume-01.md",
+      "locator": "line 142; section 15, item 5",
+      "url": null,
+      "evidenceType": "unclassified",
+      "evidenceStatus": "unreviewed"
+    },
+    "originalText": "Ask yourself whether you have ever tried to fill an \"empty self\" with a purchase, and tell me one non-material source of meaning—like art, reading, or friendship—that actually fills you up.",
+    "mechanism": "Identify a nonmaterial source of personal meaning or fulfillment, shifting focus away from acquisition.",
+    "originalMode": "talk",
+    "revisedMode": "talk",
+    "gameplayMode": "talk",
+    "category": "savor",
+    "tags": [
+      "meaning",
+      "voluntary simplicity",
+      "nonmaterial fulfillment"
+    ],
+    "energy": [
+      "low",
+      "curious",
+      "restless"
+    ],
+    "durationSeconds": 30,
+    "accessibility": {
+      "requirements": [
+        "one short reflection"
+      ],
+      "alternatives": [
+        "mental response or skip"
+      ],
+      "flags": [
+        "No purchase, disclosure or judgment of past spending required."
+      ]
+    },
+    "comicMechanism": null,
+    "revisedOrder": null,
+    "tone": null,
+    "questAction": null,
+    "replyHooks": {
+      "riffPool": []
+    },
+    "review": {
+      "status": "draft",
+      "flags": [
+        "Source evidence and feedback hooks pending; removed retrospective purchase assessment for clarity and nonjudgment."
+      ],
+      "revision": 1,
+      "approvalRef": null,
+      "qa": {
+        "syntax": "pending",
+        "feasibility": "pending",
+        "integrity": "pending",
+        "comedy": "pending"
+      }
+    },
+    "hygiene": {
+      "status": "clear",
+      "ruleVersion": 1
+    }
+  }
+]

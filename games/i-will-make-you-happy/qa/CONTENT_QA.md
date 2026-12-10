@@ -30,3 +30,5 @@ Eighth source hygiene-clear; 20 candidates checked for aliases, name heuristics,
 Ninth source hygiene-clear; candidate alias/name checks, length, punctuation, uniqueness and source provenance verified; editorial gates. No forced reinterpretation of harm. Evidence review pending.
 
 Tenth source hygiene-clear; 20 variants checked for aliases, name heuristics, length, uniqueness, three-breath action and source provenance; editorial gates. Breathing alternatives and stop/skip available. Evidence review pending.
+
+Eleventh source hygiene-clear; 20 variants checked for aliases, name heuristics, length, uniqueness, punctuation and source provenance; editorial gates. Retrospective spending judgment omitted. Evidence review pending.
