@@ -94,3 +94,5 @@ Fifth and sixth tournament champions explicitly approved: v01-s23-o003 r1 c08 an
 Seventh audition v01-s10-o003 r1: 20 corpus-traced candidates on experiences enabled by a nearby object. Five confirmed champions, 144 candidates, zero release approvals.
 
 Sixth humor champion selected: v01-s10-o003 r1 c02. All 19 votes verified. Six humor-approved sentences, zero release-approved Orders. Evidence and feedback hooks pending; no deployment.
+
+Eighth audition v01-s12-o005 r1: 20 corpus-traced candidates, fifteen seconds of gratitude to people behind a recent meal. Meal branch selected editorially; six confirmed champions, 164 candidates, zero release approvals.

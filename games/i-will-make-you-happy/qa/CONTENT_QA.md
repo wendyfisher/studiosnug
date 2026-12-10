@@ -24,3 +24,5 @@ Fifth audition source hygiene-clear; 20 new candidate strings pass alias and pro
 Sixth source hygiene-clear; 20 variants checked for aliases, name heuristics, length, punctuation, uniqueness, source provenance and editorial gates. Independent evidence verification pending.
 
 Seventh source hygiene-clear; 20 variants checked for aliases, name heuristics, length, punctuation, uniqueness, source provenance and editorial gates. Talk adaptation of mental action; independent evidence review pending.
+
+Eighth source hygiene-clear; 20 candidates checked for aliases, name heuristics, length, punctuation, uniqueness, duration and source provenance; editorial gates. Meal branch only, original source retained. Independent evidence review pending.

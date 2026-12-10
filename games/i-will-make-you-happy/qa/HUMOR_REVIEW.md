@@ -29,3 +29,5 @@ Champion approval: v01-s12-o004 r1 c19 — Favor me with a favorite story from y
 Seventh audition: 20 traced source constructions, questions/commands/permissions/verdicts and reframing. Source references verified against pinned dictionary. Selection pending.
 
 Champion approval: v01-s10-o003 r1 c02 — Please acknowledge the good times made possible by one nearby object. Replayed 19 votes, finalist c16. Corpus origin: Please acknowledge my efforts. Exact wording approved; evidence and feedback pending.
+
+Eighth audition: 20 traced source constructions, gratitude and disproportionate recognition. Source references checked against pinned dictionary. Selection pending.

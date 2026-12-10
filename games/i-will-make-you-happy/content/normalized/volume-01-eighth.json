@@ -1,0 +1,69 @@
+[
+  {
+    "id": "v01-s12-o005",
+    "volume": 1,
+    "sourceIndex": 12,
+    "orderIndex": 5,
+    "source": {
+      "title": "12. The Aptly Buried “I” in Experience: Experiential Purchases Promote More Social Connection Than Material Purchases - Squarespace",
+      "originalPath": "content/originals/volume-01.md",
+      "locator": "line 119; section 12, item 5",
+      "url": null,
+      "evidenceType": "unclassified",
+      "evidenceStatus": "unreviewed"
+    },
+    "originalText": "Think of a meal you recently ate or a song you love, and take fifteen seconds to feel quiet gratitude toward all the people whose hands and craft made that experience possible.",
+    "mechanism": "Feel gratitude for fifteen seconds toward the people whose work enabled a recent meal; selected meal branch of original meal-or-song exercise.",
+    "originalMode": "action",
+    "revisedMode": "action",
+    "gameplayMode": "quest",
+    "category": "savor",
+    "tags": [
+      "gratitude",
+      "human connection",
+      "food"
+    ],
+    "energy": [
+      "low",
+      "curious",
+      "restless"
+    ],
+    "durationSeconds": 15,
+    "accessibility": {
+      "requirements": [
+        "recall one recent meal; mental gratitude only"
+      ],
+      "alternatives": [
+        "skip or choose another Order"
+      ],
+      "flags": [
+        "No eating, purchase, movement, messaging or disclosure required. No forced gratitude."
+      ]
+    },
+    "comicMechanism": null,
+    "revisedOrder": null,
+    "tone": null,
+    "questAction": null,
+    "replyHooks": {
+      "riffPool": []
+    },
+    "review": {
+      "status": "draft",
+      "flags": [
+        "Source evidence and feedback hooks pending; meal branch chosen editorially."
+      ],
+      "revision": 1,
+      "approvalRef": null,
+      "qa": {
+        "syntax": "pending",
+        "feasibility": "pending",
+        "integrity": "pending",
+        "comedy": "pending"
+      }
+    },
+    "hygiene": {
+      "status": "clear",
+      "ruleVersion": 1
+    }
+  }
+]

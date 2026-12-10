@@ -1,0 +1,492 @@
+{
+  "version": 3,
+  "batchId": "v01-eighth-audition-r1",
+  "orders": [
+    {
+      "id": "v01-s12-o005",
+      "revision": 1,
+      "originalText": "Think of a meal you recently ate or a song you love, and take fifteen seconds to feel quiet gratitude toward all the people whose hands and craft made that experience possible.",
+      "candidates": [
+        {
+          "id": "c01",
+          "text": "I require fifteen seconds of gratitude for the people behind your last meal.",
+          "comicMechanism": "first-person requirement",
+          "words": 13,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 108,
+            "caption": "I require solitude.",
+            "structure": "first-person requirement",
+            "source": "monster-memes/engine.js",
+            "revision": "2636b52451edb7a96b2b5caa3dd83610c5e724b7"
+          },
+          "syntaxNote": "Editorial adaptation; meal branch selected for clarity."
+        },
+        {
+          "id": "c02",
+          "text": "Please acknowledge the people behind your last meal with fifteen seconds of gratitude.",
+          "comicMechanism": "polite acknowledgment",
+          "words": 13,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 209,
+            "caption": "Please acknowledge my efforts.",
+            "structure": "polite acknowledgment",
+            "source": "monster-memes/engine.js",
+            "revision": "2636b52451edb7a96b2b5caa3dd83610c5e724b7"
+          },
+          "syntaxNote": "Editorial adaptation; meal branch selected for clarity."
+        },
+        {
+          "id": "c03",
+          "text": "Give the people behind your last meal fifteen seconds of imaginary applause.",
+          "comicMechanism": "imagined applause",
+          "words": 12,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 504,
+            "caption": "I require applause.",
+            "structure": "imagined applause",
+            "source": "monster-memes/engine.js",
+            "revision": "2636b52451edb7a96b2b5caa3dd83610c5e724b7"
+          },
+          "syntaxNote": "Editorial adaptation; meal branch selected for clarity."
+        },
+        {
+          "id": "c04",
+          "text": "Who deserves fifteen seconds of gratitude for your last meal?",
+          "comicMechanism": "responsibility interrogative",
+          "words": 10,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 48,
+            "caption": "I cannot be held responsible.",
+            "structure": "responsibility interrogative",
+            "source": "monster-memes/engine.js",
+            "revision": "2636b52451edb7a96b2b5caa3dd83610c5e724b7"
+          },
+          "syntaxNote": "Editorial adaptation; meal branch selected for clarity."
+        },
+        {
+          "id": "c05",
+          "text": "Consider fifteen seconds of thanks to the people behind your last meal a professional courtesy.",
+          "comicMechanism": "courtesy reclassification",
+          "words": 15,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 795,
+            "caption": "Consider it a professional courtesy.",
+            "structure": "courtesy reclassification",
+            "source": "monster-memes/engine.js",
+            "revision": "2636b52451edb7a96b2b5caa3dd83610c5e724b7"
+          },
+          "syntaxNote": "Editorial adaptation; meal branch selected for clarity."
+        },
+        {
+          "id": "c06",
+          "text": "You have my permission to appreciate the people behind your last meal for fifteen seconds.",
+          "comicMechanism": "permission + infinitive",
+          "words": 15,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 74,
+            "caption": "I will permit it.",
+            "structure": "permission + infinitive",
+            "source": "monster-memes/engine.js",
+            "revision": "2636b52451edb7a96b2b5caa3dd83610c5e724b7"
+          },
+          "syntaxNote": "Editorial adaptation; meal branch selected for clarity."
+        },
+        {
+          "id": "c07",
+          "text": "The people behind your last meal have earned fifteen seconds of your admiration.",
+          "comicMechanism": "earned recognition verdict",
+          "words": 13,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 501,
+            "caption": "I require recognition for this achievement.",
+            "structure": "earned recognition verdict",
+            "source": "monster-memes/engine.js",
+            "revision": "2636b52451edb7a96b2b5caa3dd83610c5e724b7"
+          },
+          "syntaxNote": "Editorial adaptation; meal branch selected for clarity."
+        },
+        {
+          "id": "c08",
+          "text": "Spend fifteen seconds thanking the people behind your last meal as if they had rescued civilization.",
+          "comicMechanism": "grand stakes as-if clause",
+          "words": 16,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 503,
+            "caption": "I have done enough for civilization today.",
+            "structure": "grand stakes as-if clause",
+            "source": "monster-memes/engine.js",
+            "revision": "2636b52451edb7a96b2b5caa3dd83610c5e724b7"
+          },
+          "syntaxNote": "Editorial adaptation; meal branch selected for clarity."
+        },
+        {
+          "id": "c09",
+          "text": "For fifteen seconds, appreciate the people responsible for getting your last meal onto a plate.",
+          "comicMechanism": "fronted time + concrete circumstances",
+          "words": 15,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 891,
+            "caption": "Consider the circumstances.",
+            "structure": "fronted time + concrete circumstances",
+            "source": "monster-memes/engine.js",
+            "revision": "2636b52451edb7a96b2b5caa3dd83610c5e724b7"
+          },
+          "syntaxNote": "Editorial adaptation; meal branch selected for clarity."
+        },
+        {
+          "id": "c10",
+          "text": "I demand fifteen seconds of recognition for the people who made your last meal possible.",
+          "comicMechanism": "first-person demand",
+          "words": 15,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 870,
+            "caption": "I demand recognition.",
+            "structure": "first-person demand",
+            "source": "monster-memes/engine.js",
+            "revision": "2636b52451edb7a96b2b5caa3dd83610c5e724b7"
+          },
+          "syntaxNote": "Editorial adaptation; meal branch selected for clarity."
+        },
+        {
+          "id": "c11",
+          "text": "Devote fifteen seconds of gratitude to the people responsible for your last meal reaching your stomach.",
+          "comicMechanism": "contribution reframed by concrete destination",
+          "words": 16,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 982,
+            "caption": "This concludes my contribution to humanity.",
+            "structure": "contribution reframed by concrete destination",
+            "source": "monster-memes/engine.js",
+            "revision": "2636b52451edb7a96b2b5caa3dd83610c5e724b7"
+          },
+          "syntaxNote": "Editorial adaptation; meal branch selected for clarity."
+        },
+        {
+          "id": "c12",
+          "text": "Spend fifteen seconds being particularly fond of the humans behind your last meal.",
+          "comicMechanism": "affectionate evaluative predicate",
+          "words": 13,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 417,
+            "caption": "I am preparing to tolerate humanity.",
+            "structure": "affectionate evaluative predicate",
+            "source": "monster-memes/engine.js",
+            "revision": "2636b52451edb7a96b2b5caa3dd83610c5e724b7"
+          },
+          "syntaxNote": "Editorial adaptation; meal branch selected for clarity."
+        },
+        {
+          "id": "c13",
+          "text": "Send fifteen seconds of silent goodwill toward the people responsible for your last meal.",
+          "comicMechanism": "transfer imperative + intangible object",
+          "words": 14,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 37,
+            "caption": "Return the goose.",
+            "structure": "transfer imperative + intangible object",
+            "source": "monster-memes/engine.js",
+            "revision": "2636b52451edb7a96b2b5caa3dd83610c5e724b7"
+          },
+          "syntaxNote": "Editorial adaptation; meal branch selected for clarity."
+        },
+        {
+          "id": "c14",
+          "text": "Consider the people behind your last meal worthy of fifteen seconds of silent gratitude.",
+          "comicMechanism": "consider + object + predicate",
+          "words": 14,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 96,
+            "caption": "Consider this a warning.",
+            "structure": "consider + object + predicate",
+            "source": "monster-memes/engine.js",
+            "revision": "2636b52451edb7a96b2b5caa3dd83610c5e724b7"
+          },
+          "syntaxNote": "Editorial adaptation; meal branch selected for clarity."
+        },
+        {
+          "id": "c15",
+          "text": "Spend fifteen seconds appreciating the people whose efforts culminated in your last meal.",
+          "comicMechanism": "timed attention to causal implications",
+          "words": 13,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 985,
+            "caption": "Consider the implications.",
+            "structure": "timed attention to causal implications",
+            "source": "monster-memes/engine.js",
+            "revision": "2636b52451edb7a96b2b5caa3dd83610c5e724b7"
+          },
+          "syntaxNote": "Editorial adaptation; meal branch selected for clarity."
+        },
+        {
+          "id": "c16",
+          "text": "Distinguished diner, offer fifteen seconds of mental thanks to the people behind your last meal.",
+          "comicMechanism": "direct address + command",
+          "words": 15,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 707,
+            "caption": "Please address me appropriately.",
+            "structure": "direct address + command",
+            "source": "monster-memes/engine.js",
+            "revision": "2636b52451edb7a96b2b5caa3dd83610c5e724b7"
+          },
+          "syntaxNote": "Editorial adaptation; meal branch selected for clarity."
+        },
+        {
+          "id": "c17",
+          "text": "The people behind your last meal are entitled to fifteen seconds of your gratitude.",
+          "comicMechanism": "entitlement verdict",
+          "words": 14,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 57,
+            "caption": "Your services are no longer required.",
+            "structure": "entitlement verdict",
+            "source": "monster-memes/engine.js",
+            "revision": "2636b52451edb7a96b2b5caa3dd83610c5e724b7"
+          },
+          "syntaxNote": "Editorial adaptation; meal branch selected for clarity."
+        },
+        {
+          "id": "c18",
+          "text": "For the next fifteen seconds, the people behind your last meal shall receive your appreciation.",
+          "comicMechanism": "fronted time + modal decision",
+          "words": 15,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 78,
+            "caption": "The decision is final.",
+            "structure": "fronted time + modal decision",
+            "source": "monster-memes/engine.js",
+            "revision": "2636b52451edb7a96b2b5caa3dd83610c5e724b7"
+          },
+          "syntaxNote": "Editorial adaptation; meal branch selected for clarity."
+        },
+        {
+          "id": "c19",
+          "text": "For fifteen seconds, let the people behind your last meal have your undivided appreciation.",
+          "comicMechanism": "let-causative",
+          "words": 14,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 64,
+            "caption": "Let them speculate.",
+            "structure": "let-causative",
+            "source": "monster-memes/engine.js",
+            "revision": "2636b52451edb7a96b2b5caa3dd83610c5e724b7"
+          },
+          "syntaxNote": "Editorial adaptation; meal branch selected for clarity."
+        },
+        {
+          "id": "c20",
+          "text": "Observe fifteen seconds of gratitude for the people involved in feeding you.",
+          "comicMechanism": "ceremonial observance",
+          "words": 12,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 907,
+            "caption": "I acknowledge the incident.",
+            "structure": "ceremonial observance",
+            "source": "monster-memes/engine.js",
+            "revision": "2636b52451edb7a96b2b5caa3dd83610c5e724b7"
+          },
+          "syntaxNote": "Editorial adaptation; meal branch selected for clarity."
+        }
+      ]
+    }
+  ],
+  "evidenceNote": "Source-text adaptation: fifteen seconds of appreciation for the people whose work made a recent meal possible. Meal branch chosen instead of music for comparable, readable candidates; original source retained. Independent evidence review pending.",
+  "reviewStatus": "awaiting-owner",
+  "calibration": {
+    "source": "monster-memes/engine.js MEME_DICTIONARY",
+    "sourceRevision": "2636b52451edb7a96b2b5caa3dd83610c5e724b7",
+    "sourceCount": 1005,
+    "structures": 20,
+    "note": "Diversity editorial, not formal syntactic parsing."
+  },
+  "bracket": {
+    "type": "single-elimination",
+    "seedIndices": [
+      10,
+      2,
+      7,
+      0,
+      18,
+      4,
+      13,
+      15,
+      3,
+      9,
+      12,
+      1,
+      16,
+      6,
+      19,
+      11,
+      8,
+      17,
+      5,
+      14
+    ],
+    "playInMatches": 4,
+    "byes": 12,
+    "algorithm": "pop first two, append winner, repeat",
+    "votesRequired": 19,
+    "pairReplacement": "After both rejected, preserve prior votes and queue; replace active two candidate IDs with unique new IDs in a new canonical revision. Record rejection and replacement event, replay prior decisions against their original candidate IDs; no eliminated candidate may re-enter. Pair replacement does not count as a vote."
+  }
+}
