@@ -40,6 +40,9 @@ jobs:
           check library/yeh-rabbits-vampires-hain/ library/yeh-rabbits-vampires-hain/index.html
           check catalog.js catalog.js
           check library/nazar/play/ library/nazar/play/index.html
+          check library/nazar/play/layout-a-stable.html library/nazar/play/layout-a-stable.html
+          check assets/materials/nazar-photo/devices/vampire-rabbit-pony/approved-layout-a.png assets/materials/nazar-photo/devices/vampire-rabbit-pony/approved-layout-a.png
+          check assets/materials/nazar-photo/devices/vampire-rabbit-pony/approved-jelly-layout-a.png assets/materials/nazar-photo/devices/vampire-rabbit-pony/approved-jelly-layout-a.png
           for css in library/nazar/play/*.css; do check "$css" "$css"; done
           check assets/materials/nazar-photo/devices/language-learner-2000/approved-master.png assets/materials/nazar-photo/devices/language-learner-2000/approved-master.png
           for js in library/nazar/play/*.js; do check "$js" "$js"; done

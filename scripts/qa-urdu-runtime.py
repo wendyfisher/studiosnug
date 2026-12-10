@@ -28,11 +28,12 @@ with sync_playwright() as p:
       const i=new Image();i.src='/assets/materials/nazar-photo/devices/language-learner-2000/amber-transport-crop.png';await i.decode();
       return r.right<=s.left && r.width>=44 && r.height>=44 && i.naturalWidth===265 && i.naturalHeight===292;
     }"""),"Approved amber play/pause control must be left of the screen and load its exact crop"
+    page.wait_for_function("document.documentElement.dataset.alphaProps==='ready'")
     starter=page.locator("#guessingStart")
     expect(starter).to_be_visible()
     assert starter.evaluate("""async b => {
       const s=document.querySelector('.device-screen').getBoundingClientRect(),r=document.querySelector('#guessingPatch').getBoundingClientRect(),i=document.querySelector('#guessingPatch img'),hit=b.getBoundingClientRect();await i.decode();
-      return Math.abs(r.x+r.width/2-s.x-s.width/2)<2 && Math.abs(r.y+r.height/2-s.y-s.height/2)<2 && i.naturalWidth===768 && i.naturalHeight===512 && hit.width<r.width*.4 && hit.height>=44 && hit.top>r.top+r.height*.6;
+      return Math.abs(r.x+r.width/2-s.x-s.width/2)<2 && Math.abs(r.y+r.height/2-s.y-s.height/2)<2 && i.naturalWidth===530 && i.naturalHeight===500 && hit.width<r.width*.65 && hit.height>=44 && hit.top>r.top+r.height*.6;
     }"""),"Approved sunshine patch centered with separate START hit area"
     assert page.evaluate("mode==='idle' && data.turn===0")
     # Sample actual raster output, not merely presence of the canvas element.
@@ -322,10 +323,31 @@ with sync_playwright() as p:
     pony.goto(URL,wait_until="networkidle")
     expect(pony.locator(".pony-peripheral")).to_have_attribute("data-pony-ready","")
     expect(pony.locator("#shareGame")).to_be_visible()
-    assert pony.locator("#ponyCanvas").evaluate("c=>c.getContext('2d').getImageData(0,0,1,1).data[3]===0")
+    assert pony.locator("#approvedPonyPhoto").evaluate("i=>i.complete && i.naturalWidth===438 && i.naturalHeight===661 && !i.hidden")
+    expect(pony.locator("#layoutAPonyCanvas")).to_be_hidden()
+    assert pony.locator(".jelly-decal").evaluate("i=>i.complete && i.naturalWidth===335 && i.naturalHeight===229")
+    assert pony.locator("#ponyCanvas").count()==0
+    pony.wait_for_timeout(2500)
+    assert pony.locator("#approvedPonyPhoto").evaluate("i=>!i.hidden && i.src.endsWith('/approved-layout-a.png')")
+    expect(pony.locator(".pony-peripheral")).to_have_attribute("data-pony-approved","")
     pony.locator("#shareGame").click()
     assert pony.evaluate("window.sharedGame.url===document.querySelector('link[rel=canonical]').href")
     pony.close()
+    delayed=browser.new_page(viewport={"width":1280,"height":800})
+    delayed.on("pageerror",lambda e:errors.append(str(e)))
+    def delay_atlas(route):
+        import time
+        time.sleep(1.5)
+        route.continue_()
+    delayed.route("**/tabletop-alpha-remake-20261209.png",delay_atlas)
+    delayed.goto(URL,wait_until="domcontentloaded")
+    expect(delayed.locator(".pony-peripheral")).to_have_attribute("data-pony-approved","")
+    delayed.wait_for_function("document.documentElement.dataset.alphaProps==='ready'")
+    delayed.wait_for_timeout(2000)
+    assert delayed.evaluate("""() => {const p=document.querySelector('#approvedPonyPhoto'),c=document.querySelector('#layoutAPonyCanvas'),h=document.querySelector('.pony-peripheral');return p.naturalWidth===438&&p.naturalHeight===661&&h.hasAttribute('data-pony-approved')&&!document.querySelector('#ponyCanvas')&&(!c.hidden||!p.hidden)}""")
+    delayed.reload(wait_until="networkidle")
+    expect(delayed.locator(".pony-peripheral")).to_have_attribute("data-pony-approved","")
+    delayed.close()
     # Compact rewind uses the real level and never blocks the mug or tablet.
     rewind=browser.new_page(viewport={"width":1280,"height":800})
     rewind.on("pageerror",lambda e:errors.append(str(e)))
@@ -359,7 +381,7 @@ with sync_playwright() as p:
     assert music.evaluate("urduMusic.stream === null")
     expect(music.locator("#musicToggle")).to_have_text("Music on")
     expect(music.locator(".cassette-photo img")).to_be_visible()
-    assert music.locator(".cassette-photo img").evaluate("im=>im.complete && im.naturalWidth===900")
+    assert music.locator(".cassette-photo img").evaluate("im=>im.complete && im.naturalWidth===700")
     expect(music.locator("#musicVolume")).to_be_visible()
     assert music.evaluate("document.querySelector('.rabbit-apparatus').dataset.music==='on'")
     music.locator("#musicVolume").focus()

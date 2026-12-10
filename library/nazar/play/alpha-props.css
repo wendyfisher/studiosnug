@@ -107,3 +107,11 @@ html .pony-peripheral[data-pony-approved] .pony-art::after{content:'';position:a
 }
 @media(max-width:699px),(forced-colors:active){.jelly-decal{display:none}}
 @media(forced-colors:active){html .pony-peripheral[data-pony-approved] .pony-art{display:none!important}html .pony-peripheral[data-pony-approved] #shareGame .pony-tag{display:block;position:static;transform:none}}
+
+/* Release isolation: static approved photo, isolated optional animation. */
+html .pony-peripheral[data-layout-a] .pony-art{display:block;aspect-ratio:438/661}
+html .pony-peripheral[data-layout-a] .pony-art img,html .pony-peripheral[data-layout-a] .pony-art canvas{display:block;width:100%;height:100%;object-fit:contain}
+html .pony-peripheral[data-layout-a] .pony-art [hidden]{display:none!important}
+html .pony-peripheral[data-layout-a][data-pony-failed] .pony-art{display:none}
+@media(forced-colors:none){html .pony-peripheral[data-layout-a]:not([data-pony-failed]) #shareGame .pony-tag{display:none}}
+@media(forced-colors:active){html .pony-peripheral[data-layout-a] .pony-art{display:none!important}}
