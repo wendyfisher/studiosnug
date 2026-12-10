@@ -61,6 +61,7 @@ function tone(ok){if(data.mute)return;if(!ok&&navigator.vibrate)navigator.vibrat
  for(const [hz,delay,length] of notes){let o=audio.createOscillator(),g=audio.createGain(),t=audio.currentTime+delay;o.type=ok?'sine':'triangle';o.frequency.setValueAtTime(hz,t);if(!ok)o.frequency.exponentialRampToValueAtTime(hz*.74,t+length);g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(.12,t+.012);g.gain.exponentialRampToValueAtTime(.0001,t+length);o.connect(g);g.connect(audio.destination);o.start(t);o.stop(t+length+.01)}}
 function levelChime(){
  if(!audio||data.mute)return;
+ window.NazarPresence?.perk();
  const start=audio.currentTime;
  [523.25,659.25,783.99,1046.5].forEach((frequency,i)=>{
    const bell=audio.createOscillator(),gain=audio.createGain(),when=start+i*.095;

@@ -32,14 +32,10 @@ image.onload=()=>{
  requestAnimationFrame(frame);
 };
 image.src='/assets/materials/nazar-photo/devices/vampire-rabbit-pony/approved-option-1.png';
-// Clean the pale remnants along the existing WebP alpha contours.
-function cleanAlpha(img,radius){
- if(!img)return;
- function apply(){if(!img.naturalWidth||img.dataset.alphaCleaned)return;try{const c=document.createElement('canvas');c.width=img.naturalWidth;c.height=img.naturalHeight;const x=c.getContext('2d',{willReadFrequently:true});x.drawImage(img,0,0);const v=x.getImageData(0,0,c.width,c.height),p=v.data,a=new Uint8Array(c.width*c.height);for(let i=0;i<a.length;i++)a[i]=p[i*4+3];if(!a.some(n=>n===0))return;for(let y=0;y<c.height;y++)for(let z=0;z<c.width;z++){const i=y*c.width+z;let min=a[i];for(let dy=-radius;dy<=radius;dy++)for(let dx=-radius;dx<=radius;dx++){if(dx*dx+dy*dy>radius*radius)continue;const yy=y+dy,xx=z+dx;if(yy>=0&&xx>=0&&yy<c.height&&xx<c.width)min=Math.min(min,a[yy*c.width+xx]);}p[i*4+3]=Math.min(a[i],min);}x.putImageData(v,0,0);img.dataset.alphaCleaned='';img.src=c.toDataURL('image/png');}catch(e){console.warn('Photographic edge fallback',e);}}
- if(img.complete)apply();else img.addEventListener('load',apply,{once:true});
-}
-cleanAlpha(document.querySelector('#guessingPatch img'),3);
-cleanAlpha(document.querySelector('.cassette-photo img'),3);
+// Registered silhouettes, cut inside stray source backdrop without touching the original bytes.
+function trace(img,path){if(!img)return;function apply(){if(!img.naturalWidth||img.dataset.alphaCleaned)return;try{const c=document.createElement('canvas');c.width=img.naturalWidth;c.height=img.naturalHeight;const x=c.getContext('2d');x.drawImage(img,0,0);const m=document.createElement('canvas');m.width=c.width;m.height=c.height;const z=m.getContext('2d');z.fill(new Path2D(path));x.globalCompositeOperation='destination-in';x.drawImage(m,0,0);img.dataset.alphaCleaned='';img.src=c.toDataURL('image/png');}catch(e){console.warn('Cutout fallback',e);}}if(img.complete)apply();else img.addEventListener('load',apply,{once:true});}
+trace(document.querySelector('#guessingPatch img'),'M 77 148 Q 99 114 159 91 Q 239 36 303 21 Q 345 10 411 16 Q 518 15 575 62 Q 628 111 650 191 Q 672 263 657 329 Q 676 402 626 451 Q 575 481 445 478 Q 350 493 229 476 Q 133 470 91 440 Q 76 416 91 371 L 103 327 Q 61 293 62 232 Q 54 186 77 148 Z');
+trace(document.querySelector('.cassette-photo img'),'M 16 96 Q 24 68 51 66 L 605 9 Q 639 6 663 24 L 856 237 Q 892 271 894 315 Q 895 377 855 414 Q 826 440 779 447 L 164 529 Q 121 536 96 506 Q 71 467 54 411 L 10 162 Q 3 124 16 96 Z');
 // Rewind: preserve the original printed lettering and photograph within the traced alpha silhouette.
 const rewind=new Image();
 rewind.onload=()=>{try{

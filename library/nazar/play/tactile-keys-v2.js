@@ -24,7 +24,7 @@ function bind({choices,keys,canAnswer,getRound,onAnswer,getAudio,isMuted=()=>fal
   }
   if(ac.state==='running')play();else if(ac.state==='suspended'||ac.state==='interrupted'){try{Promise.resolve(ac.resume()).then(play).catch(()=>{});}catch{}}
  }
- function press(i,id){if(active[i].has(id))return;const first=!active[i].size;active[i].add(id);if(first){if(springs[i]!=null)win.clearTimeout(springs[i]);since[i]=Date.now();visual(i,true);sound(i,false);}}
+ function press(i,id){if(active[i].has(id))return;const first=!active[i].size;active[i].add(id);if(first){if(springs[i]!=null)win.clearTimeout(springs[i]);since[i]=Date.now();visual(i,true);root.NazarPresence?.press();sound(i,false);}}
  function release(i,id){if(!active[i].delete(id)||active[i].size)return;sound(i,true);const delay=Math.max(0,65-(Date.now()-since[i]));if(springs[i]!=null)win.clearTimeout(springs[i]);springs[i]=win.setTimeout(()=>{springs[i]=null;if(!active[i].size)visual(i,false);},delay);}
  function pulse(i){const id=Symbol();press(i,id);win.setTimeout(()=>release(i,id),85);}
  function clear(){for(const [i,s] of active.entries())for(const id of [...s])release(i,id);held.clear();pointers.clear();pending.clear();}
