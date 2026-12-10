@@ -1,0 +1,466 @@
+{
+  "version": 2,
+  "batchId": "v01-second-audition-r3",
+  "orders": [
+    {
+      "id": "v01-s15-o007",
+      "revision": 3,
+      "originalText": "Notice the difference between passive luxury and \"outwardly simple, inwardly rich\" living, and name one simple pleasure you can savor in the next two minutes.",
+      "candidates": [
+        {
+          "id": "c01",
+          "text": "Name one free pleasure for the next two minutes, no permit required.",
+          "comicMechanism": "permission",
+          "words": 12,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass"
+        },
+        {
+          "id": "c02",
+          "text": "Name one free pleasure available now in place of a yacht.",
+          "comicMechanism": "luxury substitution",
+          "words": 11,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass"
+        },
+        {
+          "id": "c03",
+          "text": "Report one simple pleasure available now without a committee meeting.",
+          "comicMechanism": "unnecessary procedure",
+          "words": 10,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass"
+        },
+        {
+          "id": "c04",
+          "text": "Name one free pleasure available now for purely recreational reasons.",
+          "comicMechanism": "inverted responsibility",
+          "words": 10,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass"
+        },
+        {
+          "id": "c05",
+          "text": "Name one small pleasure available now for the official record.",
+          "comicMechanism": "official record",
+          "words": 10,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass"
+        },
+        {
+          "id": "c06",
+          "text": "Tell me one free pleasure worth dropping everything for two minutes.",
+          "comicMechanism": "scope",
+          "words": 11,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass"
+        },
+        {
+          "id": "c07",
+          "text": "Name one free pleasure available now, preferably without assembling anything.",
+          "comicMechanism": "assembly exemption",
+          "words": 10,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass"
+        },
+        {
+          "id": "c08",
+          "text": "Name one simple pleasure for the next two minutes of your reign.",
+          "comicMechanism": "sovereignty",
+          "words": 12,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass"
+        },
+        {
+          "id": "c09",
+          "text": "Name one free pleasure available now without a delivery truck.",
+          "comicMechanism": "logistics",
+          "words": 10,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass"
+        },
+        {
+          "id": "c10",
+          "text": "Name one simple pleasure for the next two minutes, strictly for pleasure.",
+          "comicMechanism": "scope reversal",
+          "words": 12,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass"
+        },
+        {
+          "id": "c11",
+          "text": "Name one free pleasure available now, with no ambition whatsoever.",
+          "comicMechanism": "anti-ambition",
+          "words": 10,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass"
+        },
+        {
+          "id": "c12",
+          "text": "Report one free pleasure available now without a ribbon-cutting ceremony.",
+          "comicMechanism": "ceremony",
+          "words": 10,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass"
+        },
+        {
+          "id": "c13",
+          "text": "Name one simple pleasure available now without buying another storage bin.",
+          "comicMechanism": "concrete clutter",
+          "words": 11,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass"
+        },
+        {
+          "id": "c14",
+          "text": "Name one free pleasure for a two-minute luxury vacation.",
+          "comicMechanism": "scale mismatch",
+          "words": 9,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass"
+        },
+        {
+          "id": "c15",
+          "text": "Name one free pleasure available now despite the absence of a budget.",
+          "comicMechanism": "budget",
+          "words": 12,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass"
+        },
+        {
+          "id": "c16",
+          "text": "Name one free pleasure for immediate release from unnecessary seriousness.",
+          "comicMechanism": "formal release",
+          "words": 10,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass"
+        },
+        {
+          "id": "c17",
+          "text": "Name one simple pleasure available now without taking out a loan.",
+          "comicMechanism": "financial scale",
+          "words": 11,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass"
+        },
+        {
+          "id": "c18",
+          "text": "Tell me one free pleasure available now, without a five-year plan.",
+          "comicMechanism": "planning mismatch",
+          "words": 11,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass"
+        },
+        {
+          "id": "c19",
+          "text": "Name one free pleasure for the next two minutes, regardless of your qualifications.",
+          "comicMechanism": "qualification",
+          "words": 13,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass"
+        },
+        {
+          "id": "c20",
+          "text": "Name one free pleasure available now for absolutely no useful purpose.",
+          "comicMechanism": "anti-productivity",
+          "words": 11,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass"
+        },
+        {
+          "id": "c21",
+          "text": "Name one free pleasure for your two-minute vacation from adulthood.",
+          "comicMechanism": "compressed vacation scale",
+          "words": 10,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass"
+        },
+        {
+          "id": "c22",
+          "text": "Name one free pleasure available now without putting on pants.",
+          "comicMechanism": "concrete exemption",
+          "words": 10,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass"
+        },
+        {
+          "id": "c23",
+          "text": "Name one free pleasure worth delaying your rise to power.",
+          "comicMechanism": "magnificent self-importance",
+          "words": 10,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "syntaxNote": null
+        },
+        {
+          "id": "c24",
+          "text": "Name one free pleasure you could enjoy right now without generating revenue.",
+          "comicMechanism": "sovereignty / economic refusal",
+          "words": 12,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "syntaxNote": "Relative clause retained for clarity."
+        }
+      ]
+    }
+  ],
+  "evidenceNote": "Source-text adaptation of voluntary simplicity and immediate attention to ordinary pleasure; no independent source paper verification or efficacy claim.",
+  "reviewStatus": "awaiting-owner",
+  "bracket": {
+    "type": "single-elimination",
+    "seedIndices": [
+      1,
+      10,
+      17,
+      6,
+      0,
+      13,
+      9,
+      12,
+      5,
+      15,
+      4,
+      8,
+      16,
+      2,
+      18,
+      3,
+      14,
+      7,
+      11,
+      19
+    ],
+    "playInMatches": 4,
+    "byes": 12,
+    "algorithm": "pop first two, append winner, repeat",
+    "votesRequired": 19,
+    "pairReplacement": "After both rejected, preserve prior votes and queue; replace active two candidate IDs with unique new IDs in a new canonical revision. Record rejection and replacement event, replay prior decisions against their original candidate IDs; no eliminated candidate may re-enter. Pair replacement does not count as a vote."
+  },
+  "parentBatchId": "v01-second-audition-r2",
+  "checkpoint": {
+    "votes": [
+      "c02",
+      "c22",
+      "c01",
+      "c10",
+      "c06",
+      "c09",
+      "c17"
+    ],
+    "events": [
+      {
+        "type": "replace-pair",
+        "afterVotes": [
+          "c02"
+        ],
+        "priorRevision": 1,
+        "rejectedIds": [
+          "c18",
+          "c07"
+        ],
+        "replacementIds": [
+          "c21",
+          "c22"
+        ],
+        "feedback": "Make them clearer and funnier.",
+        "nextRevision": 2
+      },
+      {
+        "type": "replace-pair",
+        "afterVotes": [
+          "c02",
+          "c22",
+          "c01",
+          "c10",
+          "c06",
+          "c09",
+          "c17"
+        ],
+        "priorRevision": 2,
+        "rejectedIds": [
+          "c19",
+          "c04"
+        ],
+        "replacementIds": [
+          "c23",
+          "c24"
+        ],
+        "feedback": "Make them clearer and funnier; canonical meme syntax default, clarity exception.",
+        "nextRevision": 3
+      }
+    ],
+    "queue": [
+      "c23",
+      "c24",
+      "c15",
+      "c08",
+      "c12",
+      "c20",
+      "c02",
+      "c22",
+      "c01",
+      "c10",
+      "c06",
+      "c09",
+      "c17"
+    ],
+    "eliminatedIds": [
+      "c11",
+      "c18",
+      "c07",
+      "c21",
+      "c14",
+      "c13",
+      "c16",
+      "c05",
+      "c03",
+      "c19",
+      "c04"
+    ]
+  },
+  "ownerStyleAmendment": "Consult standards/COMEDY-MANUAL.md and VOICE.md before drafting. Canonical meme syntax takes precedence, with departures as needed for immediate functional clarity. Use compressed commands, implied backstory, denial, sovereignty, self-importance, precise incongruity and restraint; not merely bureaucratic framing. Existing named entity, flavor-word, single-action and safety gates remain. Allow a simple dependent clause if necessary for clarity."
+}
