@@ -41,3 +41,50 @@ html[data-alpha-props=ready] .pony-tag{font-size:clamp(10px,1vw,13px);padding:6p
  html[data-alpha-props=ready] .cassette-player #musicVolume{min-width:120px}
  html[data-alpha-props=ready] .guessing-patch{filter:none}
 }
+
+/* Hover feedback: lighting and small moving parts, not floating props.
+   The SHARE decal is an independent removable overlay; keep the current pony
+   image bytes intact pending exact owner reference reconciliation. */
+#shareGame{position:relative}
+@media(forced-colors:none){
+ .pony-peripheral[data-pony-ready] #shareGame .pony-tag{
+  position:absolute;left:29%;top:84%;width:max-content;max-width:none;
+  font:900 clamp(9px,.88vw,12px)/1.05 Georgia,serif;letter-spacing:0;
+  padding:3px 4px 4px;border:1px solid #9c7446;border-radius:3px 5px 2px 4px;
+  color:#603147;background:linear-gradient(135deg,#f3dba8 65%,#e3b887);
+  box-shadow:0 1px 2px #1b100cb0;transform:translateX(-50%) rotate(-12deg);
+  transform-origin:30% 80%;z-index:1;
+ }
+ html[data-alpha-props=ready] .pony-peripheral[data-pony-ready] #shareGame .pony-tag{left:68%;top:86%}
+ .pony-peripheral[data-pony-ready] #shareGame .pony-tag::before{
+  width:6px;height:6px;left:auto;right:-1px;top:-1px;border:0;border-radius:0;
+  background:linear-gradient(45deg,#e6c598 48%,#fff0ce 50%,#9d734d 75%);
+  transform:rotate(0);transform-origin:bottom left;
+ }
+ .pony-peripheral[data-pony-ready] #shareGame .pony-tag::after{display:none}
+ .pony-peripheral[data-pony-ready] #shareGame .pony-tag span{font-size:.85em}
+ .cassette-player .cassette-glass{background-size:160% 100%;background-position:100% 0}
+ .cassette-player #musicToggle i,.rewind-key,.cassette-player .cassette-glass,.pony-peripheral[data-pony-ready] #shareGame .pony-tag{transition:filter .2s ease,background-position .55s ease,transform .2s ease,opacity .2s ease}
+ .cassette-player:focus-within .cassette-glass{background-position:0 0;opacity:calc(var(--glass-strength,.12) + .12)}
+ .cassette-player #musicToggle:focus-visible i{filter:brightness(1.2)}
+ #easier:enabled:focus-visible:not(:active):not([data-rewinding]) .rewind-key{filter:brightness(1.2);transform:translateY(-1px)}
+ .pony-peripheral[data-pony-ready] #shareGame:focus-visible .pony-tag{filter:brightness(1.18)}
+ @media(hover:hover) and (pointer:fine){
+  .cassette-player:hover .cassette-glass{background-position:0 0;opacity:calc(var(--glass-strength,.12) + .12)}
+  .cassette-player #musicToggle:hover i{filter:brightness(1.2)}
+  .cassette-player #musicVolume:hover::-webkit-slider-thumb{filter:brightness(1.2) drop-shadow(0 2px 2px #180b07aa)}
+  .cassette-player #musicVolume:hover::-moz-range-thumb{filter:brightness(1.2)}
+  #easier:enabled:hover:not(:active):not([data-rewinding]) .rewind-key{filter:brightness(1.2);transform:translateY(-1px)}
+  .pony-peripheral[data-pony-ready] #shareGame:hover .pony-tag{filter:brightness(1.18);transform:translateX(-50%) rotate(-8deg)}
+  .pony-peripheral[data-pony-ready] #shareGame:hover .pony-tag::before{animation:sticker-corner-flutter .75s ease-in-out 2}
+ }
+ .pony-peripheral[data-pony-ready] #shareGame:active .pony-tag{filter:brightness(.9);transform:translateX(-50%) rotate(-12deg) scale(.95)}
+ @keyframes sticker-corner-flutter{0%,100%{transform:rotate(0)}40%{transform:rotate(-26deg) scale(1.25)}70%{transform:rotate(9deg)}}
+ @media(prefers-reduced-motion:reduce){
+  .cassette-player #musicToggle i,.rewind-key,.cassette-player .cassette-glass,.pony-peripheral[data-pony-ready] #shareGame .pony-tag{transition:none}
+  .cassette-player:hover .cassette-glass,.cassette-player:focus-within .cassette-glass{background-position:100% 0}
+  #easier:enabled:hover:not(:active):not([data-rewinding]) .rewind-key,#easier:enabled:focus-visible:not(:active):not([data-rewinding]) .rewind-key{transform:none}
+  .pony-peripheral[data-pony-ready] #shareGame:hover .pony-tag,.pony-peripheral[data-pony-ready] #shareGame:active .pony-tag{transform:translateX(-50%) rotate(-12deg)}
+  .pony-peripheral[data-pony-ready] #shareGame:hover .pony-tag::before{animation:none}
+ }
+}
