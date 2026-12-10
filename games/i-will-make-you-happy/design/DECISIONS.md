@@ -17,3 +17,5 @@
 - 2026-12-10: Volumes 08 and 10 archived unchanged; all ten volumes received (1213 numbered entries). Collection complete; HOLD until explicit GO for Step 2, including hygiene implementation/testing before first ingestion batch.
 
 - Owner approved in-chat tournament as primary editorial interface; standalone tool remains backup. No content processing authorized by interface approval.
+
+- Owner approved Handmade Observatory (B), hybrid seated desk viewpoint (C), and top of three generated palette concept photos (blackberry/copper/candle-cream). First concept reference only; no final runtime artwork approved. Room features next. Content processing hold unchanged.
