@@ -1,0 +1,56 @@
+# Studio Snug Musical Reference Library — V1 (2026-12-10)
+Status: recovered, measured and archived; not a new song release. Owner asked to rebuild our successful music-production ecosystem after rejecting Alpaca R1. Full-song-only auditions remain mandatory. No changes to the playable album in this recovery turn.
+
+## Exact archive
+Private personal Library folder: https://chatgpt.com/library/d/6b1b0b2b664081918264009275902f39
+Archive: Studio_Snug_Musical_Reference_Library_v1.zip, Library ID libfile_12c1744c67488191a74776080b009953, 27,908,747 bytes, SHA-256 a24124f5aef1836fb2833b8368d8fc664d5de518ded55a64f1632d308efdce06. 32 files; ZIP integrity and all per-file SHA-256 manifest entries verified. Original files are not regenerated copies. Large reference audio stays in the private archive, not the public game build. The source of truth for the current album is the pinned game source below.
+
+## Approval / identity classes
+| Reference | Status | Source / provenance |
+|---|---|---|
+| Toccata and GROOVE R3 | Exact approved MP3, SHA-256 verified | 6,156,112 bytes; 17b5006111c6858ffbb4f3932e8aba72aabeb4769b743e82c2522ffd5c1de985; original Library file recovered. Existing game stores identical expected recording in 18 binary chunks; pinned approval commit 16ea50c49f2d113c74f12b9a2d1ee1608160aa54. |
+| Unauthorized Use of the Tambourine R4 | Exact approved MP3, SHA-256 verified | 6,302,031 bytes; 14bba72a44e13d2337376f405c5daf49a03a08bebb22c1387feb26a92e8e2010. R4 audition commit 6032a0e50fb051f3dd908e515645324cbf012ed9; integrated 04b3bd20069d21b195acd96ff90e05f1d8bace49. Archive includes score, engine and render recipe. |
+| In the Laboratory of the Mountain King | Original recovered MP3; exact R2 recording identity not independently established | 8,776,606 bytes; 697e5c6759deb26af4f1b3cd9c6beffeb4a9843b27c7b93daf1821569c32fbae. Approved R2 score commit 6727072217e14af8082c626d9f41a748017d9e28. Do not label this MP3 exact R2 without additional provenance. |
+| Songs 1–8 and 11 | Nine original standalone HTML audition sources, playable in a compatible browser; historical references, not all verified against exact final approvals | Archive includes original bytes, source hashes, independently executable scores, original synth graphs and arrangement metadata. Recovered conversation specifically confirms Song 5 and Song 7 approvals, but audition/album tempos may differ. |
+| Earlier game/engine builds | Eight historical HTML files | Original Feral demo/sync, album, eleven, pop, disco, Latin, swing builds. Exact files preserved, not uniformly final masters. |
+| Alpaca R1 | REJECTED comparison only | Original MP3, score, engine and source ZIP; never include in playable album. SHA-256 4f75fb31f8c1c5f5d82929d10dfbb4d1f4e65608192d50da529bbc6d5a32f2ad. |
+
+Pinned 29-track album source: games/plonky-plonk/index.html at commit 04b3bd20069d21b195acd96ff90e05f1d8bace49, blob 9316ed9ce82fe8c8f2273abbbebf08da168f4932. Use that pin for prior catalog arrangement/patch/automation comparisons, not whatever is on main after future changes.
+
+## Reproducible benchmarks
+Source benchmark: archive benchmark.cjs executes only trusted historical first scripts in Node vm, extracts score data and measures event counts, roles, lanes, bass-rhythm patterns, phrase gain variations, sections, pitch ranges and SHA-256. Full output score-benchmarks.json in archive. Count metrics are diagnostics, not musical quality targets. Explicit lane labels count identifiers, not necessarily independent musical lines.
+| Historical source | Bars | Events/bar | Named lanes | Distinct phrase gain patterns | Sections |
+|---|---:|---:|---:|---:|---:|
+| I Can Glom Truffle? | 100 | 35.69 | 34 | 10 | 13 |
+| Chomp ALL the Evidence! | 60 | 30.82 | 20 | 1 | 9 |
+| Snorfle ALL the Strawberry Jelly! | 148 | 40.89 | 36 | 10 | 14 |
+| Into the Boot He Snooze. | 108 | 49.26 | 32 | 10 | 10 |
+| Crabble the Squishy! | 120 | 45.56 | 35 | 10 | 10 |
+| Me Can Commit Mischief? | 100 | 43.49 | 35 | 10 | 13 |
+| Scritch ALL the Velvet! | 152 | 57.33 | 34 | 10 | 12 |
+| Into the Jelly He Plonk. | 144 | 48.43 | 43 | 10 | 12 |
+| Glom the Forbidden! | 152 | 45.74 | 43 | 10 | 12 |
+| Tambourine R4 (approved) | 96 | 37.61 | 0 | 1 | 9 |
+| Alpaca R1 (rejected) | 96 | 39.24 | 0 | 1 | 8 |
+
+Measured FFmpeg ebur128 true peak on recovered original MP3s (decoded peaks, not source PCM):
+| Recording | Integrated LUFS | LRA LU | dBTP |
+|---|---:|---:|---:|
+| Toccata R3 | -17.3 | 7.0 | -0.8 |
+| Tambourine R4 | -17.6 | 8.8 | -1.9 |
+| Mountain King recovered version | -14.2 | 5.9 | -0.7 |
+| Alpaca R1 | -17.0 | 8.8 | -1.8 |
+
+The extracted R4 and Alpaca native instrument graph bytes are identical, SHA-256 0edb7d4a498d08f706daef3c81a00634d0ea05e271988a5cd17be77133ea7309. Do not blame loudness alone or a different renderer architecture without evidence. Matching coarse loudness/engine identity is not matching musical articulation, arrangement, patch choice or listener preference. Eight of nine old auditions contain 10 phrase-gain patterns and all have explicit named musical lanes. R4 and Alpaca have fixed phrase gain pairs and no lane tags. This does not mean R4 was rejected or that every song requires ten gain patterns or dozens of layers. Avoid overfitting numbers. Chomp is a counterexample to mandatory varied phrase gain counts.
+
+## Required workflow before next complete audition
+1. Read both original music manuals and current curriculum/music standard. Recover owner approvals from this registry and relevant conversation evidence. Select two or three genre-appropriate original references, not just the immediately preceding song.
+2. Study distinct named musical roles, phrasing and articulation, contrasting hook families, bass-to-drum relationship, harmonic pacing and expressive trajectories. Write new original material with its own identity. Do not copy approved hooks wholesale or reuse a single macro-form blindly. Keep lead attacks clean as instructed; expressive portamento in other voices is musical and contextual.
+3. Internally compare short representative sections and full arrangement against the reference source/recordings. Use exact native patches or documented new DSP. Explicitly vary foreground role, backing intensity and phrase contours where musical intent calls for it. Compare audio at matched loudness; avoid clipping, repeated generic patterns or simultaneous competing leads.
+4. Validate score and actual rendered audio. Compare continuous native playback/render versus segmented export of an approved score before claiming any export equivalence; investigate buffer boundaries, echo tails, polyphony/voice caps and automation history. Archive measurements and tests. Subjective judgment cannot be inferred from metrics; report limits.
+5. Present only the complete song for user feedback. No granular approvals. Preserve rejected revisions separately. No game integration of unapproved songs. Maintain the 98–99% familiar player-facing curriculum independently of sophisticated accompaniment.
+
+## Remaining work
+- Recover exact historical approval/version correspondences for remaining auditions; search retrieval is not exhaustive.
+- Actual listening comparison and continuous-versus-segmented render equivalence have not been established in this turn. Technical benchmarks are complete for the listed artifacts only.
+- No new Alpaca audio composed in this recovery turn. Song 29 approval stands. Live deployment remains unverified from prior CI failures, unrelated to archive.
