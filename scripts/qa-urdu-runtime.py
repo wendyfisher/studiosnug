@@ -325,6 +325,28 @@ with sync_playwright() as p:
     print("PASS: bounded material atlas, cached card substrate, archive swatches, material state restoration.")
     art.close()
 
+    # Compact rewind uses the real level and never blocks the mug or tablet.
+    rewind=browser.new_page(viewport={"width":1280,"height":800})
+    rewind.on("pageerror",lambda e:errors.append(str(e)))
+    rewind.goto(URL,wait_until="networkidle")
+    expect(rewind.locator("#easier")).to_be_disabled()
+    assert rewind.evaluate("""async () => {
+      const i=new Image();i.src='/assets/materials/nazar-photo/devices/rewind-1987/approved-compact-reference.png';await i.decode();
+      const a=document.querySelector('.cassette-player').getBoundingClientRect(),d=document.querySelector('.device-stage').getBoundingClientRect(),r=document.querySelector('.rewind-peripheral').getBoundingClientRect();
+      const s=Math.max(innerWidth/1672,innerHeight/941),x=(innerWidth-1672*s)/2,y=(innerHeight-941*s)/2;
+      const mug={left:x+185*s,right:x+387*s,top:y+445*s,bottom:y+605*s};
+      const clear=(a,b)=>a.right<=b.left||a.left>=b.right||a.bottom<=b.top||a.top>=b.bottom;
+      return i.naturalWidth===1536&&i.naturalHeight===1024&&a.right<d.left&&d.right<r.left&&clear(mug,a)&&clear(mug,d)&&clear(mug,r)&&r.width<a.width;
+    }"""),"Desktop objects must not overlap the original mug or each other"
+    rewind.evaluate("data.path.levelOffset=7;progress()")
+    expect(rewind.locator("#rewindDigits")).to_have_text("8")
+    before_known=rewind.evaluate("Object.keys(data.discovery.known).sort()")
+    rewind.locator("#easier").click()
+    expect(rewind.locator("#lvl")).to_have_text("Level 3")
+    expect(rewind.locator("#rewindDigits")).to_have_text("3")
+    assert rewind.evaluate("Object.keys(data.discovery.known).sort()")==before_known
+    rewind.close()
+
     # Living Themes is optional, gesture-started and independent of gameplay.
     music=browser.new_page(viewport={"width":1280,"height":800})
     music.on("pageerror",lambda e:errors.append(str(e)))
