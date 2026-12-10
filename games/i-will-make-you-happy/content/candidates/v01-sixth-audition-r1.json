@@ -1,0 +1,471 @@
+{
+  "version": 3,
+  "batchId": "v01-sixth-audition-r1",
+  "orders": [
+    {
+      "id": "v01-s12-o004",
+      "revision": 1,
+      "originalText": "Notice how talking about something you *did* feels more personal and meaningful than talking about something you *bought*, and tell me one story from your life you love retelling.",
+      "candidates": [
+        {
+          "id": "c01",
+          "text": "You may recount your favorite personal adventure.",
+          "comicMechanism": "permission",
+          "words": 7,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 147,
+            "caption": "You may explain yourself.",
+            "structure": "second-person modal permission",
+            "source": "monster-memes/engine.js",
+            "revision": "bcfe1e50aec516b439316dafdd4eb131b6bd1068"
+          }
+        },
+        {
+          "id": "c02",
+          "text": "Your favorite adventure requires a brief retelling.",
+          "comicMechanism": "gravitas",
+          "words": 7,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 3,
+            "caption": "The incident requires further discussion.",
+            "structure": "subject requires further discussion",
+            "source": "monster-memes/engine.js",
+            "revision": "bcfe1e50aec516b439316dafdd4eb131b6bd1068"
+          }
+        },
+        {
+          "id": "c03",
+          "text": "I require a brief account of your favorite adventure.",
+          "comicMechanism": "demand",
+          "words": 9,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 68,
+            "caption": "I require an explanation.",
+            "structure": "first-person requirement",
+            "source": "monster-memes/engine.js",
+            "revision": "bcfe1e50aec516b439316dafdd4eb131b6bd1068"
+          }
+        },
+        {
+          "id": "c04",
+          "text": "Spare me the receipts in a brief retelling of your favorite adventure.",
+          "comicMechanism": "selective jurisdiction",
+          "words": 12,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 122,
+            "caption": "Spare me the details.",
+            "structure": "imperative spare + object + narrative context",
+            "source": "monster-memes/engine.js",
+            "revision": "bcfe1e50aec516b439316dafdd4eb131b6bd1068"
+          }
+        },
+        {
+          "id": "c05",
+          "text": "Recount a personal adventure worthy of an anniversary.",
+          "comicMechanism": "historical scale",
+          "words": 8,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 85,
+            "caption": "I shall remember this.",
+            "structure": "imperative remember + descriptive target",
+            "source": "monster-memes/engine.js",
+            "revision": "bcfe1e50aec516b439316dafdd4eb131b6bd1068"
+          }
+        },
+        {
+          "id": "c06",
+          "text": "Explain your favorite personal adventure to the authorities.",
+          "comicMechanism": "implied backstory",
+          "words": 8,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 267,
+            "caption": "Explain.",
+            "structure": "bare imperative expanded for clarity",
+            "source": "monster-memes/engine.js",
+            "revision": "bcfe1e50aec516b439316dafdd4eb131b6bd1068"
+          }
+        },
+        {
+          "id": "c07",
+          "text": "Report your favorite personal adventure for the permanent record.",
+          "comicMechanism": "institutional intake",
+          "words": 9,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 301,
+            "caption": "Incident report.",
+            "structure": "report + possessive object",
+            "source": "monster-memes/engine.js",
+            "revision": "bcfe1e50aec516b439316dafdd4eb131b6bd1068"
+          }
+        },
+        {
+          "id": "c08",
+          "text": "Which favorite adventure from your life do you wish to recount?",
+          "comicMechanism": "suspicious inquiry",
+          "words": 11,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 342,
+            "caption": "A likely story.",
+            "structure": "fronted skepticism + interrogative",
+            "source": "monster-memes/engine.js",
+            "revision": "bcfe1e50aec516b439316dafdd4eb131b6bd1068"
+          }
+        },
+        {
+          "id": "c09",
+          "text": "Tell me your favorite personal adventure for an audience of one.",
+          "comicMechanism": "confidentiality framing",
+          "words": 11,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 159,
+            "caption": "Tell no one.",
+            "structure": "negative imperative + exception",
+            "source": "monster-memes/engine.js",
+            "revision": "bcfe1e50aec516b439316dafdd4eb131b6bd1068"
+          }
+        },
+        {
+          "id": "c10",
+          "text": "What favorite adventure from your life merits a brief official account?",
+          "comicMechanism": "missing backstory",
+          "words": 11,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 575,
+            "caption": "I cannot account for the last three hours.",
+            "structure": "first-person inability + demand via question",
+            "source": "monster-memes/engine.js",
+            "revision": "bcfe1e50aec516b439316dafdd4eb131b6bd1068"
+          }
+        },
+        {
+          "id": "c11",
+          "text": "Tell me your favorite personal adventure for the alleged hundredth time.",
+          "comicMechanism": "implied familiarity",
+          "words": 11,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 691,
+            "caption": "I shall mention this again.",
+            "structure": "repeat narration with temporal complement",
+            "source": "monster-memes/engine.js",
+            "revision": "bcfe1e50aec516b439316dafdd4eb131b6bd1068"
+          }
+        },
+        {
+          "id": "c12",
+          "text": "I request that you recount your favorite adventure for the record.",
+          "comicMechanism": "motion",
+          "words": 11,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 760,
+            "caption": "I request that the incident be stricken from the record.",
+            "structure": "request + that clause",
+            "source": "monster-memes/engine.js",
+            "revision": "bcfe1e50aec516b439316dafdd4eb131b6bd1068"
+          }
+        },
+        {
+          "id": "c13",
+          "text": "As evidence of an interesting life, recount your favorite adventure.",
+          "comicMechanism": "evidence",
+          "words": 10,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 805,
+            "caption": "The evidence is circumstantial.",
+            "structure": "evidential frame + imperative",
+            "source": "monster-memes/engine.js",
+            "revision": "bcfe1e50aec516b439316dafdd4eb131b6bd1068"
+          }
+        },
+        {
+          "id": "c14",
+          "text": "Submit a short account of your favorite adventure as evidence of your activities.",
+          "comicMechanism": "courtroom transfer",
+          "words": 13,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 883,
+            "caption": "Call your next witness.",
+            "structure": "call + narrative object as witness",
+            "source": "monster-memes/engine.js",
+            "revision": "bcfe1e50aec516b439316dafdd4eb131b6bd1068"
+          }
+        },
+        {
+          "id": "c15",
+          "text": "Give your favorite personal adventure its due with a short retelling.",
+          "comicMechanism": "recognition",
+          "words": 11,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 907,
+            "caption": "I acknowledge the incident.",
+            "structure": "acknowledgment imperative + object",
+            "source": "monster-memes/engine.js",
+            "revision": "bcfe1e50aec516b439316dafdd4eb131b6bd1068"
+          }
+        },
+        {
+          "id": "c16",
+          "text": "May I have the short version of your favorite personal adventure?",
+          "comicMechanism": "audience",
+          "words": 11,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 929,
+            "caption": "I shall publish my findings.",
+            "structure": "publication predicate + modal request",
+            "source": "monster-memes/engine.js",
+            "revision": "bcfe1e50aec516b439316dafdd4eb131b6bd1068"
+          }
+        },
+        {
+          "id": "c17",
+          "text": "Describe your favorite adventure from your reign of magnificence.",
+          "comicMechanism": "self-importance",
+          "words": 9,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 978,
+            "caption": "Observe my little accomplishments.",
+            "structure": "observe imperative + possessive object",
+            "source": "monster-memes/engine.js",
+            "revision": "bcfe1e50aec516b439316dafdd4eb131b6bd1068"
+          }
+        },
+        {
+          "id": "c18",
+          "text": "Describe an incident of considerable importance that you love retelling.",
+          "comicMechanism": "scale mismatch",
+          "words": 10,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 984,
+            "caption": "An incident of considerable importance.",
+            "structure": "nominal incident + relative clause",
+            "source": "monster-memes/engine.js",
+            "revision": "bcfe1e50aec516b439316dafdd4eb131b6bd1068"
+          }
+        },
+        {
+          "id": "c19",
+          "text": "Favor me with a favorite story from your life, preferably a short one.",
+          "comicMechanism": "sovereignty",
+          "words": 13,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 988,
+            "caption": "I decline this particular adventure.",
+            "structure": "decline + alternative offered",
+            "source": "monster-memes/engine.js",
+            "revision": "bcfe1e50aec516b439316dafdd4eb131b6bd1068"
+          }
+        },
+        {
+          "id": "c20",
+          "text": "Esteemed adventurer, tell me your favorite story from your life.",
+          "comicMechanism": "ceremonial address",
+          "words": 10,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 998,
+            "caption": "Gerald, explain yourself.",
+            "structure": "direct address + command",
+            "source": "monster-memes/engine.js",
+            "revision": "bcfe1e50aec516b439316dafdd4eb131b6bd1068"
+          }
+        }
+      ]
+    }
+  ],
+  "evidenceNote": "Source-text adaptation: briefly recount a beloved lived experience rather than a purchase. No independently verified evidence claim; skip or choose a non-sensitive story.",
+  "reviewStatus": "awaiting-owner",
+  "calibration": {
+    "source": "monster-memes/engine.js MEME_DICTIONARY",
+    "sourceRevision": "bcfe1e50aec516b439316dafdd4eb131b6bd1068",
+    "sourceCount": 1005,
+    "structures": 20
+  },
+  "bracket": {
+    "type": "single-elimination",
+    "seedIndices": [
+      10,
+      4,
+      16,
+      2,
+      8,
+      13,
+      19,
+      1,
+      17,
+      6,
+      3,
+      15,
+      12,
+      5,
+      18,
+      0,
+      14,
+      7,
+      11,
+      9
+    ],
+    "playInMatches": 4,
+    "byes": 12,
+    "algorithm": "pop first two, append winner, repeat",
+    "votesRequired": 19,
+    "pairReplacement": "After both rejected, preserve prior votes and queue; replace active two candidate IDs with unique new IDs in a new canonical revision. Record rejection and replacement event, replay prior decisions against their original candidate IDs; no eliminated candidate may re-enter. Pair replacement does not count as a vote."
+  }
+}

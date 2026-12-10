@@ -86,3 +86,5 @@ Fourth audition prepared: v01-s09-o002 rev1, 20 variants of an optional kind tex
 Third humor champion selected: v01-s09-o002 r1 c20. All 19 votes verified. Three humor-approved sentences, zero release-approved Orders. Evidence and feedback hooks pending; no deployment.
 
 Corpus-driven syntax method approved and codified. Fifth audition v01-s23-o003 r1: 20 source-traced drafts for two minutes of rest. 104 cumulative candidates, three humor champions, zero release-approved Orders. Evidence and feedback pending.
+
+Fifth ballot complete but unconfirmed; provisional c08 preserved without approval. Sixth audition v01-s12-o004 r1: 20 corpus-traced story-retelling candidates. Three confirmed champions, 124 candidates, zero release approvals.

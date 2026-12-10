@@ -1,0 +1,69 @@
+[
+  {
+    "id": "v01-s12-o004",
+    "volume": 1,
+    "sourceIndex": 12,
+    "orderIndex": 4,
+    "source": {
+      "title": "12. The Aptly Buried “I” in Experience: Experiential Purchases Promote More Social Connection Than Material Purchases - Squarespace",
+      "originalPath": "content/originals/volume-01.md",
+      "locator": "line 118; section 12, item 4",
+      "url": null,
+      "evidenceType": "unclassified",
+      "evidenceStatus": "unreviewed"
+    },
+    "originalText": "Notice how talking about something you *did* feels more personal and meaningful than talking about something you *bought*, and tell me one story from your life you love retelling.",
+    "mechanism": "Recount a short personally meaningful favorite lived experience rather than a possession.",
+    "originalMode": "talk",
+    "revisedMode": "talk",
+    "gameplayMode": "talk",
+    "category": "connect",
+    "tags": [
+      "experience",
+      "storytelling",
+      "savoring"
+    ],
+    "energy": [
+      "low",
+      "curious",
+      "restless"
+    ],
+    "durationSeconds": 45,
+    "accessibility": {
+      "requirements": [
+        "one short anecdote"
+      ],
+      "alternatives": [
+        "skip or select a harmless memory"
+      ],
+      "flags": [
+        "Never require intimate disclosure or identifying details."
+      ]
+    },
+    "comicMechanism": null,
+    "revisedOrder": null,
+    "tone": null,
+    "questAction": null,
+    "replyHooks": {
+      "riffPool": []
+    },
+    "review": {
+      "status": "draft",
+      "flags": [
+        "Source evidence and feedback hooks pending."
+      ],
+      "revision": 1,
+      "approvalRef": null,
+      "qa": {
+        "syntax": "pending",
+        "feasibility": "pending",
+        "integrity": "pending",
+        "comedy": "pending"
+      }
+    },
+    "hygiene": {
+      "status": "clear",
+      "ruleVersion": 1
+    }
+  }
+]

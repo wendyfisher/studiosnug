@@ -1,0 +1,185 @@
+{
+  "orderId": "v01-s23-o003",
+  "batchId": "v01-fifth-audition-r1",
+  "revision": 1,
+  "decision": "completed-ballot-unconfirmed",
+  "ownerApproved": false,
+  "provisionalWinnerId": "c08",
+  "provisionalWinnerText": "I require two minutes of rest from you.",
+  "votes": [
+    "c16",
+    "c02",
+    "c14",
+    "c08",
+    "c04",
+    "c09",
+    "c01",
+    "c20",
+    "c03",
+    "c07",
+    "c02",
+    "c08",
+    "c04",
+    "c01",
+    "c07",
+    "c08",
+    "c04",
+    "c08",
+    "c08"
+  ],
+  "matches": [
+    {
+      "match": 1,
+      "pair": [
+        "c16",
+        "c18"
+      ],
+      "winner": "c16"
+    },
+    {
+      "match": 2,
+      "pair": [
+        "c02",
+        "c11"
+      ],
+      "winner": "c02"
+    },
+    {
+      "match": 3,
+      "pair": [
+        "c06",
+        "c14"
+      ],
+      "winner": "c14"
+    },
+    {
+      "match": 4,
+      "pair": [
+        "c19",
+        "c08"
+      ],
+      "winner": "c08"
+    },
+    {
+      "match": 5,
+      "pair": [
+        "c04",
+        "c12"
+      ],
+      "winner": "c04"
+    },
+    {
+      "match": 6,
+      "pair": [
+        "c17",
+        "c09"
+      ],
+      "winner": "c09"
+    },
+    {
+      "match": 7,
+      "pair": [
+        "c01",
+        "c05"
+      ],
+      "winner": "c01"
+    },
+    {
+      "match": 8,
+      "pair": [
+        "c13",
+        "c20"
+      ],
+      "winner": "c20"
+    },
+    {
+      "match": 9,
+      "pair": [
+        "c03",
+        "c15"
+      ],
+      "winner": "c03"
+    },
+    {
+      "match": 10,
+      "pair": [
+        "c07",
+        "c10"
+      ],
+      "winner": "c07"
+    },
+    {
+      "match": 11,
+      "pair": [
+        "c16",
+        "c02"
+      ],
+      "winner": "c02"
+    },
+    {
+      "match": 12,
+      "pair": [
+        "c14",
+        "c08"
+      ],
+      "winner": "c08"
+    },
+    {
+      "match": 13,
+      "pair": [
+        "c04",
+        "c09"
+      ],
+      "winner": "c04"
+    },
+    {
+      "match": 14,
+      "pair": [
+        "c01",
+        "c20"
+      ],
+      "winner": "c01"
+    },
+    {
+      "match": 15,
+      "pair": [
+        "c03",
+        "c07"
+      ],
+      "winner": "c07"
+    },
+    {
+      "match": 16,
+      "pair": [
+        "c02",
+        "c08"
+      ],
+      "winner": "c08"
+    },
+    {
+      "match": 17,
+      "pair": [
+        "c04",
+        "c01"
+      ],
+      "winner": "c04"
+    },
+    {
+      "match": 18,
+      "pair": [
+        "c07",
+        "c08"
+      ],
+      "winner": "c08"
+    },
+    {
+      "match": 19,
+      "pair": [
+        "c04",
+        "c08"
+      ],
+      "winner": "c08"
+    }
+  ],
+  "verification": "Observed UI ballot replayed; no explicit crown submission. Do not publish."
+}
