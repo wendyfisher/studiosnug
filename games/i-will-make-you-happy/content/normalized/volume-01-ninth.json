@@ -40,9 +40,9 @@
         "No intimate disclosure, trauma recall or forced positive reinterpretation."
       ]
     },
-    "comicMechanism": null,
-    "revisedOrder": null,
-    "tone": null,
+    "comicMechanism": "evaluative predicate plus conditional interrogative",
+    "revisedOrder": "What went slightly wrong on an outing and made it more interesting?",
+    "tone": "deadpan",
     "questAction": null,
     "replyHooks": {
       "riffPool": []
@@ -50,15 +50,15 @@
     "review": {
       "status": "draft",
       "flags": [
-        "Source evidence and feedback hooks pending; comparison to material purchases implicit in exercise."
+        "Exact humor wording owner-approved; source evidence review and feedback hooks pending. Not release-approved. Preserve skip and minor-mishap limitation; no forced positive reinterpretation."
       ],
       "revision": 1,
-      "approvalRef": null,
+      "approvalRef": "content/selections/v01-s13-o004-r1-champion.json",
       "qa": {
-        "syntax": "pending",
-        "feasibility": "pending",
-        "integrity": "pending",
-        "comedy": "pending"
+        "syntax": "pass",
+        "feasibility": "pass",
+        "integrity": "pass",
+        "comedy": "pass"
       }
     },
     "hygiene": {
