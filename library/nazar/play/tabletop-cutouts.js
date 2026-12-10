@@ -40,20 +40,12 @@ function cleanAlpha(img,radius){
 }
 cleanAlpha(document.querySelector('#guessingPatch img'),3);
 cleanAlpha(document.querySelector('.cassette-photo img'),3);
-// Rewind: exact registered original crop, smoothly traced alpha silhouette,
-// and replace the printed label face with a blank dark inset matching its plaque.
+// Rewind: preserve the original printed lettering and photograph within the traced alpha silhouette.
 const rewind=new Image();
 rewind.onload=()=>{try{
  const c=document.createElement('canvas');c.width=570;c.height=410;const x=c.getContext('2d');
  x.beginPath();x.moveTo(78,25);x.bezierCurveTo(88,9,110,1,147,3);x.lineTo(496,45);x.bezierCurveTo(520,48,533,60,539,83);x.bezierCurveTo(548,112,560,174,562,221);x.bezierCurveTo(564,257,549,280,531,310);x.lineTo(498,386);x.bezierCurveTo(488,400,473,405,449,403);x.lineTo(49,347);x.bezierCurveTo(16,341,3,329,4,300);x.bezierCurveTo(3,276,12,248,19,224);x.lineTo(78,25);x.closePath();x.clip();
  x.drawImage(rewind,770,505,570,410,0,0,570,410);
- // Paint a blank beveled dark nameplate in the existing plaque's perspective;
- // the original photographic source remains untouched.
- x.save();x.translate(135,29);x.transform(1,.135,-.18,1,0,0);
- const g=x.createLinearGradient(0,0,0,49);g.addColorStop(0,'#60452f');g.addColorStop(.10,'#2c2119');g.addColorStop(.84,'#32241b');g.addColorStop(1,'#6d4a2c');
- x.fillStyle=g;x.beginPath();x.roundRect(0,0,348,49,7);x.fill();
- // A very fine seeded stipple is clipped to the face, matching the aged finish.
- x.save();x.beginPath();x.roundRect(5,5,338,39,4);x.clip();let n=31;for(let i=0;i<1900;i++){n=(n*1664525+1013904223)>>>0;const xx=n%338+5;n=(n*1664525+1013904223)>>>0;const yy=n%39+5;x.fillStyle=i%3?'#b58a5540':'#130d093c';x.fillRect(xx,yy,1,1);}x.restore();x.restore();
  const el=document.querySelector('.rewind-photo');el.style.backgroundImage='url("'+c.toDataURL('image/png')+'")';document.querySelector('.rewind-peripheral').dataset.cutoutReady='';
 }catch(e){console.warn('Rewind contour fallback',e);}};
 rewind.src='/assets/materials/nazar-photo/devices/rewind-1987/approved-compact-reference.png';
