@@ -1,0 +1,8 @@
+/* Decorative only: registered to the original 1672 x 941 kitchen photo. */
+#mug-steam{position:fixed;z-index:-1;pointer-events:none;display:block}
+/* Leave the mug's rim exposed on wide screens while retaining the generous
+   gameplay aperture. Narrow layouts retain their existing full-width controls. */
+@media(min-width:1000px) and (min-aspect-ratio:4/3){
+ main{max-width:min(1180px,69vw,calc((100svh - 125px)*4/3));position:relative;left:min(4vw,76px)}
+}
+@media(prefers-reduced-motion:reduce),(forced-colors:active){#mug-steam{display:none}}

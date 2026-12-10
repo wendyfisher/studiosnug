@@ -45,6 +45,14 @@ with sync_playwright() as p:
       const a=c.toDataURL();await new Promise(r=>setTimeout(r,350));
       return a!==c.toDataURL() && s.pointerEvents==='none' && s.position==='fixed';
     }"""),"Rain must render changing pixels and be pointer transparent"
+    steam=page.locator("#mug-steam")
+    expect(steam).to_be_visible()
+    assert steam.evaluate("""async c => {
+      const r=c.getBoundingClientRect(),s=document.querySelector('#deviceStage').getBoundingClientRect(),k=Math.max(document.documentElement.clientWidth/1672,innerHeight/941),x=(document.documentElement.clientWidth-1672*k)/2+313*k,y=(innerHeight-941*k)/2+455*k;
+      const pixels=c.getContext('2d').getImageData(0,0,c.width,c.height).data;
+      const a=c.toDataURL();await new Promise(resolve=>setTimeout(resolve,400));
+      return pixels.some((v,i)=>i%4===3&&v>0) && a!==c.toDataURL() && getComputedStyle(c).pointerEvents==='none' && x<s.left && Math.abs(r.left+99*k-x)<2 && Math.abs(r.top+228*k-y)<2;
+    }"""),"Steam must move, remain registered to exposed mug and never intercept controls"
     starter.click()
     expect(page.locator("#guessingOverlay")).to_be_hidden()
     expect(page.locator(".choice").first).to_be_enabled()
@@ -274,6 +282,7 @@ with sync_playwright() as p:
     expect(narrow.locator("#timerMode")).to_be_visible()
     assert narrow.evaluate("getComputedStyle(document.querySelector('.track i')).transitionDuration")=="0s"
     expect(narrow.locator("#window-rain")).to_be_hidden()
+    expect(narrow.locator("#mug-steam")).to_be_hidden()
     assert narrow.locator("#guessingStart").evaluate("el=>getComputedStyle(el).animationName")=="none"
     narrow.close()
     art=browser.new_page(viewport={"width":1280,"height":800})
