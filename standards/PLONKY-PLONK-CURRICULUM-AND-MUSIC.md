@@ -1,18 +1,18 @@
 # Plonky-Plonk cumulative rhythm curriculum and music production
-Owner-approved workflow, 2026-12-10. Companion to PLONKY-PLONK-ART-DIRECTION.md and MUSIC-FOUNDRY.md.
+Owner-approved workflow, 2026-12-10. Companion to PLONKY-PLONK-ART-DIRECTION.md, MUSIC-FOUNDRY.md, and the original [Procedural Electronic Music Production Engine manual](PROCEDURAL-ELECTRONIC-MUSIC-PRODUCTION-ENGINE.md) (Dec 6, 2026). Read the entire original manual before composition and audition work.
  
 ## Pedagogical rule
 Krashen-inspired i+1 is an explicitly adopted design hypothesis, not a proven 98% music-learning result. Each new song introduces at most one atom: 98–99% familiar and 1–2% unfamiliar playable perceptual-beat cells, counting a cell once across all lanes and every cell touched by multi-beat novelty. 64 bars of 4/4 yield 256 cells; four novel cells = 1.5625%. Count actual unfamiliar material for the learner, including unfamiliar combinations, not merely newly named concepts. Do not dilute with filler, count-ins or noninteractive music. Review songs may have zero novelty. Do not add a faster mandatory tempo or new coordination demand simultaneously. Default learning pulse 80 BPM, slower practice and album tempo available; normally aim for 3–4 minute new songs, but preserve all approved longer arrangements. Maintain 98% overall reading target, require repeated accurate performances of novel material and transfer in another context, measure timing separately. Revisit cumulatively with spaced review.
  
-## Production cycle
-1. Audit existing skills; choose one atomic advancement.
-2. Specify exact rhythmic positions, notation, key/sticking, rests, prerequisites, and likely errors.
-3. Pitch one irresistible song: title, genre, key, tempo, instrumentation, distinct hooks, bass line, arrangement form, breakdowns, solos, climax.
-4. Compose and audition; obtain owner approval of exact arrangement.
-5. Construct pedagogical chart with familiar context and 1–2% novelty at musically meaningful positions.
-6. Validate novelty, notation, audio alignment, tempo, scoring and coordination; playtest.
-7. Obtain approval, archive exact mix, score, chart, skill metadata, provenance and QA.
-8. Publish and verify live version independently. No unapproved changes to established songs.
+## Production cycle — complete-song auditions only (owner correction, 2026-12-10)
+The owner explicitly rejects granular approval gates. The assistant owns composition, instrumentation, sound design, melody, bass, harmony, mixing, and internal quality control. No requests to approve isolated hooks, patches, bass lines, chords, sections, or brief excerpts unless the owner specifically asks for them. This supersedes any intermediate owner approval implied by the original manual's listening-panel development protocol or song-29 recovery notes. The original manual's artistic, DSP, scheduling, mix, and validation standards remain authoritative.
+1. Audit existing mastered material; select one pedagogical atom. Use established title/genre/form decisions and take creative responsibility for unspecified musical details.
+2. Internally develop a compelling two-bar groove and memorable melodic motif into coherent longer phrases, contrasting hooks, harmonic resolutions, bass counterpoint, and full arrangement. Apply the original manual's groove, pitch, voice-leading, modulation, mix, and dynamic contrast checks. Internal test clips are tools, not owner deliverables.
+3. Use the actual approved native Feral/Conservatory Web Audio patch implementation for auditions; prefer rendering that same graph through OfflineAudioContext when feasible. Do not silently replace it with low-fidelity offline approximations. New synthesis must satisfy the established expressive standard. Preserve the approved arrangement/audio bytes of prior songs.
+4. Compose, arrange, mix, test, and present a complete song at album tempo, with all sections and a satisfying ending, via a listening-only audition with play/pause/restart/seek/volume when possible. No approval checkpoints before this full-song audition. Report real testing and limitations; technical QA does not establish audible quality.
+5. Owner gives feedback or approves the complete song. Revise internally and return another complete audition, not a menu of partial fixes. Archive exact approved music and source; never publish rejected or unapproved audio in the game.
+6. Construct pedagogical chart with 98–99% familiar / 1–2% unfamiliar playable beat cells, validate against prerequisites, exact timing, notation, scoring, and coordination. Keep learner chart independent of music complexity.
+7. Verify playable version, obtain release approval as required, commit coherent changes, verify actual deployment. Preserve stable URLs, saves, all 28 established songs, and musical integrity.
  
 ## Current instrument/arrangement audit
 Source index.html blob 1a098b4199cca07037882092b06e8dbc547bd269 before lab integration. 28 songs; all registered as 4/4. Legacy sixteenth grid and renderer cannot express proper triplets. Existing instrument palette: crimeBass (acid/house/funk), crimeHouseSub, crimeLiquidBass/Snare, crimeSwingBass/Piano/Reed/Brass/Brush, crimeDubBass/Skank/Flute/Rim, crimeRabbitBass/Lead, crimeCardboardKick/Snare/Riff, crimeAscendBass/Lead, crimeTrouserBass/Wah, crimeTruffleKeys, crimeHousePluck/Lead/Choir, crimeStaplerLead, crimeAcid, crimeMetal, crimeSweep, crimeClav, crimeBrass, crimeKick/Hat/Clap and original Feral bass, sub, hook, call, response, harmony, chord, comp, wood, shimmer, glitch and brush voices. Reuse exact patches or audition additional instruments; do not imply authentic acoustic instruments where only synth voices exist.
