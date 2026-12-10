@@ -1,0 +1,492 @@
+{
+  "version": 3,
+  "batchId": "v01-tenth-audition-r1",
+  "orders": [
+    {
+      "id": "v01-s08-o001",
+      "revision": 1,
+      "originalText": "Notice whether your mind feels foggy or \"tunneled\" on one urgent shortage right now, and take three slow breaths to widen your attention back to the whole room.",
+      "candidates": [
+        {
+          "id": "c01",
+          "text": "I require three slow breaths from you while you attend to your surroundings.",
+          "comicMechanism": "first-person requirement",
+          "words": 13,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 108,
+            "caption": "I require solitude.",
+            "structure": "first-person requirement",
+            "source": "monster-memes/engine.js",
+            "revision": "a3cf298db52611e9ab616bf9c2c246c25afec585"
+          },
+          "syntaxNote": "Editorial adaptation of source frame; three comfortable unforced breaths while noticing surrounding space. No breath holding or promise of effect."
+        },
+        {
+          "id": "c02",
+          "text": "I propose a recess of three slow breaths spent noticing the room.",
+          "comicMechanism": "first-person motion + purpose",
+          "words": 12,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 866,
+            "caption": "I propose a recess.",
+            "structure": "first-person motion + purpose",
+            "source": "monster-memes/engine.js",
+            "revision": "a3cf298db52611e9ab616bf9c2c246c25afec585"
+          },
+          "syntaxNote": "Editorial adaptation of source frame; three comfortable unforced breaths while noticing surrounding space. No breath holding or promise of effect."
+        },
+        {
+          "id": "c03",
+          "text": "Survey your surroundings over the course of three slow breaths.",
+          "comicMechanism": "perimeter security imperative",
+          "words": 10,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 83,
+            "caption": "I have secured the perimeter.",
+            "structure": "perimeter security imperative",
+            "source": "monster-memes/engine.js",
+            "revision": "a3cf298db52611e9ab616bf9c2c246c25afec585"
+          },
+          "syntaxNote": "Editorial adaptation of source frame; three comfortable unforced breaths while noticing surrounding space. No breath holding or promise of effect."
+        },
+        {
+          "id": "c04",
+          "text": "You may attend to the entire room for three slow breaths.",
+          "comicMechanism": "permission + temporal condition",
+          "words": 11,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 74,
+            "caption": "I will permit it.",
+            "structure": "permission + temporal condition",
+            "source": "monster-memes/engine.js",
+            "revision": "a3cf298db52611e9ab616bf9c2c246c25afec585"
+          },
+          "syntaxNote": "Editorial adaptation of source frame; three comfortable unforced breaths while noticing surrounding space. No breath holding or promise of effect."
+        },
+        {
+          "id": "c05",
+          "text": "Let the room have your attention for three slow breaths.",
+          "comicMechanism": "let-causative + temporal interval",
+          "words": 10,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 64,
+            "caption": "Let them speculate.",
+            "structure": "let-causative + temporal interval",
+            "source": "monster-memes/engine.js",
+            "revision": "a3cf298db52611e9ab616bf9c2c246c25afec585"
+          },
+          "syntaxNote": "Editorial adaptation of source frame; three comfortable unforced breaths while noticing surrounding space. No breath holding or promise of effect."
+        },
+        {
+          "id": "c06",
+          "text": "Three slow breaths spent noticing the room will suffice.",
+          "comicMechanism": "sufficiency verdict + temporal complement",
+          "words": 9,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 84,
+            "caption": "That's quite enough.",
+            "structure": "sufficiency verdict + temporal complement",
+            "source": "monster-memes/engine.js",
+            "revision": "a3cf298db52611e9ab616bf9c2c246c25afec585"
+          },
+          "syntaxNote": "Editorial adaptation of source frame; three comfortable unforced breaths while noticing surrounding space. No breath holding or promise of effect."
+        },
+        {
+          "id": "c07",
+          "text": "Do not exclude the furniture from your attention during three slow breaths.",
+          "comicMechanism": "negative imperative + duration",
+          "words": 12,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 40,
+            "caption": "Do not involve the neighbors.",
+            "structure": "negative imperative + duration",
+            "source": "monster-memes/engine.js",
+            "revision": "a3cf298db52611e9ab616bf9c2c246c25afec585"
+          },
+          "syntaxNote": "Editorial adaptation of source frame; three comfortable unforced breaths while noticing surrounding space. No breath holding or promise of effect."
+        },
+        {
+          "id": "c08",
+          "text": "Observe your immediate surroundings over three slow breaths of no particular consequence.",
+          "comicMechanism": "observe + timed manner",
+          "words": 12,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 931,
+            "caption": "Observe from a distance.",
+            "structure": "observe + timed manner",
+            "source": "monster-memes/engine.js",
+            "revision": "a3cf298db52611e9ab616bf9c2c246c25afec585"
+          },
+          "syntaxNote": "Editorial adaptation of source frame; three comfortable unforced breaths while noticing surrounding space. No breath holding or promise of effect."
+        },
+        {
+          "id": "c09",
+          "text": "Under the revised terms, you are to notice the room for three slow breaths.",
+          "comicMechanism": "fronted condition + be-to command",
+          "words": 14,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 90,
+            "caption": "I have altered the terms.",
+            "structure": "fronted condition + be-to command",
+            "source": "monster-memes/engine.js",
+            "revision": "a3cf298db52611e9ab616bf9c2c246c25afec585"
+          },
+          "syntaxNote": "Editorial adaptation of source frame; three comfortable unforced breaths while noticing surrounding space. No breath holding or promise of effect."
+        },
+        {
+          "id": "c10",
+          "text": "What else do you notice in the room over three slow breaths?",
+          "comicMechanism": "interrogative + timed frame",
+          "words": 12,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 94,
+            "caption": "Who sent you?",
+            "structure": "interrogative + timed frame",
+            "source": "monster-memes/engine.js",
+            "revision": "a3cf298db52611e9ab616bf9c2c246c25afec585"
+          },
+          "syntaxNote": "Editorial adaptation of source frame; three comfortable unforced breaths while noticing surrounding space. No breath holding or promise of effect."
+        },
+        {
+          "id": "c11",
+          "text": "Reconsider your jurisdiction by noticing the whole room for three slow breaths.",
+          "comicMechanism": "reconsider + spatial object + duration",
+          "words": 12,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 55,
+            "caption": "Reconsider your position.",
+            "structure": "reconsider + spatial object + duration",
+            "source": "monster-memes/engine.js",
+            "revision": "a3cf298db52611e9ab616bf9c2c246c25afec585"
+          },
+          "syntaxNote": "Editorial adaptation of source frame; three comfortable unforced breaths while noticing surrounding space. No breath holding or promise of effect."
+        },
+        {
+          "id": "c12",
+          "text": "Rebel against your troubles by noticing the room for three slow breaths.",
+          "comicMechanism": "imperative revolt + means",
+          "words": 12,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 27,
+            "caption": "Mutiny.",
+            "structure": "imperative revolt + means",
+            "source": "monster-memes/engine.js",
+            "revision": "a3cf298db52611e9ab616bf9c2c246c25afec585"
+          },
+          "syntaxNote": "Editorial adaptation of source frame; three comfortable unforced breaths while noticing surrounding space. No breath holding or promise of effect."
+        },
+        {
+          "id": "c13",
+          "text": "You are excused from problem-solving for three slow breaths spent noticing the room.",
+          "comicMechanism": "passive release verdict + specified activity",
+          "words": 13,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 57,
+            "caption": "Your services are no longer required.",
+            "structure": "passive release verdict + specified activity",
+            "source": "monster-memes/engine.js",
+            "revision": "a3cf298db52611e9ab616bf9c2c246c25afec585"
+          },
+          "syntaxNote": "Editorial adaptation of source frame; three comfortable unforced breaths while noticing surrounding space. No breath holding or promise of effect."
+        },
+        {
+          "id": "c14",
+          "text": "Investigate your immediate surroundings on a budget of three slow breaths.",
+          "comicMechanism": "investigation imperative + time budget",
+          "words": 11,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 609,
+            "caption": "I shall investigate the underside of my eyelids.",
+            "structure": "investigation imperative + time budget",
+            "source": "monster-memes/engine.js",
+            "revision": "a3cf298db52611e9ab616bf9c2c246c25afec585"
+          },
+          "syntaxNote": "Editorial adaptation of source frame; three comfortable unforced breaths while noticing surrounding space. No breath holding or promise of effect."
+        },
+        {
+          "id": "c15",
+          "text": "For three slow breaths, your only concern is the room around you.",
+          "comicMechanism": "contrastive concern + temporal qualifier",
+          "words": 12,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 89,
+            "caption": "That is not your concern.",
+            "structure": "contrastive concern + temporal qualifier",
+            "source": "monster-memes/engine.js",
+            "revision": "a3cf298db52611e9ab616bf9c2c246c25afec585"
+          },
+          "syntaxNote": "Editorial adaptation of source frame; three comfortable unforced breaths while noticing surrounding space. No breath holding or promise of effect."
+        },
+        {
+          "id": "c16",
+          "text": "Acknowledge the rest of the room with three slow breaths.",
+          "comicMechanism": "acknowledgment imperative + allocated attention",
+          "words": 10,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 209,
+            "caption": "Please acknowledge my efforts.",
+            "structure": "acknowledgment imperative + allocated attention",
+            "source": "monster-memes/engine.js",
+            "revision": "a3cf298db52611e9ab616bf9c2c246c25afec585"
+          },
+          "syntaxNote": "Editorial adaptation of source frame; three comfortable unforced breaths while noticing surrounding space. No breath holding or promise of effect."
+        },
+        {
+          "id": "c17",
+          "text": "Three slow breaths spent noticing your surroundings have been authorized for immediate use.",
+          "comicMechanism": "authorization verdict + immediate object",
+          "words": 13,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 78,
+            "caption": "The decision is final.",
+            "structure": "authorization verdict + immediate object",
+            "source": "monster-memes/engine.js",
+            "revision": "a3cf298db52611e9ab616bf9c2c246c25afec585"
+          },
+          "syntaxNote": "Editorial adaptation of source frame; three comfortable unforced breaths while noticing surrounding space. No breath holding or promise of effect."
+        },
+        {
+          "id": "c18",
+          "text": "I require that you notice the room while taking three slow breaths.",
+          "comicMechanism": "speaker demand + subordinate content",
+          "words": 12,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 68,
+            "caption": "I require an explanation.",
+            "structure": "speaker demand + subordinate content",
+            "source": "monster-memes/engine.js",
+            "revision": "a3cf298db52611e9ab616bf9c2c246c25afec585"
+          },
+          "syntaxNote": "Editorial adaptation of source frame; three comfortable unforced breaths while noticing surrounding space. No breath holding or promise of effect."
+        },
+        {
+          "id": "c19",
+          "text": "You may notice the room instead of your troubles for three slow breaths.",
+          "comicMechanism": "modal permission + contrastive scope",
+          "words": 13,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 91,
+            "caption": "You may go.",
+            "structure": "modal permission + contrastive scope",
+            "source": "monster-memes/engine.js",
+            "revision": "a3cf298db52611e9ab616bf9c2c246c25afec585"
+          },
+          "syntaxNote": "Editorial adaptation of source frame; three comfortable unforced breaths while noticing surrounding space. No breath holding or promise of effect."
+        },
+        {
+          "id": "c20",
+          "text": "Take three slow breaths in recognition of the rest of the room.",
+          "comicMechanism": "bare imperative expanded with duration",
+          "words": 12,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 298,
+            "caption": "Remain calm.",
+            "structure": "bare imperative expanded with duration",
+            "source": "monster-memes/engine.js",
+            "revision": "a3cf298db52611e9ab616bf9c2c246c25afec585"
+          },
+          "syntaxNote": "Editorial adaptation of source frame; three comfortable unforced breaths while noticing surrounding space. No breath holding or promise of effect."
+        }
+      ]
+    }
+  ],
+  "evidenceNote": "Adaptation of source text: widen attention from a pressing concern to immediate surroundings during three slow comfortable breaths. Independent source verification pending; no efficacy claim. Do not force or hold breaths; skip if uncomfortable.",
+  "reviewStatus": "awaiting-owner",
+  "calibration": {
+    "source": "monster-memes/engine.js MEME_DICTIONARY",
+    "sourceRevision": "a3cf298db52611e9ab616bf9c2c246c25afec585",
+    "sourceCount": 1005,
+    "structures": 20,
+    "note": "Test concise requests, concrete furniture, implied authority, permissions, verdicts and questions. Editorial diversity, not formal parsing."
+  },
+  "bracket": {
+    "type": "single-elimination",
+    "seedIndices": [
+      6,
+      13,
+      0,
+      9,
+      19,
+      4,
+      1,
+      12,
+      16,
+      2,
+      18,
+      7,
+      5,
+      11,
+      3,
+      15,
+      8,
+      17,
+      10,
+      14
+    ],
+    "playInMatches": 4,
+    "byes": 12,
+    "algorithm": "pop first two, append winner, repeat",
+    "votesRequired": 19,
+    "pairReplacement": "After both rejected, preserve prior votes and queue; replace active two candidate IDs with unique new IDs in a new canonical revision. Record rejection and replacement event, replay prior decisions against their original candidate IDs; no eliminated candidate may re-enter. Pair replacement does not count as a vote."
+  }
+}

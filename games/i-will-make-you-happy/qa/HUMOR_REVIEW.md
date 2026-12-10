@@ -37,3 +37,5 @@ Champion approval: v01-s12-o005 r1 c04 — Who deserves fifteen seconds of grati
 Ninth audition: 20 source-traced candidates; more concise questions and understatement following eighth winner. Provenance checked, selection pending.
 
 Champion approval: v01-s13-o004 r1 c18 — What went slightly wrong on an outing and made it more interesting? Replayed 19 votes, finalist c02. Corpus origin: A fascinating development. Exact wording approved; evidence and feedback pending. Second consecutive interrogative winner; clear, understated wording preferred in these ballots, not a universal rule.
+
+Tenth audition: 20 source-traced candidates, concrete surroundings and restrained authority; selection pending.

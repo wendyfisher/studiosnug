@@ -1,0 +1,69 @@
+[
+  {
+    "id": "v01-s08-o001",
+    "volume": 1,
+    "sourceIndex": 8,
+    "orderIndex": 1,
+    "source": {
+      "title": "8. Scarcity and Cognitive Function around Payday: A Conceptual and Empirical Analysis - Sendhil Mullainathan",
+      "originalPath": "content/originals/volume-01.md",
+      "locator": "line 83; section 8, item 1",
+      "url": null,
+      "evidenceType": "unclassified",
+      "evidenceStatus": "unreviewed"
+    },
+    "originalText": "Notice whether your mind feels foggy or \"tunneled\" on one urgent shortage right now, and take three slow breaths to widen your attention back to the whole room.",
+    "mechanism": "Three comfortable slow breaths while broadening attention to the surrounding space, rather than fixating on a shortage or concern.",
+    "originalMode": "action",
+    "revisedMode": "action",
+    "gameplayMode": "quest",
+    "category": "notice",
+    "tags": [
+      "attention",
+      "breathing",
+      "grounding"
+    ],
+    "energy": [
+      "low",
+      "curious",
+      "restless"
+    ],
+    "durationSeconds": 20,
+    "accessibility": {
+      "requirements": [
+        "comfortable breathing and attention to surroundings"
+      ],
+      "alternatives": [
+        "notice surroundings with normal breathing or skip"
+      ],
+      "flags": [
+        "No deep forced breaths, breath holding, required posture or visual-only input. Stop if uncomfortable."
+      ]
+    },
+    "comicMechanism": null,
+    "revisedOrder": null,
+    "tone": null,
+    "questAction": null,
+    "replyHooks": {
+      "riffPool": []
+    },
+    "review": {
+      "status": "draft",
+      "flags": [
+        "Source evidence and feedback hooks pending; no clinical or cognitive efficacy claim."
+      ],
+      "revision": 1,
+      "approvalRef": null,
+      "qa": {
+        "syntax": "pending",
+        "feasibility": "pending",
+        "integrity": "pending",
+        "comedy": "pending"
+      }
+    },
+    "hygiene": {
+      "status": "clear",
+      "ruleVersion": 1
+    }
+  }
+]
