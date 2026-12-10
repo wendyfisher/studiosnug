@@ -29,3 +29,5 @@
 - Owner changed telescope direction to C, Celestial Kaleidoscope, replacing B. Proposed interactive geometric kaleidoscope mode alongside approved constellation archive; exact interaction and visual design pending approval.
 
 - Owner approved two-mode Celestial Kaleidoscope and all five proposed additions: tumbling glass, gentle mechanical sounds, occasional new fragments after Orders, shareable pattern images and optional ambient music. Generate photographic physical-design options for individual approval; implementation pending.
+
+- Owner chose telescope-shaped Celestial Kaleidoscope option 3 from latest separate photos (generation 95d7d73c-a0bb-4ee4-be86-5fa11351c618); requires one option per reference image. Final asset and placement pending.

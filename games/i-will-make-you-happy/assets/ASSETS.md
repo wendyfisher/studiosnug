@@ -6,3 +6,5 @@ Approved concept/palette reference only: first generated photograph file_0000000
 Ten feature concepts approved for development; individual final asset approvals pending. See design/ART_DIRECTION.md for inventory.
 
 Ceiling concept B (center panel of triptych file_000000007a94821283f80a57a3b3b21e) approved as design reference only. Final isolated asset/binary transfer pending.
+
+Approved telescope concept reference: file_000000008ea481f4b492d025003e99a4 (generation 95d7d73c-a0bb-4ee4-be86-5fa11351c618); third of latest separate telescope-shaped photographs. Binary not transferred; final runtime asset pending.
