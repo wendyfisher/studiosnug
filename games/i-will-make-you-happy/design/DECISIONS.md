@@ -39,3 +39,5 @@
 - Owner approved all twelve Great Firefly Jar mechanics. Physical reference selection, placement and implementation next; no final asset or technical QA approval inferred.
 
 - Owner selected Great Firefly Jar physical concept 4 (generation 0eed728f-1ff5-40b9-8e4b-17bd4507f4bf). Next: scale, placement and layer design. No final runtime asset approved or transferred.
+
+- Owner requires gameplay workspace twice the height of the preceding schematic; recompose desk and prioritize interaction space. Preserve responsive requirements and selected concepts. Jar placement proposal remains pending.

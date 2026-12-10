@@ -59,3 +59,5 @@ Firefly jar direction: one large interactive habitat approved in principle; deta
 Great Firefly Jar: all twelve interaction mechanics approved; next checkpoint is physical concept photographs (one jar per image). No final runtime asset or code implemented. Content processing hold unchanged.
 
 Great Firefly Jar concept 4 selected. Next: scale and placement approval, then Cabinet of Small Wonders. All twelve jar mechanics retained. No production art or runtime implementation yet; content hold unchanged.
+
+Gameplay workspace revised to twice prior schematic height. Next: approve revised composition and jar placement, then Cabinet of Small Wonders. No runtime changes or new final assets.
