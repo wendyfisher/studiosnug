@@ -8,6 +8,25 @@ const reduce=matchMedia('(prefers-reduced-motion: reduce)'),forced=matchMedia('(
 const crop=(x,y,w,h)=>{const c=document.createElement('canvas');c.width=w;c.height=h;const g=c.getContext('2d',{willReadFrequently:true});g.drawImage(atlas,x,y,w,h,0,0,w,h);const d=g.getImageData(0,0,w,h);for(let i=3;i<d.data.length;i+=4)if(d.data[i]>=248)d.data[i]=255;g.putImageData(d,0,0);return c;};
 const url=c=>'url("'+c.toDataURL('image/png')+'")';
 const set=(k,v)=>root.style.setProperty(k,v);
+// One-time photographic color grade: preserve embroidery detail and every alpha value.
+// Worn oatmeal felt, brick red, mustard, and olive-teal echo the approved tablet.
+function agePatch(c){
+ const g=c.getContext('2d',{willReadFrequently:true}),im=g.getImageData(0,0,c.width,c.height),d=im.data;
+ const marks=[[.15,.49,.07,.13,.15],[.78,.36,.09,.15,.11],[.22,.86,.16,.07,.20],[.73,.92,.13,.055,.21],[.53,.08,.16,.065,.10],[.91,.66,.045,.13,.15]];
+ for(let y=0;y<c.height;y++)for(let x=0;x<c.width;x++){
+  const i=(y*c.width+x)*4;if(!d[i+3])continue;
+  const r=d[i],b=d[i+2],v=d[i+1],l=.299*r+.587*v+.114*b;
+  const u=x/c.width,w=y/c.height;
+  let grime=0;for(const [mx,my,sx,sy,a] of marks){const dx=(u-mx)/sx,dy=(w-my)/sy;grime+=a*Math.exp(-.5*(dx*dx+dy*dy));}
+  // Stain intensity varies with existing thread grain; no new opaque pixels.
+  grime*=.78+.22*(.5+.5*Math.sin(x*.17+y*.31)*Math.cos(y*.23-x*.12));
+  const sat=.64,shade=1-Math.min(.28,grime);
+  d[i]=(l+(r-l)*sat)*.97*shade+5;
+  d[i+1]=(l+(v-l)*sat)*.93*shade+2;
+  d[i+2]=(l+(b-l)*sat)*.84*shade;
+ }
+ g.putImageData(im,0,0);
+}
 function pony(c){
  const W=cv.width,H=cv.height,ctx=cv.getContext('2d'),b=document.createElement('canvas');b.width=W;b.height=H;
  const bx=b.getContext('2d',{willReadFrequently:true});bx.drawImage(c,0,0,W,H);
@@ -30,6 +49,7 @@ atlas.onload=()=>{try{
  const a=crop(125,7,530,500),b=crop(790,25,700,476),c=crop(115,512,510,512),d=crop(805,589,685,410);
  // The live slider replaces the fixed photographed thumb. Sample the adjacent dark slot; retain the case and printed scale.
  const bg=b.getContext('2d');bg.drawImage(atlas,1326,374,54,36,420,349,106,36);
+ agePatch(a);
  const patchSrc=a.toDataURL('image/png'),cassetteSrc=b.toDataURL('image/png'),rewindSrc=url(d);
  const reelA=url(crop(1044,183,79,74)),reelB=url(crop(1226,183,79,74)),thumb=url(crop(1209,370,107,43)),sw=url(crop(892,346,64,76));
  set('--new-reel-a',reelA);set('--new-reel-b',reelB);set('--new-thumb',thumb);set('--new-switch',sw);set('--new-rewind-photo',rewindSrc);
