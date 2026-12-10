@@ -1,0 +1,304 @@
+{
+  "version": 1,
+  "batchId": "v01-first-audition-r1",
+  "orders": [
+    {
+      "id": "v01-s01-o001",
+      "revision": 1,
+      "originalText": "Tell me about a recent purchase whose payment felt genuinely fair and even satisfying to make.",
+      "candidates": [
+        {
+          "id": "c01",
+          "text": "Nominate a recent purchase for exceptional fairness in the extraction of money.",
+          "comicMechanism": "disproportionate jurisdiction",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "hygiene": "clear",
+          "words": 12
+        },
+        {
+          "id": "c02",
+          "text": "Report a recent fair-priced purchase without filing a complaint against civilization.",
+          "comicMechanism": "implied complaint",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "hygiene": "clear",
+          "words": 11
+        },
+        {
+          "id": "c03",
+          "text": "Name a recent purchase deserving the unusual verdict of money well spent.",
+          "comicMechanism": "legal verdict",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "hygiene": "clear",
+          "words": 12
+        },
+        {
+          "id": "c04",
+          "text": "Submit one recent satisfactory payment as evidence of commercial decency.",
+          "comicMechanism": "evidence intake",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "hygiene": "clear",
+          "words": 10
+        },
+        {
+          "id": "c05",
+          "text": "Identify a recent purchase worth the solemn ritual of handing over your money.",
+          "comicMechanism": "ritual mismatch",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "hygiene": "clear",
+          "words": 13
+        },
+        {
+          "id": "c06",
+          "text": "Award one recent fair payment a brief mention in the history of civilized commerce.",
+          "comicMechanism": "historical recognition",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "hygiene": "clear",
+          "words": 14
+        },
+        {
+          "id": "c07",
+          "text": "Name a recent purchase with a price worthy of a civil handshake.",
+          "comicMechanism": "social procedure",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "hygiene": "clear",
+          "words": 12
+        },
+        {
+          "id": "c08",
+          "text": "Report a recent satisfying payment in defense of the entire concept of commerce.",
+          "comicMechanism": "legal defense",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "hygiene": "clear",
+          "words": 13
+        },
+        {
+          "id": "c09",
+          "text": "Identify a recent fair payment for the official register of uneventful transactions.",
+          "comicMechanism": "official register",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "hygiene": "clear",
+          "words": 12
+        },
+        {
+          "id": "c10",
+          "text": "For once in the history of commerce, name a recent purchase at a satisfying price.",
+          "comicMechanism": "fronted historical scale",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "hygiene": "clear",
+          "words": 15
+        },
+        {
+          "id": "c11",
+          "text": "Name a recent fair payment for inclusion in the permanent record of reasonable events.",
+          "comicMechanism": "archival elevation",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "hygiene": "clear",
+          "words": 14
+        },
+        {
+          "id": "c12",
+          "text": "Report a recent purchase at a price requiring no diplomatic intervention.",
+          "comicMechanism": "diplomatic mismatch",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "hygiene": "clear",
+          "words": 11
+        },
+        {
+          "id": "c13",
+          "text": "Name one recent purchase deserving a second of silence for its fair price.",
+          "comicMechanism": "ceremonial recognition",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "hygiene": "clear",
+          "words": 13
+        },
+        {
+          "id": "c14",
+          "text": "Submit a recent satisfying payment as evidence of money leaving on amicable terms.",
+          "comicMechanism": "personification",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "hygiene": "clear",
+          "words": 13
+        },
+        {
+          "id": "c15",
+          "text": "Name a recent fair-priced purchase capable of surviving a second look at the receipt.",
+          "comicMechanism": "retrospective inspection",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "hygiene": "clear",
+          "words": 14
+        },
+        {
+          "id": "c16",
+          "text": "Identify a recent purchase with a price beneath the threshold of righteous indignation.",
+          "comicMechanism": "unexpected threshold",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "hygiene": "clear",
+          "words": 13
+        },
+        {
+          "id": "c17",
+          "text": "Report one recent fair-priced purchase of absolutely no interest to the appeals committee.",
+          "comicMechanism": "institutional disinterest",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "hygiene": "clear",
+          "words": 13
+        },
+        {
+          "id": "c18",
+          "text": "Name a recent purchase with a price acceptable to both parties, including your wallet.",
+          "comicMechanism": "personified counterparty",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "hygiene": "clear",
+          "words": 14
+        },
+        {
+          "id": "c19",
+          "text": "Identify a recent fair payment requiring no emergency summit of your household.",
+          "comicMechanism": "crisis procedure",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "hygiene": "clear",
+          "words": 12
+        },
+        {
+          "id": "c20",
+          "text": "For the avoidance of litigation, name one recent purchase at a satisfying price.",
+          "comicMechanism": "fronted disclaimer",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "hygiene": "clear",
+          "words": 13
+        }
+      ]
+    }
+  ],
+  "evidenceNote": "Source Order only; original study not independently inspected. Candidate integrity judged against source action, not clinical efficacy.",
+  "reviewStatus": "awaiting-owner",
+  "bracket": {
+    "type": "single-elimination",
+    "seedIndices": [
+      7,
+      14,
+      2,
+      19,
+      10,
+      5,
+      12,
+      0,
+      17,
+      4,
+      9,
+      1,
+      15,
+      6,
+      11,
+      18,
+      8,
+      16,
+      3,
+      13
+    ],
+    "playInMatches": 4,
+    "byes": 12,
+    "algorithm": "pop first two, append winner, repeat",
+    "votesRequired": 19
+  }
+}

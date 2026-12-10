@@ -1,0 +1,114 @@
+[
+  {
+    "id": "v01-s15-o001",
+    "originalText": "Repeat John Ruskin's question to yourself about one possession you stress over: \"Do I have this thing, or does this thing have me?\"",
+    "originalPath": "content/originals/volume-01.md",
+    "locator": "line 138; section 15, item 1",
+    "category": "person",
+    "matchedSpan": "John Ruskin",
+    "reason": "Named person",
+    "ruleVersion": 1,
+    "matches": [
+      {
+        "category": "person",
+        "span": "John Ruskin"
+      }
+    ]
+  },
+  {
+    "id": "v01-s15-o002",
+    "originalText": "Whisper Lao Tzu's line—\"Those who know they have enough are rich\"—and name one area of your life right now where you already have genuinely enough.",
+    "originalPath": "content/originals/volume-01.md",
+    "locator": "line 139; section 15, item 2",
+    "category": "person",
+    "matchedSpan": "Lao Tzu",
+    "reason": "Named person",
+    "ruleVersion": 1,
+    "matches": [
+      {
+        "category": "person",
+        "span": "Lao Tzu"
+      }
+    ]
+  },
+  {
+    "id": "v01-s16-o006",
+    "originalText": "Reflect on Herman Daly's three questions—how to allocate efficiently, distribute fairly, and keep scale sustainable—and tell me which of the three needs the most attention in your own life right now.",
+    "originalPath": "content/originals/volume-01.md",
+    "locator": "line 153; section 16, item 6",
+    "category": "person",
+    "matchedSpan": "Herman Daly",
+    "reason": "Named person",
+    "ruleVersion": 1,
+    "matches": [
+      {
+        "category": "person",
+        "span": "Herman Daly"
+      }
+    ]
+  },
+  {
+    "id": "v01-s18-o002",
+    "originalText": "Contrast biophysical growth (buying more stuff) with Herman Daly's \"moral growth\" (growing in wisdom, knowledge, and character), and tell me one way you want to grow morally or creatively this week.",
+    "originalPath": "content/originals/volume-01.md",
+    "locator": "line 165; section 18, item 2",
+    "category": "person",
+    "matchedSpan": "Herman Daly",
+    "reason": "Named person",
+    "ruleVersion": 1,
+    "matches": [
+      {
+        "category": "person",
+        "span": "Herman Daly"
+      }
+    ]
+  },
+  {
+    "id": "v01-s20-o001",
+    "originalText": "Imagine John Maynard Keynes's 1930 vision of a 15-hour workweek, and tell me what \"non-economic\" art, nature, or hobby you would pour your extra hours into.",
+    "originalPath": "content/originals/volume-01.md",
+    "locator": "line 179; section 20, item 1",
+    "category": "person",
+    "matchedSpan": "John Maynard Keynes",
+    "reason": "Named person",
+    "ruleVersion": 1,
+    "matches": [
+      {
+        "category": "person",
+        "span": "John Maynard Keynes"
+      }
+    ]
+  },
+  {
+    "id": "v01-s20-o002",
+    "originalText": "Notice Keynes's sharp phrase—\"the love of money as a possession\"—and check in with yourself to see whether you are treating money as a tool for living or as a score to hoard.",
+    "originalPath": "content/originals/volume-01.md",
+    "locator": "line 180; section 20, item 2",
+    "category": "person",
+    "matchedSpan": "Keynes",
+    "reason": "Named person",
+    "ruleVersion": 1,
+    "matches": [
+      {
+        "category": "person",
+        "span": "Keynes"
+      }
+    ]
+  },
+  {
+    "id": "v01-s23-o001",
+    "originalText": "Picture Kate Raworth's \"Doughnut\"—a safe and just space between having your basic human needs met and not overshooting ecological limits—and tell me whether you feel closer to shortage or excess today.",
+    "originalPath": "content/originals/volume-01.md",
+    "locator": "line 200; section 23, item 1",
+    "category": "person",
+    "matchedSpan": "Kate Raworth",
+    "reason": "Named person",
+    "ruleVersion": 1,
+    "matches": [
+      {
+        "category": "person",
+        "span": "Kate Raworth"
+      }
+    ]
+  }
+]

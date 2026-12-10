@@ -10,3 +10,5 @@ Mandatory named-entity hygiene filter before candidate generation, see design/CO
 All ten volumes now archived. Collection complete; HOLD until explicit owner GO for Step 2 Volume 01 only. Implement and test hygiene filter before ingestion; no humor generation or game implementation yet.
 
 Use in-chat tournament as primary editorial interface per workflow v1.4; validate submitted results against canonical candidate revisions before committing. Standalone backup retained.
+
+Owner GO received for Volume 01 first actual tournament. First-pass scan complete, first eligible Order candidates committed; remaining normalization/generation and later volumes await scoped continuation. No public export or game release authorized.

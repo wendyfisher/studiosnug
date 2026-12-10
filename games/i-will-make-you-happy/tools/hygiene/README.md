@@ -1,0 +1,2 @@
+# Content hygiene
+Run `node tools/hygiene/hygiene.test.mjs` from project root. Rule-based recognition combines case-insensitive lexicon aliases, named entity heuristics, and context rules. Extend per volume; manual audit required. Unresolved candidates cannot be exported. finalGate is a helper, not yet wired to nonexistent runtime export. First 15 fixtures executed in Code Mode JS, not a Node subprocess. Source heading excluded from scan.

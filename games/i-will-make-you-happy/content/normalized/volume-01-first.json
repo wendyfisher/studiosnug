@@ -1,0 +1,70 @@
+[
+  {
+    "id": "v01-s01-o001",
+    "volume": 1,
+    "sourceIndex": 1,
+    "orderIndex": 1,
+    "source": {
+      "title": "1. (PDF) The Pain of Paying - ResearchGate",
+      "originalPath": "content/originals/volume-01.md",
+      "locator": "line 7; section 1, item 1",
+      "url": null,
+      "evidenceType": "unclassified",
+      "evidenceStatus": "unreviewed"
+    },
+    "originalText": "Tell me about a recent purchase whose payment felt genuinely fair and even satisfying to make.",
+    "mechanism": "Recall a recent purchase with a subjectively fair and satisfying payment; attend to positive appraisal of the exchange. Source heading suggests pain of paying; primary study not independently inspected.",
+    "originalMode": "talk",
+    "revisedMode": "talk",
+    "gameplayMode": "talk",
+    "category": "savor",
+    "tags": [
+      "payment appraisal",
+      "fairness",
+      "positive recall"
+    ],
+    "energy": [
+      "low",
+      "curious",
+      "restless"
+    ],
+    "durationSeconds": 30,
+    "accessibility": {
+      "requirements": [
+        "recall a recent purchase",
+        "one short answer"
+      ],
+      "alternatives": [
+        "skip or choose another Order if no suitable memory"
+      ],
+      "flags": [
+        "money-sensitive topic; no price or financial disclosure required"
+      ]
+    },
+    "comicMechanism": null,
+    "revisedOrder": null,
+    "tone": null,
+    "questAction": null,
+    "replyHooks": {
+      "riffPool": []
+    },
+    "review": {
+      "status": "draft",
+      "flags": [
+        "Source study not independently retrieved; no efficacy claim. Feedback hooks pending separate approval."
+      ],
+      "revision": 1,
+      "approvalRef": null,
+      "qa": {
+        "syntax": "pending",
+        "feasibility": "pending",
+        "integrity": "pending",
+        "comedy": "pending"
+      }
+    },
+    "hygiene": {
+      "status": "clear",
+      "ruleVersion": 1
+    }
+  }
+]

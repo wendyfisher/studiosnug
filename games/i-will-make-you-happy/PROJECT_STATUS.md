@@ -1,11 +1,11 @@
 # I Will Make You Happy — PROJECT_STATUS
 
-Updated 2026-12-10. Owner approved production workflow v1.4. Step 1 headquarters scaffold; no normalization, humor generation, game implementation or public release authorized yet.
+Updated 2026-12-10. Owner approved production workflow v1.4. Step 1 headquarters scaffold; Volume 01 first audition authorized; no public release authorized.
 
 ## Current inventory
 | Volume | Received | Numbered Orders | Normalized | Humor tuned | QA passed | Approved | Live |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 01 | Yes | 131 | 0 | 0 | 0 | 0 | 0 |
+| 01 | Yes | 131 | 1 | 1 | 1 | 0 | 0 |
 | 02 | Yes | 126 | 0 | 0 | 0 | 0 | 0 |
 | 03 | Yes | 107 | 0 | 0 | 0 | 0 | 0 |
 | 04 | Yes | 98 | 0 | 0 | 0 | 0 | 0 |
@@ -67,3 +67,6 @@ Moon pedestal and lunar phase lighting approved; straight telescope correction r
 Moon placement corrected to suspended upper right. Previous pedestal composition rejected; new reference pending review. No production implementation or final artwork transfer.
 
 Current moon placement: left pedestal version selected after comparison; supersedes suspended right version. Final layered assets, runtime implementation and QA pending. Next feature: Cabinet of Small Wonders, or further composition refinement at owner's direction.
+
+## Active comedy checkpoint — first GO received
+Volume 01 scanned: 131; 7 culled, 0 quarantined, 124 hygiene-clear. First eligible Order normalized and 20 candidate variants committed for owner tournament. No other Order normalized or candidate-generated yet. Other volumes held. Candidate QA covers source-action integrity, not independent source-paper verification. Rule-based entity recognizer and 15 fixtures executed in JS; not a trained general NER model. Manual source-text review plus fail-closed gate required; no release export implemented. Candidate winner not yet approved; no live game changes.

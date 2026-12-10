@@ -47,3 +47,5 @@
 - Owner corrected moon placement: suspended upper right (C), no pedestal. Supersedes previous left pedestal interpretation. Other lunar mechanics unchanged.
 
 - Owner compared suspended and pedestal moon references and selected the earlier pedestal version. Supersedes upper-right suspension; lunar phase mechanics unchanged. Preserve straight telescope and gameplay workspace.
+
+- Owner authorized first actual tournament. Scan all 131 Volume 01 source Orders, archive excluded IDs, normalize and audition one clear Order as calibration before default larger batches. Preserve all sources. Later volumes remain held.
