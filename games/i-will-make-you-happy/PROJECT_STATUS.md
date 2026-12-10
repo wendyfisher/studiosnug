@@ -65,3 +65,5 @@ Gameplay workspace revised to twice prior schematic height. Next: approve revise
 Moon pedestal and lunar phase lighting approved; straight telescope correction requested. Revised composition concept to be reviewed. No final asset transfer or production implementation; content hold unchanged.
 
 Moon placement corrected to suspended upper right. Previous pedestal composition rejected; new reference pending review. No production implementation or final artwork transfer.
+
+Current moon placement: left pedestal version selected after comparison; supersedes suspended right version. Final layered assets, runtime implementation and QA pending. Next feature: Cabinet of Small Wonders, or further composition refinement at owner's direction.

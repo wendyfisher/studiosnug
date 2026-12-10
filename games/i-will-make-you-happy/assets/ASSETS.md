@@ -12,3 +12,5 @@ Approved telescope concept reference: file_000000008ea481f4b492d025003e99a4 (gen
 Approved Great Firefly Jar concept reference: file_00000000810882128da615578997a3df, generation 0eed728f-1ff5-40b9-8e4b-17bd4507f4bf, fourth of five separate photos. Binary transfer and final layered runtime art pending.
 
 Owner approved simplified composition reference file_00000000473081fb9d07ee6dd0e1617f (generation 4e488fd4-0f46-493d-b4d3-29f9f19e31f7) as design direction subject to moon placement and telescope geometry corrections. Exact binary not transferred; final artwork pending.
+
+Current moon placement reference: file_00000000d5e882128ab9ebe7f14ea0e1 (generation 79ef15e2-e903-42c5-96ec-c7421d2d6158), pedestal version preferred over suspended moon. Binary transfer and final asset approval pending.

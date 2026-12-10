@@ -45,3 +45,5 @@
 - Owner approved simplified composition and lunar pedestal/phase lighting mechanic; straighten warped telescope into proper straight optical tube. Preserve clear desk and selected objects; generate updated reference for review. Implementation pending.
 
 - Owner corrected moon placement: suspended upper right (C), no pedestal. Supersedes previous left pedestal interpretation. Other lunar mechanics unchanged.
+
+- Owner compared suspended and pedestal moon references and selected the earlier pedestal version. Supersedes upper-right suspension; lunar phase mechanics unchanged. Preserve straight telescope and gameplay workspace.
