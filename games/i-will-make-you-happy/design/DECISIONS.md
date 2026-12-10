@@ -23,3 +23,5 @@
 - Owner approved all ten observatory features listed in ART_DIRECTION.md; develop individually starting with ceiling. Approval covers feature inclusion, not final asset or placement.
 
 - Owner selected Celestial Canopy (option B) ceiling concept; scalable star behavior pending approval.
+
+- Owner approved Ever-Turning Sky, firefly star illumination, rotating canopy and telescope constellation archive. Telescope concept development next; implementation pending.

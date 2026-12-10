@@ -43,3 +43,5 @@ Primary editorial interface: interactive head-to-head tournament directly in cha
 All ten environment features approved; next creative checkpoint: constellation ceiling concept. No final feature assets or runtime implementation yet.
 
 Ceiling concept B approved. Next checkpoint: scalable star illumination and sky archive behavior; no runtime implementation yet.
+
+Ever-Turning Sky mechanic approved; telescope archive and star illumination/rotation approved conceptually. Next: telescope appearance and interaction design. No runtime implementation yet; content processing hold remains.
