@@ -1,0 +1,20 @@
+{
+  "orderId": "v01-s15-o007",
+  "batchId": "v01-second-audition-r1",
+  "ownerApproved": false,
+  "type": "replace-pair",
+  "afterVotes": [
+    "c02"
+  ],
+  "priorRevision": 1,
+  "rejectedIds": [
+    "c18",
+    "c07"
+  ],
+  "replacementIds": [
+    "c21",
+    "c22"
+  ],
+  "feedback": "Make them clearer and funnier.",
+  "nextRevision": 2
+}
