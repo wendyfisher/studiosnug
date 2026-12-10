@@ -1,0 +1,492 @@
+{
+  "version": 3,
+  "batchId": "v01-ninth-audition-r1",
+  "orders": [
+    {
+      "id": "v01-s13-o004",
+      "revision": 1,
+      "originalText": "Tell me about a time an experience went slightly wrong—and notice how bad experiences, like good ones, linger in memory longer than a disappointing gadget you can just return.",
+      "candidates": [
+        {
+          "id": "c01",
+          "text": "A memorable minor mishap from your life requires further discussion.",
+          "comicMechanism": "declarative subject + requires discussion",
+          "words": 10,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 3,
+            "caption": "The incident requires further discussion.",
+            "structure": "declarative subject + requires discussion",
+            "source": "monster-memes/engine.js",
+            "revision": "074d9200a5f585bf3d4732fb3eae8e17ccabde98"
+          },
+          "syntaxNote": "Editorial adaptation; harmless minor mishap only; skip or choose another memory if unwanted."
+        },
+        {
+          "id": "c02",
+          "text": "What unexpected development made an outing particularly memorable?",
+          "comicMechanism": "existential opening transformed to retrospective question",
+          "words": 8,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 45,
+            "caption": "There has been a development.",
+            "structure": "existential opening transformed to retrospective question",
+            "source": "monster-memes/engine.js",
+            "revision": "074d9200a5f585bf3d4732fb3eae8e17ccabde98"
+          },
+          "syntaxNote": "Editorial adaptation; harmless minor mishap only; skip or choose another memory if unwanted."
+        },
+        {
+          "id": "c03",
+          "text": "Tell me about a perfectly good outing that became a memorable minor disaster.",
+          "comicMechanism": "contrast between original plan and outcome",
+          "words": 13,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 137,
+            "caption": "I had a perfectly good plan.",
+            "structure": "contrast between original plan and outcome",
+            "source": "monster-memes/engine.js",
+            "revision": "074d9200a5f585bf3d4732fb3eae8e17ccabde98"
+          },
+          "syntaxNote": "Editorial adaptation; harmless minor mishap only; skip or choose another memory if unwanted."
+        },
+        {
+          "id": "c04",
+          "text": "Which minor mishap from an outing do you still enjoy retelling?",
+          "comicMechanism": "contrastive regret and value as question",
+          "words": 11,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 809,
+            "caption": "I regret the inconvenience, not the incident.",
+            "structure": "contrastive regret and value as question",
+            "source": "monster-memes/engine.js",
+            "revision": "074d9200a5f585bf3d4732fb3eae8e17ccabde98"
+          },
+          "syntaxNote": "Editorial adaptation; harmless minor mishap only; skip or choose another memory if unwanted."
+        },
+        {
+          "id": "c05",
+          "text": "Report a minor incident from an adventure that you still remember.",
+          "comicMechanism": "report imperative and time-relative clause",
+          "words": 11,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 301,
+            "caption": "Incident report.",
+            "structure": "report imperative and time-relative clause",
+            "source": "monster-memes/engine.js",
+            "revision": "074d9200a5f585bf3d4732fb3eae8e17ccabde98"
+          },
+          "syntaxNote": "Editorial adaptation; harmless minor mishap only; skip or choose another memory if unwanted."
+        },
+        {
+          "id": "c06",
+          "text": "Which memorable outing delivered considerably less grandeur than anticipated?",
+          "comicMechanism": "expectation reversal question",
+          "words": 9,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 983,
+            "caption": "I anticipated more grandeur.",
+            "structure": "expectation reversal question",
+            "source": "monster-memes/engine.js",
+            "revision": "074d9200a5f585bf3d4732fb3eae8e17ccabde98"
+          },
+          "syntaxNote": "Editorial adaptation; harmless minor mishap only; skip or choose another memory if unwanted."
+        },
+        {
+          "id": "c07",
+          "text": "I request a brief account of a minor mishap worth keeping on the record.",
+          "comicMechanism": "request with record-keeping complement",
+          "words": 14,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 760,
+            "caption": "I request that the incident be stricken from the record.",
+            "structure": "request with record-keeping complement",
+            "source": "monster-memes/engine.js",
+            "revision": "074d9200a5f585bf3d4732fb3eae8e17ccabde98"
+          },
+          "syntaxNote": "Editorial adaptation; harmless minor mishap only; skip or choose another memory if unwanted."
+        },
+        {
+          "id": "c08",
+          "text": "When did something go slightly wrong and become a story worth telling?",
+          "comicMechanism": "fronted time clause with main request",
+          "words": 12,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 729,
+            "caption": "That came out wrong.",
+            "structure": "fronted time clause with main request",
+            "source": "monster-memes/engine.js",
+            "revision": "074d9200a5f585bf3d4732fb3eae8e17ccabde98"
+          },
+          "syntaxNote": "Editorial adaptation; harmless minor mishap only; skip or choose another memory if unwanted."
+        },
+        {
+          "id": "c09",
+          "text": "What unanticipated outcome made an ordinary outing memorable?",
+          "comicMechanism": "interrogative what plus unexpected outcome",
+          "words": 8,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 915,
+            "caption": "Nobody anticipated this outcome.",
+            "structure": "interrogative what plus unexpected outcome",
+            "source": "monster-memes/engine.js",
+            "revision": "074d9200a5f585bf3d4732fb3eae8e17ccabde98"
+          },
+          "syntaxNote": "Editorial adaptation; harmless minor mishap only; skip or choose another memory if unwanted."
+        },
+        {
+          "id": "c10",
+          "text": "You may explain one memorable occasion when things went slightly wrong.",
+          "comicMechanism": "second-person permission plus narrative infinitive",
+          "words": 11,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 147,
+            "caption": "You may explain yourself.",
+            "structure": "second-person permission plus narrative infinitive",
+            "source": "monster-memes/engine.js",
+            "revision": "074d9200a5f585bf3d4732fb3eae8e17ccabde98"
+          },
+          "syntaxNote": "Editorial adaptation; harmless minor mishap only; skip or choose another memory if unwanted."
+        },
+        {
+          "id": "c11",
+          "text": "What minor mishap on an outing has taken up permanent residence in your memory?",
+          "comicMechanism": "damage scale qualification in question",
+          "words": 14,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 92,
+            "caption": "The damage is considerable.",
+            "structure": "damage scale qualification in question",
+            "source": "monster-memes/engine.js",
+            "revision": "074d9200a5f585bf3d4732fb3eae8e17ccabde98"
+          },
+          "syntaxNote": "Editorial adaptation; harmless minor mishap only; skip or choose another memory if unwanted."
+        },
+        {
+          "id": "c12",
+          "text": "Account for one memorable outing of questionable success.",
+          "comicMechanism": "account for + remembered event",
+          "words": 8,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 575,
+            "caption": "I cannot account for the last three hours.",
+            "structure": "account for + remembered event",
+            "source": "monster-memes/engine.js",
+            "revision": "074d9200a5f585bf3d4732fb3eae8e17ccabde98"
+          },
+          "syntaxNote": "Editorial adaptation; harmless minor mishap only; skip or choose another memory if unwanted."
+        },
+        {
+          "id": "c13",
+          "text": "Recall a minor unfortunate development that you still enjoy talking about.",
+          "comicMechanism": "noun phrase transformed to object of recall",
+          "words": 11,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 994,
+            "caption": "Another unfortunate development.",
+            "structure": "noun phrase transformed to object of recall",
+            "source": "monster-memes/engine.js",
+            "revision": "074d9200a5f585bf3d4732fb3eae8e17ccabde98"
+          },
+          "syntaxNote": "Editorial adaptation; harmless minor mishap only; skip or choose another memory if unwanted."
+        },
+        {
+          "id": "c14",
+          "text": "Tell me about a memorable adventure that took a slightly wrong turn.",
+          "comicMechanism": "concrete wrong-place frame expanded to broader event",
+          "words": 12,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 751,
+            "caption": "I have entered the wrong room.",
+            "structure": "concrete wrong-place frame expanded to broader event",
+            "source": "monster-memes/engine.js",
+            "revision": "074d9200a5f585bf3d4732fb3eae8e17ccabde98"
+          },
+          "syntaxNote": "Editorial adaptation; harmless minor mishap only; skip or choose another memory if unwanted."
+        },
+        {
+          "id": "c15",
+          "text": "Which small mishap would you hate to forget?",
+          "comicMechanism": "negative assertion inverted to positive reminder",
+          "words": 8,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 965,
+            "caption": "This conversation never happened.",
+            "structure": "negative assertion inverted to positive reminder",
+            "source": "monster-memes/engine.js",
+            "revision": "074d9200a5f585bf3d4732fb3eae8e17ccabde98"
+          },
+          "syntaxNote": "Editorial adaptation; harmless minor mishap only; skip or choose another memory if unwanted."
+        },
+        {
+          "id": "c16",
+          "text": "Describe a memorable little mishap of insufficient dignity.",
+          "comicMechanism": "dignity qualifier on an experiential account",
+          "words": 8,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 668,
+            "caption": "I have behaved with insufficient dignity.",
+            "structure": "dignity qualifier on an experiential account",
+            "source": "monster-memes/engine.js",
+            "revision": "074d9200a5f585bf3d4732fb3eae8e17ccabde98"
+          },
+          "syntaxNote": "Editorial adaptation; harmless minor mishap only; skip or choose another memory if unwanted."
+        },
+        {
+          "id": "c17",
+          "text": "Name one memorable minor mishap you wouldn't trade for a flawless outing.",
+          "comicMechanism": "mistake denial inverted into comparison",
+          "words": 12,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 11,
+            "caption": "This is no mistake.",
+            "structure": "mistake denial inverted into comparison",
+            "source": "monster-memes/engine.js",
+            "revision": "074d9200a5f585bf3d4732fb3eae8e17ccabde98"
+          },
+          "syntaxNote": "Editorial adaptation; harmless minor mishap only; skip or choose another memory if unwanted."
+        },
+        {
+          "id": "c18",
+          "text": "What went slightly wrong on an outing and made it more interesting?",
+          "comicMechanism": "evaluative predicate plus conditional interrogative",
+          "words": 12,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 924,
+            "caption": "A fascinating development.",
+            "structure": "evaluative predicate plus conditional interrogative",
+            "source": "monster-memes/engine.js",
+            "revision": "074d9200a5f585bf3d4732fb3eae8e17ccabde98"
+          },
+          "syntaxNote": "Editorial adaptation; harmless minor mishap only; skip or choose another memory if unwanted."
+        },
+        {
+          "id": "c19",
+          "text": "Which modest misadventure do you suspect you will remember forever?",
+          "comicMechanism": "memory persistence plus interrogative target",
+          "words": 10,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 85,
+            "caption": "I shall remember this.",
+            "structure": "memory persistence plus interrogative target",
+            "source": "monster-memes/engine.js",
+            "revision": "074d9200a5f585bf3d4732fb3eae8e17ccabde98"
+          },
+          "syntaxNote": "Editorial adaptation; harmless minor mishap only; skip or choose another memory if unwanted."
+        },
+        {
+          "id": "c20",
+          "text": "Describe a memorable outing that required a minor contingency plan.",
+          "comicMechanism": "contingency framing with indirect object",
+          "words": 10,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 944,
+            "caption": "Activate the contingency plan.",
+            "structure": "contingency framing with indirect object",
+            "source": "monster-memes/engine.js",
+            "revision": "074d9200a5f585bf3d4732fb3eae8e17ccabde98"
+          },
+          "syntaxNote": "Editorial adaptation; harmless minor mishap only; skip or choose another memory if unwanted."
+        }
+      ]
+    }
+  ],
+  "evidenceNote": "Source-text adaptation: recall and briefly recount a minor memorable mishap during an experience; no need to positively reframe a harmful event. Independent source verification pending; comparison to purchases retained in source rationale rather than player text.",
+  "reviewStatus": "awaiting-owner",
+  "calibration": {
+    "source": "monster-memes/engine.js MEME_DICTIONARY",
+    "sourceRevision": "074d9200a5f585bf3d4732fb3eae8e17ccabde98",
+    "sourceCount": 1005,
+    "structures": 20,
+    "note": "Test concise questions and deadpan understatement; construction diversity editorial, not formal parsing."
+  },
+  "bracket": {
+    "type": "single-elimination",
+    "seedIndices": [
+      5,
+      10,
+      0,
+      15,
+      9,
+      2,
+      18,
+      6,
+      3,
+      13,
+      11,
+      17,
+      7,
+      19,
+      4,
+      14,
+      1,
+      12,
+      16,
+      8
+    ],
+    "playInMatches": 4,
+    "byes": 12,
+    "algorithm": "pop first two, append winner, repeat",
+    "votesRequired": 19,
+    "pairReplacement": "After both rejected, preserve prior votes and queue; replace active two candidate IDs with unique new IDs in a new canonical revision. Record rejection and replacement event, replay prior decisions against their original candidate IDs; no eliminated candidate may re-enter. Pair replacement does not count as a vote."
+  }
+}

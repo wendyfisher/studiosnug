@@ -1,0 +1,69 @@
+[
+  {
+    "id": "v01-s13-o004",
+    "volume": 1,
+    "sourceIndex": 13,
+    "orderIndex": 4,
+    "source": {
+      "title": "13. The Aptly Buried “I” in Experience: Experiential Purchases Promote More Social Connection Than Material Purchases | Request PDF - ResearchGate",
+      "originalPath": "content/originals/volume-01.md",
+      "locator": "line 126; section 13, item 4",
+      "url": null,
+      "evidenceType": "unclassified",
+      "evidenceStatus": "unreviewed"
+    },
+    "originalText": "Tell me about a time an experience went slightly wrong—and notice how bad experiences, like good ones, linger in memory longer than a disappointing gadget you can just return.",
+    "mechanism": "Notice how a minor imperfect lived experience can remain memorable; briefly recount one harmless mishap rather than dwelling on a failed purchase.",
+    "originalMode": "talk",
+    "revisedMode": "talk",
+    "gameplayMode": "talk",
+    "category": "savor",
+    "tags": [
+      "experience",
+      "memory",
+      "minor mishap"
+    ],
+    "energy": [
+      "low",
+      "curious",
+      "restless"
+    ],
+    "durationSeconds": 45,
+    "accessibility": {
+      "requirements": [
+        "recall a harmless minor mishap"
+      ],
+      "alternatives": [
+        "skip or select a different memory"
+      ],
+      "flags": [
+        "No intimate disclosure, trauma recall or forced positive reinterpretation."
+      ]
+    },
+    "comicMechanism": null,
+    "revisedOrder": null,
+    "tone": null,
+    "questAction": null,
+    "replyHooks": {
+      "riffPool": []
+    },
+    "review": {
+      "status": "draft",
+      "flags": [
+        "Source evidence and feedback hooks pending; comparison to material purchases implicit in exercise."
+      ],
+      "revision": 1,
+      "approvalRef": null,
+      "qa": {
+        "syntax": "pending",
+        "feasibility": "pending",
+        "integrity": "pending",
+        "comedy": "pending"
+      }
+    },
+    "hygiene": {
+      "status": "clear",
+      "ruleVersion": 1
+    }
+  }
+]
