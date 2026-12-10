@@ -29,6 +29,8 @@ function stats(x){return data.record[x]||{hits:0,last:-100,errors:0,views:[]}}
 function learned(x){let s=stats(x);return s.hits>=3&&s.views.length>=2}
 const countWords=['Ek','Do','Teen','Chaar'];
 const colorWords={red:'laal',blue:'neela',green:'hara',yellow:'peela',black:'kaala',white:'safed'};
+// Restore the timed default once for older saves. Subsequent explicit choices persist.
+if(data.timerPreferenceVersion!==1){data.untimed=false;data.timerPreferenceVersion=1;}
 untimed=data.untimed===true;
 data.practiceLevel ||= 0;
 data.matches ||= [];
@@ -91,7 +93,16 @@ function plan(){
  $('ingredients').hidden=!parents.length;
  draw(round);const entry=$('guessingOverlay');if(entry)entry.hidden=true;mode='play';armed=true;$('action').textContent='Pause';$('status').textContent='';choices.forEach(b=>b.disabled=false);deadline=untimed?Infinity:performance.now()+roundDurationMs;tick()
 }
-function tick(){if(mode!=='play')return;if(untimed){$('clock').textContent='Untimed';$('bar').style.transform='scaleX(1)';return}let ms=deadline-performance.now();if(ms<=0){answer(-1);return}$('clock').textContent='◷　'+Math.ceil(ms/1000)+' s';$('bar').style.transform='scaleX('+ms/roundDurationMs+')';timer=setTimeout(tick,60)}
+function tick(){
+ clearTimeout(timer);timer=undefined;
+ if(mode!=='play'||!armed)return;
+ if(untimed){$('clock').textContent='Untimed';$('bar').style.transform='scaleX(1)';return;}
+ const ms=Math.max(0,Math.min(roundDurationMs,deadline-performance.now()));
+ $('clock').textContent='◷　'+Math.ceil(ms/1000)+' s';
+ $('bar').style.transform='scaleX('+ms/roundDurationMs+')';
+ if(ms<=0){answer(-1);return;}
+ timer=setTimeout(tick,Math.min(50,ms));
+}
 function answer(i){if(mode!=='play'||!armed)return;armed=false;clearTimeout(timer);if(performance.now()>=deadline)i=-1;mode='result';let ok=i===round.side;data.turn++;
  scoreInput(round,ok);
  save();progress();choices.forEach(b=>b.disabled=true);if(i>=0){choices[i].classList.add(ok?'good':'bad','sibling-pressed');document.querySelector('.amigurumi-options').dataset.pressed=i===0?'f':'j';}if(!ok)choices[round.side].classList.add('good');$('art').classList.add(ok?'good':'bad');$('status').textContent=ok?(round.lesson===data.path.index?'✓ Correct':'✓ Remembered from an earlier level'):i<0?'Time up · See the highlighted sentence.':'See the highlighted sentence.';if(i<0){$('clock').textContent='◷　0 s';$('bar').style.transform='scaleX(0)'}tone(ok);deadline=performance.now()+1000;feedbackJob=setTimeout(plan,1000)}
@@ -113,11 +124,11 @@ function resumePractice(){
  }else feedbackJob=setTimeout(plan,paused.remaining);
  paused=null;
 }
-function timerLabel(){$('timerMode').textContent=untimed?'Untimed practice':'5-second timer';$('timerMode').setAttribute('aria-pressed',String(untimed))}
+function timerLabel(){const b=$('timerMode');b.textContent=untimed?'Timer OFF · Untimed':'Timer ON · 5 seconds';b.setAttribute('aria-pressed',String(!untimed));b.setAttribute('title',untimed?'Enable the five-second countdown':'Disable the countdown for untimed practice');}
 $('timerMode').onclick=()=>{
  untimed=!untimed;data.untimed=untimed;timerLabel();save();
  if(mode==='play'){clearTimeout(timer);deadline=untimed?Infinity:performance.now()+roundDurationMs;tick()}
- if(mode==='paused'&&paused.phase==='play'){paused.remaining=untimed?Infinity:roundDurationMs;paused.clock=untimed?'Untimed':'◷　5 s'}
+ if(mode==='paused'&&paused.phase==='play'){paused.remaining=untimed?Infinity:roundDurationMs;paused.clock=untimed?'Untimed':'◷　5 s';$('bar').style.transform='scaleX(1)';}
  if(mode==='idle')$('clock').textContent=untimed?'Untimed':'◷　5 s';
 };
 $('action').onclick=()=>{
@@ -126,7 +137,7 @@ $('action').onclick=()=>{
  else pausePractice();
 };
 const guessingStart=$('guessingStart');
-if(guessingStart){const img=guessingStart.querySelector('img');if(img){const fail=()=>img.setAttribute('data-failed','');img.addEventListener('error',fail);if(img.complete&&!img.naturalWidth)fail();}}
+if(guessingStart){const img=guessingStart.querySelector('img');if(img&&typeof img.addEventListener==='function'){const fail=()=>img.setAttribute('data-failed','');img.addEventListener('error',fail);if(img.complete&&!img.naturalWidth)fail();}}
 if(guessingStart)guessingStart.addEventListener('click',()=>{
  if(mode!=='idle')return;
  audioReady();
