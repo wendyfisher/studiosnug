@@ -14,3 +14,5 @@ Use in-chat tournament as primary editorial interface per workflow v1.4; validat
 Owner GO received for Volume 01 first actual tournament. First-pass scan complete, first eligible Order candidates committed; remaining normalization/generation and later volumes await scoped continuation. No public export or game release authorized.
 
 Mandatory clarity-first gate and Neither works pair replacement per production workflow amendment. Preserve and replay exact prior votes and replacement events; no forced winner.
+
+Read design/CORPUS_DRIVEN_SYNTAX.md and actual approved dictionary before new Order drafting. Corpus traceability and construction diversity mandatory.

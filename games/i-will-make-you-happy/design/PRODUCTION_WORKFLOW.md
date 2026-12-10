@@ -36,3 +36,6 @@ Owner requires easy-to-understand sentences and the ability to reject both curre
 
 ## Meme syntax precedence — owner clarification
 Consult standards/COMEDY-MANUAL.md and VOICE.md before drafting. Canonical meme syntax takes precedence, with departures as needed for immediate functional clarity. Use compressed commands, implied backstory, denial, sovereignty, self-importance, precise incongruity and restraint; not merely bureaucratic framing. Existing named entity, flavor-word, single-action and safety gates remain. Allow a simple dependent clause if necessary for clarity.
+
+## Corpus-driven syntax method — mandatory
+Follow [CORPUS_DRIVEN_SYNTAX.md](CORPUS_DRIVEN_SYNTAX.md). Use the actual approved dictionary as primary drafting corpus, 20 distinct traced source constructions, clarity exception and pre-audition provenance checks. Applies to every new batch and pair replacement.

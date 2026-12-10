@@ -51,3 +51,5 @@
 - Owner authorized first actual tournament. Scan all 131 Volume 01 source Orders, archive excluded IDs, normalize and audition one clear Order as calibration before default larger batches. Preserve all sources. Later volumes remain held.
 
 - Owner skipped first Order with zero votes. Owner requires pair rejection with two replacements, clarity first; second audition prepared from v01-s15-o007. No forced choice or approval by inference.
+
+- Owner approved corpus-driven drafting correction; use real approved captions as syntactic source, not suffix jokes. Twenty traced constructions per batch; clarity first. Fifth audition is the first use of the method.

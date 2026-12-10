@@ -1,0 +1,493 @@
+{
+  "version": 3,
+  "batchId": "v01-fifth-audition-r1",
+  "orders": [
+    {
+      "id": "v01-s23-o003",
+      "revision": 1,
+      "originalText": "Compare consumption *sufficiency* (knowing when enough is enough) with *efficiency* (squeezing more out of every hour), and choose sufficiency for the next two minutes by resting without optimizing anything.",
+      "candidates": [
+        {
+          "id": "c01",
+          "text": "I propose that you rest for two minutes.",
+          "comicMechanism": "parliamentary motion",
+          "words": 8,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 866,
+            "caption": "I propose a recess.",
+            "structure": "first-person parliamentary motion + that-clause",
+            "source": "monster-memes/engine.js",
+            "revision": "0ea06b5b12985c9db8260bb833c3c5ac8bafa9f4"
+          },
+          "syntaxNote": "Source-derived adaptation; declarative/permission or dependent-clause forms permitted when immediate action is clear."
+        },
+        {
+          "id": "c02",
+          "text": "You shall rest for two minutes in defiance of management.",
+          "comicMechanism": "sovereignty",
+          "words": 10,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 625,
+            "caption": "I shall not be managed.",
+            "structure": "second-person modal refusal + rest complement",
+            "source": "monster-memes/engine.js",
+            "revision": "0ea06b5b12985c9db8260bb833c3c5ac8bafa9f4"
+          },
+          "syntaxNote": "Source-derived adaptation; declarative/permission or dependent-clause forms permitted when immediate action is clear."
+        },
+        {
+          "id": "c03",
+          "text": "Take two minutes off from your contributions to civilization.",
+          "comicMechanism": "disproportionate achievement",
+          "words": 9,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 503,
+            "caption": "I have done enough for civilization today.",
+            "structure": "completion verdict followed by temporal purpose as a single imperative",
+            "source": "monster-memes/engine.js",
+            "revision": "0ea06b5b12985c9db8260bb833c3c5ac8bafa9f4"
+          },
+          "syntaxNote": "Source-derived adaptation; declarative/permission or dependent-clause forms permitted when immediate action is clear."
+        },
+        {
+          "id": "c04",
+          "text": "Under the revised terms, you are to rest for two minutes.",
+          "comicMechanism": "unexplained revised terms",
+          "words": 11,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 90,
+            "caption": "I have altered the terms.",
+            "structure": "fronted prepositional condition + be-to instruction",
+            "source": "monster-memes/engine.js",
+            "revision": "0ea06b5b12985c9db8260bb833c3c5ac8bafa9f4"
+          },
+          "syntaxNote": "Source-derived adaptation; declarative/permission or dependent-clause forms permitted when immediate action is clear."
+        },
+        {
+          "id": "c05",
+          "text": "Claim immunity from productivity for two minutes of rest.",
+          "comicMechanism": "diplomatic exemption",
+          "words": 9,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 960,
+            "caption": "I demand diplomatic immunity.",
+            "structure": "imperative demand + immunity + rest duration",
+            "source": "monster-memes/engine.js",
+            "revision": "0ea06b5b12985c9db8260bb833c3c5ac8bafa9f4"
+          },
+          "syntaxNote": "Source-derived adaptation; declarative/permission or dependent-clause forms permitted when immediate action is clear."
+        },
+        {
+          "id": "c06",
+          "text": "Please remain unavailable for two minutes of rest.",
+          "comicMechanism": "unavailable status",
+          "words": 8,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 607,
+            "caption": "I am unavailable until further notice.",
+            "structure": "polite remain imperative + status + timed complement",
+            "source": "monster-memes/engine.js",
+            "revision": "0ea06b5b12985c9db8260bb833c3c5ac8bafa9f4"
+          },
+          "syntaxNote": "Source-derived adaptation; declarative/permission or dependent-clause forms permitted when immediate action is clear."
+        },
+        {
+          "id": "c07",
+          "text": "Adjourn your affairs for two minutes of rest.",
+          "comicMechanism": "parliamentary adjournment",
+          "words": 8,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 834,
+            "caption": "I move to adjourn.",
+            "structure": "imperative parliamentary verb + timed recess",
+            "source": "monster-memes/engine.js",
+            "revision": "0ea06b5b12985c9db8260bb833c3c5ac8bafa9f4"
+          },
+          "syntaxNote": "Source-derived adaptation; declarative/permission or dependent-clause forms permitted when immediate action is clear."
+        },
+        {
+          "id": "c08",
+          "text": "I require two minutes of rest from you.",
+          "comicMechanism": "absurd demand",
+          "words": 8,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 108,
+            "caption": "I require solitude.",
+            "structure": "first-person requirement + object + possessive recipient",
+            "source": "monster-memes/engine.js",
+            "revision": "0ea06b5b12985c9db8260bb833c3c5ac8bafa9f4"
+          },
+          "syntaxNote": "Source-derived adaptation; declarative/permission or dependent-clause forms permitted when immediate action is clear."
+        },
+        {
+          "id": "c09",
+          "text": "You are relieved of your duties for two minutes of rest.",
+          "comicMechanism": "dismissal",
+          "words": 11,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 57,
+            "caption": "Your services are no longer required.",
+            "structure": "passive administrative discharge + temporal qualifier",
+            "source": "monster-memes/engine.js",
+            "revision": "0ea06b5b12985c9db8260bb833c3c5ac8bafa9f4"
+          },
+          "syntaxNote": "Source-derived adaptation; declarative/permission or dependent-clause forms permitted when immediate action is clear."
+        },
+        {
+          "id": "c10",
+          "text": "Suspend your ambitions to rest for two minutes.",
+          "comicMechanism": "scale reversal",
+          "words": 8,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 869,
+            "caption": "Suspend the rules.",
+            "structure": "imperative suspension + purpose infinitive",
+            "source": "monster-memes/engine.js",
+            "revision": "0ea06b5b12985c9db8260bb833c3c5ac8bafa9f4"
+          },
+          "syntaxNote": "Source-derived adaptation; declarative/permission or dependent-clause forms permitted when immediate action is clear."
+        },
+        {
+          "id": "c11",
+          "text": "Consider two minutes of rest a substantial act of resistance.",
+          "comicMechanism": "reclassification",
+          "words": 10,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 96,
+            "caption": "Consider this a warning.",
+            "structure": "imperative consider + object + predicative noun phrase",
+            "source": "monster-memes/engine.js",
+            "revision": "0ea06b5b12985c9db8260bb833c3c5ac8bafa9f4"
+          },
+          "syntaxNote": "Source-derived adaptation; declarative/permission or dependent-clause forms permitted when immediate action is clear."
+        },
+        {
+          "id": "c12",
+          "text": "Postpone your next nonessential task until after two minutes of rest.",
+          "comicMechanism": "delayed action",
+          "words": 11,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 502,
+            "caption": "I shall tackle this after a restorative nap.",
+            "structure": "imperative postpone + after temporal boundary",
+            "source": "monster-memes/engine.js",
+            "revision": "0ea06b5b12985c9db8260bb833c3c5ac8bafa9f4"
+          },
+          "syntaxNote": "Source-derived adaptation; declarative/permission or dependent-clause forms permitted when immediate action is clear."
+        },
+        {
+          "id": "c13",
+          "text": "You have my permission to rest for two minutes.",
+          "comicMechanism": "unsolicited permission",
+          "words": 9,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 74,
+            "caption": "I will permit it.",
+            "structure": "explicit permission + infinitive",
+            "source": "monster-memes/engine.js",
+            "revision": "0ea06b5b12985c9db8260bb833c3c5ac8bafa9f4"
+          },
+          "syntaxNote": "Source-derived adaptation; declarative/permission or dependent-clause forms permitted when immediate action is clear."
+        },
+        {
+          "id": "c14",
+          "text": "Do nothing ambitious for two minutes except rest.",
+          "comicMechanism": "narrowed jurisdiction",
+          "words": 8,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 409,
+            "caption": "Nobody touch anything until I've finished.",
+            "structure": "negative imperative + except for complement",
+            "source": "monster-memes/engine.js",
+            "revision": "0ea06b5b12985c9db8260bb833c3c5ac8bafa9f4"
+          },
+          "syntaxNote": "Source-derived adaptation; declarative/permission or dependent-clause forms permitted when immediate action is clear."
+        },
+        {
+          "id": "c15",
+          "text": "Count two minutes of rest as a major personal achievement.",
+          "comicMechanism": "official recognition",
+          "words": 10,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 861,
+            "caption": "Enter my objection into the minutes.",
+            "structure": "imperative count + object + as complement (adapted record-taking frame)",
+            "source": "monster-memes/engine.js",
+            "revision": "0ea06b5b12985c9db8260bb833c3c5ac8bafa9f4"
+          },
+          "syntaxNote": "Source-derived adaptation; declarative/permission or dependent-clause forms permitted when immediate action is clear."
+        },
+        {
+          "id": "c16",
+          "text": "Refuse further character development by resting for two minutes.",
+          "comicMechanism": "anti-improvement",
+          "words": 9,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 977,
+            "caption": "I refuse further character development.",
+            "structure": "imperative refusal + temporal means phrase",
+            "source": "monster-memes/engine.js",
+            "revision": "0ea06b5b12985c9db8260bb833c3c5ac8bafa9f4"
+          },
+          "syntaxNote": "Source-derived adaptation; declarative/permission or dependent-clause forms permitted when immediate action is clear."
+        },
+        {
+          "id": "c17",
+          "text": "For the next two minutes, let resting be your only occupation.",
+          "comicMechanism": "scope reversal",
+          "words": 11,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 827,
+            "caption": "The permit was for one goose.",
+            "structure": "fronted duration + sole permitted activity",
+            "source": "monster-memes/engine.js",
+            "revision": "0ea06b5b12985c9db8260bb833c3c5ac8bafa9f4"
+          },
+          "syntaxNote": "Source-derived adaptation; declarative/permission or dependent-clause forms permitted when immediate action is clear."
+        },
+        {
+          "id": "c18",
+          "text": "Two minutes of rest are hereby authorized for immediate use.",
+          "comicMechanism": "official verdict",
+          "words": 10,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 78,
+            "caption": "The decision is final.",
+            "structure": "passive authorization verdict with immediate-use phrase",
+            "source": "monster-memes/engine.js",
+            "revision": "0ea06b5b12985c9db8260bb833c3c5ac8bafa9f4"
+          },
+          "syntaxNote": "Source-derived adaptation; declarative/permission or dependent-clause forms permitted when immediate action is clear."
+        },
+        {
+          "id": "c19",
+          "text": "Pursue the noble art of resting for two minutes.",
+          "comicMechanism": "magnificent self-importance",
+          "words": 9,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 990,
+            "caption": "I shall pursue other interests.",
+            "structure": "imperative pursue + object + time phrase",
+            "source": "monster-memes/engine.js",
+            "revision": "0ea06b5b12985c9db8260bb833c3c5ac8bafa9f4"
+          },
+          "syntaxNote": "Source-derived adaptation; declarative/permission or dependent-clause forms permitted when immediate action is clear."
+        },
+        {
+          "id": "c20",
+          "text": "Abandon your nonessential agenda in favor of two minutes of rest.",
+          "comicMechanism": "deliberate rebellion",
+          "words": 11,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 368,
+            "caption": "Abandon the plan.",
+            "structure": "imperative abandonment + in-favor-of phrase",
+            "source": "monster-memes/engine.js",
+            "revision": "0ea06b5b12985c9db8260bb833c3c5ac8bafa9f4"
+          },
+          "syntaxNote": "Source-derived adaptation; declarative/permission or dependent-clause forms permitted when immediate action is clear."
+        }
+      ]
+    }
+  ],
+  "evidenceNote": "Source-text adaptation of choosing rest over optimization; independent source verification pending; no efficacy claim. Rest in any comfortable safe position, stop or skip when needed.",
+  "reviewStatus": "awaiting-owner",
+  "calibration": {
+    "source": "monster-memes/engine.js MEME_DICTIONARY",
+    "sourceRevision": "0ea06b5b12985c9db8260bb833c3c5ac8bafa9f4",
+    "sourceCount": 1005,
+    "withoutCount": 2,
+    "structures": 20,
+    "preference": "Keep the directness and concrete restraint of champions, but use genuinely different syntactic frames; no automatic approval."
+  },
+  "bracket": {
+    "type": "single-elimination",
+    "seedIndices": [
+      15,
+      17,
+      1,
+      10,
+      5,
+      13,
+      18,
+      7,
+      3,
+      11,
+      16,
+      8,
+      0,
+      4,
+      12,
+      19,
+      2,
+      14,
+      6,
+      9
+    ],
+    "playInMatches": 4,
+    "byes": 12,
+    "algorithm": "pop first two, append winner, repeat",
+    "votesRequired": 19,
+    "pairReplacement": "After both rejected, preserve prior votes and queue; replace active two candidate IDs with unique new IDs in a new canonical revision. Record rejection and replacement event, replay prior decisions against their original candidate IDs; no eliminated candidate may re-enter. Pair replacement does not count as a vote."
+  }
+}

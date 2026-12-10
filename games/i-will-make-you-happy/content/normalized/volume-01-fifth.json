@@ -1,0 +1,69 @@
+[
+  {
+    "id": "v01-s23-o003",
+    "volume": 1,
+    "sourceIndex": 23,
+    "orderIndex": 3,
+    "source": {
+      "title": "23. Modelling the Doughnut of social and planetary boundaries with frugal machine learning - arXiv",
+      "originalPath": "content/originals/volume-01.md",
+      "locator": "line 202; section 23, item 3",
+      "url": null,
+      "evidenceType": "unclassified",
+      "evidenceStatus": "unreviewed"
+    },
+    "originalText": "Compare consumption *sufficiency* (knowing when enough is enough) with *efficiency* (squeezing more out of every hour), and choose sufficiency for the next two minutes by resting without optimizing anything.",
+    "mechanism": "Choose two minutes of rest instead of optimizing or pursuing productivity; no preparation or additional task.",
+    "originalMode": "action",
+    "revisedMode": "action",
+    "gameplayMode": "quest",
+    "category": "savor",
+    "tags": [
+      "rest",
+      "sufficiency",
+      "anti-productivity"
+    ],
+    "energy": [
+      "low",
+      "curious",
+      "restless"
+    ],
+    "durationSeconds": 120,
+    "accessibility": {
+      "requirements": [
+        "safe time to rest in any comfortable position"
+      ],
+      "alternatives": [
+        "stop or skip if unsafe or inconvenient"
+      ],
+      "flags": [
+        "Do not interrupt essential care, driving or other safety-critical duties. No forced stillness or posture."
+      ]
+    },
+    "comicMechanism": null,
+    "revisedOrder": null,
+    "tone": null,
+    "questAction": null,
+    "replyHooks": {
+      "riffPool": []
+    },
+    "review": {
+      "status": "draft",
+      "flags": [
+        "Source evidence and feedback hooks pending; no efficacy claim."
+      ],
+      "revision": 1,
+      "approvalRef": null,
+      "qa": {
+        "syntax": "pending",
+        "feasibility": "pending",
+        "integrity": "pending",
+        "comedy": "pending"
+      }
+    },
+    "hygiene": {
+      "status": "clear",
+      "ruleVersion": 1
+    }
+  }
+]

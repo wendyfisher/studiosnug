@@ -18,3 +18,5 @@ Champion approval: v01-s17-o002 r1 c20 — Cancel one unnecessary task in a smal
 Fourth audition v01-s09-o002: twenty candidates on unconditional encouragement, calibrated using delivery-truck and mutiny champions; preserve concrete punchlines and genuine kindness. Selection pending.
 
 Champion approval: v01-s09-o002 r1 c20 — Send a kind text without expecting so much as a handshake. Replayed 19 votes, finalist c15. Exact wording approved. Calibration signal: ordinary physical social gesture used as an exaggeratedly minimal expected return; compare with delivery-truck winner. Evidence and feedback pending.
+
+Fifth audition v01-s23-o003: 20 distinct source-caption references and editorial construction descriptions checked against pinned dictionary. Some imperative forms share basic grammar but differ in complement/ framing; permissions and declarative verdicts tested for action clarity. No owner selection yet.
