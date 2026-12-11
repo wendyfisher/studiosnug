@@ -9,7 +9,8 @@ Wendy writes and assesses her own music. She reports what she has written or wan
 - [Volume 2 — Voice Leading, Polyphony, Post-Tonal Theory, and Harmonic Architecture](research/volume-02.txt): 15 source entries, archived 2026-12-11. Three textbook URLs had no directly indexed excerpts (Straus, Kostka/Payne/Almén, Persichetti); preserve gaps and secondary attribution.
 - [Volume 3 — Scalar Symmetry, Messiaen Modes, Octatonicism & Music Lexicons](research/volume-03.txt): 15 entries, archived 2026-12-11. Two identical uploads received (SHA-256 80d407564a441e312ce13fa006cc90dcd5a17320f53255130c1c121ff6d19dcd); counted once. Entries 1, 4 and 10 lack direct indexed text.
 - [Volume 4 — Choral Arranging, Spatial Music, Madrigals & Modal/Byzantine Works](research/volume-04.txt): 15 source entries, archived 2026-12-11. Entries 1, 2 and 9 lack primary body text; entry 7 duplicates entry 6; other partial excerpts retain their limitations.
-- Volumes 5–20: not received.
+- [Volume 5 — Choral Breathing, Straight-Tone, History & Composer Studies](research/volume-05.txt): 15 source entries, archived 2026-12-11. Entries 2–5 have no indexed text, entry 6 metadata only; entries 8–9 are separate extracts from the same title.
+- Volumes 6–20: not received.
 
 ### Volume 1 source-entry map
 1. Pitch collections, axis symmetry, piano/voice handoffs, RT60, trichords, intervallic cells.
@@ -82,6 +83,25 @@ Teaching cautions: strict SATB rules differ across entries 1, 6 and 15, and are 
 15. Hansen Media: melody-first, harmony, bass, inner voices, accompaniment, sing-through.
 
 Volume 4 teaching emphasis: use modal prolongation as an optional framework for the established B-flat octatonic center; do not impose historical tonal restrictions or identify equal-tempered drone adaptations as Byzantine chant. Preserve all source limitations and distinguish analytical models from composition procedures.
+
+### Volume 5 source-entry map
+1. Savvidou: Constantinidis, Greek modal melodies, additive meters, varied restatements, heterophony, displaced metric layers and instrumental text painting.
+2. Confronting Stravinsky: no indexed text.
+3. Contemporary Music and Spirituality: no indexed text.
+4. Ligeti's Laments: no indexed text.
+5. Liszt's transcultural modernism: no indexed text.
+6. Monahan, Mahler's sonata narratives: bibliographic metadata only.
+7. I Cantatori: Western choral history, polychorality, text stress and expressive chromaticism.
+8. Taruskin: stylistic synthesis, self-borrowing, postmodernism, nonfunctional added-note chord cycles.
+9. Taruskin: Part's M/T voice relationships, additive scales, mensuration canon, Tavener's palindromes and drones.
+10. Blyth: straight-tone debate, small qualitative sample; avoid forced vibrato suppression and treat vocal-health assertions cautiously.
+11. Kilworth: Finnish pluralism, stacked triads, harmonic fields, expanding fifth dyads.
+12. Shenton: Part, early tintinnabuli, text-generated rhythm, flexible procedural constraints.
+13. Renate's Baton: coordinated and staggered breathing, planned breathing points and rehearsal margins.
+14. Garnett: critical view of stagger breathing as default; favor shared phrase breathing.
+15. Davies: critique of continuous wind lines, clear a2 re-entry notation.
+
+Teaching cautions: preserve disagreements about breathing and vocal production; do not promote rigid straight-tone or breath-control requirements. Distinguish original composer-specific methods from octatonic adaptations. Constantinidis's documented 5/8 and B-flat pedal are an interesting comparison, not evidence of identical tonal language.
 
 ## Decision log
 - Title: River of Life.
