@@ -1,0 +1,216 @@
+{
+  "orderId": "v01-s15-o005",
+  "batchId": "v01-eleventh-audition-r1",
+  "revision": 1,
+  "decision": "champion-approved",
+  "ownerApproved": true,
+  "approvalScope": "exact player-facing Order text only",
+  "winnerId": "c17",
+  "winnerText": "If shopping were abolished, what would still make your life meaningful?",
+  "finalistId": "c18",
+  "votes": [
+    "c01",
+    "c18",
+    "c05",
+    "c06",
+    "c17",
+    "c04",
+    "c03",
+    "c09",
+    "c11",
+    "c15",
+    "c18",
+    "c05",
+    "c17",
+    "c03",
+    "c11",
+    "c18",
+    "c17",
+    "c18",
+    "c17"
+  ],
+  "matches": [
+    {
+      "match": 1,
+      "pair": [
+        "c01",
+        "c14"
+      ],
+      "winner": "c01",
+      "loser": "c14"
+    },
+    {
+      "match": 2,
+      "pair": [
+        "c08",
+        "c18"
+      ],
+      "winner": "c18",
+      "loser": "c08"
+    },
+    {
+      "match": 3,
+      "pair": [
+        "c05",
+        "c16"
+      ],
+      "winner": "c05",
+      "loser": "c16"
+    },
+    {
+      "match": 4,
+      "pair": [
+        "c10",
+        "c06"
+      ],
+      "winner": "c06",
+      "loser": "c10"
+    },
+    {
+      "match": 5,
+      "pair": [
+        "c17",
+        "c12"
+      ],
+      "winner": "c17",
+      "loser": "c12"
+    },
+    {
+      "match": 6,
+      "pair": [
+        "c07",
+        "c04"
+      ],
+      "winner": "c04",
+      "loser": "c07"
+    },
+    {
+      "match": 7,
+      "pair": [
+        "c03",
+        "c19"
+      ],
+      "winner": "c03",
+      "loser": "c19"
+    },
+    {
+      "match": 8,
+      "pair": [
+        "c09",
+        "c20"
+      ],
+      "winner": "c09",
+      "loser": "c20"
+    },
+    {
+      "match": 9,
+      "pair": [
+        "c11",
+        "c13"
+      ],
+      "winner": "c11",
+      "loser": "c13"
+    },
+    {
+      "match": 10,
+      "pair": [
+        "c02",
+        "c15"
+      ],
+      "winner": "c15",
+      "loser": "c02"
+    },
+    {
+      "match": 11,
+      "pair": [
+        "c01",
+        "c18"
+      ],
+      "winner": "c18",
+      "loser": "c01"
+    },
+    {
+      "match": 12,
+      "pair": [
+        "c05",
+        "c06"
+      ],
+      "winner": "c05",
+      "loser": "c06"
+    },
+    {
+      "match": 13,
+      "pair": [
+        "c17",
+        "c04"
+      ],
+      "winner": "c17",
+      "loser": "c04"
+    },
+    {
+      "match": 14,
+      "pair": [
+        "c03",
+        "c09"
+      ],
+      "winner": "c03",
+      "loser": "c09"
+    },
+    {
+      "match": 15,
+      "pair": [
+        "c11",
+        "c15"
+      ],
+      "winner": "c11",
+      "loser": "c15"
+    },
+    {
+      "match": 16,
+      "pair": [
+        "c18",
+        "c05"
+      ],
+      "winner": "c18",
+      "loser": "c05"
+    },
+    {
+      "match": 17,
+      "pair": [
+        "c17",
+        "c03"
+      ],
+      "winner": "c17",
+      "loser": "c03"
+    },
+    {
+      "match": 18,
+      "pair": [
+        "c11",
+        "c18"
+      ],
+      "winner": "c18",
+      "loser": "c11"
+    },
+    {
+      "match": 19,
+      "pair": [
+        "c17",
+        "c18"
+      ],
+      "winner": "c17",
+      "loser": "c18"
+    }
+  ],
+  "replacementEvents": [],
+  "rejectedIds": [],
+  "corpusReference": {
+    "index": 995,
+    "caption": "The world can wait.",
+    "structure": "world can wait + adapted conditional",
+    "source": "monster-memes/engine.js",
+    "revision": "1345294fca6bc4fd82649232b62526ebf5672b12"
+  },
+  "verification": "All 19 votes replayed against canonical seed; exact winning text and pinned corpus reference matched.",
+  "releaseStatus": "pending evidence review, feedback hooks and final release gate"
+}

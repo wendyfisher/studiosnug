@@ -43,3 +43,5 @@ Tenth audition: 20 source-traced candidates, concrete surroundings and restraine
 Champion approval: v01-s08-o001 r1 c19 — You may notice the room instead of your troubles for three slow breaths. Replayed 19 votes, finalist c13. Corpus origin: You may go. Exact wording approved; evidence and feedback pending. Gentle unsolicited permission prevailed over more formal release from obligations; provisional preference signal.
 
 Eleventh audition: 20 source-traced candidates, restrained questions, concrete contrasts, permissions and self-importance. Selection pending.
+
+Champion approval: v01-s15-o005 r1 c17 — If shopping were abolished, what would still make your life meaningful? Replayed 19 votes, finalist c18. Corpus origin: The world can wait. Exact wording approved; evidence and feedback pending. Counterfactual abolition of an ordinary activity won over concrete packaging imagery in this ballot; provisional preference signal for disproportionate premises expressed as clear questions.

@@ -40,9 +40,9 @@
         "No purchase, disclosure or judgment of past spending required."
       ]
     },
-    "comicMechanism": null,
-    "revisedOrder": null,
-    "tone": null,
+    "comicMechanism": "world can wait + adapted conditional",
+    "revisedOrder": "If shopping were abolished, what would still make your life meaningful?",
+    "tone": "deadpan",
     "questAction": null,
     "replyHooks": {
       "riffPool": []
@@ -50,15 +50,15 @@
     "review": {
       "status": "draft",
       "flags": [
-        "Source evidence and feedback hooks pending; removed retrospective purchase assessment for clarity and nonjudgment."
+        "Exact humor wording owner-approved; source evidence review and feedback hooks pending. Not release-approved. Preserve nonjudgmental focus on nonmaterial meaning."
       ],
       "revision": 1,
-      "approvalRef": null,
+      "approvalRef": "content/selections/v01-s15-o005-r1-champion.json",
       "qa": {
-        "syntax": "pending",
-        "feasibility": "pending",
-        "integrity": "pending",
-        "comedy": "pending"
+        "syntax": "pass",
+        "feasibility": "pass",
+        "integrity": "pass",
+        "comedy": "pass"
       }
     },
     "hygiene": {
