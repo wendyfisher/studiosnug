@@ -10,7 +10,8 @@ Wendy writes and assesses her own music. She reports what she has written or wan
 - [Volume 3 — Scalar Symmetry, Messiaen Modes, Octatonicism & Music Lexicons](research/volume-03.txt): 15 entries, archived 2026-12-11. Two identical uploads received (SHA-256 80d407564a441e312ce13fa006cc90dcd5a17320f53255130c1c121ff6d19dcd); counted once. Entries 1, 4 and 10 lack direct indexed text.
 - [Volume 4 — Choral Arranging, Spatial Music, Madrigals & Modal/Byzantine Works](research/volume-04.txt): 15 source entries, archived 2026-12-11. Entries 1, 2 and 9 lack primary body text; entry 7 duplicates entry 6; other partial excerpts retain their limitations.
 - [Volume 5 — Choral Breathing, Straight-Tone, History & Composer Studies](research/volume-05.txt): 15 source entries, archived 2026-12-11. Entries 2–5 have no indexed text, entry 6 metadata only; entries 8–9 are separate extracts from the same title.
-- Volumes 6–20: not received.
+- [Volume 6 — Choral Pedagogy, Text Articulation, Portfolios & Contemporary Choirs](research/volume-06.txt): 15 source entries, archived 2026-12-11. Entry 2 metadata only, entries 6 and 10 abstract only; entry 8 curriculum rather than composition methods.
+- Volumes 7–20: not received.
 
 ### Volume 1 source-entry map
 1. Pitch collections, axis symmetry, piano/voice handoffs, RT60, trichords, intervallic cells.
@@ -103,6 +104,23 @@ Volume 4 teaching emphasis: use modal prolongation as an optional framework for 
 
 Teaching cautions: preserve disagreements about breathing and vocal production; do not promote rigid straight-tone or breath-control requirements. Distinguish original composer-specific methods from octatonic adaptations. Constantinidis's documented 5/8 and B-flat pedal are an interesting comparison, not evidence of identical tonal language.
 
+### Volume 6 source-entry map
+1. Cullen: programme music, speech rhythm transcription, invader pitches, controlled aleatory, retroactive programmes, listening over rigid algorithms.
+2. Toca: audiation improvisation dissertation metadata only.
+3. Twomey: Handel word-setting, recitational dissonance, natural stress versus meter, ritornello phrasing.
+4. Clarke/Cook: empirical musicology, replication, score/MIDI/recording data, limits of averaging.
+5. Hamer: interwar French women musicians, Tailleferre, historical research into composition.
+6. Magalhaes: Capdeville multimedia synthesis, abstract only.
+7. McCombs: controlled indeterminacy, texture as thematic discourse, density, micropolyphony, strict/guided/unconstrained instructions.
+8. Manchester handbook: curriculum and regulations, no composition procedures.
+9. Lyons: jazz ensemble pedagogy, time feel, articulation; vocal-production recommendations contextual and not universal.
+10. Owen: Lauridsen/Whitacre/Clausen abstract, added-note seconds, prosody-driven meter, sustained offsets, minimalistic layers.
+11. Symphony of Psalms: interval cells, octatonic harmony, ostinato and block-chord contrast; source is secondary and claims should be checked.
+12. Taruskin: historical performance practice and interpretive agency, tempo/stillness.
+13. Hauck: vowel/consonant duration and articulation in German choral singing.
+14. VanDoren: balanced stagger breathing groups, fade-breathe-fade, primarily wind ensembles.
+15. Motter: ensemble-specific listening and phrasing, re-entry, vibrato and breath; avoid forced suppression.
+
 ## Decision log
 - Title: River of Life.
 - Original lyrics supplied by owner; two spelling corrections approved (away, breathe). Full lyrics retained in the composition conversation; not published to this public repository.
@@ -124,3 +142,4 @@ Teaching cautions: preserve disagreements about breathing and vocal production; 
 - 2026-12-11: Owner selected madrigalian text painting for next melodic phrase. See [lesson 05](lessons/05-text-painting.md). All musical gestures are optional experiments; no melody, interpretation or passage length approved.
 - 2026-12-11: Owner reports completing an eight-measure melody for the second poetic phrase, thus mm. 9–16 (supersedes tentative mm. 9–12 allocation). Opening mm. 1–8 melody and progression remain complete. Owner requests harmony exploration for mm. 9–16. Offered 22 optional approaches including varied restatement, symmetric root cycles, common-tone chains, modal prolongation, added-note cycles, expanding fifth dyads, polychords, interval structures, harmonic fields, additive/subtractive harmony, wedges, axes, quartal/tertian transformation, text-linked dissonance, static/mobile contrast, palindromes, pedals, tension gradients, asynchronous harmonic rhythm and tintinnabuli-inspired pairing. No specific new progression or technique approved. Actual score pitches and rhythms remain unsupplied; check strict octatonic membership for any chosen transformation.
 - 2026-12-11: Owner selected harmonic fields for mm. 9–16. See [lesson 06](lessons/06-harmonic-fields.md), based on Volume 5 entry 11 with original pedagogical examples. Field choice, voicings and harmonic rhythm remain unapproved.
+- 2026-12-11: Owner supplied melody pitches Bb, B# and Ab for harmonic-field exploration. B# (= C) is outside established collection; awaiting confirmation whether intentional or B natural. Suggested F as anchor if C intended; alternative D as useful common third for Bb/B natural. No pitch collection change or field approved. Volume 6 archived.
