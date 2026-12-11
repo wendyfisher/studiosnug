@@ -1,0 +1,546 @@
+Volume 4: Choral Arranging, Spatial Music, Madrigals & Modal/Byzantine Works
+
+This volume provides an exhaustive, source-grounded technical extraction of the fifteen sources assigned to Volume 4 of the Neoclassical Choral and Piano Composition Research archive. Together, these sources span practical choral arranging workflows, Kodály-based choral musicianship and intonation pedagogy, historical and Ambisonic spatial choral composition, contemporary contrapuntal taxonomies, Renaissance madrigal rhetoric, British choral diction phonetics, Schenkerian modal prolongational analysis of early twentieth-century English sacred choral works, and the microtonal, rhythmic, and modal architecture of the Neobyzantine Octoechos. Each source is documented in its own self-contained section using its exact notebook title.
+
+1. Alternative Voices: Essays on Contemporary Vocal and Choral Composition 9781442656314 - DOKUMEN.PUB
+
+Source Overview & Core Thesis
+
+No standalone text passages from Alternative Voices: Essays on Contemporary Vocal and Choral Composition (ISBN 9781442656314) are indexed in the retrieved notebook excerpts. Within the notebook's other materials, the book is cited as an academic reference in Advanced Compositional Methodologies in Neoclassical Choral and Keyboard Works: Acoustic Mechanics, Contrapuntal Syntax, and Psychoacoustic Performance Architecture.
+
+Exhaustive Concepts, Facts & Arguments
+
+In the retrieved notebook passages, this source appears solely as citation number 7 in the bibliography of Advanced Compositional Methodologies in Neoclassical Choral and Keyboard Works, supporting that document's section on Extended Choral Vocal Mechanics and Indeterminate Notation, which frames contemporary neoclassical choral composition as requiring precise control over vocal production techniques—such as deliberate manipulation of vocal vibrato—to expand the timbral palette while staying within the execution capabilities of amateur and chamber ensembles.
+
+Actionable Methods, Rules & Step-by-Step Processes
+
+No standalone step-by-step methods or rules from Alternative Voices itself are indexed in the retrieved notebook passages.
+
+Specific Examples, Case Studies & Key Quotes
+
+No standalone examples, case studies, or verbatim quotes from this book are present in the retrieved notebook excerpts.
+
+Caveats, Limitations & Edge Cases
+
+Because the notebook index contains no direct passages from this URL source, any substantive claims about its individual essays, authors, or specific vocal techniques cannot be extracted from the available excerpts and would require direct inspection of the original publication.
+
+2. An Examination of Three Organ Works Based on the Chorale Wachet Auf Ruft Uns Die Stimme - ProQuest
+
+Source Overview & Core Thesis
+
+This source is a 2021 doctoral dissertation or thesis by Jieun Yun, completed at New Orleans Baptist Theological Seminary and indexed in ProQuest Dissertations & Theses (Publication No. 28866902). Only bibliographic metadata is indexed in the retrieved notebook passages.
+
+Exhaustive Concepts, Facts & Arguments
+
+The indexed record establishes the full title (An Examination of Three Organ Works Based on the Chorale Wachet Auf Ruft Uns Die Stimme), author (Jieun Yun), degree-granting institution (New Orleans Baptist Theological Seminary), year (2021), and ProQuest identifier (28866902), categorized as a Dissertation or Thesis / Open Dissertation.
+
+Actionable Methods, Rules & Step-by-Step Processes
+
+No analytical methods, registration procedures, or compositional workflows from the body of the dissertation are indexed in the retrieved notebook passages.
+
+Specific Examples, Case Studies & Key Quotes
+
+No musical examples, organ registration details, or textual quotes from the dissertation body are present in the retrieved excerpts.
+
+Caveats, Limitations & Edge Cases
+
+Only the ProQuest landing-page bibliographic header is indexed in the notebook; full-text access through an institutional library or ProQuest subscription is noted on the page as required to read the complete document.
+
+3. An introduction to the History of Spatial Music - Mach1 Research
+
+Source Overview & Core Thesis
+
+Published on February 28, 2020, on the Mach1 Research Blog and written by Visnja Krzic and Jacqueline Bosnjak, An introduction to the History of Spatial Music traces the historical evolution of spatial practices and aesthetics in Western music. Its central thesis is that spatialization originated in early liturgical psalmody, peaked in seventeenth-century concertato motets, was abandoned in the eighteenth and nineteenth centuries in favor of balanced forces and blended sonorities, and resurfaced in the twentieth century as a critical feature of sonic design.
+
+Exhaustive Concepts, Facts & Arguments
+
+The article establishes a four-stage historical trajectory for spatial musical practice alongside an extensive scholarly bibliography.
+
+* Liturgical Origins (Office and Mass): Spatial practice originated in early psalmodic practices of the Office and Mass. The authors distinguish between responsorial psalmody, which features an imbalance in the spatial proportions of performing forces (a small group "versus" a large group), and antiphonal psalmody, which exhibits spatial balance through an evenly divided choir or congregation.
+* Renaissance and Baroque Polychorality: Prior to Adrian Willaert, the polychoral tradition had already begun emerging in secular settings—such as weddings and festive ceremonies—where multiple choirs enhanced pomp and splendor. Antiphony subsequently reached its first major peak in the concertato motets of the seventeenth century.
+* Eighteenth- and Nineteenth-Century Abandonment: During the eighteenth and nineteenth centuries, antiphonal practices were set aside because compositional aesthetics prioritized balanced forces and blended sonorities over spatial separation.
+* Twentieth-Century Resurgence: In the twentieth century, spatialization re-emerged as a primary feature of sonic design, regaining compositional applicability and vitality across both acoustic ensembles and electroacoustic/Ambisonic media.
+* Referenced Theoretical and Historical Literature: The bibliography documents key lineages in spatial music scholarship, including Anthony F. Carver (Cori Spezzatti, Vol. 1, 1988), Allan W. Atlas (Renaissance Music, 1998), David Schulenberg (Music of the Baroque, 2001), James Smith Pierce ("Visual and Auditory Space in Baroque Rome," 1959), Donald Mitchell (Gustav Mahler: The Wunderhorn Years, 1975), David Cairns (liner notes to Berlioz's Te Deum), Peter J. Burkholder (All Made of Tunes: Charles Ives and the Uses of Musical Borrowing, 1995), Henry Brant ("Space as an Essential Aspect of Musical Composition," 1998), Karlheinz Stockhausen ("Music in Space," Die Reihe 5, 1961, and liner notes to Helikopter-Streichquartett), Pierre Boulez (Boulez on Music Today, 1971), M. J. Grant (Serial Music, Serial Aesthetics, 2001), Glenn Watkins (Soundings: Music in the Twentieth Century, 1988), Joel Chadabe (Electronic Sound, 1997), Maria Anna Harley (1994 Ph.D. diss. on space and spatialization; 1997 article on Henry Brant), Jonty Harrison ("Sound, Space, Sculpture," Organised Sound, 1999), and David G. Malham and Anthony Myatt ("3-D Sound Spatialization Using Ambisonic Techniques," Computer Music Journal, 1995).
+
+Actionable Methods, Rules & Step-by-Step Processes
+
+While the indexed excerpts are historical rather than prescriptive, they highlight the structural distinction between responsorial spatial imbalance (small group versus large group) and antiphonal spatial balance (evenly divided forces), as well as the twentieth-century shift toward treating physical and electroacoustic space (including 3-D Ambisonic diffusion) as a core compositional parameter.
+
+Specific Examples, Case Studies & Key Quotes
+
+The article and its footnotes cite specific repertoire and historical touchpoints, including early Office and Mass psalmody, Willaert and pre-Willaert secular polychoral festivities (weddings and ceremonies), seventeenth-century concertato motets, Berlioz's Te Deum, Mahler, Charles Ives, Henry Brant, and Karlheinz Stockhausen's Helikopter-Streichquartett.
+
+Caveats, Limitations & Edge Cases
+
+The retrieved excerpts capture the introductory section (An Introduction to Spatial Practices and Aesthetics) and the bibliography/footnotes (notes 1–6), omitting intermediate body sections between the introduction and the notes.
+
+4. Antiphonal to Ambisonics: A Practice-Based Investigation of Spatial Choral Composition Through Built Environment Materiality - MDPI
+
+Source Overview & Core Thesis
+
+Written by Declan Tuite and published as a 19-page article on November 4, 2025, Antiphonal to Ambisonics: A Practice-Based Investigation of Spatial Choral Composition Through Built Environment Materiality presents Macalla (Irish for "echoes, resonance, memories"), a practice-based research project comprising four original choral compositions. The core thesis is that architectural spaces—characterized by specific material constructions and volumetric configurations—act not as passive acoustic containers but as active, co-creative meta-instruments that transform studio-recorded vocal textures and cede final mix control to listeners through 360-degree Ambisonic navigation.
+
+Exhaustive Concepts, Facts & Arguments
+
+Tuite situates Macalla across practice-based research methodology, spatial audio theory, architectural acoustics, and listener agency.
+
+* Research Paradigms: The project employs Nelson's praxis model (integrating creative practice with critical reflection through iterative cycles), Haseman's (2006) performative research paradigm (generating embodied knowledge through practice), Borgdorff's (2012) "research in the arts" model (where the 360-degree choral pieces themselves constitute scholarly inquiry), Pink's (2015) sensory ethnography, and Leavy's (2020) bridging of academic and community knowledge systems.
+* Ambisonics Defined: Unlike stereo or surround sound that relies on discrete speaker channels, Ambisonics encodes directional information mathematically to capture and reproduce full-sphere 360-degree sound fields, including above and below the listener (Gerzon 1973; Rumsey 2012; Malham & Myatt 1995; Armstrong & Kearney 2021). Real-time head tracking or movement alters the listener's perceived mix (Zotter & Frank 2019).
+* Historical Lineage: Macalla connects medieval cathedral antiphony, Willaert's architectural dialogue, Berlioz's orchestral spatialization, Wagner's Bayreuth innovations, Stockhausen's electroacoustic multichannel works (Gesang der Jünglinge, 1956; Kontakte, 1960), Chowning's computational loudspeaker energy distributions (Turenas, 1972), Wishart's (1994) "Audible Design" (sound transformation journeys), Barrett's (2002, 2021) Ambisonic VR spatial composition, Matthews's (2019) on-site completion of unfinished ideas, and Elina's (2024) site-oriented curatorial contouring. It diverges from Eric Whitacre's virtual choirs (Lux Aurumque, 2010; Sleep, 2011; Sing Gently, 2020) and fixed installations like Cardiff's by re-recording fragmented anechoic stems across multiple physical sites.
+* The Meta-Instrument & Materiality: Drawing on Blesser and Salter (2007), architectural spaces act as transformative agents. Following Grimshaw and Garner (2015), these acoustic characteristics are not fixed physical properties alone but emerge dynamically through the interaction of sound, space, and perceiver. Six contrasting architectural sites—including a gaol, churches, civic offices (City Hall), and a power station—were explored, testing how materials including sandstone, concrete, marble, granite, and mahogany alter vocal textures.
+* Wordless Vocal Material & Textural Contrast: Compositions use non-lexical vocables rather than intelligible words, freeing the human voice as pure sonic material. Dense, wide-range chordal passages expose resonance and reverberation times, while percussive staccato elements reveal alternative acoustic reflections. Multiple mini-choirs and counter-melodic lines are placed across 360-degree space, contrasted with solo passages to highlight architectural scale.
+* Listener Agency & Navigational Authorship: Ceding final mix control realizes Umberto Eco's (1989) "open work," Truax's (2012) spatial navigation as compositional participation, and Born's (2013) relational framework ("Ambisonic gaze" as mix-generating). Empirical listener observation identified two distinct behavioral archetypes: seekers (who actively hunt for optimal listening positions) and dwellers (who settle into meditative reception), demonstrating that a single spatial composition contains multiple valid works activated by navigational authorship.
+
+Actionable Methods, Rules & Step-by-Step Processes
+
+Tuite documents two core operational workflows—a five-stage studio-to-site synchronization process and a stop-motion stem playback methodology—alongside a multi-platform dissemination strategy.
+
+1. Five-Stage Synchronization Workflow:
+  * Stage 1: Record isolated vocal lines anechoically in a studio and synchronize them to MIDI reference tracks for temporal precision.
+  * Stage 2: Organize recordings into discrete stems representing harmonic chord groupings (designated as mini-choirs A, B, and C) and individual melodic/counter-melodic components, each 5 to 30 seconds in duration.
+  * Stage 3: Reintroduce stems into the target architectural site using speakers placed at different locations and angles.
+  * Stage 4: Capture the site-specific acoustic reflections using a fixed Ambisonic microphone array.
+  * Stage 5: Synchronize the site-specific Ambisonic captures back to the pre-existing studio stems to create composite sessions with multiple spatial versions per composition.
+2. Stop-Motion Stem Playback Methodology:
+  * Play individual vocal stems from a specific physical position while keeping the Ambisonic microphone fixed, then reposition the speaker to a new location/angle and repeat.
+  * Use on-site listening to adjust compositional parameters in real time—for example, testing how restricting choral accompaniment to voices below D3 alters acoustic interaction with a given room compared to full-range textures.
+3. Multi-Platform Dissemination:
+  * Encode pieces in higher-order Ambisonics (decodable to first-order Ambisonics or Octophonic concert arrays), and export as cinematic VR with Ambisonics (ambiX) for VR headsets and YouTube 360-degree video sharing, alongside immersive headphone mixes.
+
+Specific Examples, Case Studies & Key Quotes
+
+The article grounds its methodology in concrete musical works and visual spectrogram documentation from the Macalla portfolio.
+
+* Composition Ná: Assembled six mini-choirs placed at different angles and positions throughout the space, synchronizing initial single notes to MIDI to form composite stems before final Ambisonic site recording.
+* Composition Cá: Documented via spectrogram comparison (Figure 5) contrasting the dry anechoic studio recording against the reverberant, tonally altered recording captured inside City Hall.
+* Site Inventory (Figure 1): Contrasting volumes and materialities across Church, Gaol, Power Station, and Civic Office sites.
+
+Caveats, Limitations & Edge Cases
+
+* Higher-order Ambisonic playback requires specialized multi-speaker arrays or head-tracking equipment, limiting accessibility outside VR/YouTube 360 (ambiX) and headphones.
+* When multiple simultaneous choirs are spatially separated, intelligible text can fragment and become incomprehensible, motivating the project's reliance on non-lexical vocables.
+* Future research questions identified by Tuite include whether text-based semantic content anchors or liberates spatial interpretation, whether seeker/dweller behaviors hold across non-Western traditions, and whether purely digital impulse responses (such as reconstructions of ancient Greek amphitheatres or early Christian churches) can replicate the acoustic agency of physical materiality.
+
+5. Choral Arranging in 10 Steps - the Prelude Music Planner Blog!
+
+Source Overview & Core Thesis
+
+Written by composer, professor, and church musician Tim Shaw (recipient of the 2019 ALCM Raabe Prize for Excellence in Sacred Composition) and posted on July 8, 2016, Choral Arranging in 10 Steps presents a practical, sequential workflow for conductors and church musicians who want to arrange choral music—especially hymn settings—from initial concept through live performance.
+
+Exhaustive Concepts, Facts & Arguments
+
+Shaw frames choral arranging as a rewarding but demanding craft that solves practical repertoire and budget constraints. Key conceptual principles embedded in his workflow include:
+
+* Text-Music Alignment: Musical form (ABA, strophic, or through-composed), time signature, and expressive devices (text-painting via high/low notes, chromatic chords, or sudden dynamic shifts) should grow directly out of the text's formal, grammatical, and poetic structure.
+* Accompaniment Foundation: Regardless of surface figuration (Alberti bass, left-hand arpeggiations with right-hand chords/octaves, waltz-style, hurried, sustained, rhythmic, or chorale-style), the structural foundation of an effective piano accompaniment is good SATB voice-leading.
+* Anti-Complexity Principle: Arrangers often feel pressured to include "everything and the kitchen sink." Shaw argues instead for sticking to initial musical ideas and repeating/developing them, noting that an audience hears a piece in far less time than it takes to arrange it and will not tire of a cohesive idea as quickly as the arranger fears.
+* Iterative Revision: Stating that "90% of writing is rewriting," Shaw emphasizes singing vocal lines aloud to eliminate awkward syllabic emphasis, and treats rehearsal and live performance feedback as legitimate stages of score revision.
+
+Actionable Methods, Rules & Step-by-Step Processes
+
+Shaw's exact 10-step process moves from initial motivation through post-performance revision:
+
+1. Determine Why: Establish a compelling reason for arranging the piece (e.g., a special commission, no setting in print, budget constraints, or personal enjoyment).
+2. Choose and Analyze the Text: Study formal and grammatical divisions, modernize arcane language if desired, identify compatible meters, select a form suggested by the text (ABA, strophic, through-composed), and mark candidate words/phrases for text-painting.
+3. Consider the Tune: Decide whether to keep the traditional tune paired with the text or substitute an alternate tune; evaluate whether to alter its meter or rhythmic gestures.
+4. Plan Voicing and Accompaniment: Select the ensemble (unison mixed, men, women, 2-part mixed, or SATB) and decide whether it is accompanied, what instruments play, and what accompaniment pattern fits (anchored in SATB voice-leading).
+5. Settle on a Form: Use an existing piece's form as a structural model if helpful; hymns with built-in refrains or an "Alleluia" simplify formal planning.
+6. Find the Right Key: Transpose the tune higher or lower as needed for the choir, and decide whether any section or verse warrants a mode shift (major to minor or vice versa) or modulation.
+7. Begin to Write: Overcome blank-page paralysis by pre-filling manuscript paper with title, author/composer names, arranger name, grouped staves, clefs, key signature, and time signature before writing the first note; then develop initial ideas consistently.
+8. Revise: Constantly sing vocal lines back to verify musicality and natural syllabic stress.
+9. Transcribe and Print: Engrave the score using notation software (specifically citing Finale or Sibelius).
+10. Practice and Perform: Rehearse and perform the work, remaining willing to revise the score after hearing real singers perform it.
+
+Specific Examples, Case Studies & Key Quotes
+
+Shaw illustrates rhythmic adaptation and accompaniment discipline with concrete examples and principles:
+
+* Rhythmic/Metric Alteration Example 1: A tune originally in 3/4 can feel "refreshingly expansive" when a beat is added to place it in 4/4.
+* Rhythmic/Metric Alteration Example 2: A tune beginning on a half note can gain vitality by changing the opening to a quarter rest followed by a quarter note.
+* Key Quote: "Keep in mind the basis of a nice accompaniment, whatever the pattern, is good SATB voice-leading."
+
+Caveats, Limitations & Edge Cases
+
+Shaw warns against overstuffing an arrangement with unrelated ideas ("everything and the kitchen sink") and notes that choral arranging is time-intensive ("not easy"), requiring a clear motivating purpose before beginning.
+
+6. Choral Artistry: A Kodály Perspective for Middle School to College- Level Choirs, Volume 1
+
+Source Overview & Core Thesis
+
+Authored by Micheál Houlahan and Philip Tacka and published by Oxford University Press (2023) in the Kodály Today Handbook Series, Choral Artistry: A Kodály Perspective for Middle School to College-Level Choirs, Volume 1 presents a twelve-chapter holistic choral curriculum. Its core thesis is that choral pedagogy must synthesize "sound" musicians (aural/oral traditions) and "symbol" musicians (score-based literacy) through a sound-to-symbol approach that develops audiation, intonation, part-hearing, part-singing, music theory, and sight-reading simultaneously within repertoire rehearsal rather than as isolated, abstract exercises.
+
+Exhaustive Concepts, Facts & Arguments
+
+Houlahan and Tacka ground their curriculum in cognitive-inductive pedagogy, vocal acoustics, and structured musicianship sequences across three ensemble levels.
+
+* Sound vs. Symbol Musicians & Inductive Learning: Following David J. Hargreaves, traditional music education often works deductively ("subject-logic": abstract rules and written notation first), leading to superficial choral, aural, and sight-reading skills. The Kodály perspective works inductively: intuitive musical experience and sound-making come first, followed by formal notation and theory.
+* Four Core Kodály Philosophical Principles:
+  1. Relative Solmization: Teaching repertoire, theory, reading, and writing through relative solfège (moveable do) so music is experienced as direct intuition rather than "a system of algebraic symbols."
+  2. Sound-to-Symbol Sequencing: Linking repertoire preparation directly with sequential musicianship and audiation skill-building—resolving the false dilemma between performance preparation and music literacy.
+  3. Conductor Musicianship: Teachers must model excellent musicianship.
+  4. Voice as Primary Instructional Tool: Tuneful singing is the foundation; conductors should use their own singing voice rather than the piano to model phrasing, dynamics, and a cappella intonation.
+* Acoustic Intonation vs. Equal Temperament: Houlahan and Tacka explain that correcting a cappella intonation from a tempered keyboard is counterproductive because vocal intervals differ from equal temperament. Specifically, so–mi and la–do are much wider when voiced vocally than the tempered minor third, and so–la is a "small" major second compared to the larger major second la–ti. Training choirs to hear these distinctions prepares them for complex intervals (diminished thirds, wider intervals, narrow chromatic intervals).
+* Part-Hearing vs. Part-Singing: Part-singing is the ability to sing multipart music; part-hearing is the acquired ability to hear other voice parts while singing one's own part. Both are built progressively through homophonic and polyphonic two-part folk arrangements.
+* Curriculum Structure (Chapters 1–11): Covers multidimensional musicianship (Ch. 1); launching the year for Level 1 (middle school), Level 2 (high school), and Level 3 (college) choirs (Ch. 2); folk songs and Kodály's two- and three-part choral legacy (Ch. 3); part-work skills and period style characteristics (Ch. 4); pedagogical tools including takadimi rhythm syllables, moveable do solfège, and hand signs (Ch. 5); Level 1A (sixth grade/first-year, 17 units from phrase/form through major diatonic scale) and Level 1B (seventh/eighth grade, 25 units covering intervals, key signatures, diatonic minor tonalities, and beginning harmony) (Ch. 6); Level 2 (Ch. 7) and Level 3 (Ch. 8) sequences; organic sight-reading (Ch. 9); scaffolding teaching strategies (Ch. 10); and complete rehearsal plans (Ch. 11).
+
+Actionable Methods, Rules & Step-by-Step Processes
+
+The authors codify two primary rehearsal/teaching models alongside strict guidelines for keyboard use:
+
+1. Performance Through Sound Analysis (PTSA): Used for "sound repertoires" (global folk music and commercial music) learned aurally without initial reference to notation.
+2. Performance Through Sound Analysis and Notation (PTSAN): Used for "symbol repertoires" (folk music from the singers' own culture, classical music, and contemporary composed works). Repertoire is taught through:
+  * Preparation activities embedded in vocal warm-ups and theory/performance segments;
+  * Presentation activities connecting sound analysis to notation (sound-to-symbol: listen and internalize → describe with rhythm/solfège syllables without notation → notate → apply to sight-singing, keyboard, composition, and improvisation);
+  * Practice activities reinforcing inner hearing, intonation, and part-hearing.
+3. Strategic Use of the Piano: Avoid using the piano to feed pitches or fix intonation in a cappella singing, especially with beginners. Use the piano only when demonstrating how one vocal line interacts with another—by singing one part while playing the other part(s) on the piano.
+
+Specific Examples, Case Studies & Key Quotes
+
+The book applies its sound-to-symbol methodology to diverse historical and contemporary choral repertoire while anchoring its philosophy in Kodály's writings.
+
+* Repertoire Case Studies (Chapter 11): Rehearsal plans and strategies span a medieval canon, Béla Bartók, John Tavener, and Eric Whitacre, demonstrating how folk-song foundations scaffold contemporary art music.
+* Key Quote (Zoltán Kodály): "teach music and singing at school in such a way that it is not a torture but a joy for the pupil; instill a thirst for finer music in him, a thirst which will last for a lifetime."
+* Key Quote (Zoltán Kodály): "It is not a technique that is the essence of the art, but the soul, Teaching artistically begins with a sound analysis of repertoire and is more effective in communicating the conductor's musicianship to their students."
+
+Caveats, Limitations & Edge Cases
+
+* Mechanical use of solfège—such as singing isolated scales, writing solfège syllables into a score by rote, or memorizing syllables unconnected to repertoire—violates the Kodály concept.
+* Using a piano to correct a cappella intonation masks the distinction between equal-tempered intervals and pure/expressive vocal intervals (so–la vs. la–ti, so–mi, la–do), hindering true a cappella tuning.
+
+7. Choral Artistry: A Kodály Perspective for Middle School to College-Level Choirs, Volume 1 (Kodaly Today Handbook Series) 0197550495, 9780197550496 - DOKUMEN.PUB
+
+Source Overview & Core Thesis
+
+This URL source represents the DOKUMEN.PUB listing for the same 2023 Oxford University Press monograph by Micheál Houlahan and Philip Tacka (ISBNs 0197550495, 9780197550496) extracted in Section 6 above.
+
+Exhaustive Concepts, Facts & Arguments
+
+No separate or additional text excerpts beyond those indexed under the PDF entry (Choral Artistry: A Kodály Perspective for Middle School to College- Level Choirs, Volume 1) were returned from this URL entry. All substantive concepts, chapters, and pedagogical models from the book are documented in Section 6.
+
+Actionable Methods, Rules & Step-by-Step Processes
+
+See Section 6 for the complete PTSA, PTSAN, takadimi, and moveable do workflows.
+
+Specific Examples, Case Studies & Key Quotes
+
+See Section 6 for the Bartók, Tavener, Whitacre, and medieval canon examples and Kodály quotes.
+
+Caveats, Limitations & Edge Cases
+
+As a duplicate URL reference to the PDF source in the notebook, no unique passages were separately indexed under this title.
+
+8. Choral arranging guide for your choir - CantuStudio
+
+Source Overview & Core Thesis
+
+Published by CantuStudio, Choral arranging guide for your choir is a pragmatic manual for choir directors and arrangers. Its central thesis is that choral arranging is not merely harmonizing chords or engraving a full-looking page, but making practical musical decisions—regarding melody placement, breath points, tessitura, texture, and voice leading—so that a specific choir can actually learn and perform the piece in rehearsal.
+
+Exhaustive Concepts, Facts & Arguments
+
+CantuStudio frames choral arranging around practical ensemble ergonomics, harmonic clarity, and rehearsal efficiency.
+
+* Arranging vs. Harmonizing: Harmonizing selects the chords and four pitches beneath a melody. Arranging determines texture, which voice carries the tune, where the choir breathes, how high parts sit, and how the piece is rehearsed. A technically correct SATB harmonization can still fail as a practical arrangement.
+* Defining the Piece's Job: Every arrangement needs a one-sentence purpose (e.g., a processional requires a tune recognizable while walking; an anthem allows a longer introduction and quieter verse; a rehearsal warm-up must be short enough to finish). Without this guiding sentence, arrangers write at a single uniform intensity.
+* Tessitura and Bass-Line Pitfalls: Writing a soprano line that sits on a high F for six beats will thin out the section before the refrain arrives. Conversely, a bass line that only stamps chord roots makes the harmony obvious and the rehearsal dull.
+* Melody Placement: In most congregational SATB writing, the melody stays in the soprano. It should only move to another part for an explicit musical reason, such as a low verse where altos will sing more securely.
+* Modulation Discipline: Modulating for an entire refrain works when the text turns and there is time to prepare the new tonic with a pivot chord the basses can sing. An unprepared semitone "truck-driver lift" is a pop habit that may thrill once, but by the third stanza becomes "a tax on the tenors." If you modulate, either write a return path or end in the new key intentionally.
+* Legal Rights: Public-domain hymns and copyrighted choruses are legally distinct; generating a clean SATB draft does not create a license, and arrangers must verify rights before printing or distributing parts.
+
+Actionable Methods, Rules & Step-by-Step Processes
+
+The guide prescribes two ordered workflows: one for desk arranging and one for live rehearsal testing.
+
+1. Desk Arranging Sequence:
+  * Follow the order: tune → key → bass → inner parts → parallels → text → playback.
+  * Treat automated SATB drafts as a first pass only.
+  * Run the Mute-One-Voice Test: Mute one voice in playback and ask whether that singer could find the next note without piano support. If the alto line only makes sense when the soprano is loud, the alto part is unfinished.
+  * Audit against voice-leading and parallel-fifths rules before printing.
+2. Rehearsal Testing & Same-Day Revision:
+  * Teach the cadence and the tune before teaching decorative inner lines.
+  * Have each section sing its line on a neutral syllable once, then with text, then with the other parts.
+  * Diagnose breakdowns immediately: if a bar falls apart, the cause is usually an awkward leap, a parallel interval that fused two sections together, or a breath in the wrong place.
+  * Fix problematic bars in the notation file the same day, because changing an arrangement after the choir has memorized it is far costlier than spending one extra evening at the desk.
+
+Specific Examples, Case Studies & Key Quotes
+
+The guide distills its practical rules into memorable warnings for vocal sustainability and rehearsal economics:
+
+* High F Warning: "A soprano line that sits on a high F for six beats will thin the section before the refrain."
+* Modulation Warning: "A truck-driver lift of a semitone, with no preparation, is a pop habit. It can be thrilling once. On the third stanza it is a tax on the tenors."
+* Rehearsal Economics: "An arrangement that changes after the choir has memorized it is more expensive than an arrangement that took one extra evening at the desk."
+
+Caveats, Limitations & Edge Cases
+
+CantuStudio explicitly notes that its automated SATB harmonization keeps the imported melody in the soprano by default to prevent the tune from wandering during review, and warns that software tools do not grant copyright licenses for protected works.
+
+9. Contemporary Choral Arranging by A. Ostrander and D. Wilson (hardcover, mint) | eBay
+
+Source Overview & Core Thesis
+
+This source is an eBay product listing for the 1986 First Edition hardcover textbook Contemporary Choral Arranging by Arthur Ostrander and Dana Wilson (Prentice Hall PTR, ISBN 0131703080, 336 pages). Only catalog metadata and the seller's descriptive summary are indexed in the notebook.
+
+Exhaustive Concepts, Facts & Arguments
+
+The indexed listing records the publication metadata and a summary of the textbook's instructional scope:
+
+* Bibliographic Specifications: First Edition (1986), Prentice Hall PTR, 336 pages, hardcover measuring 9.25 × 6.25 × 1.00 inches, written in English for Conductors, Composers, and Students at an Advanced Academic and Professional level.
+* Scope & Features: Covers mixed choir, men's and women's glee clubs, human voice and piano, and is frequently cited as a foundational text for jazz choral groups. It includes comprehensive voicing charts, notation guides, extensive musical examples, score reductions, and techniques for avant-garde vocal effects.
+* Core Thematic Focus (per Seller Description): Moves beyond basic harmony into vocal orchestration, complex textures, innovative rhythmic patterns, accompaniment integration, physics of sound, resonance, articulation, rehearsal preparation, and historical models paired with modern polyphonic techniques.
+
+Actionable Methods, Rules & Step-by-Step Processes
+
+No specific chapter-level exercises, voicing charts, or step-by-step procedures from inside the 336-page book are indexed in the retrieved passages.
+
+Specific Examples, Case Studies & Key Quotes
+
+The listing describes the book as a bridge between abstract theory and the live stage, noting its utility for jazz choral groups and avant-garde vocal effects, without reproducing internal musical examples.
+
+Caveats, Limitations & Edge Cases
+
+Because the notebook source is a commercial listing page rather than the textbook text itself, the internal voicing rules, charts, and score reductions are not available in the indexed passages.
+
+10. Dossier: The Renaissance Madrigal - International Federation for Choral Music
+
+Source Overview & Core Thesis
+
+This source is the International Choral Bulletin (ICB), Volume XXXV, Number 2 (2nd Quarter, 2016; ISSN 0896-0968), published by the International Federation for Choral Music (IFCM), featuring a central dossier on The Renaissance Madrigal alongside a technique feature (The Voice in Nature and in Man), international choral news, and album/repertoire reviews.
+
+Exhaustive Concepts, Facts & Arguments
+
+The indexed issue spans historical musicology on sixteenth-century rhetorical theory, international choral reports, and acoustic-aesthetic reflections on vocal sound.
+
+* Madrigal & Rhetorical Figures (Lucio Ivaldi, p. 7): Traces the shift from the medieval seven liberal arts—where rhetoric belonged to the "lower" trivium (grammar, dialectic, rhetoric) while music sat in the "high" quadrivium (astronomy, music, mathematics, geometry)—to the sixteenth century. At the dawn of the 1500s, theorists needed to explain emerging forms, polyphonic techniques, scale temperaments, and notation innovations rather than merely prescribing a priori rules. This prepared the ground for Claudio Monteverdi's seconda pratica (second practice), after which thinking about music without the trivium (rhetoric) became impossible.
+* Additional Dossier & Feature Articles (Table of Contents):
+  * Message from the President by Michael J. Anderson (p. 5)
+  * Lagrime d'amante al sepolcro dell'amata by Franca Floris (p. 16)
+  * World Choral Day 2015 (p. 23), IFCM Meets the All-Russian Choral Society (p. 25), and Expo 2015 and the Choral World (p. 26) by Francesco Leonardi
+  * The Bach Choir - 140 Years of Music Making by Nick Cutts (p. 31)
+  * The ACDA International Conductors Exchange Program by T. J. Harper (p. 32)
+  * For Love and Life: One Year Since the Centenary of the Armenian Genocide, Armenian Choral Music Opens Wide Horizons by Maya Shavit (p. 34)
+  * Musica Sacra Nova: The 12th International Composers Competition by Richard Mailänder (p. 38)
+  * Uniting Indonesia's Diversity Through the Church Choral Festival by Agastya Rama Listya (p. 40)
+  * The Voice in Nature and in Man by Giacomo Monica (p. 43), exploring "The Harmonious Aesthetic Beauty" as a dialogue between the sounds of stones (voice of nature) and the human voice in the choir.
+  * Five Songs Embera-Chami and Three Poems: An Analysis of Two Pieces of Contemporary Colombian Choral Music (p. 49).
+
+Actionable Methods, Rules & Step-by-Step Processes
+
+The retrieved excerpts highlight the analytical integration of rhetorical figures (trivium) with polyphonic and temperamental analysis in sixteenth-century madrigals, and note contemporary programming strategies that juxtapose historical repertoire with modern theatrical/choreographic choral works.
+
+Specific Examples, Case Studies & Key Quotes
+
+The bulletin's repertoire and recording reviews cite specific historical and contemporary works alongside concrete performance observations:
+
+* Rachmaninov's Bogoroditse Devo (from All Night Vigil, treble arrangement): Sung traditionally.
+* John Pamintuan's De Profundis: A dissonant Latin work sustained over an ostinato by altos and bass guitar, setting poetry by Federico García Lorca.
+* Veljo Tormis's Raua needmine (Curse Upon Iron): Sets The Kalevala using call-and-response between soloist and ensemble, alternating between hushed mystery and loud, fanatical energy with pounding drum beats.
+* Pergolesi's "Sancta Mater Speciosa" (from Stabat Mater): Introduced by strings; reviewers praise brilliant tone and articulation while noting room for improvement in intonation (specifically on the octave leap) and blend.
+* Jacob Cooper's Stabat Mater Dolorosa: Written for string orchestra and four amplified voices in a slow, deliberate style.
+* Carmina Slovenica's Toksični Psalmi (Toxic Psalms): Praised for inventive thematic programming, choreography, and visual elements, featuring staggered transitions across the ensemble that slowly progress from dissonance to eventual consonance.
+
+Caveats, Limitations & Edge Cases
+
+The retrieved passages cover the table of contents, the opening of Lucio Ivaldi's rhetorical essay, the opening heading of Giacomo Monica's essay, and excerpts from the album review section; the full analytical bodies of the individual articles are not completely reproduced in the indexed chunks.
+
+11. Harmonia : Journal of Music and Arts
+
+Source Overview & Core Thesis
+
+Published in Harmonia: Journal of Music and Arts (Vol. 3, Issue 2, May 2025, pp. 118–128, E-ISSN 3032-4076, CC-BY 4.0) by Nina Farlina (UIN Syarif Hidayatullah Jakarta) and Kusen Dony Hermansyah (Institut Kesenian Jakarta), the article System, Expression, and Timbre: Expanding the Taxonomy of Counterpoint in Contemporary Choral Music investigates how 21st-century composers redefine counterpoint. Its central thesis is that contemporary choral counterpoint is no longer confined to traditional pitch-and-rhythm voice leading, but operates across a tripartite typology: systemic counterpoint, expressive (re-contextualized) counterpoint, and timbral counterpoint.
+
+Exhaustive Concepts, Facts & Arguments
+
+Drawing on a post-2000 corpus, Farlina and Hermansyah categorize modern contrapuntal writing across structural, expressive, and timbral dimensions.
+
+* Corpus Selection: Seven choral works premiered or published post-2000, recognized in critical reception or academic analysis, and exhibiting identifiable contrapuntal features, by David Lang, Arvo Pärt, Caroline Shaw, Eric Whitacre, Tarik O'Regan, and Ēriks Ešenvalds.
+* Tripartite Typology of Contemporary Counterpoint:
+  1. Systemic Counterpoint (Lang, Pärt): Prioritizes generative architectural principles and internal logic over emotive storytelling. David Lang uses minimalist ostinato-based process layering where lines interweave through gradual evolution rather than abrupt modulation, creating shifting sonorities of affinity and consonance. Arvo Pärt uses algorithmic tintinnabuli built on triadic and scalar dualities, aligning with structuralist composition.
+  2. Expressive / Re-contextualized Counterpoint (Shaw, Whitacre, O'Regan): Blends text-driven imitation, modal interplay, and cultural/stylistic hybridity for emotional depth. Tarik O'Regan grounds harmonic vocabulary in historical modes paired with contemporary rhythmic treatments. Eric Whitacre embeds rhythmic motifs rooted in pop idioms within classical choral textures. Caroline Shaw appropriates folk textures alongside classical techniques.
+  3. Timbral Counterpoint (Shaw, Whitacre): Elevates vocal color and extended vocal techniques—such as multiphonics and breathy sounds—into active contrapuntal agents that differentiate individual voices while maintaining overall choral blend, aligning with textual dramaturgy.
+* Stylistic Hybridity & Cultural Codes: Contemporary choral counterpoint weaves together Baltic folk traditions, gospel-inspired cadences, minimalist pulses, pop gestures, jazz harmonies, polyrhythm, asymmetry, and non-traditional tonalities, as well as computer-aided composition and electroacoustic integration.
+
+Actionable Methods, Rules & Step-by-Step Processes
+
+Farlina and Hermansyah establish a reproducible, mixed-methods analytical framework combining qualitative coding with quantitative metrics:
+
+1. Segment-Based Coding: Code choral scores by segment for contrapuntal type (imitation, canon, tintinnabuli, ostinato layering), polyphonic density, and timbral technique, verified with inter-rater reliability measures.
+2. Quantitative Process Metrics: Supplement traditional score analysis with two algorithmic metrics to enable cross-style comparison:
+  * Voice Overlap Index (VOI)
+  * Polyphonic Density Index (PDI)
+3. Qualitative Alignment: Correlate quantitative VOI/PDI profiles with textual dramaturgy and composers' stated aesthetic intentions.
+
+Specific Examples, Case Studies & Key Quotes
+
+The authors anchor their typology in specific contemporary composers and a synthetic redefinition of twenty-first-century polyphony:
+
+* David Lang & Arvo Pärt: Cited as exemplars of systemic counterpoint where textural complexity and triadic/scalar dualities supersede functional harmonic progression.
+* Caroline Shaw, Eric Whitacre & Tarik O'Regan: Cited as exemplars of re-contextualized and timbral counterpoint, combining folk idioms, pop rhythms, historical modes, and extended vocal techniques.
+* Key Quote: "counterpoint in the 21st century is not a relic but a dynamic, multidimensional force. Its dual roles as system and expression invite a redefinition of polyphony that includes not only pitches and rhythms but also timbres, processes, and cultural codes."
+
+Caveats, Limitations & Edge Cases
+
+While the abstract and methodology name VOI and PDI as quantitative tools for cross-style comparison, the retrieved passages do not print the mathematical formulas or raw numerical tables for individual scores, and the authors note future research is needed to extend the typology to electroacoustic choral forms and non-Western traditions.
+
+12. International Journal of Research in Choral Singing
+
+Source Overview & Core Thesis
+
+This source is an article by Edward J. Marshall titled "O–hel–pu–slor": Realization of word-final /d/ in British classical choral singing, published in the International Journal of Research in Choral Singing (2026, Vol. 14, pp. 154–178), the scientific research journal of the American Choral Directors Association (ACDA). Its core thesis is that British classical choral singing is shaped not only by a non-regional prestige vowel standard (Southern Standard British English), but also by local consonant norms and evolving aesthetic/directorial practices—demonstrated through longitudinal shifts in how choirs realize word-final /d/.
+
+Exhaustive Concepts, Facts & Arguments
+
+Marshall's phonetic investigation isolates consonantal variation across major British choral ensembles:
+
+* Choral Accent Baseline: Prior research establishes that British classical choral singing relies on Southern Standard British English (SSBE)—a non-regional prestige accent—for front vowels, while local accents can form part of the choral accent in consonants.
+* Musical Aesthetic Variables: Choral diction is not a literal translation of speech to song; musical aesthetic variables shape the overall choral sound, with word-final /d/ serving as a key diagnostic variable.
+* Longitudinal Corpus Findings: Comparing historical recordings of the Choir of King's College, Cambridge, the Glasgow Orpheus Choir, and the Glasgow Phoenix Choir (referencing broader longitudinal work spanning 1925–2019 in Marshall et al., 2024):
+  * Glasgow Choirs: Exhibit a reduction in voicing of word-final /d/ over time.
+  * King's College, Cambridge: Exhibit increased affrication of word-final /d/ over time.
+* Causal Factors: Marshall identifies three potential drivers for these phonetic shifts: (1) directorial influence (specifically citing Stephen Cleobury at King's), (2) singing with orchestral accompaniment (which alters consonant projection requirements), or (3) ongoing diachronic change in spoken English.
+
+Actionable Methods, Rules & Step-by-Step Processes
+
+The study demonstrates a corpus-phonetic methodology: tracking specific consonantal realizations (voicing vs. affrication of word-final /d/) across archival recordings of established choirs to isolate directorial, accompanimental, and linguistic influences on choral diction.
+
+Specific Examples, Case Studies & Key Quotes
+
+The abstract highlights two contrasting institutional trajectories alongside its foundational longitudinal reference:
+
+* Case Studies: Choir of King's College, Cambridge (increased affrication of word-final /d/) versus Glasgow Orpheus and Glasgow Phoenix choirs (reduced voicing of word-final /d/).
+* Referenced Longitudinal Study: Marshall, E. J., Stuart-Smith, J., Butt, J., & Dean, T. (2024), "Variation and change over time in British choral singing (1925–2019)," Laboratory Phonology, 15(1), 1–39.
+
+Caveats, Limitations & Edge Cases
+
+Only the title page, abstract, and one bibliography citation are indexed in the retrieved excerpts; specific acoustic measurements, statistical tables, and exact recording dates per choir are not present in the indexed snippets. Additionally, the article notes that the observed shift at King's may relate to Cleobury's direction, orchestral accompaniment, or spoken English change rather than isolating a single exclusive cause.
+
+13. MODAL PROLONGATIONAL STRUCTURE IN SELECTED SACRED CHORAL COMPOSITIONS BY GUSTAV HOLST AND RALPH VAUGHAN WILLIAMS by TIMOTHY PAUL - Scholars' Bank - University of Oregon
+
+Source Overview & Core Thesis
+
+This 2012 PhD dissertation by Timothy Paul Francis (University of Oregon, School of Music and Dance) adapts Schenkerian analysis to the sacred choral repertoire of Gustav Holst and Ralph Vaughan Williams, focusing in depth on Vaughan Williams's Benedicite (1930) and Holst's The Hymn of Jesus. Its core thesis is that while both composers employed diatonic modes, non-tonal pitch collections, bitonality, and parallel triads, their prolongational strategies still adhere closely to tonal norms at deeper middleground and background levels—bridging nineteenth-century tonality and twentieth-century modernism while encoding religious ideas into deep structural levels.
+
+Exhaustive Concepts, Facts & Arguments
+
+Francis synthesizes Schenkerian theory, post-tonal prolongation, modal pitch-domain theory, and formal block analysis to explain how early twentieth-century English sacred choral works sustain structural coherence.
+
+* Schenkerian Adaptation & Post-Tonal Prolongation: Building on Felix Salzer's Structural Hearing (1962), in post-tonal centric music the strict consonance/dissonance polarity is replaced by a continuum of more- and less-dissonant sonorities, allowing dissonances and even polychords to be prolonged. Where harmonic progression does not dictate structure, counterpoint (horizontal) and harmony (vertical) jointly determine stability. Francis defines prolongation as retaining an entity in aural memory (consciously or unconsciously) as stable while other events temporarily displace it.
+* Bates's Three Modal Pitch Domains: Modal music operates across three codependent domains—pitch-class (pc) content (collection), mode type, and pc center (tonic)—where knowing any two pinpoints the third. Following Bates (2009), pc content and pc center are cyclical variables (represented on a circle, such as diatonic scale degrees placed in thirds around a circle: 1–3–5–7–2–4–6), whereas mode type is a terminal/linear variable. In prolongational analysis, tonic is the most significant domain (a change of tonic means a change of goal and structural function), while composers vary mode type and pitch collection freely to embellish that tonic.
+* Modal Harmonic & Contrapuntal Behavior:
+  * Absence of Leading-Tone Function: Because modal music lacks tonal leading tones, structural patterns shift. In Phrygian mode, the half-step between scale degrees \hat{2} and \hat{1} strengthens descending melodic resolution, while the diminished chord on \hat{5} cannot function as a major dominant—leading composers to substitute chords such as vii or II.
+  * Modes & Non-Diatonic Collections (Lisa Isted, 1993): Isted's dissertation on late-Romantic and early-twentieth-century modal structures cites folk song as a primary source for Holst and Vaughan Williams (linking Vaughan Williams's admiration for Sibelius to shared folk/nationalist interests) and documents characteristic interactions between diatonic modes and whole-tone or pentatonic collections.
+  * Renaissance Fifth-Relations (David Stern, 1981): Fifteenth- and sixteenth-century modal music frequently uses background fifth-relationships beyond I–V–I, including I–V (directional), I–IV–I, and V–I, directly paralleling Holst's and Vaughan Williams's structural use of non-V chords alongside imitative textures.
+  * Triadic Post-Tonal Prolongation & Interval Cycles (David Forrest, 2010): Just as Benjamin Britten used interval cycles on the surface and background within triadic choral music, Holst and Vaughan Williams occasionally use cyclical interval patterns in brief transitional passages (e.g., Lord, Thou hast been our refuge).
+  * Parallel Triads vs. Neo-Riemannian Parsimony: Responding to Manning's Neo-Riemannian analysis of Vaughan Williams's O vos omnes (where triads move in parallel), Francis questions how parsimonious voice leading applies when all parts move in the same direction at the same rate, noting that parallel fifths and octaves appear frequently in both foreground and middleground counterpoint alongside contrary and oblique motion.
+* Macan's Sectional Block Theory: Both composers abandon nineteenth-century thematic transformation in favor of sectionalization into blocks contrasted by texture and harmonic motion: harmonically static blocks (often dissonant sound masses striving toward a melodic/registral climax) versus harmonically mobile blocks (goal-directed modal movement). Foreground static blocks can combine into middleground mobile passages, and vice versa. Motives serve to unite and delineate harmonically distinct blocks ("perceptual transformation" per Greene 1992).
+* Stylistic & Biographical Comparison:
+  * Vaughan Williams: Maintained closer ties to nationalism and English folk song and preferred continuously moving bass lines. Despite lifelong atheism shifting toward "cheerful agnosticism" in the 1920s, he edited the 1906 English Hymnal and composed major sacred works (Five Mystical Songs 1911, O Praise the Lord of Heaven 1913, O Clap Your Hands 1920, Lord, Thou hast been our refuge 1921, O vos omnes 1922, Mass in G-minor 1922, Sancta civitas 1925, Benedicite 1930).
+  * Holst: Used folk materials less explicitly and preferred ostinato basses. Both composers favored predominantly stepwise melodies punctuated by leaps, and built forms around strophic repetition or formal rounding.
+
+Actionable Methods, Rules & Step-by-Step Processes
+
+Francis outlines a four-step analytical procedure for determining modal prolongational structure:
+
+1. Determine the Tonic (Pitch-Class Center): Identify the primary pitch-class goal using melodic beginnings/endings, registral climaxes (high/low points), and reiterated bass ostinatos.
+2. Determine Harmonic Stability: Evaluate which triads, extended tertian, quartal, or non-diatonic sonorities function as stable goals versus embellishing sonorities within the piece's specific continuum.
+3. Determine Melodic Stability: Trace stepwise linear progressions, modal tendencies (e.g., Phrygian \hat{2} \rightarrow \hat{1}), and registral focal points.
+4. Follow Recognizable Formal & Prolongational Patterns: Map surface and middleground static vs. mobile blocks, strophic variations, and rounded repetitions (noting that exact returns preserve the same prolongational graph, whereas truncated or re-harmonized modal returns alter it).
+
+Specific Examples, Case Studies & Key Quotes
+
+The dissertation anchors its modified Schenkerian methodology in two centerpiece single-movement works and several supporting choral scores:
+
+* Vaughan Williams's Benedicite (1930): Written for the Leith Hill Festival alongside Three Choral Hymns and The Hundredth Psalm, combining Book of Common Prayer text ("The Song of the Three Holy Children") with a poem by John Austen (1613–1669). Represents the conservative side of Vaughan Williams's mature style; its strophic verses vary in foreground/early middleground while fulfilling identical roles at deeper levels.
+* Holst's The Hymn of Jesus: Represents the experimental side. Theme e ("glory") returns at the end verbatim, yielding an identical prolongation graph, whereas its chant melodies return mid-piece in different modes, truncated, and with altered harmony, producing different prolongation graphs.
+* Other Cited Works: Holst's Short Festival Te Deum and The Evening Watch (departure-and-return with modal harmony and bitonality); Vaughan Williams's O vos omnes (parallel triads) and Lord, Thou hast been our refuge (cyclical interval passage, Example II.9, p. 43).
+
+Caveats, Limitations & Edge Cases
+
+* Traditional Schenkerian assumptions (such as obligatory leading tones, I–V–I bass arpeggiation, and prohibition of parallel fifths/octaves) must be modified because Holst and Vaughan Williams routinely employ parallel fifths/octaves, non-dominant structural chords, and modal scales without leading tones.
+* Because diatonic modes lack uniform tonal hierarchies, middleground and background structures move more freely, exhibiting varying degrees of centricity rather than rigid tonal determinism.
+
+14. Neobyzantine Octoechos - Wikipedia
+
+Source Overview & Core Thesis
+
+Neobyzantine Octoechos (Wikipedia) documents the Oktōēchos (Greek: ὁ Ὀκτώηχος; Slavonic: Osmoglasie, "eight modes/sounds"), the eight-mode compositional system foundational to monodic Orthodox chant across Byzantine, Syriac, Armenian, Georgian, Latin, and Slavic traditions, with specific focus on its 1814 reformulation (the New Method) by Chrysanthos of Madytos and the Phanariotes in Mega Theoretikon (1832). Its core thesis is that the Neobyzantine Octoechos is not a Westernization or simplification into equal-tempered major/minor tonality, but a microtonal, genus-based modal system governed by tetrachord divisions, melodic attraction (phthorai), drone-and-finalis polarity (ison and finalis), rhythmic ethos tropes, and four tempo-defined chant genres.
+
+Exhaustive Concepts, Facts & Arguments
+
+The article details the microtonal tuning ratios, modal polarity, rhythmic ethos, and liturgical genre classifications of the New Method.
+
+* Rejection of Western Equal Temperament: Traditional Mediterranean Octoechos melodies lose their proper intonation and expression if played on a conventionally tuned piano. Chrysanthos's New Method uses microtonal intervals referenced against equal temperament, just intonation, and Pythagorean intonation.
+* Three Genera (Genē) & Microtonal Ratios:
+  * Diatonic Genus: Chrysanthos's soft diatonic tetrachord (\pi\alpha–\beta o\upsilon–\gamma\alpha–\delta\iota or \kappa\varepsilon–\zeta\omega–\nu\eta–\Pi\alpha) is divided by the exact ratios 12:11 \times 88:81 \times 9:8, forming a pure octave. Its "small tone" (elachistos tonos, 88:81 = 143 cents) is substantially larger than a Western half-tone (equal-tempered 100 cents, Pythagorean 256:243 = 90 cents, just 16:15 = 112 cents), while its major whole tone (9:8 = 204 cents) and minor whole tone (10:9 = 182 cents) mirror Pythagorean/just values. Used in echos protos and echos tetartos.
+  * Chromatic Genus: Divided into soft chromatic (from mesos devteros, using a 19-division diphonic tone system: 7 + 12 = 19, where Chrysanthos diminished the octave by 4 divisions) and hard chromatic (phthora nenano, shifting the tetrachord from E–a to D–G). The chromatic scale (D \pi\alpha – high E\flat – high F\sharp – G \delta\iota – a \kappa\varepsilon – high b\flat – high c\sharp – d \pi\alpha') uses two unison tetrachords divided as 7 + 18 + 3 = 28 (small tone, trihemitone, and a 3:12 quarter-of-a-great-tone hemitone). Used in devteros echoi.
+  * Enharmonic Genus: Colored by phthora nana, used in tritos echoi and papadic echos plagios tetartos.
+* Functions of Phthorai (Accidentals): (1) Notating melodic attraction within a specific melos (central to the later school of Simon Karas), and (2) notating modified diatonic scales to transcribe "exoteric music" such as folk traditions and Ottoman makamlar.
+* Modal Polarity (Kyrioi vs. Plagioi, Ison vs. Finalis): The oblique (plagioi) modes share scales with the authentic (kyrioi) modes but place their final degrees a fifth below. Each mode is defined by two anchor pitches: the base degree (basis or ison), sustained as a vocal drone by isokrates, and the final degree (finalis) on which the hymn concludes.
+* Three Rhythmic Tropes (Book 2, Chapter 12 of Mega Theoretikon):
+  1. Systaltic (sad, lyperos) — shaped by rhythmic period opening (arsis vs. thesis) and tempo.
+  2. Diastaltic (rage/agitated, thymos) — fast tempo; becomes enthusiastic and cheerful when combined with hemiolic rhythm.
+  3. Hesychastic (peace/silence, hesychia, linked to Athonite mysticism) — requires a slow, smooth rhythm with simple, equal time proportions.
+* Four Chant Genres (Melopœia / Exegeseis):
+  1. Papadic (Cheruvikon, Koinonikon): Melismatic troparia; slow in tempo, fast in Teretismoi or Kratemata (sections using abstract syllables).
+  2. Sticheraric (Doxastarion, hexameter texts): Divided into slow (Doxastarion argon) and fast (Doxastarion syntomon, 2× faster than papadic).
+  3. Heirmologic (based on 9 biblical odes and heirmos melodic models): Slow (Katavaseion) and fast (Heirmologion syntomon, up to 2× faster than sticheraric).
+  4. Troparic (Great Octoechos / Osmoglasnik, apolytikia anastasima, theotokia): Same tempo as fast heirmologic, but with mode-specific melodic patterns and genus.
+
+Actionable Methods, Rules & Step-by-Step Processes
+
+Composing or transcribing within the Neobyzantine Octoechos requires selecting: (1) one of the eight echoi (kyrioi or plagioi a fifth below), (2) its corresponding genus (soft diatonic, soft/hard chromatic, or enharmonic) and phthorai attractions, (3) the ison drone pitch for isokrates and finalis cadence pitch, (4) the appropriate melopœia tempo/genre class, and (5) the matching rhythmic trope (systaltic, diastaltic, or hesychastic).
+
+Specific Examples, Case Studies & Key Quotes
+
+The article documents the system's solmization syllables and its contemporary liturgical geography:
+
+* Seven-Syllable Greek Solmization: \pi\alpha–\beta o\upsilon–\gamma\alpha–\delta\iota–\kappa\varepsilon–\zeta\omega–\nu\eta–\Pi\alpha.
+* Geographic & Ecclesiastical Scope: Currently used in monodic Eastern Orthodox chant across Bulgaria, Greece, Romania, Croatia, Albania, Serbia, Macedonia, Italy, and Russia, plus Oriental Orthodox churches of the Middle East.
+
+Caveats, Limitations & Edge Cases
+
+* Because the soft diatonic, chromatic, and enharmonic genera depend on non-equal-tempered microtonal ratios (such as the 143-cent elachistos tonos), performing or composing these modes on a standard equal-tempered piano distorts their intonation and modal character.
+* In echos devteros under Chrysanthos's 19-division diphonic formulation, the phthora nenano lacks inherent directional pull, requiring direction to be supplied by diatonic intonations.
+
+15. Steps to Creating a Choral Arrangement - Hansen Media
+
+Source Overview & Core Thesis
+
+This source is an instructional lesson (Steps to Creating a Choral Arrangement) from Hansen Media's online Choral Arranging course (situated between Notating Vocal Music and Writing for Two and Three Parts). It provides a concise, three-stage decision and execution checklist for turning an existing song into a singable choral arrangement.
+
+Exhaustive Concepts, Facts & Arguments
+
+Hansen Media structures the pre-arranging and part-writing process around three core principles:
+
+* Song Selection & Licensing: Effective arrangements begin with an inspiring, meaningful song that possesses both a strong melody and rich harmonic potential. Public-domain songs require no licensing; otherwise, licensing must be considered.
+* Pre-Writing Diagnostic Parameters: Before writing notes, the arranger must resolve six foundational questions covering key/vocal range, style/tempo/rhythmic feel, part count and soloists, formal structure (intros, verses, choruses, endings), choral textures (unison, imitation, homophony), and accompaniment presence and role.
+* Structural Priority in Part-Writing: Melody and lyrics are set first, followed by harmonic mapping, a contrapuntally independent bass line, smooth inner voices, accompaniment/rehearsal reduction, and vocal testing.
+
+Actionable Methods, Rules & Step-by-Step Processes
+
+Hansen Media organizes the workflow into three sequential stages:
+
+1. Decisions:
+  * Select an inspiring song with a strong melody and interesting harmonic possibilities.
+  * Verify public-domain or licensing status.
+  * Learn the song intimately and decide how to harmonize each note.
+2. Ask These Six Questions:
+  1. What is a good key for your singers based on the song's range?
+  2. What is the style, tempo, and rhythmic feel?
+  3. How many parts will you use, and will there be a soloist?
+  4. What form or structure will it take (intros, verses, choruses, endings)?
+  5. What textures will you use (unison, imitation, homophony, etc.)?
+  6. Will there be an accompaniment, and what role will it play?
+3. Follow the Six-Step Writing Process:
+  1. Choose which parts sing the melody and write them first with lyrics.
+  2. Indicate harmonic choices using Lead Sheet symbols or Roman Numerals.
+  3. Write a bass part featuring contrary motion against the melody, using chord roots at cadences.
+  4. Add inner voice lines using smooth voice-leading techniques.
+  5. Sketch the accompaniment, or create a rehearsal reduction of the vocal parts below the score.
+  6. Sing each part yourself and make edits as needed.
+
+Specific Examples, Case Studies & Key Quotes
+
+The lesson connects directly to adjacent course modules: Harmonic Concepts and Part Writing, Notating Vocal Music, Writing for Two and Three Parts, and Writing Piano Accompaniments.
+
+Caveats, Limitations & Edge Cases
+
+The lesson is a high-level structural roadmap; detailed rules for two/three-part writing, harmonic part-writing, and piano accompaniment are deferred to separate lessons in the Hansen Media curriculum.
