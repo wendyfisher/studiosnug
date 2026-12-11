@@ -38,3 +38,5 @@ Twelfth source hygiene-clear; 20 variants checked for aliases, name heuristics, 
 Thirteenth source hygiene-clear; 20 variants checked for aliases, name heuristics, length, uniqueness, punctuation and source provenance; editorial gates. No required handling or retention of unsafe items. Evidence review pending.
 
 Fourteenth source hygiene-clear; 20 variants checked for aliases, name heuristics, length, uniqueness, punctuation and source provenance; editorial gates. No body evaluation, purchase or required change of clothing. Evidence review pending.
+
+Fifteenth source hygiene-clear; 20 variants checked for aliases, name heuristics, length, uniqueness, punctuation and source provenance; editorial gates. No requirement to abandon useful accommodations. Evidence review pending.

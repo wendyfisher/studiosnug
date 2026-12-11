@@ -1,0 +1,492 @@
+{
+  "version": 3,
+  "batchId": "v01-fifteenth-audition-r1",
+  "orders": [
+    {
+      "id": "v01-s22-o001",
+      "revision": 1,
+      "originalText": "Notice the \"rebound effect\"—where making something faster or cheaper just tempts us to consume twice as much—and name one convenience in your life that actually makes you busier.",
+      "candidates": [
+        {
+          "id": "c01",
+          "text": "Which of your conveniences has created additional work?",
+          "comicMechanism": "created additional work converted to agent question",
+          "words": 8,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 251,
+            "caption": "I have created additional work.",
+            "structure": "created additional work converted to agent question",
+            "source": "monster-memes/engine.js",
+            "revision": "6ba8dd775462dd7cc73145c28f371e4b99439bc9"
+          },
+          "syntaxNote": "Editorial adaptation: name one convenience that increases workload; some source frames are semantic rather than exact syntactic matches. No requirement to eliminate or change the convenience."
+        },
+        {
+          "id": "c02",
+          "text": "Name one convenience that keeps you busy doing work you otherwise wouldn't have.",
+          "comicMechanism": "productive in wrong direction adapted as participial prompt",
+          "words": 13,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 561,
+            "caption": "I have been productive in the wrong direction.",
+            "structure": "productive in wrong direction adapted as participial prompt",
+            "source": "monster-memes/engine.js",
+            "revision": "6ba8dd775462dd7cc73145c28f371e4b99439bc9"
+          },
+          "syntaxNote": "Editorial adaptation: name one convenience that increases workload; some source frames are semantic rather than exact syntactic matches. No requirement to eliminate or change the convenience."
+        },
+        {
+          "id": "c03",
+          "text": "What convenience complicates matters by existing?",
+          "comicMechanism": "presence complicates matters adapted to relative clause",
+          "words": 6,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 847,
+            "caption": "Your presence complicates matters.",
+            "structure": "presence complicates matters adapted to relative clause",
+            "source": "monster-memes/engine.js",
+            "revision": "6ba8dd775462dd7cc73145c28f371e4b99439bc9"
+          },
+          "syntaxNote": "Editorial adaptation: name one convenience that increases workload; some source frames are semantic rather than exact syntactic matches. No requirement to eliminate or change the convenience."
+        },
+        {
+          "id": "c04",
+          "text": "Question the efficiency of one convenience that makes you busier.",
+          "comicMechanism": "question hypothesis adapted to imperative with counterexample",
+          "words": 10,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 914,
+            "caption": "I question the hypothesis.",
+            "structure": "question hypothesis adapted to imperative with counterexample",
+            "source": "monster-memes/engine.js",
+            "revision": "6ba8dd775462dd7cc73145c28f371e4b99439bc9"
+          },
+          "syntaxNote": "Editorial adaptation: name one convenience that increases workload; some source frames are semantic rather than exact syntactic matches. No requirement to eliminate or change the convenience."
+        },
+        {
+          "id": "c05",
+          "text": "Which time-saving convenience should account for its use of your time?",
+          "comicMechanism": "account for missing time inverted to causal question",
+          "words": 11,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 575,
+            "caption": "I cannot account for the last three hours.",
+            "structure": "account for missing time inverted to causal question",
+            "source": "monster-memes/engine.js",
+            "revision": "6ba8dd775462dd7cc73145c28f371e4b99439bc9"
+          },
+          "syntaxNote": "Editorial adaptation: name one convenience that increases workload; some source frames are semantic rather than exact syntactic matches. No requirement to eliminate or change the convenience."
+        },
+        {
+          "id": "c06",
+          "text": "Tell me about one perfectly good convenience that gave you more work.",
+          "comicMechanism": "perfectly good plan contrasted with resulting labor",
+          "words": 12,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 137,
+            "caption": "I had a perfectly good plan.",
+            "structure": "perfectly good plan contrasted with resulting labor",
+            "source": "monster-memes/engine.js",
+            "revision": "6ba8dd775462dd7cc73145c28f371e4b99439bc9"
+          },
+          "syntaxNote": "Editorial adaptation: name one convenience that increases workload; some source frames are semantic rather than exact syntactic matches. No requirement to eliminate or change the convenience."
+        },
+        {
+          "id": "c07",
+          "text": "Nominate one convenience for creating unnecessary work.",
+          "comicMechanism": "objection to domestic labor adapted into nomination",
+          "words": 7,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 493,
+            "caption": "I object to domestic labor.",
+            "structure": "objection to domestic labor adapted into nomination",
+            "source": "monster-memes/engine.js",
+            "revision": "6ba8dd775462dd7cc73145c28f371e4b99439bc9"
+          },
+          "syntaxNote": "Editorial adaptation: name one convenience that increases workload; some source frames are semantic rather than exact syntactic matches. No requirement to eliminate or change the convenience."
+        },
+        {
+          "id": "c08",
+          "text": "Which convenience has had the unexpected effect of making you busier?",
+          "comicMechanism": "unexpected outcome converted into interrogative",
+          "words": 11,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 915,
+            "caption": "Nobody anticipated this outcome.",
+            "structure": "unexpected outcome converted into interrogative",
+            "source": "monster-memes/engine.js",
+            "revision": "6ba8dd775462dd7cc73145c28f371e4b99439bc9"
+          },
+          "syntaxNote": "Editorial adaptation: name one convenience that increases workload; some source frames are semantic rather than exact syntactic matches. No requirement to eliminate or change the convenience."
+        },
+        {
+          "id": "c09",
+          "text": "Report one convenience that has become another job.",
+          "comicMechanism": "technical problem declaration recast as reporting request",
+          "words": 8,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 646,
+            "caption": "I have created a small technical problem.",
+            "structure": "technical problem declaration recast as reporting request",
+            "source": "monster-memes/engine.js",
+            "revision": "6ba8dd775462dd7cc73145c28f371e4b99439bc9"
+          },
+          "syntaxNote": "Editorial adaptation: name one convenience that increases workload; some source frames are semantic rather than exact syntactic matches. No requirement to eliminate or change the convenience."
+        },
+        {
+          "id": "c10",
+          "text": "Name one convenience that has rewarded you with more work.",
+          "comicMechanism": "expect paperwork adapted to paradoxical causal agent",
+          "words": 10,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 840,
+            "caption": "Expect more paperwork.",
+            "structure": "expect paperwork adapted to paradoxical causal agent",
+            "source": "monster-memes/engine.js",
+            "revision": "6ba8dd775462dd7cc73145c28f371e4b99439bc9"
+          },
+          "syntaxNote": "Editorial adaptation: name one convenience that increases workload; some source frames are semantic rather than exact syntactic matches. No requirement to eliminate or change the convenience."
+        },
+        {
+          "id": "c11",
+          "text": "What supposed labor-saving device keeps you occupied instead?",
+          "comicMechanism": "purpose interrogative with causal contrast",
+          "words": 8,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 327,
+            "caption": "For what purpose?",
+            "structure": "purpose interrogative with causal contrast",
+            "source": "monster-memes/engine.js",
+            "revision": "6ba8dd775462dd7cc73145c28f371e4b99439bc9"
+          },
+          "syntaxNote": "Editorial adaptation: name one convenience that increases workload; some source frames are semantic rather than exact syntactic matches. No requirement to eliminate or change the convenience."
+        },
+        {
+          "id": "c12",
+          "text": "I propose a brief account of one convenience that has made you busier.",
+          "comicMechanism": "proposal of formal inquiry adapted to object of investigation",
+          "words": 13,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 836,
+            "caption": "I propose a formal inquiry.",
+            "structure": "proposal of formal inquiry adapted to object of investigation",
+            "source": "monster-memes/engine.js",
+            "revision": "6ba8dd775462dd7cc73145c28f371e4b99439bc9"
+          },
+          "syntaxNote": "Editorial adaptation: name one convenience that increases workload; some source frames are semantic rather than exact syntactic matches. No requirement to eliminate or change the convenience."
+        },
+        {
+          "id": "c13",
+          "text": "Which convenience involved more work than you anticipated?",
+          "comicMechanism": "underestimated consequences adapted to retrospective question",
+          "words": 8,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 193,
+            "caption": "I underestimated the consequences.",
+            "structure": "underestimated consequences adapted to retrospective question",
+            "source": "monster-memes/engine.js",
+            "revision": "6ba8dd775462dd7cc73145c28f371e4b99439bc9"
+          },
+          "syntaxNote": "Editorial adaptation: name one convenience that increases workload; some source frames are semantic rather than exact syntactic matches. No requirement to eliminate or change the convenience."
+        },
+        {
+          "id": "c14",
+          "text": "Which of your conveniences seems to have chosen a career in creating work?",
+          "comicMechanism": "object chooses abstract action adapted to personified duty",
+          "words": 13,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 637,
+            "caption": "The printer has chosen violence.",
+            "structure": "object chooses abstract action adapted to personified duty",
+            "source": "monster-memes/engine.js",
+            "revision": "6ba8dd775462dd7cc73145c28f371e4b99439bc9"
+          },
+          "syntaxNote": "Editorial adaptation: name one convenience that increases workload; some source frames are semantic rather than exact syntactic matches. No requirement to eliminate or change the convenience."
+        },
+        {
+          "id": "c15",
+          "text": "Identify one convenience that has become another source of work.",
+          "comicMechanism": "problem predicate with category inversion",
+          "words": 10,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 28,
+            "caption": "I am the problem.",
+            "structure": "problem predicate with category inversion",
+            "source": "monster-memes/engine.js",
+            "revision": "6ba8dd775462dd7cc73145c28f371e4b99439bc9"
+          },
+          "syntaxNote": "Editorial adaptation: name one convenience that increases workload; some source frames are semantic rather than exact syntactic matches. No requirement to eliminate or change the convenience."
+        },
+        {
+          "id": "c16",
+          "text": "What convenience suggests that saving time can actually make you busier?",
+          "comicMechanism": "evidence predicate adapted into counterexample question",
+          "words": 11,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 911,
+            "caption": "The evidence suggests otherwise.",
+            "structure": "evidence predicate adapted into counterexample question",
+            "source": "monster-memes/engine.js",
+            "revision": "6ba8dd775462dd7cc73145c28f371e4b99439bc9"
+          },
+          "syntaxNote": "Editorial adaptation: name one convenience that increases workload; some source frames are semantic rather than exact syntactic matches. No requirement to eliminate or change the convenience."
+        },
+        {
+          "id": "c17",
+          "text": "Reconsider one convenience on the grounds that it makes you busier.",
+          "comicMechanism": "reconsider imperative + target and grounds",
+          "words": 11,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 55,
+            "caption": "Reconsider your position.",
+            "structure": "reconsider imperative + target and grounds",
+            "source": "monster-memes/engine.js",
+            "revision": "6ba8dd775462dd7cc73145c28f371e4b99439bc9"
+          },
+          "syntaxNote": "Editorial adaptation: name one convenience that increases workload; some source frames are semantic rather than exact syntactic matches. No requirement to eliminate or change the convenience."
+        },
+        {
+          "id": "c18",
+          "text": "If free time could file a complaint, which convenience would it accuse of creating work?",
+          "comicMechanism": "formal complaint transformed into counterfactual complainant",
+          "words": 15,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 317,
+            "caption": "Formal complaint.",
+            "structure": "formal complaint transformed into counterfactual complainant",
+            "source": "monster-memes/engine.js",
+            "revision": "6ba8dd775462dd7cc73145c28f371e4b99439bc9"
+          },
+          "syntaxNote": "Editorial adaptation: name one convenience that increases workload; some source frames are semantic rather than exact syntactic matches. No requirement to eliminate or change the convenience."
+        },
+        {
+          "id": "c19",
+          "text": "I require one example of a convenience that makes you busier.",
+          "comicMechanism": "first-person requirement for example",
+          "words": 11,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 68,
+            "caption": "I require an explanation.",
+            "structure": "first-person requirement for example",
+            "source": "monster-memes/engine.js",
+            "revision": "6ba8dd775462dd7cc73145c28f371e4b99439bc9"
+          },
+          "syntaxNote": "Editorial adaptation: name one convenience that increases workload; some source frames are semantic rather than exact syntactic matches. No requirement to eliminate or change the convenience."
+        },
+        {
+          "id": "c20",
+          "text": "Which convenience has a questionable method of saving you time?",
+          "comicMechanism": "methodology challenge adapted to direct question",
+          "words": 10,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 921,
+            "caption": "I question your methodology.",
+            "structure": "methodology challenge adapted to direct question",
+            "source": "monster-memes/engine.js",
+            "revision": "6ba8dd775462dd7cc73145c28f371e4b99439bc9"
+          },
+          "syntaxNote": "Editorial adaptation: name one convenience that increases workload; some source frames are semantic rather than exact syntactic matches. No requirement to eliminate or change the convenience."
+        }
+      ]
+    }
+  ],
+  "evidenceNote": "Source-text adaptation: identify one convenience that increases personal busyness. The rebound-effect explanation remains in source rationale rather than player-facing prompt. No actual behavior change or efficacy claim. Independent evidence verification pending.",
+  "reviewStatus": "awaiting-owner",
+  "calibration": {
+    "source": "monster-memes/engine.js MEME_DICTIONARY",
+    "sourceRevision": "6ba8dd775462dd7cc73145c28f371e4b99439bc9",
+    "sourceCount": 1005,
+    "structures": 20,
+    "note": "Test direct practical questions, ironic consequence, object agency and counterfactual authority; constructions editorial, not formally parsed; some are semantic rather than exact syntactic matches."
+  },
+  "bracket": {
+    "type": "single-elimination",
+    "seedIndices": [
+      0,
+      17,
+      8,
+      12,
+      3,
+      15,
+      5,
+      18,
+      2,
+      10,
+      14,
+      7,
+      1,
+      19,
+      4,
+      9,
+      13,
+      6,
+      16,
+      11
+    ],
+    "playInMatches": 4,
+    "byes": 12,
+    "algorithm": "pop first two, append winner, repeat",
+    "votesRequired": 19,
+    "pairReplacement": "After both rejected, preserve prior votes and queue; replace active two candidate IDs with unique new IDs in a new canonical revision. Record rejection and replacement event, replay prior decisions against their original candidate IDs; no eliminated candidate may re-enter. Pair replacement does not count as a vote."
+  }
+}

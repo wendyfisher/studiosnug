@@ -1,0 +1,69 @@
+[
+  {
+    "id": "v01-s22-o001",
+    "volume": 1,
+    "sourceIndex": 22,
+    "orderIndex": 1,
+    "source": {
+      "title": "22. Ecological Limits in an Age of Geopolitical Turmoil: Revisiting Limits to Growth in 2026",
+      "originalPath": "content/originals/volume-01.md",
+      "locator": "line 193; section 22, item 1",
+      "url": null,
+      "evidenceType": "unclassified",
+      "evidenceStatus": "unreviewed"
+    },
+    "originalText": "Notice the \"rebound effect\"—where making something faster or cheaper just tempts us to consume twice as much—and name one convenience in your life that actually makes you busier.",
+    "mechanism": "Identify a convenience that paradoxically increases personal workload or busyness.",
+    "originalMode": "talk",
+    "revisedMode": "talk",
+    "gameplayMode": "talk",
+    "category": "notice",
+    "tags": [
+      "convenience",
+      "time",
+      "rebound effect"
+    ],
+    "energy": [
+      "low",
+      "curious",
+      "restless"
+    ],
+    "durationSeconds": 30,
+    "accessibility": {
+      "requirements": [
+        "one short reflection"
+      ],
+      "alternatives": [
+        "mental response or skip"
+      ],
+      "flags": [
+        "No purchase, equipment use, abandoning a helpful accommodation, or behavior change required."
+      ]
+    },
+    "comicMechanism": null,
+    "revisedOrder": null,
+    "tone": null,
+    "questAction": null,
+    "replyHooks": {
+      "riffPool": []
+    },
+    "review": {
+      "status": "draft",
+      "flags": [
+        "Source evidence and feedback hooks pending; technical rebound-effect explanation omitted for clarity."
+      ],
+      "revision": 1,
+      "approvalRef": null,
+      "qa": {
+        "syntax": "pending",
+        "feasibility": "pending",
+        "integrity": "pending",
+        "comedy": "pending"
+      }
+    },
+    "hygiene": {
+      "status": "clear",
+      "ruleVersion": 1
+    }
+  }
+]

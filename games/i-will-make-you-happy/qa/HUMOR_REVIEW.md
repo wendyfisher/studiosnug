@@ -57,3 +57,5 @@ Champion approval: v01-s16-o001 r1 c11 — Propose a new use for one thing you'd
 Fourteenth audition: 20 source-traced candidates, clothing, imaginary inspections and understated preference questions. Selection pending.
 
 Champion approval: v01-s15-o003 r1 c20 — If comfort had the final say, what would it approve about your current clothes? Replayed 19 votes, finalist c19. Corpus origin: The decision is final. Exact wording approved; evidence and feedback pending. Personifying comfort as the final decision-maker won over clothing assigned to impress others; provisional evidence for counterfactual authority given to an abstract value.
+
+Fifteenth audition: 20 source-traced candidates, ironic consequences, counterfactual authority and direct questions. Some source-frame matches semantic rather than exact syntax; editorial diversity, selection pending.
