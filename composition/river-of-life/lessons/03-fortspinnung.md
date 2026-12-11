@@ -1,0 +1,5 @@
+# Lesson 03 — Fortspinnung, measures 5–8
+Owner selected Fortspinnung for the next melodic passage. Opening melody completed by owner; actual notes unknown. 5/8; B-flat half-whole octatonic: Bb B Db D E F G Ab.
+Source: Volume 1 entry 1, specifically cross-medium Fortspinnung (Vordersatz, instrumental spin-out, Epilog) and intervallic cell transformation. This lesson adapts that procedure to a vocal melodic continuation; not a claim that the source prescribes this exact four-bar structure.
+Procedure: extract a 2–4 note motif from opening melody; sequence it, fragment it, alter rhythm/contour or extend it; connect successive gestures through elision/shared pitches; fit text naturally with optional melisma. Transpositions by multiples of 3 semitones preserve the collection. Example cell Bb Db D -> Db E F -> E G Ab -> G Bb B (illustrative, not owner notes). Check inversion/alteration against collection. Aim for continuous development rather than isolated repetitions. Optional continuation beyond four bars; avoid imposing closure.
+No notes or durations approved. Owner writes and assesses independently.
