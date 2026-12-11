@@ -1,0 +1,492 @@
+{
+  "version": 3,
+  "batchId": "v01-thirteenth-audition-r1",
+  "orders": [
+    {
+      "id": "v01-s16-o001",
+      "revision": 1,
+      "originalText": "Contrast a \"cowboy economy\" of endless frontiers with a \"spaceman economy\" where everything on board must be cared for and recycled, and name one thing in your home you can reuse instead of tossing.",
+      "candidates": [
+        {
+          "id": "c01",
+          "text": "Which household object headed for the trash deserves a second career?",
+          "comicMechanism": "service dismissal reversed into career question",
+          "words": 11,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 57,
+            "caption": "Your services are no longer required.",
+            "structure": "service dismissal reversed into career question",
+            "source": "monster-memes/engine.js",
+            "revision": "1e051e057fda0421bfbc8d9f2884aa72ae856447"
+          },
+          "syntaxNote": "Editorial adaptation of source frame. Name one safe reuse possibility; no actual reuse, acquisition, repairs, or keeping unsafe objects required."
+        },
+        {
+          "id": "c02",
+          "text": "Nominate one thing you might throw away for a second term of usefulness.",
+          "comicMechanism": "nomination imperative + unexpected appointment",
+          "words": 13,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 876,
+            "caption": "I nominate the biscuit.",
+            "structure": "nomination imperative + unexpected appointment",
+            "source": "monster-memes/engine.js",
+            "revision": "1e051e057fda0421bfbc8d9f2884aa72ae856447"
+          },
+          "syntaxNote": "Editorial adaptation of source frame. Name one safe reuse possibility; no actual reuse, acquisition, repairs, or keeping unsafe objects required."
+        },
+        {
+          "id": "c03",
+          "text": "If throwing things away required a permit, what could you reuse instead?",
+          "comicMechanism": "altered terms expressed as conditional scope",
+          "words": 12,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 90,
+            "caption": "I have altered the terms.",
+            "structure": "altered terms expressed as conditional scope",
+            "source": "monster-memes/engine.js",
+            "revision": "1e051e057fda0421bfbc8d9f2884aa72ae856447"
+          },
+          "syntaxNote": "Editorial adaptation of source frame. Name one safe reuse possibility; no actual reuse, acquisition, repairs, or keeping unsafe objects required."
+        },
+        {
+          "id": "c04",
+          "text": "If the committee rejected your application to discard something, what could you reuse?",
+          "comicMechanism": "committee verdict as counterfactual premise",
+          "words": 13,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 824,
+            "caption": "The committee voted against it.",
+            "structure": "committee verdict as counterfactual premise",
+            "source": "monster-memes/engine.js",
+            "revision": "1e051e057fda0421bfbc8d9f2884aa72ae856447"
+          },
+          "syntaxNote": "Editorial adaptation of source frame. Name one safe reuse possibility; no actual reuse, acquisition, repairs, or keeping unsafe objects required."
+        },
+        {
+          "id": "c05",
+          "text": "Consider a new occupation for one thing destined for the trash.",
+          "comicMechanism": "consider + object + trial appointment",
+          "words": 11,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 838,
+            "caption": "Consider this a trial appointment.",
+            "structure": "consider + object + trial appointment",
+            "source": "monster-memes/engine.js",
+            "revision": "1e051e057fda0421bfbc8d9f2884aa72ae856447"
+          },
+          "syntaxNote": "Editorial adaptation of source frame. Name one safe reuse possibility; no actual reuse, acquisition, repairs, or keeping unsafe objects required."
+        },
+        {
+          "id": "c06",
+          "text": "You may identify one household item to reuse rather than discard.",
+          "comicMechanism": "permission + infinitive + specified alternative",
+          "words": 11,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 74,
+            "caption": "I will permit it.",
+            "structure": "permission + infinitive + specified alternative",
+            "source": "monster-memes/engine.js",
+            "revision": "1e051e057fda0421bfbc8d9f2884aa72ae856447"
+          },
+          "syntaxNote": "Editorial adaptation of source frame. Name one safe reuse possibility; no actual reuse, acquisition, repairs, or keeping unsafe objects required."
+        },
+        {
+          "id": "c07",
+          "text": "What new purpose could you find for something you might throw away?",
+          "comicMechanism": "purpose interrogative applied to discarded object",
+          "words": 12,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 327,
+            "caption": "For what purpose?",
+            "structure": "purpose interrogative applied to discarded object",
+            "source": "monster-memes/engine.js",
+            "revision": "1e051e057fda0421bfbc8d9f2884aa72ae856447"
+          },
+          "syntaxNote": "Editorial adaptation of source frame. Name one safe reuse possibility; no actual reuse, acquisition, repairs, or keeping unsafe objects required."
+        },
+        {
+          "id": "c08",
+          "text": "Which household object scheduled for dismissal could you reuse?",
+          "comicMechanism": "finality verdict inverted into question",
+          "words": 9,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 78,
+            "caption": "The decision is final.",
+            "structure": "finality verdict inverted into question",
+            "source": "monster-memes/engine.js",
+            "revision": "1e051e057fda0421bfbc8d9f2884aa72ae856447"
+          },
+          "syntaxNote": "Editorial adaptation of source frame. Name one safe reuse possibility; no actual reuse, acquisition, repairs, or keeping unsafe objects required."
+        },
+        {
+          "id": "c09",
+          "text": "I require one example of household rubbish you could put to further use.",
+          "comicMechanism": "first-person requirement + specific example",
+          "words": 13,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 68,
+            "caption": "I require an explanation.",
+            "structure": "first-person requirement + specific example",
+            "source": "monster-memes/engine.js",
+            "revision": "1e051e057fda0421bfbc8d9f2884aa72ae856447"
+          },
+          "syntaxNote": "Editorial adaptation of source frame. Name one safe reuse possibility; no actual reuse, acquisition, repairs, or keeping unsafe objects required."
+        },
+        {
+          "id": "c10",
+          "text": "Reconsider the employment prospects of one thing you'd otherwise throw away by naming a new use.",
+          "comicMechanism": "reconsider + target + alternative-use complement",
+          "words": 16,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 55,
+            "caption": "Reconsider your position.",
+            "structure": "reconsider + target + alternative-use complement",
+            "source": "monster-memes/engine.js",
+            "revision": "1e051e057fda0421bfbc8d9f2884aa72ae856447"
+          },
+          "syntaxNote": "Editorial adaptation of source frame. Name one safe reuse possibility; no actual reuse, acquisition, repairs, or keeping unsafe objects required."
+        },
+        {
+          "id": "c11",
+          "text": "Propose a new use for one thing you'd otherwise discard.",
+          "comicMechanism": "alternative approach + explicit action",
+          "words": 10,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 922,
+            "caption": "I propose a different approach.",
+            "structure": "alternative approach + explicit action",
+            "source": "monster-memes/engine.js",
+            "revision": "1e051e057fda0421bfbc8d9f2884aa72ae856447"
+          },
+          "syntaxNote": "Editorial adaptation of source frame. Name one safe reuse possibility; no actual reuse, acquisition, repairs, or keeping unsafe objects required."
+        },
+        {
+          "id": "c12",
+          "text": "Devise a contingency plan for one household item headed for the trash.",
+          "comicMechanism": "contingency imperative with concrete target",
+          "words": 12,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 944,
+            "caption": "Activate the contingency plan.",
+            "structure": "contingency imperative with concrete target",
+            "source": "monster-memes/engine.js",
+            "revision": "1e051e057fda0421bfbc8d9f2884aa72ae856447"
+          },
+          "syntaxNote": "Editorial adaptation of source frame. Name one safe reuse possibility; no actual reuse, acquisition, repairs, or keeping unsafe objects required."
+        },
+        {
+          "id": "c13",
+          "text": "Make a brief case for reusing one thing you might otherwise throw away.",
+          "comicMechanism": "compelling argument as object of request",
+          "words": 13,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 86,
+            "caption": "You make a compelling argument.",
+            "structure": "compelling argument as object of request",
+            "source": "monster-memes/engine.js",
+            "revision": "1e051e057fda0421bfbc8d9f2884aa72ae856447"
+          },
+          "syntaxNote": "Editorial adaptation of source frame. Name one safe reuse possibility; no actual reuse, acquisition, repairs, or keeping unsafe objects required."
+        },
+        {
+          "id": "c14",
+          "text": "Which household object would you rescue from dismissal by giving it a new use?",
+          "comicMechanism": "dismissal reversed through an exceptive hypothetical",
+          "words": 14,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 47,
+            "caption": "You are dismissed.",
+            "structure": "dismissal reversed through an exceptive hypothetical",
+            "source": "monster-memes/engine.js",
+            "revision": "1e051e057fda0421bfbc8d9f2884aa72ae856447"
+          },
+          "syntaxNote": "Editorial adaptation of source frame. Name one safe reuse possibility; no actual reuse, acquisition, repairs, or keeping unsafe objects required."
+        },
+        {
+          "id": "c15",
+          "text": "Which thing you already own could perform a second function?",
+          "comicMechanism": "ownership relation plus interrogative complement",
+          "words": 10,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 97,
+            "caption": "That belongs to me.",
+            "structure": "ownership relation plus interrogative complement",
+            "source": "monster-memes/engine.js",
+            "revision": "1e051e057fda0421bfbc8d9f2884aa72ae856447"
+          },
+          "syntaxNote": "Editorial adaptation of source frame. Name one safe reuse possibility; no actual reuse, acquisition, repairs, or keeping unsafe objects required."
+        },
+        {
+          "id": "c16",
+          "text": "Defend one household object's continued existence by naming another use for it.",
+          "comicMechanism": "decision stance + direct challenge",
+          "words": 12,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 82,
+            "caption": "I stand by my decision.",
+            "structure": "decision stance + direct challenge",
+            "source": "monster-memes/engine.js",
+            "revision": "1e051e057fda0421bfbc8d9f2884aa72ae856447"
+          },
+          "syntaxNote": "Editorial adaptation of source frame. Name one safe reuse possibility; no actual reuse, acquisition, repairs, or keeping unsafe objects required."
+        },
+        {
+          "id": "c17",
+          "text": "What can you reuse today while the trash can waits?",
+          "comicMechanism": "delay predicate applied to disposal",
+          "words": 10,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 995,
+            "caption": "The world can wait.",
+            "structure": "delay predicate applied to disposal",
+            "source": "monster-memes/engine.js",
+            "revision": "1e051e057fda0421bfbc8d9f2884aa72ae856447"
+          },
+          "syntaxNote": "Editorial adaptation of source frame. Name one safe reuse possibility; no actual reuse, acquisition, repairs, or keeping unsafe objects required."
+        },
+        {
+          "id": "c18",
+          "text": "Please name a further use for one thing you were planning to discard.",
+          "comicMechanism": "polite acknowledgment adapted to prospective-use request",
+          "words": 13,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 209,
+            "caption": "Please acknowledge my efforts.",
+            "structure": "polite acknowledgment adapted to prospective-use request",
+            "source": "monster-memes/engine.js",
+            "revision": "1e051e057fda0421bfbc8d9f2884aa72ae856447"
+          },
+          "syntaxNote": "Editorial adaptation of source frame. Name one safe reuse possibility; no actual reuse, acquisition, repairs, or keeping unsafe objects required."
+        },
+        {
+          "id": "c19",
+          "text": "Identify one household object you could return to active duty instead of discarding.",
+          "comicMechanism": "return command adapted into service reinstatement",
+          "words": 13,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 37,
+            "caption": "Return the goose.",
+            "structure": "return command adapted into service reinstatement",
+            "source": "monster-memes/engine.js",
+            "revision": "1e051e057fda0421bfbc8d9f2884aa72ae856447"
+          },
+          "syntaxNote": "Editorial adaptation of source frame. Name one safe reuse possibility; no actual reuse, acquisition, repairs, or keeping unsafe objects required."
+        },
+        {
+          "id": "c20",
+          "text": "What household item could avoid the trash through a somewhat unconventional use?",
+          "comicMechanism": "irregularity verdict adapted to question about unconventional use",
+          "words": 12,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 966,
+            "caption": "Absolutely irregular.",
+            "structure": "irregularity verdict adapted to question about unconventional use",
+            "source": "monster-memes/engine.js",
+            "revision": "1e051e057fda0421bfbc8d9f2884aa72ae856447"
+          },
+          "syntaxNote": "Editorial adaptation of source frame. Name one safe reuse possibility; no actual reuse, acquisition, repairs, or keeping unsafe objects required."
+        }
+      ]
+    }
+  ],
+  "evidenceNote": "Source-text adaptation: identify one household item suitable for reuse instead of disposal. Economic analogy remains in source rationale rather than player-facing prompt. No actual handling or keeping unwanted or unsafe items required. Independent evidence verification pending.",
+  "reviewStatus": "awaiting-owner",
+  "calibration": {
+    "source": "monster-memes/engine.js MEME_DICTIONARY",
+    "sourceRevision": "1e051e057fda0421bfbc8d9f2884aa72ae856447",
+    "sourceCount": 1005,
+    "structures": 20,
+    "note": "Test counterfactual permitting, anthropomorphism, investigative questions and ordinary object employment metaphors; editorial construction judgments, not formal parsing."
+  },
+  "bracket": {
+    "type": "single-elimination",
+    "seedIndices": [
+      0,
+      16,
+      2,
+      10,
+      7,
+      5,
+      15,
+      3,
+      12,
+      6,
+      18,
+      1,
+      14,
+      9,
+      4,
+      11,
+      17,
+      8,
+      19,
+      13
+    ],
+    "playInMatches": 4,
+    "byes": 12,
+    "algorithm": "pop first two, append winner, repeat",
+    "votesRequired": 19,
+    "pairReplacement": "After both rejected, preserve prior votes and queue; replace active two candidate IDs with unique new IDs in a new canonical revision. Record rejection and replacement event, replay prior decisions against their original candidate IDs; no eliminated candidate may re-enter. Pair replacement does not count as a vote."
+  }
+}

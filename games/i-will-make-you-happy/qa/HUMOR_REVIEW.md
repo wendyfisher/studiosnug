@@ -49,3 +49,5 @@ Champion approval: v01-s15-o005 r1 c17 — If shopping were abolished, what woul
 Twelfth audition: 20 source-traced candidates, evidence, counterfactuals and recognition. Selection pending.
 
 Champion approval: v01-s18-o001 r1 c14 — What happened today to suggest that humans can be kind for free? Replayed 19 votes, finalist c07. Corpus origin: The evidence suggests otherwise. Exact wording approved; evidence and feedback pending. Treating ordinary kindness as evidence for a proposition about humanity prevailed in this ballot; provisional preference signal for restrained mock inquiry.
+
+Thirteenth audition: 20 source-traced candidates, household object employment, counterfactual bureaucracy and permission. Selection pending.

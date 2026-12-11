@@ -1,0 +1,69 @@
+[
+  {
+    "id": "v01-s16-o001",
+    "volume": 1,
+    "sourceIndex": 16,
+    "orderIndex": 1,
+    "source": {
+      "title": "16. What Is Ecological Economics? Degrowth, Steady-State, and Beyond GDP - Elton University",
+      "originalPath": "content/originals/volume-01.md",
+      "locator": "line 148; section 16, item 1",
+      "url": null,
+      "evidenceType": "unclassified",
+      "evidenceStatus": "unreviewed"
+    },
+    "originalText": "Contrast a \"cowboy economy\" of endless frontiers with a \"spaceman economy\" where everything on board must be cared for and recycled, and name one thing in your home you can reuse instead of tossing.",
+    "mechanism": "Name a safe reuse possibility for an existing household item rather than treating resources as disposable.",
+    "originalMode": "talk",
+    "revisedMode": "talk",
+    "gameplayMode": "talk",
+    "category": "notice",
+    "tags": [
+      "reuse",
+      "resourcefulness",
+      "household objects"
+    ],
+    "energy": [
+      "low",
+      "curious",
+      "restless"
+    ],
+    "durationSeconds": 30,
+    "accessibility": {
+      "requirements": [
+        "one short reflection"
+      ],
+      "alternatives": [
+        "recall an item or skip"
+      ],
+      "flags": [
+        "No handling, repairs, purchases, retention of unsafe or unwanted items, or actual disposal required."
+      ]
+    },
+    "comicMechanism": null,
+    "revisedOrder": null,
+    "tone": null,
+    "questAction": null,
+    "replyHooks": {
+      "riffPool": []
+    },
+    "review": {
+      "status": "draft",
+      "flags": [
+        "Source evidence and feedback hooks pending; economic analogy omitted for clarity."
+      ],
+      "revision": 1,
+      "approvalRef": null,
+      "qa": {
+        "syntax": "pending",
+        "feasibility": "pending",
+        "integrity": "pending",
+        "comedy": "pending"
+      }
+    },
+    "hygiene": {
+      "status": "clear",
+      "ruleVersion": 1
+    }
+  }
+]
