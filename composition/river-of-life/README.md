@@ -6,7 +6,8 @@ Wendy writes and assesses her own music. She reports what she has written or wan
 
 ## Research inventory
 - [Volume 1 — Master Neoclassical Syntheses & Foundational Harmony/Counterpoint](research/volume-01.txt): 15 source entries, archived 2026-12-11. This is the user's supplied research report, not independently verified primary sources. Treat numerical/acoustic claims as provisional; check contradictions before teaching them.
-- Volumes 2–20: not received. Add each separately, retain provenance and update this index.
+- [Volume 2 — Voice Leading, Polyphony, Post-Tonal Theory, and Harmonic Architecture](research/volume-02.txt): 15 source entries, archived 2026-12-11. Three textbook URLs had no directly indexed excerpts (Straus, Kostka/Payne/Almén, Persichetti); preserve gaps and secondary attribution.
+- Volumes 3–20: not received. Add each separately, retain provenance and update this index.
 
 ### Volume 1 source-entry map
 1. Pitch collections, axis symmetry, piano/voice handoffs, RT60, trichords, intervallic cells.
@@ -24,6 +25,25 @@ Wendy writes and assesses her own music. She reports what she has written or wan
 13. Empirical Palestrina dissonance distribution.
 14. Alan Belkin's perceptual harmony, spacing and harmonic shading.
 15. Cantus firmus and first species.
+
+### Volume 2 source-entry map
+1. Music Student 101: strict SATB laboratory voice leading.
+2. McDonough and Herczyński: fractal nested sequences, prolation canons, scaling dimensions and examples.
+3. Bailey: Webern and pre-Baroque canon (chapter abstract only).
+4. Hocket: interlocking melodic partition and cross-cultural applications.
+5. T.B.S.A.: four-note low interval limit mnemonic.
+6. Composing Music: root-position four-part harmony.
+7. Straus: no direct excerpts; secondary Forte set-class concepts.
+8. Hoffmann: low interval limits, virtual bass addition, texture-sensitive guidance.
+9. Polyphony–Time–Density: mensuration, isorhythm, palindrome, melismatic density (partial thesis).
+10. Practitioner discussion: chord symbols vs. exact staff voicing.
+11. Tonal Harmony: no direct excerpts.
+12. Persichetti: no direct excerpts; secondary polychord, quartal and modal attributions.
+13. Variations on the Canon: symmetry, modular transposition, registration and temporal diffusion of dissonance.
+14. Berklee: common-tone and stepwise voice leading, ninth substitution.
+15. APHS: historical chorale constraints and exceptions.
+
+Teaching cautions: strict SATB rules differ across entries 1, 6 and 15, and are not automatically binding for B-flat octatonic composition. Low interval limits are contextual guides (entry 8). Check source math and pitch examples before presenting them as facts. Volume 2 adds techniques to the menu without changing approved musical decisions.
 
 ## Decision log
 - Title: River of Life.
