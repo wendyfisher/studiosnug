@@ -72,3 +72,6 @@ Do NOT independently render and stitch short contexts for future full-song audit
 
 ## Owner-approved reference — Qualifications R1
 2026-12-10: exact R1 approved. Psychedelic glitch-funk, 130 BPM, clean lead attacks, continuous hybrid native renderer. MP3 SHA256 e112a2d77b76effbd003744ee95bc26ec221bb2e201a6ec012c601684b42b526, private Library libfile_aa94e2144cf4819183fc1e0ab5740201. Source ZIP SHA256 46656c1bbfc5008c0e16698debfe44f0d1d123be23582857785c1cd40de4ef3d, libfile_b0b2feb4970481919f340e3092243e99. Provenance and curriculum in games/plonky-plonk/song-32-audition.md. Integration pending; preserve exact bytes. Use genre-appropriate references for next deep house composition rather than repeating the glitch-funk form.
+
+## Owner-approved reference — Department R1
+Owner approved The Department of Unnecessary Bass R1. Exact MP3 SHA256 461b99da00fa75c9601e28a371b2fbca51896f7a8e234d49d141222f7c9ed0df, private Library libfile_ca7f2b5003248191b7a53ff3c5f648e4; source ZIP SHA256 553875a6c9be678c073ee91b22fe89f3ba7f846aa5302391d423783ccb0d3c1f, libfile_06e6a2465f748191919b5d0064e4cc1e. Preserve exact approved files. Psychedelic deep house reference; continuous renderer and native hybrid synthesis. Integration pending. Next song to be an original arrangement of an owner-selected public-domain composition.
