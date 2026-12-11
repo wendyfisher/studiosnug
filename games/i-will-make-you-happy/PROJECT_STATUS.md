@@ -110,3 +110,5 @@ Ninth humor champion selected: v01-s08-o001 r1 c19. All 19 votes and pinned corp
 Eleventh audition v01-s15-o005 r1: 20 corpus-traced candidates on nonmaterial sources of meaning. Nine confirmed champions, 224 candidates, zero release approvals.
 
 Tenth humor champion selected: v01-s15-o005 r1 c17. All 19 votes and pinned corpus provenance verified. Ten humor-approved sentences, zero release-approved Orders. Evidence and feedback hooks pending; no deployment.
+
+Twelfth audition v01-s18-o001 r1: 20 corpus-traced candidates on unpaid kindness. Ten confirmed champions, 244 candidates, zero release approvals.

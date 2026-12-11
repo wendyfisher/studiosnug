@@ -1,0 +1,492 @@
+{
+  "version": 3,
+  "batchId": "v01-twelfth-audition-r1",
+  "orders": [
+    {
+      "id": "v01-s18-o001",
+      "revision": 1,
+      "originalText": "Remember that GDP treats pollution cleanup and unpaid family care differently, and tell me one priceless act of unpaid care or kindness you witnessed or gave today.",
+      "candidates": [
+        {
+          "id": "c01",
+          "text": "One act of unpaid kindness you witnessed today requires further discussion.",
+          "comicMechanism": "subject requires further discussion",
+          "words": 11,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 3,
+            "caption": "The incident requires further discussion.",
+            "structure": "subject requires further discussion",
+            "source": "monster-memes/engine.js",
+            "revision": "0d63057a02086ca947a270da598024ae873deb5a"
+          },
+          "syntaxNote": "Editorial adaptation of the caption frame; one brief account of unpaid care witnessed or given today. No requirement to identify a real person."
+        },
+        {
+          "id": "c02",
+          "text": "What proof do you have of unpaid kindness occurring today?",
+          "comicMechanism": "negative proof assertion inverted to evidence request",
+          "words": 10,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 33,
+            "caption": "You have no proof.",
+            "structure": "negative proof assertion inverted to evidence request",
+            "source": "monster-memes/engine.js",
+            "revision": "0d63057a02086ca947a270da598024ae873deb5a"
+          },
+          "syntaxNote": "Editorial adaptation of the caption frame; one brief account of unpaid care witnessed or given today. No requirement to identify a real person."
+        },
+        {
+          "id": "c03",
+          "text": "File a brief report on an unpaid act of kindness today.",
+          "comicMechanism": "incident report expanded as imperative",
+          "words": 11,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 301,
+            "caption": "Incident report.",
+            "structure": "incident report expanded as imperative",
+            "source": "monster-memes/engine.js",
+            "revision": "0d63057a02086ca947a270da598024ae873deb5a"
+          },
+          "syntaxNote": "Editorial adaptation of the caption frame; one brief account of unpaid care witnessed or given today. No requirement to identify a real person."
+        },
+        {
+          "id": "c04",
+          "text": "Whose honorable intentions manifested as unpaid kindness today?",
+          "comicMechanism": "honorable intentions predicate embedded in who-question",
+          "words": 8,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 164,
+            "caption": "My intentions were honorable.",
+            "structure": "honorable intentions predicate embedded in who-question",
+            "source": "monster-memes/engine.js",
+            "revision": "0d63057a02086ca947a270da598024ae873deb5a"
+          },
+          "syntaxNote": "Editorial adaptation of the caption frame; one brief account of unpaid care witnessed or given today. No requirement to identify a real person."
+        },
+        {
+          "id": "c05",
+          "text": "Acknowledge one incident of unpaid kindness from today.",
+          "comicMechanism": "acknowledgment imperative + concrete event",
+          "words": 8,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 907,
+            "caption": "I acknowledge the incident.",
+            "structure": "acknowledgment imperative + concrete event",
+            "source": "monster-memes/engine.js",
+            "revision": "0d63057a02086ca947a270da598024ae873deb5a"
+          },
+          "syntaxNote": "Editorial adaptation of the caption frame; one brief account of unpaid care witnessed or given today. No requirement to identify a real person."
+        },
+        {
+          "id": "c06",
+          "text": "If kindness earned wages, who would be owed money for something they did today?",
+          "comicMechanism": "entitlement to compensation inverted into conditional question",
+          "words": 14,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 170,
+            "caption": "I am entitled to compensation.",
+            "structure": "entitlement to compensation inverted into conditional question",
+            "source": "monster-memes/engine.js",
+            "revision": "0d63057a02086ca947a270da598024ae873deb5a"
+          },
+          "syntaxNote": "Editorial adaptation of the caption frame; one brief account of unpaid care witnessed or given today. No requirement to identify a real person."
+        },
+        {
+          "id": "c07",
+          "text": "What unpaid kindness surprised you today?",
+          "comicMechanism": "past expectation + interrogative unexpected event",
+          "words": 6,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 208,
+            "caption": "I wasn't expecting kindness.",
+            "structure": "past expectation + interrogative unexpected event",
+            "source": "monster-memes/engine.js",
+            "revision": "0d63057a02086ca947a270da598024ae873deb5a"
+          },
+          "syntaxNote": "Editorial adaptation of the caption frame; one brief account of unpaid care witnessed or given today. No requirement to identify a real person."
+        },
+        {
+          "id": "c08",
+          "text": "Nominate one unpaid act of kindness from today for a modest standing ovation.",
+          "comicMechanism": "nominate + unexpected nominee + award",
+          "words": 13,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 876,
+            "caption": "I nominate the biscuit.",
+            "structure": "nominate + unexpected nominee + award",
+            "source": "monster-memes/engine.js",
+            "revision": "0d63057a02086ca947a270da598024ae873deb5a"
+          },
+          "syntaxNote": "Editorial adaptation of the caption frame; one brief account of unpaid care witnessed or given today. No requirement to identify a real person."
+        },
+        {
+          "id": "c09",
+          "text": "What small contribution to humanity did you see someone make for free today?",
+          "comicMechanism": "contribution to humanity + recipient question",
+          "words": 13,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 982,
+            "caption": "This concludes my contribution to humanity.",
+            "structure": "contribution to humanity + recipient question",
+            "source": "monster-memes/engine.js",
+            "revision": "0d63057a02086ca947a270da598024ae873deb5a"
+          },
+          "syntaxNote": "Editorial adaptation of the caption frame; one brief account of unpaid care witnessed or given today. No requirement to identify a real person."
+        },
+        {
+          "id": "c10",
+          "text": "Give your testimony concerning one act of unpaid kindness today.",
+          "comicMechanism": "witness imperative adapted to testimony request",
+          "words": 10,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 883,
+            "caption": "Call your next witness.",
+            "structure": "witness imperative adapted to testimony request",
+            "source": "monster-memes/engine.js",
+            "revision": "0d63057a02086ca947a270da598024ae873deb5a"
+          },
+          "syntaxNote": "Editorial adaptation of the caption frame; one brief account of unpaid care witnessed or given today. No requirement to identify a real person."
+        },
+        {
+          "id": "c11",
+          "text": "Name one unpaid kindness today worthy of the gratitude of civilization.",
+          "comicMechanism": "consider + predicative merit adapted to nomination",
+          "words": 11,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 795,
+            "caption": "Consider it a professional courtesy.",
+            "structure": "consider + predicative merit adapted to nomination",
+            "source": "monster-memes/engine.js",
+            "revision": "0d63057a02086ca947a270da598024ae873deb5a"
+          },
+          "syntaxNote": "Editorial adaptation of the caption frame; one brief account of unpaid care witnessed or given today. No requirement to identify a real person."
+        },
+        {
+          "id": "c12",
+          "text": "Who did something kind today despite the absence of a paycheck?",
+          "comicMechanism": "agent acted in good faith adapted to interrogative",
+          "words": 11,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 910,
+            "caption": "My client acted in good faith.",
+            "structure": "agent acted in good faith adapted to interrogative",
+            "source": "monster-memes/engine.js",
+            "revision": "0d63057a02086ca947a270da598024ae873deb5a"
+          },
+          "syntaxNote": "Editorial adaptation of the caption frame; one brief account of unpaid care witnessed or given today. No requirement to identify a real person."
+        },
+        {
+          "id": "c13",
+          "text": "Name one person whose unpaid kindness today deserves acknowledgment.",
+          "comicMechanism": "negative acknowledgment turned into positive recognition",
+          "words": 9,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 950,
+            "caption": "Do not acknowledge me.",
+            "structure": "negative acknowledgment turned into positive recognition",
+            "source": "monster-memes/engine.js",
+            "revision": "0d63057a02086ca947a270da598024ae873deb5a"
+          },
+          "syntaxNote": "Editorial adaptation of the caption frame; one brief account of unpaid care witnessed or given today. No requirement to identify a real person."
+        },
+        {
+          "id": "c14",
+          "text": "What happened today to suggest that humans can be kind for free?",
+          "comicMechanism": "evidence predicate recast as question",
+          "words": 12,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 911,
+            "caption": "The evidence suggests otherwise.",
+            "structure": "evidence predicate recast as question",
+            "source": "monster-memes/engine.js",
+            "revision": "0d63057a02086ca947a270da598024ae873deb5a"
+          },
+          "syntaxNote": "Editorial adaptation of the caption frame; one brief account of unpaid care witnessed or given today. No requirement to identify a real person."
+        },
+        {
+          "id": "c15",
+          "text": "Who committed an act of kindness today entirely free of charge?",
+          "comicMechanism": "agency assertion + interrogative subject",
+          "words": 11,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 72,
+            "caption": "I acted alone.",
+            "structure": "agency assertion + interrogative subject",
+            "source": "monster-memes/engine.js",
+            "revision": "0d63057a02086ca947a270da598024ae873deb5a"
+          },
+          "syntaxNote": "Editorial adaptation of the caption frame; one brief account of unpaid care witnessed or given today. No requirement to identify a real person."
+        },
+        {
+          "id": "c16",
+          "text": "Report one act of unpaid kindness today, leaving the perpetrator anonymous.",
+          "comicMechanism": "bureaucratic imperative + reporting object",
+          "words": 11,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 964,
+            "caption": "Maintain plausible deniability.",
+            "structure": "bureaucratic imperative + reporting object",
+            "source": "monster-memes/engine.js",
+            "revision": "0d63057a02086ca947a270da598024ae873deb5a"
+          },
+          "syntaxNote": "Editorial adaptation of the caption frame; one brief account of unpaid care witnessed or given today. No requirement to identify a real person."
+        },
+        {
+          "id": "c17",
+          "text": "Describe one little unpaid kindness from today of considerable importance to somebody.",
+          "comicMechanism": "noun phrase of considerable importance expanded as imperative",
+          "words": 12,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 984,
+            "caption": "An incident of considerable importance.",
+            "structure": "noun phrase of considerable importance expanded as imperative",
+            "source": "monster-memes/engine.js",
+            "revision": "0d63057a02086ca947a270da598024ae873deb5a"
+          },
+          "syntaxNote": "Editorial adaptation of the caption frame; one brief account of unpaid care witnessed or given today. No requirement to identify a real person."
+        },
+        {
+          "id": "c18",
+          "text": "I demand recognition for one act of unpaid kindness you saw today.",
+          "comicMechanism": "demand + recognition complement",
+          "words": 12,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 870,
+            "caption": "I demand recognition.",
+            "structure": "demand + recognition complement",
+            "source": "monster-memes/engine.js",
+            "revision": "0d63057a02086ca947a270da598024ae873deb5a"
+          },
+          "syntaxNote": "Editorial adaptation of the caption frame; one brief account of unpaid care witnessed or given today. No requirement to identify a real person."
+        },
+        {
+          "id": "c19",
+          "text": "If unpaid kindness conferred nobility, who earned a title today?",
+          "comicMechanism": "legendary status in ordinary life adapted to counterfactual title",
+          "words": 10,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 719,
+            "caption": "I have achieved legendary status in my own household.",
+            "structure": "legendary status in ordinary life adapted to counterfactual title",
+            "source": "monster-memes/engine.js",
+            "revision": "0d63057a02086ca947a270da598024ae873deb5a"
+          },
+          "syntaxNote": "Editorial adaptation of the caption frame; one brief account of unpaid care witnessed or given today. No requirement to identify a real person."
+        },
+        {
+          "id": "c20",
+          "text": "You may tell me about one kindness performed for free today.",
+          "comicMechanism": "modal permission + infinitive",
+          "words": 11,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 74,
+            "caption": "I will permit it.",
+            "structure": "modal permission + infinitive",
+            "source": "monster-memes/engine.js",
+            "revision": "0d63057a02086ca947a270da598024ae873deb5a"
+          },
+          "syntaxNote": "Editorial adaptation of the caption frame; one brief account of unpaid care witnessed or given today. No requirement to identify a real person."
+        }
+      ]
+    }
+  ],
+  "evidenceNote": "Source-text adaptation: recall one act of unpaid care or kindness witnessed or performed today. The macroeconomic GDP comparison is retained in the source context rather than the player-facing wording. No efficacy claim; independent source verification pending.",
+  "reviewStatus": "awaiting-owner",
+  "calibration": {
+    "source": "monster-memes/engine.js MEME_DICTIONARY",
+    "sourceRevision": "0d63057a02086ca947a270da598024ae873deb5a",
+    "sourceCount": 1005,
+    "structures": 20,
+    "note": "Test responsibility, counterfactual wages or nobility, evidence questions, formal recognition and understated reporting. Construction judgments editorial, not formal parsing."
+  },
+  "bracket": {
+    "type": "single-elimination",
+    "seedIndices": [
+      5,
+      15,
+      1,
+      13,
+      18,
+      7,
+      3,
+      11,
+      6,
+      16,
+      0,
+      19,
+      9,
+      14,
+      4,
+      17,
+      2,
+      12,
+      10,
+      8
+    ],
+    "playInMatches": 4,
+    "byes": 12,
+    "algorithm": "pop first two, append winner, repeat",
+    "votesRequired": 19,
+    "pairReplacement": "After both rejected, preserve prior votes and queue; replace active two candidate IDs with unique new IDs in a new canonical revision. Record rejection and replacement event, replay prior decisions against their original candidate IDs; no eliminated candidate may re-enter. Pair replacement does not count as a vote."
+  }
+}

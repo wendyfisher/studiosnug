@@ -1,0 +1,69 @@
+[
+  {
+    "id": "v01-s18-o001",
+    "volume": 1,
+    "sourceIndex": 18,
+    "orderIndex": 1,
+    "source": {
+      "title": "18. Post-growth theories in a global world: A comparative analysis | Review of International Studies - Cambridge University Press",
+      "originalPath": "content/originals/volume-01.md",
+      "locator": "line 164; section 18, item 1",
+      "url": null,
+      "evidenceType": "unclassified",
+      "evidenceStatus": "unreviewed"
+    },
+    "originalText": "Remember that GDP treats pollution cleanup and unpaid family care differently, and tell me one priceless act of unpaid care or kindness you witnessed or gave today.",
+    "mechanism": "Recognize unpaid care or kindness as valuable by recalling one example witnessed or performed today.",
+    "originalMode": "talk",
+    "revisedMode": "talk",
+    "gameplayMode": "talk",
+    "category": "connect",
+    "tags": [
+      "unpaid care",
+      "kindness",
+      "nonmarket value"
+    ],
+    "energy": [
+      "low",
+      "curious",
+      "restless"
+    ],
+    "durationSeconds": 30,
+    "accessibility": {
+      "requirements": [
+        "one short reflection on a recent act of kindness"
+      ],
+      "alternatives": [
+        "recall an earlier example or skip"
+      ],
+      "flags": [
+        "No purchase, disclosure of names, social contact or additional act of care required."
+      ]
+    },
+    "comicMechanism": null,
+    "revisedOrder": null,
+    "tone": null,
+    "questAction": null,
+    "replyHooks": {
+      "riffPool": []
+    },
+    "review": {
+      "status": "draft",
+      "flags": [
+        "Source evidence and feedback hooks pending; GDP comparison omitted from player-facing prompt for clarity."
+      ],
+      "revision": 1,
+      "approvalRef": null,
+      "qa": {
+        "syntax": "pending",
+        "feasibility": "pending",
+        "integrity": "pending",
+        "comedy": "pending"
+      }
+    },
+    "hygiene": {
+      "status": "clear",
+      "ruleVersion": 1
+    }
+  }
+]

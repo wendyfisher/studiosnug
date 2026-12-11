@@ -32,3 +32,5 @@ Ninth source hygiene-clear; candidate alias/name checks, length, punctuation, un
 Tenth source hygiene-clear; 20 variants checked for aliases, name heuristics, length, uniqueness, three-breath action and source provenance; editorial gates. Breathing alternatives and stop/skip available. Evidence review pending.
 
 Eleventh source hygiene-clear; 20 variants checked for aliases, name heuristics, length, uniqueness, punctuation and source provenance; editorial gates. Retrospective spending judgment omitted. Evidence review pending.
+
+Twelfth source hygiene-clear; 20 variants checked for aliases, name heuristics, length, uniqueness, punctuation and source provenance; editorial gates. Macroeconomic comparison kept in source rationale; optional anonymity and skip. Evidence review pending.
