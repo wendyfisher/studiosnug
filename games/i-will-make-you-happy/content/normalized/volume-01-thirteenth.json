@@ -40,9 +40,9 @@
         "No handling, repairs, purchases, retention of unsafe or unwanted items, or actual disposal required."
       ]
     },
-    "comicMechanism": null,
-    "revisedOrder": null,
-    "tone": null,
+    "comicMechanism": "alternative approach + explicit action",
+    "revisedOrder": "Propose a new use for one thing you'd otherwise discard.",
+    "tone": "deadpan",
     "questAction": null,
     "replyHooks": {
       "riffPool": []
@@ -50,15 +50,15 @@
     "review": {
       "status": "draft",
       "flags": [
-        "Source evidence and feedback hooks pending; economic analogy omitted for clarity."
+        "Exact humor wording owner-approved; source evidence review and feedback hooks pending. Not release-approved. No required handling, retention of unsafe or unwanted items, purchases, or actual reuse."
       ],
       "revision": 1,
-      "approvalRef": null,
+      "approvalRef": "content/selections/v01-s16-o001-r1-champion.json",
       "qa": {
-        "syntax": "pending",
-        "feasibility": "pending",
-        "integrity": "pending",
-        "comedy": "pending"
+        "syntax": "pass",
+        "feasibility": "pass",
+        "integrity": "pass",
+        "comedy": "pass"
       }
     },
     "hygiene": {
