@@ -40,9 +40,9 @@
         "No purchase, disclosure of names, social contact or additional act of care required."
       ]
     },
-    "comicMechanism": null,
-    "revisedOrder": null,
-    "tone": null,
+    "comicMechanism": "evidence predicate recast as question",
+    "revisedOrder": "What happened today to suggest that humans can be kind for free?",
+    "tone": "deadpan",
     "questAction": null,
     "replyHooks": {
       "riffPool": []
@@ -50,15 +50,15 @@
     "review": {
       "status": "draft",
       "flags": [
-        "Source evidence and feedback hooks pending; GDP comparison omitted from player-facing prompt for clarity."
+        "Exact humor wording owner-approved; source evidence review and feedback hooks pending. Not release-approved. Preserve optional anonymity, earlier example and skip."
       ],
       "revision": 1,
-      "approvalRef": null,
+      "approvalRef": "content/selections/v01-s18-o001-r1-champion.json",
       "qa": {
-        "syntax": "pending",
-        "feasibility": "pending",
-        "integrity": "pending",
-        "comedy": "pending"
+        "syntax": "pass",
+        "feasibility": "pass",
+        "integrity": "pass",
+        "comedy": "pass"
       }
     },
     "hygiene": {
