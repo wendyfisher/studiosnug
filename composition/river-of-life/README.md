@@ -8,7 +8,8 @@ Wendy writes and assesses her own music. She reports what she has written or wan
 - [Volume 1 — Master Neoclassical Syntheses & Foundational Harmony/Counterpoint](research/volume-01.txt): 15 source entries, archived 2026-12-11. This is the user's supplied research report, not independently verified primary sources. Treat numerical/acoustic claims as provisional; check contradictions before teaching them.
 - [Volume 2 — Voice Leading, Polyphony, Post-Tonal Theory, and Harmonic Architecture](research/volume-02.txt): 15 source entries, archived 2026-12-11. Three textbook URLs had no directly indexed excerpts (Straus, Kostka/Payne/Almén, Persichetti); preserve gaps and secondary attribution.
 - [Volume 3 — Scalar Symmetry, Messiaen Modes, Octatonicism & Music Lexicons](research/volume-03.txt): 15 entries, archived 2026-12-11. Two identical uploads received (SHA-256 80d407564a441e312ce13fa006cc90dcd5a17320f53255130c1c121ff6d19dcd); counted once. Entries 1, 4 and 10 lack direct indexed text.
-- Volumes 4–20: not received.
+- [Volume 4 — Choral Arranging, Spatial Music, Madrigals & Modal/Byzantine Works](research/volume-04.txt): 15 source entries, archived 2026-12-11. Entries 1, 2 and 9 lack primary body text; entry 7 duplicates entry 6; other partial excerpts retain their limitations.
+- Volumes 5–20: not received.
 
 ### Volume 1 source-entry map
 1. Pitch collections, axis symmetry, piano/voice handoffs, RT60, trichords, intervallic cells.
@@ -62,6 +63,25 @@ Teaching cautions: strict SATB rules differ across entries 1, 6 and 15, and are 
 13. Smey: pre-metric event hierarchy and attack envelopes.
 14. Dimond: additive and non-retrogradable rhythms, resonance chord, duration/timbre.
 15. Green: overlapping cells and symmetrical scale patterns.
+
+### Volume 4 source-entry map
+1. Alternative Voices: no direct excerpts; secondary extended-vocal context only.
+2. Yun, Wachet Auf organ works: bibliographic metadata only.
+3. Krzic/Bosnjak: historical spatial music, responsorial and antiphonal distinctions.
+4. Tuite: Macalla, architecture as meta-instrument, Ambisonics, spatial stems, vocables, listener agency.
+5. Shaw: choral arranging sequence, text alignment, cohesive development, singing-based revision.
+6. Houlahan/Tacka: Kodaly sound-to-symbol, PTSA/PTSAN, part-hearing, intonation.
+7. Duplicate URL for entry 6; no new text.
+8. CantuStudio: practical arranging, tessitura, breath, voice independence, rehearsal.
+9. Ostrander/Wilson: seller metadata only, no direct methods.
+10. Renaissance Madrigal dossier: rhetorical integration, partial article and repertoire examples.
+11. Farlina/Hermansyah: systemic, expressive, timbral counterpoint; VOI/PDI formulas absent.
+12. Marshall: British choral final /d/ variation, abstract only; causal uncertainty.
+13. Francis: modal prolongation, pitch collection/mode/center, stable vs embellishing events, static/mobile blocks, Holst/Vaughan Williams.
+14. Neobyzantine Octoechos: microtonal genera, ison/finalis, melodic attraction and chant genre; equal-tempered adaptations are not authentic reproductions.
+15. Hansen Media: melody-first, harmony, bass, inner voices, accompaniment, sing-through.
+
+Volume 4 teaching emphasis: use modal prolongation as an optional framework for the established B-flat octatonic center; do not impose historical tonal restrictions or identify equal-tempered drone adaptations as Byzantine chant. Preserve all source limitations and distinguish analytical models from composition procedures.
 
 ## Decision log
 - Title: River of Life.
