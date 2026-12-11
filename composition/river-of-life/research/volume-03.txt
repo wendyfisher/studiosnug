@@ -1,0 +1,507 @@
+Volume 3: Scalar Symmetry, Messiaen Modes, Octatonicism & Music Lexicons
+
+This volume presents an exhaustive, source-grounded technical extraction of the 15 sources assigned to Volume 3 of the Neoclassical Choral and Piano Composition Research archive. Covering symmetrical pitch collections (Messiaen's modes of limited transposition, octatonicism, and whole-tone structures), computational scale-matching, micro-level temporal perception, and foundational music-theoretical lexicons, each section preserves every specific definition, mathematical relationship, repertoire example, and analytical caveat present in the indexed notebook corpus.
+
+1. An exploration of octatonicism: From Liszt to Takemitsu - Edith Cowan University
+
+Source Overview & Core Thesis
+
+This source is an Edith Cowan University thesis/monograph examining the historical trajectory and compositional deployment of the octatonic scale from Franz Liszt to Tōru Takemitsu. Retrieval Note: No direct text passages from this URL were indexed in the notebook's retrieval corpus. Its thematic scope is corroborated by adjacent indexed sources in this notebook (specifically Dmitri Tymoczko's Scale Networks and Debussy, the 2023 AMS-SMT Joint Annual Meeting Abstracts, and the AMS/SMT Indianapolis 2010 Abstracts).
+
+Exhaustive Concepts, Facts & Arguments
+
+* Direct Indexed Content: None available in the notebook's current text index for this specific source record.
+* Cross-Source Context (from indexed notebook sources):
+  * Liszt's Late Works: In Scale Networks and Debussy, Dmitri Tymoczko notes that Franz Liszt's late works employ "Debussian" devices including fourth chords, non-functional harmony, whole-tone scales, acoustic scales, and semitonal voice leading (citing Ramon Satyendra, 1992, 1997).
+  * Takemitsu's Octatonic & Modal Synthesis: In the AMS/SMT Indianapolis 2010 Abstracts, Hideaki Onishi documents that Tōru Takemitsu absorbed Messiaen's Modes of Limited Transposition (MLT), Webern's dodecaphonism, and Cage/Lutosławski indeterminacy, constructing sonorities with tonal, whole-tone, octatonic, or MLT implications that form complexes of supersets and subsets.
+
+Actionable Methods, Rules & Step-by-Step Processes
+
+* Because no direct passages from the Edith Cowan University source are indexed, no source-specific step-by-step procedures can be extracted directly from this record.
+
+Specific Examples, Case Studies & Key Quotes
+
+* No direct quotes or case studies from this URL are present in the indexed corpus.
+
+Caveats, Limitations & Edge Cases
+
+* Indexing Limitation: Any detailed compositional rules or score analyses unique to this Edith Cowan University document are absent from the notebook's retrieval index and therefore cannot be reconstructed without external fetching.
+
+2. Chroma-Based Scale Matching for Audio Tonality Analysis - ResearchGate
+
+Source Overview & Core Thesis
+
+Authored by Christof Weiß (Fraunhofer Institute for Digital Media Technology, Ilmenau) and Julian Habryka (Hochschule für Musik Würzburg) and published in Proceedings of the 9th Conference on Interdisciplinary Musicology (CIM 2014), this paper presents an orchestration-insensitive, chroma-based algorithm for visualizing both diatonic modulation structures and non-diatonic/symmetrical scale types in classical music audio recordings.
+
+Exhaustive Concepts, Facts & Arguments
+
+* Chroma Feature Extraction: Pitch information is extracted from audio using a filter bank (via Müller and Ewert's 2011 Chroma Toolbox) and summed into a 12-dimensional chroma vector c = (c_0, c_1, \dots, c_{11})^T \in \mathbb{R}^{12} representing the energy of the 12 chromatic pitch classes (C, C\sharp, \dots, B).
+* Vector Normalization: Each frame-wise chroma vector is normalized with respect to the L_1 norm so that ||c||_1 = 1.
+* Coarse Time Resolution: Audio is segmented into overlapping windows with blocksize b and hopsize h to compute local chroma histograms g_n, capturing overall local pitch content rather than isolated melody notes.
+* Circle-of-Fifths Reordering: To model harmonic similarity (inspired by Zoltán Gárdonyi's diatonic key-relationship method), the chromatic chroma vector is reordered into a series of perfect fifths (C, G, D, \dots, F), producing a fifth-ordered chroma histogram g_{\text{fifth}}. In this ordering, any diatonic scale corresponds to a contiguous 7-note excerpt, and fifth-related keys sit adjacent to one another.
+* Scale-Based Harmony Traditions: The second visualization method links to scale-based theories of harmony including Gárdonyi, Ernő Lendvai, and the Tonfeld concept by Simon, modeling whole-tone, octatonic, and acoustic scales alongside pentatonic, diatonic, hexatonic, and chromatic collections.
+* Multiplicative Template Matching & Krumhansl Weighting:
+  * For diatonic scale estimation, templates D are derived from Krumhansl's (1990) tone profiles combined with a weighting of tonic triads (e.g., C major and A minor for the "0" diatonic scale). Off-scale notes are excluded (exponentiated with zero). The resulting vector D is normalized with respect to the L_2 norm.
+  * For general scale-type estimation, chroma histograms are matched against binary scale templates T across all transpositions, taking the maximum likelihood S_{\max}.
+* Cardinality Normalization Formula: Because different scale types contain different numbers of notes M = \sum_{i=0}^{11} T_i, likelihoods are normalized by a cardinality factor \lambda:
+
+S_{\text{norm}} = \frac{S_{\max}}{\lambda} \quad \text{with} \quad \lambda = \left(\frac{1}{M}\right)^M
+
+* Boundary Behavior: When ||g||_1 = 1, S_{\text{norm}} = 1 occurs if and only if all M scale notes have equal energy (g_i = 1/M) and all off-scale notes have zero energy (g_i = 0).
+* Connection to Messiaen's Modes: The authors explicitly link their scale-type templates to Messiaen's The Technique of My Musical Language (1944), noting that Mode 1 is the whole-tone scale, Mode 2 is the octatonic scale, Mode 3 relates to the hexatonic scale via major-third periodicity, and Modes 4–7 are periodic at the tritone.
+
+Actionable Methods, Rules & Step-by-Step Processes
+
+1. Segment Audio: Extract 12-bin chroma frames using a filter bank, L_1-normalize each frame, and aggregate into blocks of size b with hopsize h.
+2. Diatonic Modulation Mapping: Reorder chroma histograms along the circle of fifths, apply multiplicative template matching against Krumhansl/triad-weighted diatonic profiles, and L_2-normalize to plot local key evolution over time.
+3. Symmetrical & Non-Diatonic Scale Mapping: Test binary templates for pentatonic, whole-tone, octatonic, hexatonic, acoustic, diatonic, and chromatic collections across all 12 transpositions, take S_{\max}, and normalize by \lambda = (1/M)^M to plot locally prominent scale types on a logarithmic scale (0.001 to 1).
+
+Specific Examples, Case Studies & Key Quotes
+
+* Debussy, La Mer, Movement 1 ("De l'aube à midi sur la mer"): Analyzed via both MIDI data and audio (Belgian Radio and Television Philharmonic Orchestra under A. Rahbari, Naxos 1997) with b = 200, h = 50, tracking transitions among whole-tone, pentatonic, diatonic, octatonic, acoustic, and chromatic collections.
+* Debussy, Préludes Book 1, No. 2 ("Voiles"): Analyzed with b = 100, h = 50, capturing whole-tone, pentatonic, diatonic, octatonic, hexatonic, and acoustic likelihoods.
+* Messiaen, La Nativité du Seigneur, No. 1 ("La vierge et l'enfant"): Analyzed with b = 150, h = 50; the authors observe that pitch classes of an acoustic scale on B\flat dominate a passage alongside one additional pitch class (D\flat).
+
+Caveats, Limitations & Edge Cases
+
+* Relative Major/Minor Indistinguishability: Unlike Gárdonyi's manual method, the diatonic scale estimator cannot distinguish between a major key and its relative minor (e.g., C major vs. A minor share the "0 diatonic" template).
+* Sparse Local Pitch Content: If only a fraction of a scale's notes appear within a local analysis window, scale-type matching produces ambiguities. Window size (b) and alignment (ideally informed by beat tracking or manual measure annotations) are critical.
+* Audio vs. MIDI Clarity: Chromatic scale prominence is less distinct in real orchestra audio recordings than in MIDI due to overtones and acoustic bleed.
+
+3. Glossary of Music Terms - LearningUkulele.com
+
+Source Overview & Core Thesis
+
+Compiled by Curt Sheller on LearningUkulele.com, this glossary defines foundational Western music theory, harmony, rhythm, form, and tuning terms encountered in printed scores, lead sheets, and ensemble communication.
+
+Exhaustive Concepts, Facts & Arguments
+
+This reference compiles concise operational definitions across harmony, rhythm, melody, and temperament, organized below for direct analytical lookup.
+
+Term	Exact Source Definition & Technical Specifics
+Anacrusis	A pickup or fractional pick-up; a note or sequence of notes (motif) preceding the first downbeat in a bar.
+Anticipation (ANT)	A non-chord note approached by step that remains the same into the next chord—essentially a note of the second chord played early.
+Appoggiatura (APP)	From Italian appoggiato ("to lean on"). An ornament consisting of a stressed non-chord note resolving to a chord tone. Diatonic appoggiatura: in scale, resolving by M2 or m2. Chromatic appoggiatura: not in scale, resolving by m2. Also defined as an incomplete neighbor tone approached skip-wise and resolved to another chord tone.
+Arpeggio / Broken Chord	Notes of a chord played sequentially from root position (an Inverted Arpeggio starts out of root position).
+Augmented Chord (+)	A triad consisting of degrees 1, 3, \sharp 5 of a major scale.
+Augmented 7 (+7)	A 4-part chord consisting of degrees 1, 3, \sharp 5, \flat 7 of a major scale.
+Augmented 6th	A chromatic chord containing the interval of a major third and an augmented sixth; dissonant, typically resolving down a semitone to V (dominant).
+Binary Form	A songwriting form using two themes.
+Cadence	A melodic or harmonic sequence (at least two chords) at the end of a phrase giving resolution/completeness; a rhythmic cadence uses a characteristic rhythmic pattern to mark phrase closure.
+Color Chords	Extensions or variations of functional chords modified or expanded with extra notes for distinct mood, texture, or emotional flavor.
+Common Practice Period	The era of the Western tonal system (approx. 1650–1900, middle Baroque through Classical and Romantic), to which Roman numeral harmonic analysis applies.
+Cut Time (Alla Breve)	Meter notated by a C with a vertical line (2/2), meaning the beat is counted on the breve/half note.
+Cycle	A harmonic principle defined by three conditions: (1) minimum of three consecutive chords, (2) identical chord type/species for each chord, and (3) equidistant roots from chord to chord (ascending or descending).
+Diminished Large 7 (°L7)	A 4-part chord consisting of degrees 1, \flat 3, \flat 5, 7 of a major scale.
+Extensions / Upper Partials	Extended chord tones above a 4-part chord (9, 11, 13) and their alterations (\flat 9, \sharp 9, \sharp 11, \flat 13).
+Harmonic Series	Sequence of tones whose frequencies are integer multiples of a fundamental frequency; timbre depends on relative harmonic strengths. Blue/red cent-deviation annotations show differences from equal temperament.
+Meantone Temperament	Regular temperaments constructed as sequences of equal fifths narrowed slightly below the 3:2 ratio so major/minor thirds approach just intonation (5:4 or 6:5).
+Modular Phonetic Rhythm	A rhythm-learning system developed by Chuck Anderson treating rhythmic units as interchangeable modules.
+Modulation	A change of tonal center (sudden, prepared, temporary, or actual).
+Secondary Dominant	A seventh chord functioning as a dominant to a temporary tonic that is a diatonic chord of the original key; used for smooth modulation.
+Secundal Harmony	Harmony/chords constructed from seconds (e.g., secundal counterpoint).
+Semitone	Half step / half tone; smallest interval in common Western tonal music, considered the most dissonant when sounded harmonically.
+Sequence	Repetition of a musical phrase at a different pitch level (parallel melodies starting on consecutive scale degrees).
+Subdominant	The 4th degree of a diatonic scale or chord built on it; sits the same intervallic distance below the tonic as the dominant sits above it.
+Tetrachord	Traditionally (Greek: τετράχορδον), three smaller intervals filling a perfect fourth (4:3 frequency ratio); in modern usage, any 4-note segment of a scale or tone row.
+Tonic-Dominant Harmony	The foundational tension-and-resolution engine of Western harmony (consolidation of consonance/stability vs. dissonance/instability).
+Triad	Three-note chord stacked in thirds (root, third, fifth), yielding major/minor thirds and diminished (6 semitones), perfect (7 semitones), or augmented (8 semitones) fifths.
+Turnaround (Turnback)	A harmonic or melodic passage at the end of a section leading into the next section or a repeat (e.g., V or II–V).
+Unresolved	A harmonic principle using a temporary implied key change with an eventual return to the original key, using active chords only.
+
+Actionable Methods, Rules & Step-by-Step Processes
+
+* Chord Naming Rule: A chord's harmonic function must be determined within context before it can be named; out of harmonic context, a chord can carry multiple names.
+* Theory vs. Conjecture: Distinguishes Music Theory (established, tested explanatory principles) from Conjecture (guesswork based on incomplete evidence).
+
+Specific Examples, Case Studies & Key Quotes
+
+* Appoggiatura & Semitone Examples: Cites the Jaws and Twilight Zone themes as canonical examples of harmonic/melodic semitone dissonance.
+* Harmonic Series Cents Deviation: Notes that equal temperament deviates from the natural overtone series, causing listeners accustomed to meantone or well temperaments to perceive specific overtones as noticeably flat or sharp.
+
+Caveats, Limitations & Edge Cases
+
+* Scope: Primarily geared toward practical popular, jazz, and ukulele/fretted-instrument theory (including Nashville notation, fake books, and lead sheets) alongside classical common-practice terminology.
+
+4. Hearing the Tonality in Microtonality - EliScholar
+
+Source Overview & Core Thesis
+
+This source is a Yale University Graduate School of Arts and Sciences doctoral dissertation archived on EliScholar. Retrieval Note: No direct text excerpts from this dissertation were indexed in the notebook's retrieval corpus; it appears only as a bibliographic reference in Advanced Compositional Mechanics in Neoclassical Choral and Piano Music.
+
+Exhaustive Concepts, Facts & Arguments
+
+* Direct Indexed Content: None available in the notebook's current text index.
+
+Actionable Methods, Rules & Step-by-Step Processes
+
+* None extractable from the indexed corpus.
+
+Specific Examples, Case Studies & Key Quotes
+
+* None extractable from the indexed corpus.
+
+Caveats, Limitations & Edge Cases
+
+* Indexing Limitation: The full text of this Yale dissertation is not present in the indexed search passages; any claims regarding its specific microtonal-tonality framework would be ungrounded.
+
+5. How to Sound like Messiaen | Christa Rakich
+
+Source Overview & Core Thesis
+
+Written by concert organist and pedagogue Christa Rakich as a practical improvisation guide ("Learn to Improvise in 15 Minutes a Day"), this document demonstrates how to generate authentic Messiaenic harmonic colors, voicings, and rhythmic profiles using Messiaen's Mode 2 (octatonic scale).
+
+Exhaustive Concepts, Facts & Arguments
+
+* Mode 2 (Octatonic Scale) Interval Patterns: Built from alternating half steps and whole steps.
+* Interval Doubling in Mode 2: Practicing the scale in parallel octaves, thirds, sixths, and tritones reveals structural symmetries. Starting on a major third and moving through the scale yields an alternation of thirds and fourths.
+* Triadic Alternation Pattern: Adding another third/fourth above the dyad pattern generates triads that strictly alternate minor sixth chords (^6) and major six-four chords (^6_4) ("6, 6/4, 6, 6/4..." or "minor, major, minor, major...").
+* Embedded Traditional Triads: Within a single Mode 2 transposition (e.g., C octatonic), four pitch centers—C, E\flat, F\sharp, and A—are available in both major and minor modes, spelled out in various inversions by omitting the top note of Messiaen's four-note chord pattern.
+* Rhythmic Identity: Messiaen's melodies are defined as much by their rhythmic profile (syncopations, tuplets, asymmetrical values) as by their pitch content.
+
+Actionable Methods, Rules & Step-by-Step Processes
+
+1. Drill Mode 2 Dyads & Triads: Practice the octatonic scale in parallel octaves, 3rds, 6ths, and tritones, then drill the alternating minor-^6 / major-^6_4 triad chain in each hand separately until automatic.
+2. Build Four-Note Mode 2 Chords: Stack the four-note descending pattern from Transports de Joie down the scale; omit the top note to reveal embedded major/minor triads for harmonic relief.
+3. Separate Accompaniment and Melody: Place the octatonic chord progression (or a pedal point / simple ostinato) in the left hand/feet, and improvise an "octatonicized hymn tune" or rhythmically distinctive Messiaenic melody in the right hand.
+
+Specific Examples, Case Studies & Key Quotes
+
+* Messiaen, L'Ascension, Mvt. 3 (Transports de Joie / "Outburst of Joy"): Every pitch in the opening line is derived from Mode 2 (ignoring enharmonic spelling). The opening three four-note chords can be extended down the entire scale, and the striking F\sharp major chord at m. 3 exemplifies the juxtaposition of dissonance and consonance available within Mode 2.
+* Messiaen, La Nativité du Seigneur (Les Bergers): Cited for its "spunky" rhythmic melody.
+* Messiaen, L'Ascension (Alléluias sereins): Cited for its "dreamy" triplet/quintuplet rhythmic contour.
+* Key Quote: "Practice creating octatonic melodies incorporating whatever rhythms occur to you when you think of Messiaen. Theft is good."
+
+Caveats, Limitations & Edge Cases
+
+* Enharmonic Spelling: Rakich notes that enharmonic spellings in Messiaen's scores vary and should be ignored when tracing the underlying octatonic pitch collection.
+
+6. Messiaen Modes and Compositional/Improvisational Technique: Music Theory Lesson
+
+Source Overview & Core Thesis
+
+Published on jazzimproviser.com ("Modern Music Theory Improvisation and Application"), this lesson bridges 20th-century classical theory and modern jazz improvisation by cataloging Messiaen's seven Modes of Limited Transposition, their transposition counts, and practical voice-leading/superimposition examples.
+
+Exhaustive Concepts, Facts & Arguments
+
+* Transposition Counts of All Seven Modes:
+  * Mode 1 (Whole-Tone Scale): 2 transpositions.
+  * Mode 2 (Octatonic / Diminished Scale): 3 transpositions.
+  * Mode 3: 4 transpositions; identified as Messiaen's personal favorite (specifically the 2nd transposition) and widely used in jazz and contemporary composition.
+  * Mode 4: 6 transpositions.
+  * Mode 5: 6 transpositions.
+  * Mode 6: 6 transpositions.
+  * Mode 7: 6 transpositions.
+* Treatise Reference: Cites Olivier Messiaen's two-volume La technique de mon langage musical ("The Technique of My Musical Language") for both his modal pitch system and his rhythmic techniques.
+
+Actionable Methods, Rules & Step-by-Step Processes
+
+* Self-Weaving Intervallic Lines: Use Mode 3 (2nd transposition) to construct intervallic motifs that "weave in and out of itself."
+* Jazz Chord Superimposition: Apply Mode 3 (2nd transposition) melodically and harmonically over Fmaj7 and A altered chord contexts.
+
+Specific Examples, Case Studies & Key Quotes
+
+* Composers & Improvisers Cited: Tōru Takemitsu and jazz guitarist Allan Holdsworth are highlighted as practitioners who manipulated Mode 3 in composition and improvisation.
+* Worked Examples: Four notated examples demonstrate Mode 3 (2nd transposition) intervallic lines, weaving in and out of Fmaj7 (Example 3), and weaving in and out of A altered (Example 4).
+
+Caveats, Limitations & Edge Cases
+
+* Web-Lesson Truncation: Much of the musical notation in this source is embedded as external YouTube videos and image staves, with separate sub-pages required for Modes 4, 5, and 6 examples.
+
+7. Mode of limited transposition - Wikipedia
+
+Source Overview & Core Thesis
+
+This encyclopedic reference defines Olivier Messiaen's seven Modes of Limited Transposition (La technique de mon langage musical), details their mathematical symmetry and transposition limits, and presents Masaya Yamaguchi's complete 15-set taxonomy of symmetrical pitch-class sets in 12-tone equal temperament.
+
+Exhaustive Concepts, Facts & Arguments
+
+* Definition by Chromatic Transposition: Unlike the diatonic major scale (which yields 12 distinct pitch collections under semitone transposition), a mode of limited transposition repeats its exact pitch-class set after fewer than 12 semitone transpositions because its internal interval pattern is periodic. Any scale having as many modes as notes is not a mode of limited transposition.
+* Messiaen's Seven Modes (Structural Breakdown):
+  * Mode 1 (Whole-Tone): Divided into 6 groups of 2 notes (W-W-W-W-W-W); 2 transpositions, 1 mode.
+  * Mode 2 (Octatonic / Diminished): Divided into 4 groups of 3 notes (H-W-H-W-H-W-H-W); 3 transpositions (like the diminished 7th chord), 2 modes (half-whole and whole-half).
+  * Mode 7: Can be understood as the intersection/union of two pentatonic scales separated by an augmented fourth (e.g., F pentatonic {F, G, A, C, D} and B♮ pentatonic {B, C♯, D♯, F♯, G♯}).
+* Closed Set Claim & Truncations: Messiaen wrote: "Their series is closed, it is mathematically impossible to find others, at least in our tempered system of 12 semitones." However, additional symmetrical scales exist as truncations of the seven modes—most notably the augmented/hexatonic scale (0 3 4 7 8 11 or 0 1 4 5 8 9), which is a truncated version of Mode 3.
+* Masaya Yamaguchi's Complete Taxonomy (SLT 1–15): In The Complete Thesaurus of Musical Scales (1999) and Annual Review of Jazz Studies Vol. 12 (2002), Yamaguchi enumerated all 15 mathematically possible Subsets of Limited Transposition (excluding 0, 1, 11, and 12 notes):
+
+No.	Cardinality	Representative Scale Degrees (Root = 1)	Transpositions	Correspondence to Messiaen MTL / Common Name
+SLT 1	2-note	1, \flat 5	6	Tritone (subset of MTL 1–7)
+SLT 2	3-note	1, 3, \flat 6	4	Augmented triad (subset of MTL 1, 3, 6, 7)
+SLT 3	4-note	1, \flat 2, \flat 5, 5	6	Two semitones + tritone (subset of MTL 2–7)
+SLT 4	4-note	1, 2, \flat 5, \flat 6	6	French augmented sixth / Dom 7\flat 5 (subset of MTL 1–7)
+SLT 5	4-note	1, \flat 3, \flat 5, 6	3	Diminished seventh chord (subset of MTL 2, 4, 6, 7)
+SLT 6	6-note	1, \flat 2, 2, \flat 5, 5, \flat 6	6	Messiaen MTL 5
+SLT 7	6-note	1, \flat 2, \flat 3, \flat 5, 5, 6	6	Tritone scale (subset of MTL 2, 4, 6, 7)
+SLT 8	6-note	1, \flat 2, 3, 4, \flat 6, 6	4	Augmented scale / Hexatonic (subset of MTL 3)
+SLT 9	6-note	1, 2, \flat 3, \flat 5, \flat 6, 6	6	Symmetrical hexachord (subset of MTL 3, 6, 7)
+SLT 10	6-note	1, 2, 3, \flat 5, \flat 6, \flat 7	2	Messiaen MTL 1 (Whole-tone scale)
+SLT 11	8-note	1, \flat 2, 2, \flat 3, \flat 5, 5, \flat 6, 6	6	Messiaen MTL 4
+SLT 12	8-note	1, \flat 2, 2, 3, \flat 5, 5, \flat 6, \flat 7	6	Messiaen MTL 6
+SLT 13	8-note	1, \flat 2, \flat 3, 3, \flat 5, 5, 6, \flat 7	3	Messiaen MTL 2 (Diminished / Octatonic)
+SLT 14	9-note	1, \flat 2, 2, 3, 4, \flat 5, \flat 6, 6, \flat 7	4	Messiaen MTL 3
+SLT 15	10-note	1, \flat 2, 2, \flat 3, 3, \flat 5, 5, \flat 6, 6, \flat 7	6	Messiaen MTL 7
+
+* Aesthetic Effect ("The Charm of Impossibilities"): Because these modes are symmetrical, no single pitch can be perceived as a traditional tonic; combined with non-retrogradable rhythms, Messiaen termed this quality "the charm of impossibilities."
+
+Actionable Methods, Rules & Step-by-Step Processes
+
+* Testing for Limited Transposition: Transpose a scale chromatically by semitones; if at least two transpositions yield the identical pitch-class set, it is a mode of limited transposition.
+* Other Equal Temperaments: Modes of limited transposition cannot exist in any prime equal division of the octave (e.g., 19-TET, 31-TET), but do exist in composite divisions (e.g., 15-TET, 22-TET, or 72-TET, where the 12-note chromatic scale itself acts as a mode of limited transposition).
+
+Specific Examples, Case Studies & Key Quotes
+
+* Historical Usage: Debussy (Mode 1 / whole-tone), Stravinsky (Mode 2 / octatonic), Tōru Takemitsu (especially Mode 3), and Alexander Tcherepnin (whose synthetic scale is identical to Mode 3, hence "Tcherepnin scale").
+
+Caveats, Limitations & Edge Cases
+
+* 12-TET Dependency: Messiaen's closed series of seven modes applies strictly to 12-tone equal temperament when excluding trivial or truncated subsets.
+
+8. Music Definitions
+
+Source Overview & Core Thesis
+
+Hosted on EnjoyTheMusic.com, this alphabetical reference dictionary provides concise definitions of classical musical forms, performance markings, ensembles, and vocal/pitch terminology.
+
+Exhaustive Concepts, Facts & Arguments
+
+* Accidental: A sharp, flat, or natural sign indicating the raising or lowering of a note.
+* Canon: A musical form in which a tune is imitated by individual parts at regular intervals; called a round when continuously repeated at the same pitch and speed (e.g., "London Bridge is Falling Down"). Elaborate canons (e.g., Bach's Goldberg Variations) enter at different pitches, speeds, backwards (retrograde), or upside down (inversion).
+* Chaconne: A variation form in slow 3/4 time where a bass pattern repeats while upper parts successively change; virtually identical to a passacaglia.
+* Chamber Music: Intimate music usually with one player per part, each of equal importance, for 2 to 10 players.
+* Chanson: A French song of simple character, or a medieval/Renaissance French art song developed by the troubadours.
+* Consonance: In diatonic harmony, a group of tones heard as a compatible combination when sounded together (opposite of dissonance).
+* Consort: A Renaissance/early Baroque instrumental group—a whole consort uses instruments of one family (e.g., viols), while a broken consort mixes different families.
+* Courante: A Baroque dance form combining 3 or 2 beats per bar, often compound duple.
+* Crotchet: British term for a quarter note.
+* Cycle: A sequence of pieces, particularly songs, sharing a common theme or subject.
+* Da Capo: Meaning "from the beginning"—instruction to repeat the first section before stopping.
+* Drone: A held bass note under a melody (e.g., bagpipes).
+* Fourth: Interval spanning two whole tones and a semitone (perfect fourth, e.g., C–F); reduced by a semitone = diminished fourth (C\sharp–F); increased by a semitone = augmented fourth (C–F\sharp).
+* Melisma: Several notes sung to a single syllable.
+* Melodrama: Spoken text over music, popular from the late 18th century onward.
+* Meno / Mesto / Mezzo: Meno = less (e.g., meno vivo, less fast); Mesto = mournfully; Mezzo = half (e.g., mezzo tempo, half speed; mezzo soprano, voice between soprano and alto).
+* Microtone: An interval smaller than/between semitones.
+
+Actionable Methods, Rules & Step-by-Step Processes
+
+* Functions purely as a terminological lookup lexicon rather than a procedural manual.
+
+Specific Examples, Case Studies & Key Quotes
+
+* Cites London Bridge is Falling Down (simple round) and J.S. Bach's Goldberg Variations (canons at varying pitches, speeds, retrogrades, and inversions).
+
+Caveats, Limitations & Edge Cases
+
+* Scope: Generalist audio-enthusiast glossary; definitions are brief and introductory.
+
+9. Music Theory from Scratch: Notes, Harmony, Synthesis and the FFT - flagrantior art
+
+Source Overview & Core Thesis
+
+Created by flagrantior art, this 30-module interactive curriculum connects fundamental acoustics and Western music theory (pitch, scales, Tonnetz, circle of fifths) with psychoacoustics (roughness, critical bands, formants), world tuning systems, digital synthesis, and Fast Fourier Transform (FFT) spectral analysis.
+
+Exhaustive Concepts, Facts & Arguments
+
+* Acoustic Foundations: Sound is a pressure wave where frequency (Hz) maps to pitch, amplitude maps to loudness, and the spectral mix of frequencies maps to timbre.
+* Psychoacoustics, Roughness & Critical Band:
+  * Critical Band: A frequency band within which the ear integrates acoustic energy.
+  * Roughness (Plomp-Levelt Curve): Sensory discomfort when partials sit close together within a critical band. At low frequencies, the critical band is narrow in Hz, making small intervals rougher; at high frequencies, the same interval spans fewer critical bands and sounds smoother. Tones with many strong partials create more close-partial pairs, increasing roughness (with local minima at simple integer ratios).
+  * Inharmonicity & Railsback Curve: Partials that are not exact integer multiples of the fundamental, producing the stretched octaves of a tuned piano (Railsback curve).
+  * Formant: A resonant peak of the vocal tract or instrument body.
+* Geometric & World Pitch Systems:
+  * Tonnetz: A lattice of pitch classes where fifths and thirds stack into triads.
+  * Maqam (Arabic/Turkish modal system), Raga (Indian classical melodic framework), and Gamelan (Indonesian ensemble with paired, slightly detuned instruments using Slendro [5-step] and Pelog [7-step unequal] tunings).
+* Classical Form & Notation Glossary: Defines Score, Clef, Key Signature, Time Signature, Ornament (trill, mordent, turn, grace note), Transposition, Register, Tessitura, Tutti, Libretto, Motif, Phrase, Theme, Period (antecedent/consequent), Binary (A-B), Ternary (A-B-A), Rondo, Sonata Form (Exposition, Development, Recapitulation), Coda, Fugue, Canon, Symphony, Concerto, Opera, Aria, Cadenza, and Leitmotif.
+
+Actionable Methods, Rules & Step-by-Step Processes
+
+* 30-Module Progression: Moves sequentially from physical sound waves (Modules 1–3) \to diatonic/modal pitch organization & Tonnetz (Modules 4–11) \to tuning & global systems (Modules 12–13) \to rhythm, melody, form & notation (Modules 14–17) \to timbre & psychoacoustic roughness (Modules 18–22) \to MIDI/MPE, ADSR envelopes, synthesis (sines, filters, FM, wavetables), effects, sound design, and FFT analysis (Modules 23–28).
+
+Specific Examples, Case Studies & Key Quotes
+
+* Plomp-Levelt Roughness Demonstration: Comparing a single-partial tone (yielding the raw Plomp-Levelt curve) against multi-partial tones (yielding local consonance minima at simple frequency ratios).
+
+Caveats, Limitations & Edge Cases
+
+* Interactive Web Dependency: Several demonstrations rely on interactive browser widgets (e.g., adjustable partial-count roughness plots) not captured as static text.
+
+10. Musical Morphology: A Discourse and a Dictionary [2 ed.] 0873382862 - DOKUMEN.PUB
+
+Source Overview & Core Thesis
+
+This source is the second edition of Musical Morphology: A Discourse and a Dictionary (ISBN 0873382862). Retrieval Note: No direct text passages from this source were indexed in the notebook's retrieval corpus.
+
+Exhaustive Concepts, Facts & Arguments
+
+* Direct Indexed Content: None available in the notebook's current text index.
+
+Actionable Methods, Rules & Step-by-Step Processes
+
+* None extractable from the indexed corpus.
+
+Specific Examples, Case Studies & Key Quotes
+
+* None extractable from the indexed corpus.
+
+Caveats, Limitations & Edge Cases
+
+* Indexing Limitation: The text of this book is not indexed in the notebook's search database; no claims or definitions can be attributed to it without indexing its contents.
+
+11. Olivier Messiaen - The Modes of Limited Transposition
+
+Source Overview & Core Thesis
+
+This YouTube lecture transcript by Rick Beato (Everything Music) introduces Olivier Messiaen's biography, pedagogical lineage, and the interval formulas, transposition limits, and harmonic/voicing applications of his seven Modes of Limited Transposition from The Technique of My Musical Language (1944).
+
+Exhaustive Concepts, Facts & Arguments
+
+* Biographical & Pedagogical Context:
+  * Messiaen served as professor of harmony and composition at the Paris Conservatory from 1941 to 1978 (pupils included Quincy Jones, Pierre Boulez, Karlheinz Stockhausen, and George Benjamin) and was organist at the Paris Church of the Holy Trinity for more than six decades.
+* Mode 1 (Whole-Tone Scale):
+  * Interval pattern: W-W-W-W-W-W; 2 transpositions, 1 mode.
+  * On C: C, D, E, F♯, G♯, A♯, C. Transposing up a half step yields D♭ whole-tone; transposing up another half step returns to the same pitch-class set as C whole-tone.
+* Mode 2 (Octatonic / Half-Whole Diminished Scale):
+  * Alternating half steps and whole steps; 3 transpositions, 2 modes.
+* Mode 7:
+  * 6 transpositions, 5 modes.
+  * Spoken interval formula in the transcript: "half step half step half step whole step half step half step half step half step whole step half step" (H-H-H-W-H-H-H-H-W-H), demonstrated on C as C, D♭, D, E♭, F, G♭ (first half) and G♭, G, A♭, A, B, C (second half).
+
+Actionable Methods, Rules & Step-by-Step Processes
+
+* Mode 1 Augmented Triad Layering (Avoiding Cliché "Dream Sequence" Sounds): Pair a C augmented triad with a D augmented triad together, then move to D augmented + E augmented together to create rich whole-tone harmonic voicings.
+* Mode 7 Open Voicings: Rather than focusing solely on dense clusters in the 10-note Mode 7, extract open four-note voicings such as C - D - E♭ - F and mirror them on F♯ to exploit the tritone symmetry.
+
+Specific Examples, Case Studies & Key Quotes
+
+* Historical Context: Beato notes that Messiaen improvised on the organ at Holy Trinity Church and published The Technique of My Musical Language in 1944.
+
+Caveats, Limitations & Edge Cases
+
+* Transcript Gaps: As an automated YouTube transcript, spoken demonstrations of Modes 3–6 and played keyboard examples are not fully captured in text.
+
+12. Olivier Messiaen's Seven Modes of Limited Transposition - Fretboard Knowledge
+
+Source Overview & Core Thesis
+
+Published on Fretboard Knowledge (updated July 17, 2026), this technical reference catalogs all seven Messiaen modes with exact scale-degree formulas, interval structures, transposition counts, non-redundant modal rotations, and embedded triadic/seventh-chord vocabularies.
+
+Exhaustive Concepts, Facts & Arguments
+
+* Core Symmetry Principle: Because intervals repeat within the octave, the same pitch-class set returns under multiple roots, making the scale sound identical in several keys.
+* Mode 1 (Whole-Tone): 1 - 2 - 3 - ♯4 - ♯5 - ♭7; structure W-W-W-W-W-W; 2 transpositions.
+* Mode 3 (Tcherepnin Scale): Structure W-H-H-W-H-H-W-H-H; 4 transpositions. Degrees 4 and 7 are omitted from the rotation list below because their rotations are identical in pitch-class content to the parent scale rather than forming distinct modes:
+  1. Degree 1 (C Messiaen Mode 3): 1 - 2 - ♭3 - 3 - ♯4 - 5 - ♭6 - ♭7 - 7
+  2. Degree 2 (D Rotation 2): 1 - ♭2 - 2 - 3 - 4 - ♯4 - ♯5 - 6 - ♭7
+  3. Degree 3 (E\flat Rotation 3): 1 - ♭2 - ♭3 - 3 - 4 - 5 - ♭6 - 6 - 7
+  4. Degree 5 (F\sharp Rotation 5): 1 - ♭2 - 2 - 3 - 4 - ♯4 - ♯5 - 6 - ♭7
+  5. Degree 6 (G Rotation 6): 1 - ♭2 - ♭3 - 3 - 4 - 5 - ♭6 - 6 - 7
+  6. Degree 8 (B\flat Rotation 8): 1 - ♭2 - 2 - 3 - 4 - ♯4 - ♯5 - 6 - ♭7
+  7. Degree 9 (B Rotation 9): 1 - ♭2 - ♭3 - 3 - 4 - 5 - ♭6 - 6 - 7
+* Mode 6: 6 transpositions; degree 5 is omitted because its rotation duplicates the parent scale:
+  * Degree 1 (C Mode 6): 1 - 2 - 3 - 4 - ♯4 - ♯5 - ♭7 - 7
+  * Degree 2 (D) / Degree 6 (G\sharp): 1 - 2 - ♭3 - 3 - ♯4 - ♯5 - 6 - ♭7
+  * Degree 3 (E) / Degree 7 (B\flat): 1 - ♭2 - 2 - 3 - ♯4 - 5 - ♭6 - ♭7
+  * Degree 4 (F) / Degree 8 (B): 1 - ♭2 - ♭3 - 4 - ♯4 - 5 - 6 - 7
+* Mode 7: 1 - ♭2 - 2 - ♭3 - 4 - ♯4 - 5 - ♭6 - 6 - 7; structure H-H-H-W-H-H-H-W-H; 6 transpositions; 9 listed non-redundant rotations (degrees 1, 2, 3, 4, 5, 7, 8, 9, 10).
+
+Actionable Methods, Rules & Step-by-Step Processes
+
+* Extracting Chords from Mode 3 (C Tcherepnin): Use embedded chords (Cmaj7, D7♯5, E♭maj7, Emaj7, G♭7♯5, Gmaj7) and triads/sus chords (C, Cm, Cdim, C+, Csus2, D+, E♭, E♭m, E♭+, E♭sus4, E, Em, Edim, E+, Esus2, G♭+, G, Gm) for harmonic progression and improvisation.
+
+Specific Examples, Case Studies & Key Quotes
+
+* Nelson Veras Clinic: References four clips from guitarist Nelson Veras at the Conservatory of Amsterdam demonstrating Mode 3 voicings and practicing Modes 4 and 6.
+
+Caveats, Limitations & Edge Cases
+
+* Omitted Degrees: Symmetric degrees (e.g., degrees 4 and 7 in Mode 3; degree 5 in Mode 6) do not produce new modal rotations and are excluded from rotation lists.
+
+13. Primitive Hierarchical Processes and the Structure of a Single Note - Dave Smey
+
+Source Overview & Core Thesis
+
+Presented by Dave Smey at the West Coast Conference of Music Theory and Analysis (April 2011) and SMPC (August 2011), this paper challenges Fred Lerdahl and Ray Jackendoff's A Generative Theory of Tonal Music (GTTM) and Tonal Pitch Space cognitive flowchart, arguing that event-hierarchical processing occurs prior to meter—even within the acoustic envelope of a single note.
+
+Exhaustive Concepts, Facts & Arguments
+
+* Critique of GTTM's Cognitive Ordering: Lerdahl and Jackendoff's model treats grouping and meter as inputs that precede event-hierarchy/prolongational reduction (the "inner Schenkerian"). Smey argues this is backwards at the micro-level: low-level hierarchical processes precede and generate metric interpretation.
+* "Meter as Post-Hierarchical": Any property that influences meter and can be observed in a non-metric stimulus is pre-metric. Meter is the downstream sense that interprets pre-metric event-hierarchical encodings and assigns strong/weak beats.
+* Micro-Hierarchical Structure of a Single Sonic Event:
+  * Left Branching: Represents anticipation (moving toward a hierarchically superordinate event).
+  * Right Branching: Represents continuation (moving away from a hierarchically superordinate event).
+  * Attack as Hierarchical Center: For sounds with a gradual upward slope in amplitude (rather than an instantaneous hard edge), the perceptual attack—the hierarchical center of the event—is assigned to the peak of the amplitude ascent. As amplitude rises, cognition branches forward (left-branching anticipation); as amplitude falls, it branches back (right-branching continuation).
+* Discontinuity Interrupts: Amplitude branching alone cannot detect all event edges; a parallel mechanism sensitive to pitch and timbre discontinuities (including sudden drop-offs in amplitude) acts as an interrupt that resets branching and registers a new event.
+
+Actionable Methods, Rules & Step-by-Step Processes
+
+1. Track Micro-Envelope: Assign provisional left-branching (anticipation) during rising amplitude slopes and right-branching (continuation) during decay.
+2. Locate Event Peak: Anchor the perceived attack at the amplitude peak for soft-onset sounds.
+3. Apply Discontinuity Interrupts: Trigger new event boundaries whenever sudden amplitude drop-offs, pitch shifts, or timbral changes occur—feeding these pre-metric boundaries into metric grid assignment.
+
+Specific Examples, Case Studies & Key Quotes
+
+* Key Quote: "I refer to meter as post-hierarchical, and the processes that precede meter are pre-metric. Any property that has an influence on meter and can be observed in a non-metric stimulus is plausibly pre-metric."
+
+Caveats, Limitations & Edge Cases
+
+* Scope: Focuses on early auditory perception and single-note morphology rather than large-scale tonal form.
+
+14. Theory of Music-Messiaen - Jonathan Dimond
+
+Source Overview & Core Thesis
+
+Written by Jonathan Dimond (May 2010), this instructional monograph provides a biographical, philosophical, rhythmic, and harmonic breakdown of Olivier Messiaen's compositional language, centering on La technique de mon langage musical (1944), Quatuor pour la Fin du Temps (1940–41), and Chronochromie (1960).
+
+Exhaustive Concepts, Facts & Arguments
+
+* Biographical & Aesthetic Foundations:
+  * Messiaen (1908–1992) served 60 years as principal organist at La Sainte Trinité in Paris, taught Boulez, Stockhausen, and Xenakis, and possessed synaesthesia—associating specific pitches/harmonies with colors (notated in scores as "violet" or "milk-white").
+  * His devout Catholic faith shaped his pitch and rhythmic restrictions ("the charm of impossibilities") to evoke a timeless homage to God.
+* Rhythmic Language (Ragavardhana & Hindu Deci-Talas):
+  * Messiaen drew from the 120 deci-talas cataloged in a 13th-century Indian treatise, employing additive rhythms, exact and inexact augmentation/diminution, non-retrogradable (palindromic) rhythms, and a preference for prime-number durations.
+  * Performers must "read and execute exactly the values marked" (Messiaen, p. 14), maintaining strict awareness of internal subdivisions even in ametric passages.
+* Modes of Limited Transposition (Modes 1–7):
+  * Mode 2 (1,2); Mode 3 (2,1,1) dividing the octave into 3 groups of 4 notes (4 transpositions, like the augmented triad); Mode 4 (1,1,3,1), Mode 5 (1,4,1), Mode 6 (2,2,1,1) ("leading whole-tone" scale), and Mode 7 (1,1,1,2,1)—each of Modes 4–7 having 6 transpositions, like the tritone.
+* The "Chord of Resonance":
+  * An 8-note chord derived from Mode 3 that approximates the natural harmonic/overtone series ("effects of pure fantasy, very distantly analogous to the phenomenon of natural resonance", Messiaen, p. 50).
+  * Voiced in C as a C^7 chord below a B\text{ minor } 6 (first inversion) chord.
+* Timbre as Structural Function (Chronochromie, 1960):
+  * Composed in 1960 for large orchestra, Chronochromie places equal structural weight on duration and timbre, utilizing a "chromatic scale" of 32 durations (from one 32nd note to a whole note, numbered 32 to 1) reordered via interversion and paired with birdsong and timbral organization.
+
+Actionable Methods, Rules & Step-by-Step Processes
+
+* Non-Functional Resonance Alteration: Instead of resolving the Chord of Resonance functionally, follow it with an inversion of the same chord transposed back to the same bass note to alter its timbral vibrancy while keeping the bass anchor fixed.
+
+Specific Examples, Case Studies & Key Quotes
+
+* Quatuor pour la Fin du Temps (1940–41): Composed and premiered in Stalag VIIIA (Görlitz) before 5,000 prisoners with Messiaen at the piano; Danse de la fureur is cited as an analytical exercise for identifying Modes of Limited Transposition.
+* Chronochromie (1960): Exemplifies structural duration-timbre serialization via 32-value interversion.
+
+Caveats, Limitations & Edge Cases
+
+* Ametric Precision: Even when rhythms sound ametric, Messiaen explicitly warns performers against rubato approximation, demanding exact execution of notated values.
+
+15. What are Messiaen's Modes of Limited Transposition? - Music Theory
+
+Source Overview & Core Thesis
+
+This YouTube lecture transcript by Gareth Green (Music Matters) explains the historical motivation behind Messiaen's Modes of Limited Transposition and demonstrates their cell-based melodic and harmonic construction using Mode 1.
+
+Exhaustive Concepts, Facts & Arguments
+
+* Historical Motivation: Emerging from the early 20th-century breakdown of major/minor tonality, Messiaen sought new scalar foundations distinct from traditional church modes (such as Aeolian or Dorian).
+* Bridge from Debussy: Because Debussy wrote extensively with the whole-tone scale (Messiaen's Mode 1), Messiaen's modal system directly extends Debussy's harmonic world into a formalized symmetrical system.
+* Cell-Based Conception: Messiaen conceptualized these modes as overlapping small pitch cells (2-note, 3-note, or 4-note cells) for both melodic and harmonic construction.
+
+Actionable Methods, Rules & Step-by-Step Processes
+
+1. Partition Mode 1 into Overlapping 2-Note Cells: Divide the C whole-tone scale into six overlapping 2-note cells: (C–D), (D–E), (E–F♯), (F♯–G♯) (transcribed in the automated captions as "F-sharp to G"), (G♯–A♯), and (A♯–C).
+2. Replicate Tone/Semitone Patterns: Construct melodic phrases and harmonic sonorities by replicating the internal tone/semitone cell pattern across symmetrical divisions of the octave.
+
+Specific Examples, Case Studies & Key Quotes
+
+* Influences Cited: Birdsong and Indian raga rhythms alongside symmetrical scales.
+
+Caveats, Limitations & Edge Cases
+
+* Introductory Scope: As an introductory video transcript, it focuses primarily on Mode 1 to illustrate the cell-overlapping mechanism rather than detailing Modes 2–7.
