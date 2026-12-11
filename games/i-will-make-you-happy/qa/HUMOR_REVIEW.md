@@ -53,3 +53,5 @@ Champion approval: v01-s18-o001 r1 c14 — What happened today to suggest that h
 Thirteenth audition: 20 source-traced candidates, household object employment, counterfactual bureaucracy and permission. Selection pending.
 
 Champion approval: v01-s16-o001 r1 c11 — Propose a new use for one thing you'd otherwise discard. Replayed 19 votes, finalist c05. Corpus origin: I propose a different approach. Exact wording approved; evidence and feedback pending. Plain practical proposal won over more elaborate anthropomorphic and bureaucratic alternatives in this ballot; do not infer that stronger humor is always preferred to clarity.
+
+Fourteenth audition: 20 source-traced candidates, clothing, imaginary inspections and understated preference questions. Selection pending.

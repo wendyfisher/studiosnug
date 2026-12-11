@@ -1,0 +1,492 @@
+{
+  "version": 3,
+  "batchId": "v01-fourteenth-audition-r1",
+  "orders": [
+    {
+      "id": "v01-s15-o003",
+      "revision": 1,
+      "originalText": "Look at what you are wearing right now and tell me how dressing for comfort, function, or personal expression feels different from chasing high-status fashion.",
+      "candidates": [
+        {
+          "id": "c01",
+          "text": "How well does your current attire serve your commitment to comfort?",
+          "comicMechanism": "question commitment + concrete target",
+          "words": 11,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 980,
+            "caption": "I question your commitment to coziness.",
+            "structure": "question commitment + concrete target",
+            "source": "monster-memes/engine.js",
+            "revision": "b3d6315028f279479228d76a7c83fc5cdc7603a3"
+          },
+          "syntaxNote": "Editorial adaptation: notice clothing for comfort, usefulness, or personal preference rather than status. No body evaluation, required purchase or change of clothing."
+        },
+        {
+          "id": "c02",
+          "text": "What personal preference does your current outfit reflect?",
+          "comicMechanism": "stylistic decision framed as reason question",
+          "words": 8,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 587,
+            "caption": "It is a stylistic decision.",
+            "structure": "stylistic decision framed as reason question",
+            "source": "monster-memes/engine.js",
+            "revision": "b3d6315028f279479228d76a7c83fc5cdc7603a3"
+          },
+          "syntaxNote": "Editorial adaptation: notice clothing for comfort, usefulness, or personal preference rather than status. No body evaluation, required purchase or change of clothing."
+        },
+        {
+          "id": "c03",
+          "text": "Which part of your current outfit would you defend on grounds of comfort?",
+          "comicMechanism": "object to + unnecessary noun inverted into exception",
+          "words": 13,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 991,
+            "caption": "I object to unnecessary pants.",
+            "structure": "object to + unnecessary noun inverted into exception",
+            "source": "monster-memes/engine.js",
+            "revision": "b3d6315028f279479228d76a7c83fc5cdc7603a3"
+          },
+          "syntaxNote": "Editorial adaptation: notice clothing for comfort, usefulness, or personal preference rather than status. No body evaluation, required purchase or change of clothing."
+        },
+        {
+          "id": "c04",
+          "text": "If nobody were coming to inspect you, what would you still like about your outfit?",
+          "comicMechanism": "making an appearance reframed as audience counterfactual",
+          "words": 15,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 523,
+            "caption": "I am making an appearance.",
+            "structure": "making an appearance reframed as audience counterfactual",
+            "source": "monster-memes/engine.js",
+            "revision": "b3d6315028f279479228d76a7c83fc5cdc7603a3"
+          },
+          "syntaxNote": "Editorial adaptation: notice clothing for comfort, usefulness, or personal preference rather than status. No body evaluation, required purchase or change of clothing."
+        },
+        {
+          "id": "c05",
+          "text": "You may appreciate your current outfit for something other than its social standing.",
+          "comicMechanism": "permission + infinitive",
+          "words": 13,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 74,
+            "caption": "I will permit it.",
+            "structure": "permission + infinitive",
+            "source": "monster-memes/engine.js",
+            "revision": "b3d6315028f279479228d76a7c83fc5cdc7603a3"
+          },
+          "syntaxNote": "Editorial adaptation: notice clothing for comfort, usefulness, or personal preference rather than status. No body evaluation, required purchase or change of clothing."
+        },
+        {
+          "id": "c06",
+          "text": "For what practical purpose have you dressed yourself today?",
+          "comicMechanism": "purpose interrogative",
+          "words": 9,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 327,
+            "caption": "For what purpose?",
+            "structure": "purpose interrogative",
+            "source": "monster-memes/engine.js",
+            "revision": "b3d6315028f279479228d76a7c83fc5cdc7603a3"
+          },
+          "syntaxNote": "Editorial adaptation: notice clothing for comfort, usefulness, or personal preference rather than status. No body evaluation, required purchase or change of clothing."
+        },
+        {
+          "id": "c07",
+          "text": "What makes your current outfit magnificent in your own estimation?",
+          "comicMechanism": "magnificence declaration inverted to question",
+          "words": 10,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 112,
+            "caption": "I shall be magnificent.",
+            "structure": "magnificence declaration inverted to question",
+            "source": "monster-memes/engine.js",
+            "revision": "b3d6315028f279479228d76a7c83fc5cdc7603a3"
+          },
+          "syntaxNote": "Editorial adaptation: notice clothing for comfort, usefulness, or personal preference rather than status. No body evaluation, required purchase or change of clothing."
+        },
+        {
+          "id": "c08",
+          "text": "Please acknowledge one service your clothes are performing for you today.",
+          "comicMechanism": "polite acknowledgment imperative",
+          "words": 11,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 209,
+            "caption": "Please acknowledge my efforts.",
+            "structure": "polite acknowledgment imperative",
+            "source": "monster-memes/engine.js",
+            "revision": "b3d6315028f279479228d76a7c83fc5cdc7603a3"
+          },
+          "syntaxNote": "Editorial adaptation: notice clothing for comfort, usefulness, or personal preference rather than status. No body evaluation, required purchase or change of clothing."
+        },
+        {
+          "id": "c09",
+          "text": "Name one personal preference your current outfit has been permitted to express.",
+          "comicMechanism": "permit + possessive eccentricities adapted to request",
+          "words": 12,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 999,
+            "caption": "Permit me my eccentricities.",
+            "structure": "permit + possessive eccentricities adapted to request",
+            "source": "monster-memes/engine.js",
+            "revision": "b3d6315028f279479228d76a7c83fc5cdc7603a3"
+          },
+          "syntaxNote": "Editorial adaptation: notice clothing for comfort, usefulness, or personal preference rather than status. No body evaluation, required purchase or change of clothing."
+        },
+        {
+          "id": "c10",
+          "text": "What does your current outfit accomplish apart from disguising you as a respectable person?",
+          "comicMechanism": "disguise requirement reversed into function question",
+          "words": 14,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 945,
+            "caption": "I require a disguise.",
+            "structure": "disguise requirement reversed into function question",
+            "source": "monster-memes/engine.js",
+            "revision": "b3d6315028f279479228d76a7c83fc5cdc7603a3"
+          },
+          "syntaxNote": "Editorial adaptation: notice clothing for comfort, usefulness, or personal preference rather than status. No body evaluation, required purchase or change of clothing."
+        },
+        {
+          "id": "c11",
+          "text": "Defend one feature of your outfit on purely personal grounds.",
+          "comicMechanism": "stand by decision adapted to defense request",
+          "words": 10,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 82,
+            "caption": "I stand by my decision.",
+            "structure": "stand by decision adapted to defense request",
+            "source": "monster-memes/engine.js",
+            "revision": "b3d6315028f279479228d76a7c83fc5cdc7603a3"
+          },
+          "syntaxNote": "Editorial adaptation: notice clothing for comfort, usefulness, or personal preference rather than status. No body evaluation, required purchase or change of clothing."
+        },
+        {
+          "id": "c12",
+          "text": "Describe how your current clothes accommodate your preferred way of living.",
+          "comicMechanism": "respect + lifestyle complement adapted to clothing",
+          "words": 11,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 456,
+            "caption": "Please respect my pumpkin lifestyle.",
+            "structure": "respect + lifestyle complement adapted to clothing",
+            "source": "monster-memes/engine.js",
+            "revision": "b3d6315028f279479228d76a7c83fc5cdc7603a3"
+          },
+          "syntaxNote": "Editorial adaptation: notice clothing for comfort, usefulness, or personal preference rather than status. No body evaluation, required purchase or change of clothing."
+        },
+        {
+          "id": "c13",
+          "text": "Under the revised dress code, what do you like about your current outfit?",
+          "comicMechanism": "altered terms + fronted frame",
+          "words": 13,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 90,
+            "caption": "I have altered the terms.",
+            "structure": "altered terms + fronted frame",
+            "source": "monster-memes/engine.js",
+            "revision": "b3d6315028f279479228d76a7c83fc5cdc7603a3"
+          },
+          "syntaxNote": "Editorial adaptation: notice clothing for comfort, usefulness, or personal preference rather than status. No body evaluation, required purchase or change of clothing."
+        },
+        {
+          "id": "c14",
+          "text": "If your clothes needed a permit, which useful feature would qualify them?",
+          "comicMechanism": "permit quantity + clothing restriction counterfactual",
+          "words": 12,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 827,
+            "caption": "The permit was for one goose.",
+            "structure": "permit quantity + clothing restriction counterfactual",
+            "source": "monster-memes/engine.js",
+            "revision": "b3d6315028f279479228d76a7c83fc5cdc7603a3"
+          },
+          "syntaxNote": "Editorial adaptation: notice clothing for comfort, usefulness, or personal preference rather than status. No body evaluation, required purchase or change of clothing."
+        },
+        {
+          "id": "c15",
+          "text": "What do your clothes provide today that grandeur couldn't improve upon?",
+          "comicMechanism": "anticipated grandeur contrasted with satisfaction",
+          "words": 11,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 983,
+            "caption": "I anticipated more grandeur.",
+            "structure": "anticipated grandeur contrasted with satisfaction",
+            "source": "monster-memes/engine.js",
+            "revision": "b3d6315028f279479228d76a7c83fc5cdc7603a3"
+          },
+          "syntaxNote": "Editorial adaptation: notice clothing for comfort, usefulness, or personal preference rather than status. No body evaluation, required purchase or change of clothing."
+        },
+        {
+          "id": "c16",
+          "text": "Choose one feature of your outfit that you like for its own sake.",
+          "comicMechanism": "choose + option as direct prompt",
+          "words": 13,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 972,
+            "caption": "I choose the peculiar option.",
+            "structure": "choose + option as direct prompt",
+            "source": "monster-memes/engine.js",
+            "revision": "b3d6315028f279479228d76a7c83fc5cdc7603a3"
+          },
+          "syntaxNote": "Editorial adaptation: notice clothing for comfort, usefulness, or personal preference rather than status. No body evaluation, required purchase or change of clothing."
+        },
+        {
+          "id": "c17",
+          "text": "What do you appreciate about your current outfit regardless of its dignity?",
+          "comicMechanism": "insufficient dignity inverted to concessive question",
+          "words": 12,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 668,
+            "caption": "I have behaved with insufficient dignity.",
+            "structure": "insufficient dignity inverted to concessive question",
+            "source": "monster-memes/engine.js",
+            "revision": "b3d6315028f279479228d76a7c83fc5cdc7603a3"
+          },
+          "syntaxNote": "Editorial adaptation: notice clothing for comfort, usefulness, or personal preference rather than status. No body evaluation, required purchase or change of clothing."
+        },
+        {
+          "id": "c18",
+          "text": "Name one feature of your current clothes deserving recognition for practical service.",
+          "comicMechanism": "recognition demand redirected to object",
+          "words": 12,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 501,
+            "caption": "I require recognition for this achievement.",
+            "structure": "recognition demand redirected to object",
+            "source": "monster-memes/engine.js",
+            "revision": "b3d6315028f279479228d76a7c83fc5cdc7603a3"
+          },
+          "syntaxNote": "Editorial adaptation: notice clothing for comfort, usefulness, or personal preference rather than status. No body evaluation, required purchase or change of clothing."
+        },
+        {
+          "id": "c19",
+          "text": "What do you like about your clothes when impressing people isn't their assignment?",
+          "comicMechanism": "disguise fooled nobody adapted into contrast",
+          "words": 13,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 955,
+            "caption": "The disguise fooled nobody.",
+            "structure": "disguise fooled nobody adapted into contrast",
+            "source": "monster-memes/engine.js",
+            "revision": "b3d6315028f279479228d76a7c83fc5cdc7603a3"
+          },
+          "syntaxNote": "Editorial adaptation: notice clothing for comfort, usefulness, or personal preference rather than status. No body evaluation, required purchase or change of clothing."
+        },
+        {
+          "id": "c20",
+          "text": "If comfort had the final say, what would it approve about your current clothes?",
+          "comicMechanism": "final verdict inverted into comparative question",
+          "words": 14,
+          "hygiene": "clear",
+          "qa": {
+            "syntax": "pass",
+            "feasibility": "pass",
+            "integrity": "pass",
+            "comedy": "pass"
+          },
+          "clarity": "editorial-pass",
+          "corpusReference": {
+            "index": 78,
+            "caption": "The decision is final.",
+            "structure": "final verdict inverted into comparative question",
+            "source": "monster-memes/engine.js",
+            "revision": "b3d6315028f279479228d76a7c83fc5cdc7603a3"
+          },
+          "syntaxNote": "Editorial adaptation: notice clothing for comfort, usefulness, or personal preference rather than status. No body evaluation, required purchase or change of clothing."
+        }
+      ]
+    }
+  ],
+  "evidenceNote": "Source-text adaptation: notice what current clothing offers in comfort, usefulness or personal expression rather than status. No evaluation of body, required clothing change or shopping. Independent source verification pending.",
+  "reviewStatus": "awaiting-owner",
+  "calibration": {
+    "source": "monster-memes/engine.js MEME_DICTIONARY",
+    "sourceRevision": "b3d6315028f279479228d76a7c83fc5cdc7603a3",
+    "sourceCount": 1005,
+    "structures": 20,
+    "note": "Plain questions and requests alongside imagined inspections, clothing services and counterfactual authority. Construction judgments editorial, not formal parsing."
+  },
+  "bracket": {
+    "type": "single-elimination",
+    "seedIndices": [
+      9,
+      15,
+      2,
+      11,
+      18,
+      4,
+      0,
+      17,
+      3,
+      8,
+      19,
+      5,
+      12,
+      6,
+      14,
+      1,
+      7,
+      16,
+      13,
+      10
+    ],
+    "playInMatches": 4,
+    "byes": 12,
+    "algorithm": "pop first two, append winner, repeat",
+    "votesRequired": 19,
+    "pairReplacement": "After both rejected, preserve prior votes and queue; replace active two candidate IDs with unique new IDs in a new canonical revision. Record rejection and replacement event, replay prior decisions against their original candidate IDs; no eliminated candidate may re-enter. Pair replacement does not count as a vote."
+  }
+}

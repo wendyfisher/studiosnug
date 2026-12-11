@@ -1,0 +1,69 @@
+[
+  {
+    "id": "v01-s15-o003",
+    "volume": 1,
+    "sourceIndex": 15,
+    "orderIndex": 3,
+    "source": {
+      "title": "15. The Voluntary Simplicity Movement: Reimagining the Good Life beyond Consumer Culture",
+      "originalPath": "content/originals/volume-01.md",
+      "locator": "line 140; section 15, item 3",
+      "url": null,
+      "evidenceType": "unclassified",
+      "evidenceStatus": "unreviewed"
+    },
+    "originalText": "Look at what you are wearing right now and tell me how dressing for comfort, function, or personal expression feels different from chasing high-status fashion.",
+    "mechanism": "Identify one personally valued function, comfort or expression offered by current clothing rather than its social status.",
+    "originalMode": "talk",
+    "revisedMode": "talk",
+    "gameplayMode": "talk",
+    "category": "notice",
+    "tags": [
+      "comfort",
+      "personal expression",
+      "clothing"
+    ],
+    "energy": [
+      "low",
+      "curious",
+      "restless"
+    ],
+    "durationSeconds": 20,
+    "accessibility": {
+      "requirements": [
+        "one short reflection on current clothing"
+      ],
+      "alternatives": [
+        "recall a preferred garment or skip"
+      ],
+      "flags": [
+        "No visual inspection, body evaluation, purchase or change of clothing required."
+      ]
+    },
+    "comicMechanism": null,
+    "revisedOrder": null,
+    "tone": null,
+    "questAction": null,
+    "replyHooks": {
+      "riffPool": []
+    },
+    "review": {
+      "status": "draft",
+      "flags": [
+        "Source evidence and feedback hooks pending; simplified comparison to one personally valued feature."
+      ],
+      "revision": 1,
+      "approvalRef": null,
+      "qa": {
+        "syntax": "pending",
+        "feasibility": "pending",
+        "integrity": "pending",
+        "comedy": "pending"
+      }
+    },
+    "hygiene": {
+      "status": "clear",
+      "ruleVersion": 1
+    }
+  }
+]
