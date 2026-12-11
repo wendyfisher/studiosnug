@@ -7,7 +7,8 @@ Wendy writes and assesses her own music. She reports what she has written or wan
 ## Research inventory
 - [Volume 1 — Master Neoclassical Syntheses & Foundational Harmony/Counterpoint](research/volume-01.txt): 15 source entries, archived 2026-12-11. This is the user's supplied research report, not independently verified primary sources. Treat numerical/acoustic claims as provisional; check contradictions before teaching them.
 - [Volume 2 — Voice Leading, Polyphony, Post-Tonal Theory, and Harmonic Architecture](research/volume-02.txt): 15 source entries, archived 2026-12-11. Three textbook URLs had no directly indexed excerpts (Straus, Kostka/Payne/Almén, Persichetti); preserve gaps and secondary attribution.
-- Volumes 3–20: not received. Add each separately, retain provenance and update this index.
+- [Volume 3 — Scalar Symmetry, Messiaen Modes, Octatonicism & Music Lexicons](research/volume-03.txt): 15 entries, archived 2026-12-11. Two identical uploads received (SHA-256 80d407564a441e312ce13fa006cc90dcd5a17320f53255130c1c121ff6d19dcd); counted once. Entries 1, 4 and 10 lack direct indexed text.
+- Volumes 4–20: not received.
 
 ### Volume 1 source-entry map
 1. Pitch collections, axis symmetry, piano/voice handoffs, RT60, trichords, intervallic cells.
@@ -45,6 +46,23 @@ Wendy writes and assesses her own music. She reports what she has written or wan
 
 Teaching cautions: strict SATB rules differ across entries 1, 6 and 15, and are not automatically binding for B-flat octatonic composition. Low interval limits are contextual guides (entry 8). Check source math and pitch examples before presenting them as facts. Volume 2 adds techniques to the menu without changing approved musical decisions.
 
+### Volume 3 source-entry map
+1. Liszt to Takemitsu octatonicism: no direct text; secondary context.
+2. Weiß/Habryka: chroma-based scale matching, cardinality normalization.
+3. Sheller: practical musical terminology.
+4. Hearing the Tonality in Microtonality: no direct text.
+5. Rakich: Mode 2 keyboard improvisation, parallel dyads, alternating minor first/major second inversion triads, embedded triads and rhythm.
+6. Jazzimproviser: Messiaen modes and Mode 3 intervallic lines.
+7. Limited transposition and Yamaguchi taxonomy.
+8. General music definitions, including melisma.
+9. Acoustic foundations, tuning, roughness, synthesis.
+10. Musical Morphology: no direct text.
+11. Beato: Messiaen modes, transcript gaps.
+12. Fretboard Knowledge: modal formulas and chords; verify before use.
+13. Smey: pre-metric event hierarchy and attack envelopes.
+14. Dimond: additive and non-retrogradable rhythms, resonance chord, duration/timbre.
+15. Green: overlapping cells and symmetrical scale patterns.
+
 ## Decision log
 - Title: River of Life.
 - Original lyrics supplied by owner; two spelling corrections approved (away, breathe). Full lyrics retained in the composition conversation; not published to this public repository.
@@ -55,3 +73,4 @@ Teaching cautions: strict SATB rules differ across entries 1, 6 and 15, and are 
 - 2026-12-11: Owner selected octatonic (Messiaen Mode 2) with B-flat as home note. Working half–whole collection: Bb B Db D E F G Ab. Recommended Noteflight signature: F major (one flat), a notation convenience only; B natural, Db and Ab require accidentals. C, Eb and Ab major signatures also share five pitch classes; actual accidental frequency depends on spelling and passage. No musical notes, meter, tempo or instrumentation approved yet.
 - 2026-12-11: Owner approved 5/8 as opening meter. Internal grouping (2+3, 3+2, variable), tempo and melodic material remain open. Next: choose text span for first four measures, then offer a menu of melodic techniques. No text span approved yet.
 - 2026-12-11: Owner selected option C, the opening declaration “We embrace,” as the text span for measures 1–4. Three syllables, 20 eighth-note subdivisions in 5/8. Offer a brief selectable menu of melodic techniques from volumes 1–2; teach only the selected technique in detail. No melody, grouping, tempo or instrumentation chosen yet.
+- 2026-12-11: Owner selected techniques 18 (rhythm-first), 12 (agogic accent), 11 (melismatic development), 1 (intervallic cell) for mm. 1–4. Suggested teaching workflow: speak and compose rhythm in 5/8; lengthen stressed BRACE; invent three-note octatonic cell; extend BRACE using cell repetition, retrograde or minor-third transposition, delaying vowel off-glide and final consonant. All examples optional; no pitches, actual rhythmic choices or tempo approved. Source basis: Volume 1 entries 1, 2, 5, 7; Volume 3 entries 5, 8, 15.
