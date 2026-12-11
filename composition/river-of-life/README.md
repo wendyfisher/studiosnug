@@ -32,3 +32,4 @@ Wendy writes and assesses her own music. She reports what she has written or wan
 - First exploration: key, mode and pitch collection. No tonic, pitch collection, instrumentation, meter, tempo or score notes approved yet.
 - Candidate starting palettes: Dorian, Lydian, Phrygian, acoustic/Lydian dominant, octatonic, whole tone, modal mixture. These are options, not approvals. D may be used as a comparison tonic only.
 - No site release requested; documentation only.
+- 2026-12-11: Owner selected octatonic (Messiaen Mode 2) with B-flat as home note. Working half–whole collection: Bb B Db D E F G Ab. Recommended Noteflight signature: F major (one flat), a notation convenience only; B natural, Db and Ab require accidentals. C, Eb and Ab major signatures also share five pitch classes; actual accidental frequency depends on spelling and passage. No musical notes, meter, tempo or instrumentation approved yet.
