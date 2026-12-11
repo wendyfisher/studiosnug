@@ -1,0 +1,216 @@
+{
+  "orderId": "v01-s15-o003",
+  "batchId": "v01-fourteenth-audition-r1",
+  "revision": 1,
+  "decision": "champion-approved",
+  "ownerApproved": true,
+  "approvalScope": "exact player-facing Order text only",
+  "winnerId": "c20",
+  "winnerText": "If comfort had the final say, what would it approve about your current clothes?",
+  "finalistId": "c19",
+  "votes": [
+    "c16",
+    "c12",
+    "c19",
+    "c01",
+    "c04",
+    "c20",
+    "c07",
+    "c02",
+    "c17",
+    "c11",
+    "c16",
+    "c19",
+    "c20",
+    "c02",
+    "c11",
+    "c19",
+    "c20",
+    "c19",
+    "c20"
+  ],
+  "matches": [
+    {
+      "match": 1,
+      "pair": [
+        "c10",
+        "c16"
+      ],
+      "winner": "c16",
+      "loser": "c10"
+    },
+    {
+      "match": 2,
+      "pair": [
+        "c03",
+        "c12"
+      ],
+      "winner": "c12",
+      "loser": "c03"
+    },
+    {
+      "match": 3,
+      "pair": [
+        "c19",
+        "c05"
+      ],
+      "winner": "c19",
+      "loser": "c05"
+    },
+    {
+      "match": 4,
+      "pair": [
+        "c01",
+        "c18"
+      ],
+      "winner": "c01",
+      "loser": "c18"
+    },
+    {
+      "match": 5,
+      "pair": [
+        "c04",
+        "c09"
+      ],
+      "winner": "c04",
+      "loser": "c09"
+    },
+    {
+      "match": 6,
+      "pair": [
+        "c20",
+        "c06"
+      ],
+      "winner": "c20",
+      "loser": "c06"
+    },
+    {
+      "match": 7,
+      "pair": [
+        "c13",
+        "c07"
+      ],
+      "winner": "c07",
+      "loser": "c13"
+    },
+    {
+      "match": 8,
+      "pair": [
+        "c15",
+        "c02"
+      ],
+      "winner": "c02",
+      "loser": "c15"
+    },
+    {
+      "match": 9,
+      "pair": [
+        "c08",
+        "c17"
+      ],
+      "winner": "c17",
+      "loser": "c08"
+    },
+    {
+      "match": 10,
+      "pair": [
+        "c14",
+        "c11"
+      ],
+      "winner": "c11",
+      "loser": "c14"
+    },
+    {
+      "match": 11,
+      "pair": [
+        "c16",
+        "c12"
+      ],
+      "winner": "c16",
+      "loser": "c12"
+    },
+    {
+      "match": 12,
+      "pair": [
+        "c19",
+        "c01"
+      ],
+      "winner": "c19",
+      "loser": "c01"
+    },
+    {
+      "match": 13,
+      "pair": [
+        "c04",
+        "c20"
+      ],
+      "winner": "c20",
+      "loser": "c04"
+    },
+    {
+      "match": 14,
+      "pair": [
+        "c07",
+        "c02"
+      ],
+      "winner": "c02",
+      "loser": "c07"
+    },
+    {
+      "match": 15,
+      "pair": [
+        "c17",
+        "c11"
+      ],
+      "winner": "c11",
+      "loser": "c17"
+    },
+    {
+      "match": 16,
+      "pair": [
+        "c16",
+        "c19"
+      ],
+      "winner": "c19",
+      "loser": "c16"
+    },
+    {
+      "match": 17,
+      "pair": [
+        "c20",
+        "c02"
+      ],
+      "winner": "c20",
+      "loser": "c02"
+    },
+    {
+      "match": 18,
+      "pair": [
+        "c11",
+        "c19"
+      ],
+      "winner": "c19",
+      "loser": "c11"
+    },
+    {
+      "match": 19,
+      "pair": [
+        "c20",
+        "c19"
+      ],
+      "winner": "c20",
+      "loser": "c19"
+    }
+  ],
+  "replacementEvents": [],
+  "rejectedIds": [],
+  "corpusReference": {
+    "index": 78,
+    "caption": "The decision is final.",
+    "structure": "final verdict inverted into comparative question",
+    "source": "monster-memes/engine.js",
+    "revision": "b3d6315028f279479228d76a7c83fc5cdc7603a3"
+  },
+  "verification": "All 19 votes replayed against canonical seed; exact winning text and pinned corpus reference matched.",
+  "releaseStatus": "pending evidence review, feedback hooks and final release gate"
+}
